@@ -1,35 +1,7 @@
 {
-  "updated_at": "2026-11-28T18:57:37Z",
+  "updated_at": "2026-11-29T00:38:52Z",
   "retention_days": 90,
   "snapshots": [
-    {
-      "at": "2026-08-30T21:07:26Z",
-      "curated_roles": 192,
-      "public_opportunities": 2673,
-      "jobs_total": 2446,
-      "hackathons_total": 202,
-      "events_total": 3,
-      "total_items": 2651,
-      "level_counts": {
-        "internship": 122,
-        "early_career": 96,
-        "mid_level": 2228
-      }
-    },
-    {
-      "at": "2026-08-30T23:32:11Z",
-      "curated_roles": 191,
-      "public_opportunities": 2679,
-      "jobs_total": 2447,
-      "hackathons_total": 202,
-      "events_total": 7,
-      "total_items": 2656,
-      "level_counts": {
-        "internship": 122,
-        "early_career": 97,
-        "mid_level": 2228
-      }
-    },
     {
       "at": "2026-08-31T05:35:34Z",
       "curated_roles": 189,
@@ -48924,6 +48896,132 @@
           "Cloudflare": 68,
           "Sony Interactive Entertainment": 67,
           "ClickHouse": 59,
+          "Robinhood": 54,
+          "DoorDash": 46
+        }
+      }
+    },
+    {
+      "at": "2026-11-29T00:38:52Z",
+      "curated_roles": 1423,
+      "public_opportunities": 3671,
+      "jobs_total": 4224,
+      "hackathons_total": 157,
+      "events_total": 141,
+      "total_items": 4522,
+      "level_counts": {
+        "internship": 294,
+        "early_career": 83,
+        "mid_level": 3847
+      },
+      "dimensions": {
+        "by_level": {
+          "internship": 280,
+          "new_grad": 53,
+          "entry_level": 25,
+          "mid_level": 2177,
+          "unknown": 735,
+          "junior": 3,
+          "other": 932
+        },
+        "by_region": {
+          "north_america": 2203,
+          "europe": 572,
+          "unknown": 504,
+          "remote": 281,
+          "apac": 490,
+          "mena": 98,
+          "latam": 57
+        },
+        "by_remote_type": {
+          "onsite": 1136,
+          "remote": 3,
+          "hybrid": 3,
+          "unknown": 3063
+        },
+        "by_role_type": {
+          "machine_learning": 101,
+          "software_engineer": 2426,
+          "security": 49,
+          "infrastructure": 463,
+          "frontend": 72,
+          "platform": 440,
+          "mobile": 177,
+          "backend": 250,
+          "full_stack": 227
+        },
+        "by_category": {
+          "faang": 953,
+          "big_tech": 23,
+          "product_saas": 18,
+          "ai_research": 3,
+          "fintech": 20,
+          "ride_delivery": 23,
+          "more_global_tech": 46,
+          "microsoft_group": 16,
+          "consulting_finance": 7,
+          "apac_tech": 31,
+          "cloud_infra": 2,
+          "uncategorized": 3063
+        },
+        "by_country": {
+          "United States": 2019,
+          "Unknown": 641,
+          "India": 318,
+          "Canada": 279,
+          "United Kingdom": 147,
+          "Ireland": 91,
+          "China": 67,
+          "Germany": 50,
+          "Spain": 48,
+          "Poland": 44,
+          "South Korea": 41,
+          "Egypt": 40,
+          "France": 37,
+          "Brazil": 35,
+          "Sweden": 29
+        },
+        "by_source": {
+          "amazon": 813,
+          "greenhouse:spacex": 432,
+          "greenhouse:databricks": 163,
+          "greenhouse:elastic": 148,
+          "greenhouse:okta": 145,
+          "jibe:careers.se.com": 143,
+          "greenhouse:roblox": 125,
+          "greenhouse:anthropic": 119,
+          "ashby:openai": 118,
+          "apple": 114,
+          "greenhouse:stripe": 98,
+          "derec4_newgrad": 93,
+          "greenhouse:coupang": 79,
+          "ashby:snowflake": 76,
+          "greenhouse:mongodb": 76,
+          "greenhouse:coinbase": 74,
+          "greenhouse:cloudflare": 68,
+          "greenhouse:sonyinteractiveentertainmentglobal": 63,
+          "ashby:clickhouse": 56,
+          "greenhouse:robinhood": 54
+        },
+        "top_companies": {
+          "Amazon": 832,
+          "SpaceX": 432,
+          "Databricks": 164,
+          "Elastic": 148,
+          "Okta": 146,
+          "Schneider Electric": 143,
+          "Roblox": 128,
+          "Anthropic": 119,
+          "OpenAI": 118,
+          "Apple": 114,
+          "Stripe": 108,
+          "Coupang": 79,
+          "Coinbase": 77,
+          "MongoDB": 76,
+          "Snowflake": 76,
+          "Cloudflare": 68,
+          "Sony Interactive Entertainment": 67,
+          "ClickHouse": 56,
           "Robinhood": 54,
           "DoorDash": 46
         }
