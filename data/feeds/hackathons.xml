@@ -4,7 +4,7 @@
     <title>tracker — Hackathons</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>Hackathons tracker is currently tracking.</description>
-    <lastBuildDate>Sun, 29 Nov 2026 00:38:52 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:46:21 GMT</lastBuildDate>
     <item>
       <title>Devfolio — Founders' House Kolkata</title>
       <link>https://founders-house-kolkata.devfolio.co</link>
@@ -13,66 +13,80 @@
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Buildicy — Blackout 2026</title>
-      <link>https://blackout-2026.devpost.com/</link>
-      <guid isPermaLink="false">24688ad4876a1f1a</guid>
-      <description>Coimbatore , TamilNadu · about 1 hour left</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Technical University of Munich — hackaTUM 2026</title>
-      <link>https://hackatum26.devpost.com/</link>
-      <guid isPermaLink="false">d19627c9ba7527ea</guid>
-      <description>Technical University of Munich, FMI · about 8 hours left</description>
+      <title>LleidaHack — HackEPS2026</title>
+      <link>https://hackeps2026.devpost.com/</link>
+      <guid isPermaLink="false">b4fa0c98f014e50b</guid>
+      <description>Universitat de Lleida · about 1 hour left</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Deutsche Telekom IT Solutions Slovakia — Hackathon 2026</title>
       <link>https://dtit-hackathon-2026.devpost.com/</link>
       <guid isPermaLink="false">9ee3f5b55fd4c9b0</guid>
-      <description>Technical University of Košice - Library · about 10 hours left</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>LleidaHack — HackEPS2026</title>
-      <link>https://hackeps2026.devpost.com/</link>
-      <guid isPermaLink="false">b4fa0c98f014e50b</guid>
-      <description>Universitat de Lleida · about 10 hours left</description>
+      <description>Technical University of Košice - Library · about 2 hours left</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Sheffield CompSoc — HackSheffield11</title>
       <link>https://hacksheffield11.devpost.com/</link>
       <guid isPermaLink="false">41743187ccfcd595</guid>
-      <description>Sheffield, South Yorkshire · about 12 hours left</description>
+      <description>Sheffield, South Yorkshire · about 3 hours left</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Faith Associates — Mosque &amp; Madrassah Hackathon 2026</title>
+      <link>https://mosque-expo-hackathon-2026.devpost.com/</link>
+      <guid isPermaLink="false">c92170472d5b0251</guid>
+      <description>Thistle London Heathrow Terminal 5 · about 4 hours left</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Computer Science Course Union — BC Hacks '26</title>
+      <link>https://bc-hacks-26.devpost.com/</link>
+      <guid isPermaLink="false">ee711e9ee8ca252c</guid>
+      <description>ASC 140 · about 11 hours left</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>AWS Student Builders Group - Laurier — K-Dub Hacks</title>
       <link>https://k-dub-hacks.devpost.com/</link>
       <guid isPermaLink="false">7062c8eff8649fdc</guid>
-      <description>Spur Innovation Center · about 21 hours left</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Women in Computer Science @ De Anza — Buildsgiving - Lovable Build Event</title>
-      <link>https://buildsgiving.devpost.com/</link>
-      <guid isPermaLink="false">34749c90c0058d63</guid>
-      <description>Cupertino Library [Room 201] · about 21 hours left</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>AWS Student Builder Group - WLU — LooHacks</title>
-      <link>https://loohacks.devpost.com/</link>
-      <guid isPermaLink="false">63c720baea7f6ea4</guid>
-      <description>Spur Innovation Center - SPUR Campus · about 23 hours left</description>
+      <description>Spur Innovation Center · about 13 hours left</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Creators AI — Creators AI Winter Challenge</title>
       <link>https://creators-ai-winter-challenge.devpost.com/</link>
       <guid isPermaLink="false">ad52530dc1ec8956</guid>
-      <description>Online · about 23 hours left</description>
+      <description>Online · about 14 hours left</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Women in Computer Science @ De Anza — Buildsgiving - Lovable Build Event</title>
+      <link>https://buildsgiving.devpost.com/</link>
+      <guid isPermaLink="false">34749c90c0058d63</guid>
+      <description>Cupertino Library [Room 201] · about 15 hours left</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>AWS SBG COMSATS Sahiwal — National Hackathon 2026: AWS Student Builder Group COMSATS Sahiwal × ILC×Devsinc</title>
+      <link>https://aws-sbg-cui-sahiwal-hack-2026.devpost.com/</link>
+      <guid isPermaLink="false">0155b0892da9ece7</guid>
+      <description>Online · 1 day left</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Bath Computer Science Society — Bath Game Jam 2026</title>
+      <link>https://jam26.devpost.com/</link>
+      <guid isPermaLink="false">203f3a30401e7476</guid>
+      <description>Online · 1 day left</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>BizTech — KickStart 2026</title>
+      <link>https://kickstart-2026.devpost.com/</link>
+      <guid isPermaLink="false">f86ec5af04d4e6b5</guid>
+      <description>UBC Sauder (Demo Day) · 1 day left</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -90,10 +104,10 @@
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Faith Associates — Mosque &amp; Madrassah Hackathon 2026</title>
-      <link>https://mosque-expo-hackathon-2026.devpost.com/</link>
-      <guid isPermaLink="false">c92170472d5b0251</guid>
-      <description>Thistle London Heathrow Terminal 5 · 1 day left</description>
+      <title>Google — #BuildHybridAI 2026</title>
+      <link>https://firebasehybridaihackathon.devpost.com/</link>
+      <guid isPermaLink="false">6611701ed60f9bb2</guid>
+      <description>Online · 1 day left</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -104,13 +118,6 @@
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>STEM2Connect — STEM2Connect AI Hackathon</title>
-      <link>https://stem2connect-online-hackathon.devpost.com/</link>
-      <guid isPermaLink="false">809ccf7819417013</guid>
-      <description>Online · 1 day left</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>VIT BHOPAL — VIT Bhopal University to Host Health Hackathon 3.0 in January 2027</title>
       <link>https://unstop.com/hackathons/vit-bhopal-university-to-host-health-hackathon-30-in-january-2027-vit-bhopal-1781454</link>
       <guid isPermaLink="false">3347197816f88200</guid>
@@ -118,30 +125,9 @@
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>AWS SBG COMSATS Sahiwal — National Hackathon 2026: AWS Student Builder Group COMSATS Sahiwal × ILC×Devsinc</title>
-      <link>https://aws-sbg-cui-sahiwal-hack-2026.devpost.com/</link>
-      <guid isPermaLink="false">0155b0892da9ece7</guid>
-      <description>Online · 2 days left</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Bath Computer Science Society — Bath Game Jam 2026</title>
-      <link>https://jam26.devpost.com/</link>
-      <guid isPermaLink="false">203f3a30401e7476</guid>
-      <description>Online · 2 days left</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>BizTech — KickStart 2026</title>
-      <link>https://kickstart-2026.devpost.com/</link>
-      <guid isPermaLink="false">f86ec5af04d4e6b5</guid>
-      <description>UBC Sauder (Demo Day) · 2 days left</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Google — #BuildHybridAI 2026</title>
-      <link>https://firebasehybridaihackathon.devpost.com/</link>
-      <guid isPermaLink="false">6611701ed60f9bb2</guid>
+      <title>Data Science Club @ DIU — DIU Dev Meetup 2026</title>
+      <link>https://diu-devthon.devpost.com/</link>
+      <guid isPermaLink="false">98d0ed5fc91eb227</guid>
       <description>Online · 2 days left</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
@@ -167,6 +153,13 @@
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Westside Coding Club — Westside Build Challenge</title>
+      <link>https://whs-build.devpost.com/</link>
+      <guid isPermaLink="false">7d9080140ee55c48</guid>
+      <description>Online — no in-person attendance · 2 days left</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>ABES Engineering College — Data Visualization using Python - Debugging Test | Unit 1 Set B</title>
       <link>https://unstop.com/hackathons/data-visualization-using-python-debugging-test-unit-1-set-b-abes-engineering-college-1816592</link>
       <guid isPermaLink="false">a9b2a7f0de773b6b</guid>
@@ -177,13 +170,6 @@
       <title>ABES Engineering College — Data Visualization using Python - Debugging Test | Unit 2 Set A</title>
       <link>https://unstop.com/hackathons/data-visualization-using-python-debugging-test-unit-2-set-a-abes-engineering-college-1816631</link>
       <guid isPermaLink="false">8c998b76ecd83705</guid>
-      <description>Online · 3 days left</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Data Science Club @ DIU — DIU Dev Meetup 2026</title>
-      <link>https://diu-devthon.devpost.com/</link>
-      <guid isPermaLink="false">98d0ed5fc91eb227</guid>
       <description>Online · 3 days left</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
@@ -202,17 +188,17 @@
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Shrimat Koti — thanksgiving thank you hackathon</title>
-      <link>https://thanksgiving-hackathon.devpost.com/</link>
-      <guid isPermaLink="false">874d6a38558ee463</guid>
+      <title>Rastrakavi Ramdhari Singh Dinkar College of Engineering(RRSDCE), Begusarai — Online Coding Challenge</title>
+      <link>https://unstop.com/hackathons/online-coding-challenge-rastrakavi-ramdhari-singh-dinkar-college-of-engineeringrrsdce-begusarai-1828749</link>
+      <guid isPermaLink="false">d2c7e1fd90d213ab</guid>
       <description>Online · 3 days left</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Westside Coding Club — Westside Build Challenge</title>
-      <link>https://whs-build.devpost.com/</link>
-      <guid isPermaLink="false">7d9080140ee55c48</guid>
-      <description>Online — no in-person attendance · 3 days left</description>
+      <title>Shrimat Koti — thanksgiving thank you hackathon</title>
+      <link>https://thanksgiving-hackathon.devpost.com/</link>
+      <guid isPermaLink="false">874d6a38558ee463</guid>
+      <description>Online · 3 days left</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -223,16 +209,9 @@
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Rastrakavi Ramdhari Singh Dinkar College of Engineering(RRSDCE), Begusarai — Online Coding Challenge</title>
-      <link>https://unstop.com/hackathons/online-coding-challenge-rastrakavi-ramdhari-singh-dinkar-college-of-engineeringrrsdce-begusarai-1828749</link>
-      <guid isPermaLink="false">d2c7e1fd90d213ab</guid>
-      <description>Online · 4 days left</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>AltairX Tech — Novatrix 2026</title>
+      <title>AltairX Tech — NOVATRIX 2026 | Open Innovation Hackathon</title>
       <link>https://unstop.com/hackathons/novatrix-2026-altairx-tech-1829639</link>
-      <guid isPermaLink="false">82c937aeab91aa6c</guid>
+      <guid isPermaLink="false">29af0748bbfcf9ee</guid>
       <description>Online · 5 days left</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
@@ -265,9 +244,16 @@
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Hack4TodayOrg — LaunchPad Hacks (580k In Prizes!)</title>
-      <link>https://launchpad-hacks.devpost.com/</link>
-      <guid isPermaLink="false">3c129f3446f1a9fd</guid>
+      <title>Guru Nanak Dev Engineering College Bidar — Spectrum 1.0 – 24 Hour National Level Hackathon</title>
+      <link>https://unstop.com/hackathons/spectrum-10-24-hour-national-level-hackathon-guru-nanak-dev-engineering-college-bidar-1812368</link>
+      <guid isPermaLink="false">435efa146fde2da1</guid>
+      <description>Offline · 6 days left</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Monta Vista — Artificiathon 2026</title>
+      <link>https://artificiathon-2026.devpost.com/</link>
+      <guid isPermaLink="false">7d71829dfdadb370</guid>
       <description>Online · 6 days left</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
@@ -283,20 +269,6 @@
       <link>https://unstop.com/hackathons/agentx-ai-academia-1824377</link>
       <guid isPermaLink="false">4a536063fbc2b547</guid>
       <description>Online · 7 days left</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>EduLinkUp — ELUCode - 9</title>
-      <link>https://unstop.com/hackathons/elucode-9-edulinkup-1822884</link>
-      <guid isPermaLink="false">b4a0adcfb4ab96a7</guid>
-      <description>Online · 7 days left</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Guru Nanak Dev Engineering College Bidar — Spectrum 1.0 – 24 Hour National Level Hackathon</title>
-      <link>https://unstop.com/hackathons/spectrum-10-24-hour-national-level-hackathon-guru-nanak-dev-engineering-college-bidar-1812368</link>
-      <guid isPermaLink="false">435efa146fde2da1</guid>
-      <description>Offline · 7 days left</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -328,17 +300,17 @@
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Hindustan Institute of Technology and Science (HITS), Chennai — Protothon 2k26</title>
+      <link>https://unstop.com/hackathons/protothon-2k26-hindustan-institute-of-technology-and-science-hits-chennai-1814983</link>
+      <guid isPermaLink="false">e3e27e325f6bee06</guid>
+      <description>Offline · 9 days left</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Devfolio — MakerSpark</title>
       <link>https://makerspark.devfolio.co</link>
       <guid isPermaLink="false">55bf136b55ef8fa3</guid>
       <description>Thiruvananthapuram, India · 10 days left</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Hindustan Institute of Technology and Science (HITS), Chennai — Protothon 2k26</title>
-      <link>https://unstop.com/hackathons/protothon-2k26-hindustan-institute-of-technology-and-science-hits-chennai-1814983</link>
-      <guid isPermaLink="false">e3e27e325f6bee06</guid>
-      <description>Offline · 10 days left</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -412,6 +384,13 @@
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>AWS — AWS MSP AI Hackathon</title>
+      <link>https://aws-agentic-msp.devpost.com/</link>
+      <guid isPermaLink="false">ee2eab3a3828add5</guid>
+      <description>Online · 12 days left</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Bayhacks — Peninsula Innovation Hackathon</title>
       <link>https://peninsula-innovation-hackathon.devpost.com/</link>
       <guid isPermaLink="false">ec13c310a7f62626</guid>
@@ -440,9 +419,9 @@
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>AWS — AWS MSP AI Hackathon</title>
-      <link>https://aws-agentic-msp.devpost.com/</link>
-      <guid isPermaLink="false">ee2eab3a3828add5</guid>
+      <title>Devfolio — hackodisha-6.0</title>
+      <link>https://hackodisha-6a.devfolio.co</link>
+      <guid isPermaLink="false">d553006f7fba567c</guid>
       <description>Online · 13 days left</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
@@ -457,6 +436,13 @@
       <title>K.S. Rangasamy College Of Technology (KSRCT), Namakkal — KITE Winter Innovation Expedition – National-Level Innovation Challenge</title>
       <link>https://unstop.com/hackathons/kite-winter-innovation-expedition-national-level-innovation-challenge-ks-rangasamy-college-of-technology-ksrc-1820425</link>
       <guid isPermaLink="false">e921e6517be53352</guid>
+      <description>Offline · 13 days left</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>MLR Institute Of Technology (MLRIT), Hyderabad — Zenith'2k26</title>
+      <link>https://unstop.com/hackathons/zenith2k26-mlr-institute-of-technology-mlrit-hyderabad-1826211</link>
+      <guid isPermaLink="false">fef8e988e0926509</guid>
       <description>Offline · 13 days left</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
@@ -479,20 +465,6 @@
       <link>https://unstop.com/hackathons/hackday-dec-trishulx-1828678</link>
       <guid isPermaLink="false">1e1c0a56d4b21faa</guid>
       <description>Online · 13 days left</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Devfolio — hackodisha-6.0</title>
-      <link>https://hackodisha-6a.devfolio.co</link>
-      <guid isPermaLink="false">d553006f7fba567c</guid>
-      <description>Online · 14 days left</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>MLR Institute Of Technology (MLRIT), Hyderabad — Zenith'2k26</title>
-      <link>https://unstop.com/hackathons/zenith2k26-mlr-institute-of-technology-mlrit-hyderabad-1826211</link>
-      <guid isPermaLink="false">fef8e988e0926509</guid>
-      <description>Offline · 14 days left</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -531,17 +503,17 @@
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>QNX — QNX Global Hackathon</title>
+      <link>https://qnx.devpost.com/</link>
+      <guid isPermaLink="false">cf009bb114a1d522</guid>
+      <description>Online · 16 days left</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Rajasthan institute of engineering and technology, Jaipur — Enigma 2.0 – 24-Hour National level Hackathon | Riet Jaipur</title>
       <link>https://unstop.com/hackathons/enigma-20-24-hour-inter-college-hackathon-riet-jaipur-rajasthan-institute-of-engineering-and-technology-jaipu-1826269</link>
       <guid isPermaLink="false">64845c08e2e93b5d</guid>
       <description>Offline · 16 days left</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>QNX — QNX Global Hackathon</title>
-      <link>https://qnx.devpost.com/</link>
-      <guid isPermaLink="false">cf009bb114a1d522</guid>
-      <description>Online · 17 days left</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -573,10 +545,38 @@
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>GlobalInnovationLeague — Innovate for Impact</title>
+      <link>https://innovate-for-impact-32265.devpost.com/</link>
+      <guid isPermaLink="false">a176bc3ab8e32d3e</guid>
+      <description>Online · 19 days left</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Indian Institute of Technology (IIT), Bombay — TrueFoundry Forge-a-thon | Techfest, IIT Bombay 2026-27</title>
       <link>https://unstop.com/hackathons/truefoundry-forge-a-thon-techfest-iit-bombay-2026-27-techfest-iit-bombay-1819296</link>
       <guid isPermaLink="false">e2ef74719177c7ff</guid>
       <description>Hybrid · 19 days left</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>St. Vincent Pallotti College of Engineering and Technology (SVPCET), Nagpur — Apex CTF</title>
+      <link>https://unstop.com/hackathons/apex-ctf-st-vincent-pallotti-college-of-engineering-and-technology-svpcet-nagpur-1820854</link>
+      <guid isPermaLink="false">1ba221630591bc24</guid>
+      <description>Online · 20 days left</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>St. Vincent Pallotti College of Engineering and Technology (SVPCET), Nagpur — Hack The Hardware</title>
+      <link>https://unstop.com/hackathons/hack-the-hardware-st-vincent-pallotti-college-of-engineering-and-technology-svpcet-nagpur-1820851</link>
+      <guid isPermaLink="false">e246d2abff3c3b56</guid>
+      <description>Offline · 20 days left</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>St. Vincent Pallotti College of Engineering and Technology (SVPCET), Nagpur — Hackathon</title>
+      <link>https://unstop.com/hackathons/hackathon-st-vincent-pallotti-college-of-engineering-and-technology-svpcet-nagpur-1820868</link>
+      <guid isPermaLink="false">b5663840a4186e35</guid>
+      <description>Online · 20 days left</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -601,31 +601,17 @@
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>St. Vincent Pallotti College of Engineering and Technology (SVPCET), Nagpur — Apex CTF</title>
-      <link>https://unstop.com/hackathons/apex-ctf-st-vincent-pallotti-college-of-engineering-and-technology-svpcet-nagpur-1820854</link>
-      <guid isPermaLink="false">1ba221630591bc24</guid>
-      <description>Online · 21 days left</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>St. Vincent Pallotti College of Engineering and Technology (SVPCET), Nagpur — Hack The Hardware</title>
-      <link>https://unstop.com/hackathons/hack-the-hardware-st-vincent-pallotti-college-of-engineering-and-technology-svpcet-nagpur-1820851</link>
-      <guid isPermaLink="false">e246d2abff3c3b56</guid>
-      <description>Offline · 21 days left</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>St. Vincent Pallotti College of Engineering and Technology (SVPCET), Nagpur — Hackathon</title>
-      <link>https://unstop.com/hackathons/hackathon-st-vincent-pallotti-college-of-engineering-and-technology-svpcet-nagpur-1820868</link>
-      <guid isPermaLink="false">b5663840a4186e35</guid>
-      <description>Online · 21 days left</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>AccessEDnpo — AccessED Hacks</title>
       <link>https://accessed-hacks.devpost.com/</link>
       <guid isPermaLink="false">d760e011a67f0bb6</guid>
       <description>Online · 22 days left</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Atlassian — Codegeist 2026: Build with context. Ship with confidence.</title>
+      <link>https://codegeist2026.devpost.com/</link>
+      <guid isPermaLink="false">e26f1c7671fee7b2</guid>
+      <description>Online · 23 days left</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -636,17 +622,10 @@
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Atlassian — Codegeist 2026: Build with context. Ship with confidence.</title>
-      <link>https://codegeist2026.devpost.com/</link>
-      <guid isPermaLink="false">e26f1c7671fee7b2</guid>
-      <description>Online · 24 days left</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Dr MGR Institute of Education and Research Institute — Buildathon: AI Hackathon</title>
       <link>https://unstop.com/hackathons/buildathon-ai-hackathon-dr-mgr-institute-of-education-and-research-institute-1815227</link>
       <guid isPermaLink="false">0c007ad2b8d4e904</guid>
-      <description>Offline · 25 days left</description>
+      <description>Offline · 24 days left</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -657,24 +636,10 @@
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Rajiv Gandhi University of Knowledge Technologies (RGUKT), Nuzvid — AWS Winter League 2026</title>
-      <link>https://unstop.com/hackathons/aws-winter-league-2026-rajiv-gandhi-university-of-knowledge-technologies-rgukt-nuzvid-1820870</link>
-      <guid isPermaLink="false">b2ae479d6990ffdf</guid>
-      <description>Online · 26 days left</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>SAGE University Bhopal — Claude Build Challenge 2026</title>
-      <link>https://unstop.com/hackathons/claude-build-challenge-2026-sage-university-bhopal-1821912</link>
-      <guid isPermaLink="false">ce4cec1ea01e299b</guid>
-      <description>Online · 26 days left</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Tech Council - Jain Univeristy — Inceptrix 3.0</title>
       <link>https://inceptrix-hackathon.devpost.com/</link>
       <guid isPermaLink="false">2eec4a71985b7cd8</guid>
-      <description>Online · 26 days left</description>
+      <description>Online · 25 days left</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -685,6 +650,13 @@
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Devfolio — ETHChiangmai &amp; Longevity Hackathon 2026</title>
+      <link>https://chiangmai.devfolio.co</link>
+      <guid isPermaLink="false">3844f52b4de3e742</guid>
+      <description>Thailand · 27 days left</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Madan Mohan Malaviya University of Technology — Mantrastra</title>
       <link>https://unstop.com/hackathons/mantrastra-techsrijan-27-madan-mohan-malaviya-university-of-technology-1810554</link>
       <guid isPermaLink="false">965c8aca757081cd</guid>
@@ -692,10 +664,10 @@
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Devfolio — ETHChiangmai &amp; Longevity Hackathon 2026</title>
-      <link>https://chiangmai.devfolio.co</link>
-      <guid isPermaLink="false">3844f52b4de3e742</guid>
-      <description>Thailand · 28 days left</description>
+      <title>BuildX — TryHackingMe Hackathon</title>
+      <link>https://unstop.com/hackathons/tryhackingme-hackathon-buildx-1826567</link>
+      <guid isPermaLink="false">79c19d0e9b23d0ad</guid>
+      <description>Online · 28 days left</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -706,9 +678,9 @@
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>BuildX — TryHackingMe Hackathon</title>
-      <link>https://unstop.com/hackathons/tryhackingme-hackathon-buildx-1826567</link>
-      <guid isPermaLink="false">79c19d0e9b23d0ad</guid>
+      <title>WeCodeCoders — CodePulse 48 - National Hackathon</title>
+      <link>https://unstop.com/hackathons/codepulse-48-national-hackathon-wecodecoders-1827866</link>
+      <guid isPermaLink="false">3cba9b1dbb3d192e</guid>
       <description>Online · 29 days left</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
@@ -724,13 +696,6 @@
       <link>https://cognizant-agenticweb.devpost.com/</link>
       <guid isPermaLink="false">cb4c2cdb9455d8b0</guid>
       <description>Online · about 1 month left</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>WeCodeCoders — CodePulse 48 - National Hackathon</title>
-      <link>https://unstop.com/hackathons/codepulse-48-national-hackathon-wecodecoders-1827866</link>
-      <guid isPermaLink="false">3cba9b1dbb3d192e</guid>
-      <description>Online · 30 days left</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -762,6 +727,13 @@
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Devfolio — Hack For Tomorrow 2026</title>
+      <link>https://hft2026.devfolio.co</link>
+      <guid isPermaLink="false">bafea36a215be592</guid>
+      <description>Ernakulam, India · 34 days left</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Bharat Academix — Bharat Academix Global Innovatex 2027</title>
       <link>https://unstop.com/hackathons/bharat-academix-global-innovatex-2027-bharat-academix-1826250</link>
       <guid isPermaLink="false">747afb549ba9c188</guid>
@@ -769,24 +741,24 @@
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Devfolio — Hack For Tomorrow 2026</title>
-      <link>https://hft2026.devfolio.co</link>
-      <guid isPermaLink="false">bafea36a215be592</guid>
-      <description>Ernakulam, India · 35 days left</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Devfolio — haxfinity</title>
       <link>https://haxfinity.devfolio.co</link>
       <guid isPermaLink="false">767e6b18ec7055e1</guid>
-      <description>Myladi, India · 36 days left</description>
+      <description>Myladi, India · 35 days left</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>BuildX — BuildWithBold India 2026 - National Hackathon</title>
+      <link>https://unstop.com/hackathons/buildwithbold-india-2026-national-hackathon-buildx-1832178</link>
+      <guid isPermaLink="false">23b24d1611bf2ab1</guid>
+      <description>Online · 38 days left</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>HackWithPune — CodeAtScale - National Hackathon</title>
       <link>https://unstop.com/hackathons/codeatscale-national-hackathon-hackwithpune-1830705</link>
       <guid isPermaLink="false">d12b86b33586396b</guid>
-      <description>Online · 39 days left</description>
+      <description>Online · 38 days left</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -839,6 +811,13 @@
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Devfolio — HACK 6.0</title>
+      <link>https://hack-1736.devfolio.co</link>
+      <guid isPermaLink="false">a0f0df6af384d7a0</guid>
+      <description>Hamirpur, India · 55 days left</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Devfolio — HACK WITH GDG S4</title>
       <link>https://hack-with-gdg-s4.devfolio.co</link>
       <guid isPermaLink="false">4041fe9f08aba863</guid>
@@ -853,16 +832,16 @@
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Devfolio — HACK 6.0</title>
-      <link>https://hack-1736.devfolio.co</link>
-      <guid isPermaLink="false">a0f0df6af384d7a0</guid>
-      <description>Hamirpur, India · 56 days left</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>BranchOut! — HackOut! 2027</title>
       <link>https://hackout-branchout.devpost.com/</link>
       <guid isPermaLink="false">a6c4600e3f72cb1d</guid>
+      <description>Online · 2 months left</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Mulearn MBCCET — HACKRISE'26</title>
+      <link>https://hackrise-26.devpost.com/</link>
+      <guid isPermaLink="false">79ca7395119eba0a</guid>
       <description>Online · 2 months left</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
@@ -888,6 +867,13 @@
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Devfolio — Innerve 11.0</title>
+      <link>https://innerve-11.devfolio.co</link>
+      <guid isPermaLink="false">8fc6a055eee7c960</guid>
+      <description>Pune, India · 61 days left</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Proton Solutions — Finance Next Hackathon 2026</title>
       <link>https://unstop.com/hackathons/finance-next-hackathon-2026-proton-solutions-1827472</link>
       <guid isPermaLink="false">7e6d9ffa9f9b1545</guid>
@@ -902,10 +888,10 @@
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Devfolio — Innerve 11.0</title>
-      <link>https://innerve-11.devfolio.co</link>
-      <guid isPermaLink="false">8fc6a055eee7c960</guid>
-      <description>Pune, India · 62 days left</description>
+      <title>Devfolio — Makeathon 9.0</title>
+      <link>https://makeathon-9.devfolio.co</link>
+      <guid isPermaLink="false">9db5413e02aee418</guid>
+      <description>Patiala, India · 62 days left</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -923,13 +909,6 @@
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Devfolio — Makeathon 9.0</title>
-      <link>https://makeathon-9.devfolio.co</link>
-      <guid isPermaLink="false">9db5413e02aee418</guid>
-      <description>Patiala, India · 63 days left</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Tech Circle — Tech Eximius 3.0</title>
       <link>https://unstop.com/hackathons/tech-eximius-30-tech-circle-1829321</link>
       <guid isPermaLink="false">c56d2b9379b1e012</guid>
@@ -940,7 +919,7 @@
       <title>Devfolio — Convergence-1.0</title>
       <link>https://convergence2027.devfolio.co</link>
       <guid isPermaLink="false">413531facca2bf9b</guid>
-      <description>Kalyani, India · 69 days left</description>
+      <description>Kalyani, India · 68 days left</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -948,6 +927,13 @@
       <link>https://hacksprint-3.devfolio.co</link>
       <guid isPermaLink="false">3b4c3539d8bab054</guid>
       <description>Various · 69 days left</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Devfolio — HackTU 8.0</title>
+      <link>https://hacktu-8.devfolio.co</link>
+      <guid isPermaLink="false">dface47c81ecb069</guid>
+      <description>Patiala, India · 69 days left</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1028,13 +1014,6 @@
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Devfolio — HackTU 8.0</title>
-      <link>https://hacktu-8.devfolio.co</link>
-      <guid isPermaLink="false">dface47c81ecb069</guid>
-      <description>Patiala, India · 70 days left</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Devfolio — CODERAVE 2.0</title>
       <link>https://coderave-2.devfolio.co</link>
       <guid isPermaLink="false">12a4a4599626679c</guid>
@@ -1052,7 +1031,14 @@
       <title>Devfolio — HACK2027</title>
       <link>https://hack2027.devfolio.co</link>
       <guid isPermaLink="false">d7d881be3edb6b34</guid>
-      <description>Chennai, India · 82 days left</description>
+      <description>Chennai, India · 81 days left</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Devfolio — doubleSlash 5.0</title>
+      <link>https://doubleslash5.devfolio.co</link>
+      <guid isPermaLink="false">c7edb0f9b962c5f8</guid>
+      <description>Bidhannagar, India · 90 days left</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1060,13 +1046,6 @@
       <link>https://teens-in-ai.devpost.com/</link>
       <guid isPermaLink="false">aaa24a3e64c22c22</guid>
       <description>Online · 3 months left</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Devfolio — doubleSlash 5.0</title>
-      <link>https://doubleslash5.devfolio.co</link>
-      <guid isPermaLink="false">c7edb0f9b962c5f8</guid>
-      <description>Bidhannagar, India · 91 days left</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1102,6 +1081,13 @@
       <link>https://phystech2027.devpost.com/</link>
       <guid isPermaLink="false">9a168001cf4f99a5</guid>
       <description>Online · 7 months left</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Technical University of Munich — hackaTUM 2026</title>
+      <link>https://hackatum26.devpost.com/</link>
+      <guid isPermaLink="false">d19627c9ba7527ea</guid>
+      <description>Technical University of Munich, FMI · 16 minutes left</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
