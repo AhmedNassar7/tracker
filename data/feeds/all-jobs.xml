@@ -4,7 +4,14 @@
     <title>tracker — All Jobs</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>Every open software engineering job tracker currently tracks, merged hourly from 15+ sources.</description>
-    <lastBuildDate>Sun, 29 Nov 2026 08:46:21 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 17:51:29 GMT</lastBuildDate>
+    <item>
+      <title>Amazon — Software Development Engineer III</title>
+      <link>https://www.amazon.jobs/en/jobs/10616176/software-development-engineer-iii</link>
+      <guid isPermaLink="false">b4166f3aa69d1a32</guid>
+      <description>Bengaluru, Karnataka, IND · unknown · 0d</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Amazon — Data Engineer Internship - 2027 (US)</title>
       <link>https://zapply.jobs/l/d/amazon-fcdf64d7-63f0-47bc-9ecf-af75657fc719?s=gh-new-grad-data-science-jobs-2027</link>
@@ -412,41 +419,6 @@
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Google — Software Engineer 2 – Early Career</title>
-      <link>https://www.google.com/about/careers/applications/jobs/results/109116638069957318?utm_source=Simplify&amp;ref=Simplify</link>
-      <guid isPermaLink="false">340a4587902b0143</guid>
-      <description>Palo Alto, CA +11 more · new_grad · 27d</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Stripe — Master's Machine Learning Engineer, Intern</title>
-      <link>https://zapply.jobs/l/d/greenhouse-stripe-8333122?s=gh-canada-jobs-2027</link>
-      <guid isPermaLink="false">f1c7fcdf0f1a8117</guid>
-      <description>Toronto · internship · 0d</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Stripe — Master's Machine Learning Engineer, Intern</title>
-      <link>https://zapply.jobs/l/d/greenhouse-stripe-8333122?s=gh-canada-internships-2027</link>
-      <guid isPermaLink="false">888740392a7cf1cb</guid>
-      <description>Toronto · internship · 0d</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Stripe — PhD Machine Learning Engineer, Intern</title>
-      <link>https://zapply.jobs/l/d/greenhouse-stripe-8328664?s=gh-canada-jobs-2027</link>
-      <guid isPermaLink="false">09cbc03337785c87</guid>
-      <description>Toronto · internship · 0d</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Stripe — PhD Machine Learning Engineer, Intern</title>
-      <link>https://zapply.jobs/l/d/greenhouse-stripe-8328664?s=gh-canada-internships-2027</link>
-      <guid isPermaLink="false">dfa150d692374a0a</guid>
-      <description>Toronto · internship · 0d</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Stripe — Machine Learning Engineer Intern 🎓</title>
       <link>https://stripe.com/jobs/search?gh_jid=8333122&amp;utm_source=Simplify&amp;ref=Simplify</link>
       <guid isPermaLink="false">dfe0bbdf817dfe67</guid>
@@ -528,6 +500,34 @@
       <link>https://zapply.jobs/l/d/greenhouse-scaleai-4735665005?s=gh-new-grad-data-science-jobs-2027</link>
       <guid isPermaLink="false">875fb5bb3b32daf3</guid>
       <description>New York, NY · internship · 1mo</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Stripe — Master's Machine Learning Engineer, Intern</title>
+      <link>https://zapply.jobs/l/d/greenhouse-stripe-8333122?s=gh-canada-jobs-2027</link>
+      <guid isPermaLink="false">f1c7fcdf0f1a8117</guid>
+      <description>Toronto · internship · 0d</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Stripe — Master's Machine Learning Engineer, Intern</title>
+      <link>https://zapply.jobs/l/d/greenhouse-stripe-8333122?s=gh-canada-internships-2027</link>
+      <guid isPermaLink="false">888740392a7cf1cb</guid>
+      <description>Toronto · internship · 0d</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Stripe — PhD Machine Learning Engineer, Intern</title>
+      <link>https://zapply.jobs/l/d/greenhouse-stripe-8328664?s=gh-canada-jobs-2027</link>
+      <guid isPermaLink="false">09cbc03337785c87</guid>
+      <description>Toronto · internship · 0d</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Stripe — PhD Machine Learning Engineer, Intern</title>
+      <link>https://zapply.jobs/l/d/greenhouse-stripe-8328664?s=gh-canada-internships-2027</link>
+      <guid isPermaLink="false">dfa150d692374a0a</guid>
+      <description>Toronto · internship · 0d</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1375,6 +1375,13 @@
       <link>https://careers.roblox.com/jobs/7482015?gh_jid=7482015</link>
       <guid isPermaLink="false">406a93228e914f80</guid>
       <description>San Mateo, CA, United States · mid_level · 0d</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Robusta — Senior/Mid QA Engineer - (AEM) - 3 Months (Extendable)</title>
+      <link>https://apply.workable.com/j/0DA713AF95</link>
+      <guid isPermaLink="false">f4527c1012cb587d</guid>
+      <description>Cairo, Egypt (Remote) · mid_level · 0d</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2239,27 +2246,6 @@
       <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Cisco — Security Engineer I (Intern) - United States</title>
-      <link>https://zapply.jobs/l/d/workday-cisco-cisco-careers-2025885?s=gh-new-grad-software-engineering-jobs-2027</link>
-      <guid isPermaLink="false">c9311aa3b6a32ae8</guid>
-      <description>RTP, North Carolina, US · internship · 4d</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Cisco — Security Engineer I (Intern) - United States</title>
-      <link>https://zapply.jobs/l/d/workday-cisco-cisco-careers-2025885?s=gh-new-grad-jobs-2027</link>
-      <guid isPermaLink="false">14661f242d46e8ea</guid>
-      <description>RTP, North Carolina, US · internship · 4d</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Cisco — Security Engineer I (Intern) - United States</title>
-      <link>https://zapply.jobs/l/d/workday-cisco-cisco-careers-2025885?s=gh-internships-2027</link>
-      <guid isPermaLink="false">185227dfe685f415</guid>
-      <description>RTP, North Carolina, US · internship · 4d</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Coinbase — Security Engineer Intern</title>
       <link>https://zapply.jobs/l/d/greenhouse-coinbase-8415869?s=gh-new-grad-software-engineering-jobs-2027</link>
       <guid isPermaLink="false">29bf11ade27f63cc</guid>
@@ -2285,6 +2271,27 @@
       <link>https://amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us?utm_source=Simplify&amp;ref=Simplify</link>
       <guid isPermaLink="false">45445a2d53043ea8</guid>
       <description>Seattle, WA Chicago, IL Bellevue, WA · internship · 4d</description>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Cisco — Security Engineer I (Intern) - United States</title>
+      <link>https://zapply.jobs/l/d/workday-cisco-cisco-careers-2025885?s=gh-new-grad-software-engineering-jobs-2027</link>
+      <guid isPermaLink="false">c9311aa3b6a32ae8</guid>
+      <description>RTP, North Carolina, US · internship · 4d</description>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Cisco — Security Engineer I (Intern) - United States</title>
+      <link>https://zapply.jobs/l/d/workday-cisco-cisco-careers-2025885?s=gh-new-grad-jobs-2027</link>
+      <guid isPermaLink="false">14661f242d46e8ea</guid>
+      <description>RTP, North Carolina, US · internship · 4d</description>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Cisco — Security Engineer I (Intern) - United States</title>
+      <link>https://zapply.jobs/l/d/workday-cisco-cisco-careers-2025885?s=gh-internships-2027</link>
+      <guid isPermaLink="false">185227dfe685f415</guid>
+      <description>RTP, North Carolina, US · internship · 4d</description>
       <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2397,6 +2404,13 @@
       <link>https://jobs.apple.com/en-us/details/200690370/site-reliability-engineer-london</link>
       <guid isPermaLink="false">b559cbc68d7fc491</guid>
       <description>London, United Kingdom · unknown · 4d</description>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Microsoft — Software Engineer II</title>
+      <link>https://in.indeed.com/viewjob?jk=09b7e71d8eba0fea</link>
+      <guid isPermaLink="false">904fc7143e769125</guid>
+      <description>KA, IN · mid_level · 4d</description>
       <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -9078,27 +9092,6 @@
       <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Amazon — 2027 Applied Science Internship - Reinforcement Learning &amp; Optimization (Machine Learning) -...</title>
-      <link>https://zapply.jobs/l/d/amazon-de9fd61c-eb9b-488f-aac1-e0675b4e88fc?s=gh-new-grad-data-science-jobs-2027</link>
-      <guid isPermaLink="false">5f97ccfa9a605111</guid>
-      <description>Seattle, WA · internship · 1mo</description>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>DoorDash — Machine Learning Intern (Masters) - Summer 2027</title>
-      <link>https://zapply.jobs/l/d/greenhouse-doordashusa-8204111?s=gh-new-grad-data-science-jobs-2027</link>
-      <guid isPermaLink="false">fef98dd4e0523aa8</guid>
-      <description>San Francisco, CA · internship · 1mo</description>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>DoorDash — Machine Learning Intern (PhD) - Summer 2027</title>
-      <link>https://zapply.jobs/l/d/greenhouse-doordashusa-8233953?s=gh-new-grad-data-science-jobs-2027</link>
-      <guid isPermaLink="false">90d63fa0e6d48fda</guid>
-      <description>San Francisco, CA · internship · 1mo</description>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>ServiceNow — Security Software Engineer Intern</title>
       <link>https://jobs.smartrecruiters.com/ServiceNow/744000162827365-security-software-engineer-intern?oga=true</link>
       <guid isPermaLink="false">86e00ed867cc806b</guid>
@@ -9120,66 +9113,10 @@
       <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Stripe — Master's Machine Learning Engineer, Intern</title>
-      <link>https://zapply.jobs/l/d/greenhouse-stripe-8333074?s=gh-new-grad-data-science-jobs-2027</link>
-      <guid isPermaLink="false">bcb1b248c18ac692</guid>
-      <description>San Francisco, New York City,... · internship · 7d</description>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Stripe — PhD Machine Learning Engineer, Intern</title>
-      <link>https://zapply.jobs/l/d/greenhouse-stripe-8328662?s=gh-new-grad-data-science-jobs-2027</link>
-      <guid isPermaLink="false">b59682cc01bec531</guid>
-      <description>San Francisco, New York City,... · internship · 7d</description>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Amazon — Software Development Engineer Intern, Machine Learning/Automated Reasoning- Summer 2027</title>
-      <link>https://zapply.jobs/l/d/amazon-04fba0c4-1a5d-46d5-a69a-04bc82fec77e?s=gh-new-grad-data-science-jobs-2027</link>
-      <guid isPermaLink="false">38a80f63ca9307a6</guid>
-      <description>Seattle, WA · internship · 7d</description>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Figma — PhD Intern, Security Engineer (2027)</title>
-      <link>https://zapply.jobs/l/d/greenhouse-figma-6238015004?s=gh-new-grad-jobs-2027</link>
-      <guid isPermaLink="false">18cb4fa57e607979</guid>
-      <description>San Francisco, CA • New York, NY · internship · 7d</description>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Expedia Group — 2023 PhD Intern - Machine Learning Science</title>
-      <link>https://zapply.jobs/l/d/workday-expedia-private-R-76833?s=gh-new-grad-data-science-jobs-2027</link>
-      <guid isPermaLink="false">cc161bfebcf7ef52</guid>
-      <description>Austin Domain 11 HomeAway · internship · 1mo</description>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Expedia Group — Machine Learning Science Intern - PhD - 2026 - Austin, San Jose</title>
-      <link>https://zapply.jobs/l/d/workday-expedia-private-R-98585?s=gh-new-grad-data-science-jobs-2027</link>
-      <guid isPermaLink="false">2ef6646ac87dfdf7</guid>
-      <description>Austin Domain 11 HomeAway · internship · 1mo</description>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Expedia Group — Machine Learning Science Intern 🎓</title>
       <link>https://expedia.wd108.myworkdayjobs.com/search/job/UK---London/Applied-Science-Intern---PhD---2027---London_R-110737?utm_source=Simplify&amp;ref=Simplify</link>
       <guid isPermaLink="false">66a707ce7b4cf269</guid>
       <description>London, UK · internship · 1mo</description>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Pinterest — Master's Machine Learning Internship 2027 (USA)</title>
-      <link>https://zapply.jobs/l/d/greenhouse-pinterest-8138090?s=gh-new-grad-data-science-jobs-2027</link>
-      <guid isPermaLink="false">cc03c6f34b9e9b69</guid>
-      <description>San Francisco, CA, US · internship · 1mo</description>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Pinterest — PhD Machine Learning Internship 2027 (USA)</title>
-      <link>https://zapply.jobs/l/d/greenhouse-pinterest-8140140?s=gh-new-grad-data-science-jobs-2027</link>
-      <guid isPermaLink="false">280bf9c9a2e1f704</guid>
-      <description>San Francisco, CA, US · internship · 1mo</description>
       <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -13866,13 +13803,6 @@
       <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Amazon — Software Development Engineer II, Prime Video Sports</title>
-      <link>https://in.indeed.com/viewjob?jk=454c0298d8b4eeb6</link>
-      <guid isPermaLink="false">2e5ffda1246b4e06</guid>
-      <description>KA, IN · mid_level · 13d</description>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Apple — Application Software Engineer, Productivity Apps</title>
       <link>https://jobs.apple.com/en-us/details/200693162/application-software-engineer-productivity-apps</link>
       <guid isPermaLink="false">55e4882ef3f6894c</guid>
@@ -15239,15 +15169,15 @@
     </item>
     <item>
       <title>Amazon — Software Development Engineer, EC2 UltraServer Delivery Team</title>
-      <link>https://www.amazon.jobs/en/jobs/10602907/software-development-engineer-ec2-ultraserver-delivery-team</link>
-      <guid isPermaLink="false">579e78196fce1212</guid>
+      <link>https://www.amazon.jobs/en/jobs/10602901/software-development-engineer-ec2-ultraserver-delivery-team</link>
+      <guid isPermaLink="false">683740019e6baa00</guid>
       <description>Seattle, Washington, USA · unknown · 17d</description>
       <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer, EC2 UltraServer Delivery Team</title>
-      <link>https://www.amazon.jobs/en/jobs/10602901/software-development-engineer-ec2-ultraserver-delivery-team</link>
-      <guid isPermaLink="false">683740019e6baa00</guid>
+      <link>https://www.amazon.jobs/en/jobs/10602907/software-development-engineer-ec2-ultraserver-delivery-team</link>
+      <guid isPermaLink="false">579e78196fce1212</guid>
       <description>Seattle, Washington, USA · unknown · 17d</description>
       <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
     </item>
@@ -15326,6 +15256,13 @@
       <link>https://jobs.apple.com/en-us/details/200694832/ui-software-engineer-apple-tv</link>
       <guid isPermaLink="false">1d051660422547c8</guid>
       <description>San Diego, United States of America · unknown · 17d</description>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Adobe — 2027 University Graduate - Data Scientist</title>
+      <link>https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Data-Scientist_R173462</link>
+      <guid isPermaLink="false">cd975b13c43ac336</guid>
+      <description>San Jose · new_grad · 17d</description>
       <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -15511,13 +15448,6 @@
       <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Cisco — Software Engineer Intern, Embedded Systems I</title>
-      <link>https://go.vansh.nyc/1uy?utm_source=github-vansh-ouckah</link>
-      <guid isPermaLink="false">2f66e2642c7f872f</guid>
-      <description>San Jose, CA · internship · 18d</description>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Salesforce — Software Engineer New Grad</title>
       <link>https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047?utm_source=Simplify&amp;ref=Simplify</link>
       <guid isPermaLink="false">1d57044f974c2e67</guid>
@@ -15669,6 +15599,13 @@
       <link>https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UberCareers/job/303868</link>
       <guid isPermaLink="false">059d993691a5f0a9</guid>
       <description>Toronto, ON, Canada · mid_level · 18d</description>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Cisco — Software Engineer Intern, Embedded Systems I</title>
+      <link>https://go.vansh.nyc/1uy?utm_source=github-vansh-ouckah</link>
+      <guid isPermaLink="false">2f66e2642c7f872f</guid>
+      <description>San Jose, CA · internship · 18d</description>
       <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -15945,17 +15882,17 @@
       <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Palantir — Software Engineer Intern, Connectivity Platform and Product</title>
-      <link>https://go.vansh.nyc/1rs?utm_source=github-vansh-ouckah</link>
-      <guid isPermaLink="false">ab999734655a023f</guid>
-      <description>Denver, CO · internship · 19d</description>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>ByteDance — Site Reliability Engineer Intern, Data Platform, Computer Platform</title>
       <link>https://go.vansh.nyc/1s7?utm_source=github-vansh-ouckah</link>
       <guid isPermaLink="false">e8932f5e641fa4bf</guid>
       <description>San Jose, CA · internship · 19d</description>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Palantir — Software Engineer Intern, Connectivity Platform and Product</title>
+      <link>https://go.vansh.nyc/1rs?utm_source=github-vansh-ouckah</link>
+      <guid isPermaLink="false">ab999734655a023f</guid>
+      <description>Denver, CO · internship · 19d</description>
       <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -16634,13 +16571,6 @@
       <title>Amazon — Software Development Engineer, AIO Visualization and Reporting</title>
       <link>https://www.amazon.jobs/en/jobs/10600530/software-development-engineer-aio-visualization-and-reporting</link>
       <guid isPermaLink="false">029a74f9065e6ab1</guid>
-      <description>Seattle, Washington, USA · unknown · 20d</description>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Amazon — Software Development Engineer, Amazon Customer Service</title>
-      <link>https://www.amazon.jobs/en/jobs/10600458/software-development-engineer-amazon-customer-service</link>
-      <guid isPermaLink="false">0839a849000ef569</guid>
       <description>Seattle, Washington, USA · unknown · 20d</description>
       <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
     </item>
@@ -17969,15 +17899,15 @@
     </item>
     <item>
       <title>Amazon — Software Development Engineer II, Alexa Connectivity Devices</title>
-      <link>https://www.amazon.jobs/en/jobs/10596464/software-development-engineer-ii-alexa-connectivity-devices</link>
-      <guid isPermaLink="false">b7bc4500afa0c80e</guid>
+      <link>https://www.amazon.jobs/en/jobs/10596460/software-development-engineer-ii-alexa-connectivity-devices</link>
+      <guid isPermaLink="false">cff385cda9d8ee4c</guid>
       <description>Bengaluru, Karnataka, IND · mid_level · 25d</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer II, Alexa Connectivity Devices</title>
-      <link>https://www.amazon.jobs/en/jobs/10596460/software-development-engineer-ii-alexa-connectivity-devices</link>
-      <guid isPermaLink="false">cff385cda9d8ee4c</guid>
+      <link>https://www.amazon.jobs/en/jobs/10596464/software-development-engineer-ii-alexa-connectivity-devices</link>
+      <guid isPermaLink="false">b7bc4500afa0c80e</guid>
       <description>Bengaluru, Karnataka, IND · mid_level · 25d</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
     </item>
@@ -19250,16 +19180,16 @@
     </item>
     <item>
       <title>ByteDance — Multi-Cloud CDN Scheduling Platform Engineer Intern, CDN Platform</title>
-      <link>https://go.vansh.nyc/15G?utm_source=github-vansh-ouckah</link>
-      <guid isPermaLink="false">beef285d5eab307c</guid>
-      <description>San Jose, CA · internship · 28d</description>
+      <link>https://go.vansh.nyc/14q?utm_source=github-vansh-ouckah</link>
+      <guid isPermaLink="false">2549203da1f588e3</guid>
+      <description>Seattle, WA · internship · 28d</description>
       <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>ByteDance — Multi-Cloud CDN Scheduling Platform Engineer Intern, CDN Platform</title>
-      <link>https://go.vansh.nyc/14q?utm_source=github-vansh-ouckah</link>
-      <guid isPermaLink="false">2549203da1f588e3</guid>
-      <description>Seattle, WA · internship · 28d</description>
+      <link>https://go.vansh.nyc/15G?utm_source=github-vansh-ouckah</link>
+      <guid isPermaLink="false">beef285d5eab307c</guid>
+      <description>San Jose, CA · internship · 28d</description>
       <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -19285,22 +19215,22 @@
     </item>
     <item>
       <title>ByteDance — Production System Engineer Project Intern, Server DevOps</title>
-      <link>https://go.vansh.nyc/14e?utm_source=github-vansh-ouckah</link>
-      <guid isPermaLink="false">85a39fa1f81b66ec</guid>
-      <description>San Jose, CA · internship · 28d</description>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>ByteDance — Production System Engineer Project Intern, Server DevOps</title>
       <link>https://go.vansh.nyc/14j?utm_source=github-vansh-ouckah</link>
       <guid isPermaLink="false">cb800bb93aaa7bd7</guid>
       <description>New York, NY · internship · 28d</description>
       <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>ByteDance — Production System Engineer Project Intern, Server DevOps</title>
+      <link>https://go.vansh.nyc/14e?utm_source=github-vansh-ouckah</link>
+      <guid isPermaLink="false">85a39fa1f81b66ec</guid>
+      <description>San Jose, CA · internship · 28d</description>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>ByteDance — Site Reliability Engineer Intern, Data Infra</title>
-      <link>https://go.vansh.nyc/145?utm_source=github-vansh-ouckah</link>
-      <guid isPermaLink="false">8151b2bf5a6aaff9</guid>
+      <link>https://go.vansh.nyc/14p?utm_source=github-vansh-ouckah</link>
+      <guid isPermaLink="false">e479daa67c4cf145</guid>
       <description>Seattle, WA · internship · 28d</description>
       <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
     </item>
@@ -19313,8 +19243,8 @@
     </item>
     <item>
       <title>ByteDance — Site Reliability Engineer Intern, Data Infra</title>
-      <link>https://go.vansh.nyc/14p?utm_source=github-vansh-ouckah</link>
-      <guid isPermaLink="false">e479daa67c4cf145</guid>
+      <link>https://go.vansh.nyc/145?utm_source=github-vansh-ouckah</link>
+      <guid isPermaLink="false">8151b2bf5a6aaff9</guid>
       <description>Seattle, WA · internship · 28d</description>
       <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
     </item>
@@ -19327,16 +19257,16 @@
     </item>
     <item>
       <title>ByteDance — Software Engineer Intern, AML-Engine-Orchestration</title>
-      <link>https://go.vansh.nyc/14i?utm_source=github-vansh-ouckah</link>
-      <guid isPermaLink="false">841820dcc3f16607</guid>
-      <description>Seattle, WA · internship · 28d</description>
+      <link>https://go.vansh.nyc/14g?utm_source=github-vansh-ouckah</link>
+      <guid isPermaLink="false">8baa05f0c0439836</guid>
+      <description>San Jose, CA · internship · 28d</description>
       <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>ByteDance — Software Engineer Intern, AML-Engine-Orchestration</title>
-      <link>https://go.vansh.nyc/14g?utm_source=github-vansh-ouckah</link>
-      <guid isPermaLink="false">8baa05f0c0439836</guid>
-      <description>San Jose, CA · internship · 28d</description>
+      <link>https://go.vansh.nyc/14i?utm_source=github-vansh-ouckah</link>
+      <guid isPermaLink="false">841820dcc3f16607</guid>
+      <description>Seattle, WA · internship · 28d</description>
       <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -19397,16 +19327,16 @@
     </item>
     <item>
       <title>ByteDance — Visual Generation &amp; Multimodal Evaluation Machine Learning Engineer Intern, AML-Ark-US</title>
-      <link>https://go.vansh.nyc/147?utm_source=github-vansh-ouckah</link>
-      <guid isPermaLink="false">b8a53a4a40e10bb2</guid>
-      <description>Seattle, WA · internship · 28d</description>
+      <link>https://go.vansh.nyc/14m?utm_source=github-vansh-ouckah</link>
+      <guid isPermaLink="false">f4b3d877ed9ae7ee</guid>
+      <description>San Jose, CA · internship · 28d</description>
       <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>ByteDance — Visual Generation &amp; Multimodal Evaluation Machine Learning Engineer Intern, AML-Ark-US</title>
-      <link>https://go.vansh.nyc/14m?utm_source=github-vansh-ouckah</link>
-      <guid isPermaLink="false">f4b3d877ed9ae7ee</guid>
-      <description>San Jose, CA · internship · 28d</description>
+      <link>https://go.vansh.nyc/147?utm_source=github-vansh-ouckah</link>
+      <guid isPermaLink="false">b8a53a4a40e10bb2</guid>
+      <description>Seattle, WA · internship · 28d</description>
       <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -19526,6 +19456,20 @@
       <link>https://www.amazon.jobs/en/jobs/10593694/software-development-engineer-iam-stores-security</link>
       <guid isPermaLink="false">1a829b2731308d93</guid>
       <description>London, England, GBR · unknown · 30d</description>
+      <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Adobe — 2027 University Graduate - Machine Learning Engineer</title>
+      <link>https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Machine-Learning-Engineer_R172085</link>
+      <guid isPermaLink="false">34d50416f7fe6da9</guid>
+      <description>San Jose, United States of America; Waltham; San Francisco; Austin; Seattle; Lehi; New York · new_grad · 30d</description>
+      <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Adobe — 2027 University Graduate - Software Engineer</title>
+      <link>https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Software-Engineer_R172083</link>
+      <guid isPermaLink="false">e6ad6fafe511c468</guid>
+      <description>San Jose, United States of America; San Francisco; Austin; Seattle; Lehi; New York · new_grad · 30d</description>
       <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -21146,13 +21090,6 @@
       <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Schneider Electric — Lead Engineer - Power &amp; Infrastructure</title>
-      <link>https://careers.se.com/jobs/136457</link>
-      <guid isPermaLink="false">e3a0df98cba1a0f7</guid>
-      <description>Australia · mid_level · 37d</description>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Snowflake — Software Engineer</title>
       <link>https://jobs.ashbyhq.com/snowflake/e56587dc-dc46-43e5-a93e-94d479fdb754</link>
       <guid isPermaLink="false">d967815ff0704d74</guid>
@@ -21332,13 +21269,6 @@
       <link>https://careers.se.com/jobs/139449</link>
       <guid isPermaLink="false">c97f2be7d4650d2b</guid>
       <description>Horsham, Pennsylvania · internship · 38d</description>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Business Development Manager - Construction &amp; Infrastructure SA &amp;NT</title>
-      <link>https://careers.se.com/jobs/134968</link>
-      <guid isPermaLink="false">deaab8bcf0caa16a</guid>
-      <description>Adelaide, Australia; Sydney - Macquarie Park, Australia; Melbourne, Australia · mid_level · 38d</description>
       <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -27111,6 +27041,13 @@
     </item>
     <item>
       <title>Amazon — Software Development Engineer, Amazon 1P Credito</title>
+      <link>https://www.amazon.jobs/en/jobs/10499417/software-development-engineer-amazon-1p-credito</link>
+      <guid isPermaLink="false">0e75b261035994f9</guid>
+      <description>Sao Paulo, Sao Paulo, BRA · unknown · 109d</description>
+      <pubDate>Wed, 12 Aug 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Amazon — Software Development Engineer, Amazon 1P Credito</title>
       <link>https://www.amazon.jobs/en/jobs/10499422/software-development-engineer-amazon-1p-credito</link>
       <guid isPermaLink="false">a4968370574bd1fd</guid>
       <description>Sao Paulo, Sao Paulo, BRA · unknown · 109d</description>
@@ -27120,13 +27057,6 @@
       <title>Amazon — Software Development Engineer, Amazon 1P Credito</title>
       <link>https://www.amazon.jobs/en/jobs/10499423/software-development-engineer-amazon-1p-credito</link>
       <guid isPermaLink="false">b58990e26790085b</guid>
-      <description>Sao Paulo, Sao Paulo, BRA · unknown · 109d</description>
-      <pubDate>Wed, 12 Aug 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Amazon — Software Development Engineer, Amazon 1P Credito</title>
-      <link>https://www.amazon.jobs/en/jobs/10499417/software-development-engineer-amazon-1p-credito</link>
-      <guid isPermaLink="false">0e75b261035994f9</guid>
       <description>Sao Paulo, Sao Paulo, BRA · unknown · 109d</description>
       <pubDate>Wed, 12 Aug 2026 00:00:00 GMT</pubDate>
     </item>
@@ -28608,6 +28538,18 @@
       <pubDate>Tue, 02 Jun 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>NVIDIA — Software Developer - Networking</title>
+      <link>https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Software-Developer---Networking_JR2024804</link>
+      <guid isPermaLink="false">6a5513d27aea61b2</guid>
+      <description>Israel, Yokneam +1 more · other · 0d</description>
+    </item>
+    <item>
+      <title>NVIDIA — Software Networking Engineer</title>
+      <link>https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Software-Networking-Engineer_JR2030228</link>
+      <guid isPermaLink="false">d4d94859e756bad8</guid>
+      <description>Israel, Yokneam +2 more · other · 0d</description>
+    </item>
+    <item>
       <title>NVIDIA — Senior Compute Platform Engineer, LSF - EDA Infrastructure</title>
       <link>https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-Compute-Platform-Engineer--LSF-_JR2023960</link>
       <guid isPermaLink="false">0b2b7870116d0bf5</guid>
@@ -29061,18 +29003,6 @@
       <title>NVIDIA — Senior System Software Engineer - AV Platform</title>
       <link>https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-System-Software-Engineer---AV-Platform_JR2030679</link>
       <guid isPermaLink="false">7f9c2325a4084fe3</guid>
-      <description>US, CA, Santa Clara · mid_level · 4d</description>
-    </item>
-    <item>
-      <title>NVIDIA — Senior System Software Engineer - Networking</title>
-      <link>https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Austin/Senior-System-Software-Engineer---Networking_JR2028076</link>
-      <guid isPermaLink="false">439a122b6590b06c</guid>
-      <description>US, TX, Austin +1 more · mid_level · 4d</description>
-    </item>
-    <item>
-      <title>NVIDIA — Senior System Software Engineer— Autonomous Driving Context Fusion</title>
-      <link>https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-System-Software-Engineer--Autonomous-Driving-Context-Fusion_JR2028517</link>
-      <guid isPermaLink="false">0d9fa9f9a4d2fcbc</guid>
       <description>US, CA, Santa Clara · mid_level · 4d</description>
     </item>
     <item>
