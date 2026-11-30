@@ -4,7 +4,7 @@
     <title>tracker — Latin America Jobs</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>Software engineering jobs in Latin America tracker currently tracks.</description>
-    <lastBuildDate>Mon, 30 Nov 2026 00:12:16 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 08:19:46 GMT</lastBuildDate>
     <item>
       <title>SumUp — Senior Embedded Software Engineer (AOSP Engineer)- Hardware</title>
       <link>https://sumup.com/careers/positions/8958362002?gh_jid=8958362002</link>
@@ -364,13 +364,6 @@
     </item>
     <item>
       <title>Amazon — Software Development Engineer, Amazon 1P Credito</title>
-      <link>https://www.amazon.jobs/en/jobs/10499417/software-development-engineer-amazon-1p-credito</link>
-      <guid isPermaLink="false">0e75b261035994f9</guid>
-      <description>Sao Paulo, Sao Paulo, BRA · unknown · 110d</description>
-      <pubDate>Wed, 12 Aug 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Amazon — Software Development Engineer, Amazon 1P Credito</title>
       <link>https://www.amazon.jobs/en/jobs/10499422/software-development-engineer-amazon-1p-credito</link>
       <guid isPermaLink="false">a4968370574bd1fd</guid>
       <description>Sao Paulo, Sao Paulo, BRA · unknown · 110d</description>
@@ -380,6 +373,13 @@
       <title>Amazon — Software Development Engineer, Amazon 1P Credito</title>
       <link>https://www.amazon.jobs/en/jobs/10499423/software-development-engineer-amazon-1p-credito</link>
       <guid isPermaLink="false">b58990e26790085b</guid>
+      <description>Sao Paulo, Sao Paulo, BRA · unknown · 110d</description>
+      <pubDate>Wed, 12 Aug 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Amazon — Software Development Engineer, Amazon 1P Credito</title>
+      <link>https://www.amazon.jobs/en/jobs/10499417/software-development-engineer-amazon-1p-credito</link>
+      <guid isPermaLink="false">0e75b261035994f9</guid>
       <description>Sao Paulo, Sao Paulo, BRA · unknown · 110d</description>
       <pubDate>Wed, 12 Aug 2026 00:00:00 GMT</pubDate>
     </item>
@@ -401,7 +401,7 @@
       <title>Mastercard — Senior Cloud Platform Engineer</title>
       <link>https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Mexico-City-Mexico/Senior-Cloud-Platform-Engineer_R-287260</link>
       <guid isPermaLink="false">8a90d2ac2d3cac37</guid>
-      <description>Mexico City, Mexico · mid_level · 2d</description>
+      <description>Mexico City, Mexico · mid_level · 3d</description>
     </item>
   </channel>
 </rss>
