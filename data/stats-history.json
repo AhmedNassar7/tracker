@@ -1,49 +1,7 @@
 {
-  "updated_at": "2026-11-30T08:19:46Z",
+  "updated_at": "2026-11-30T22:33:45Z",
   "retention_days": 90,
   "snapshots": [
-    {
-      "at": "2026-09-01T10:09:06Z",
-      "curated_roles": 199,
-      "public_opportunities": 2717,
-      "jobs_total": 2489,
-      "hackathons_total": 202,
-      "events_total": 7,
-      "total_items": 2698,
-      "level_counts": {
-        "internship": 134,
-        "early_career": 105,
-        "mid_level": 2250
-      }
-    },
-    {
-      "at": "2026-09-01T18:33:28Z",
-      "curated_roles": 214,
-      "public_opportunities": 2710,
-      "jobs_total": 2499,
-      "hackathons_total": 204,
-      "events_total": 3,
-      "total_items": 2706,
-      "level_counts": {
-        "internship": 144,
-        "early_career": 112,
-        "mid_level": 2243
-      }
-    },
-    {
-      "at": "2026-09-01T21:49:17Z",
-      "curated_roles": 217,
-      "public_opportunities": 2713,
-      "jobs_total": 2504,
-      "hackathons_total": 205,
-      "events_total": 3,
-      "total_items": 2712,
-      "level_counts": {
-        "internship": 146,
-        "early_career": 112,
-        "mid_level": 2246
-      }
-    },
     {
       "at": "2026-09-02T00:16:37Z",
       "curated_roles": 218,
@@ -49458,6 +49416,132 @@
           "ClickHouse": 56,
           "Robinhood": 54,
           "DoorDash": 44
+        }
+      }
+    },
+    {
+      "at": "2026-11-30T22:33:45Z",
+      "curated_roles": 1514,
+      "public_opportunities": 3724,
+      "jobs_total": 4373,
+      "hackathons_total": 146,
+      "events_total": 141,
+      "total_items": 4660,
+      "level_counts": {
+        "internship": 354,
+        "early_career": 96,
+        "mid_level": 3923
+      },
+      "dimensions": {
+        "by_level": {
+          "mid_level": 2204,
+          "unknown": 732,
+          "internship": 340,
+          "new_grad": 55,
+          "entry_level": 37,
+          "junior": 2,
+          "other": 984
+        },
+        "by_region": {
+          "apac": 498,
+          "north_america": 2326,
+          "europe": 566,
+          "unknown": 528,
+          "remote": 270,
+          "mena": 107,
+          "latam": 59
+        },
+        "by_remote_type": {
+          "onsite": 1217,
+          "remote": 3,
+          "hybrid": 3,
+          "unknown": 3131
+        },
+        "by_role_type": {
+          "software_engineer": 2461,
+          "machine_learning": 143,
+          "backend": 245,
+          "full_stack": 223,
+          "security": 67,
+          "infrastructure": 472,
+          "platform": 483,
+          "mobile": 189,
+          "frontend": 71
+        },
+        "by_category": {
+          "faang": 952,
+          "big_tech": 48,
+          "product_saas": 19,
+          "ai_research": 4,
+          "fintech": 29,
+          "ride_delivery": 23,
+          "consulting_finance": 21,
+          "apac_tech": 35,
+          "more_global_tech": 58,
+          "microsoft_group": 31,
+          "cloud_infra": 3,
+          "uncategorized": 3131
+        },
+        "by_country": {
+          "United States": 2075,
+          "Unknown": 711,
+          "India": 324,
+          "Canada": 290,
+          "United Kingdom": 142,
+          "Ireland": 91,
+          "China": 67,
+          "Germany": 53,
+          "Spain": 48,
+          "Egypt": 41,
+          "Poland": 41,
+          "South Korea": 41,
+          "France": 39,
+          "Brazil": 35,
+          "Israel": 33
+        },
+        "by_source": {
+          "amazon": 810,
+          "greenhouse:spacex": 506,
+          "greenhouse:databricks": 163,
+          "greenhouse:elastic": 147,
+          "greenhouse:okta": 142,
+          "jibe:careers.se.com": 140,
+          "greenhouse:roblox": 125,
+          "greenhouse:anthropic": 120,
+          "ashby:openai": 117,
+          "apple": 113,
+          "greenhouse:stripe": 98,
+          "derec4_newgrad": 91,
+          "greenhouse:coupang": 78,
+          "ashby:snowflake": 77,
+          "greenhouse:mongodb": 75,
+          "greenhouse:coinbase": 71,
+          "greenhouse:cloudflare": 69,
+          "ashby:clickhouse": 57,
+          "greenhouse:sonyinteractiveentertainmentglobal": 56,
+          "greenhouse:robinhood": 54
+        },
+        "top_companies": {
+          "Amazon": 833,
+          "SpaceX": 506,
+          "Databricks": 164,
+          "Elastic": 147,
+          "Okta": 144,
+          "Schneider Electric": 140,
+          "Roblox": 131,
+          "Anthropic": 120,
+          "OpenAI": 117,
+          "Apple": 113,
+          "Stripe": 112,
+          "Coupang": 78,
+          "Snowflake": 77,
+          "MongoDB": 75,
+          "Coinbase": 74,
+          "Cloudflare": 69,
+          "Sony Interactive Entertainment": 60,
+          "ClickHouse": 57,
+          "Robinhood": 54,
+          "Expedia Group": 47
         }
       }
     }
