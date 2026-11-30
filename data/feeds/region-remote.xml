@@ -4,7 +4,14 @@
     <title>tracker — Remote Jobs</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>Software engineering jobs in Remote tracker currently tracks.</description>
-    <lastBuildDate>Mon, 30 Nov 2026 00:12:16 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 08:19:46 GMT</lastBuildDate>
+    <item>
+      <title>Dropbox — Infrastructure Software Engineer, Orchestration</title>
+      <link>https://jobs.dropbox.com/listing/8394046?gh_jid=8394046</link>
+      <guid isPermaLink="false">52ec1dda87076ff5</guid>
+      <description>Remote - Poland · other · 0d</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Reddit — Engineering Manager, Knowledge Graph Platform</title>
       <link>https://job-boards.greenhouse.io/reddit/jobs/8256326</link>
@@ -125,13 +132,6 @@
       <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Twilio — Staff, Software Engineer (L4)</title>
-      <link>https://job-boards.greenhouse.io/twilio/jobs/8319434</link>
-      <guid isPermaLink="false">0cc1e47684cfa46b</guid>
-      <description>Remote - India · mid_level · 3d</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Alan — Fullstack Software Engineer (x/f/m) - Mo Companion</title>
       <link>https://jobs.ashbyhq.com/alan/eecbe61b-ca24-4251-a0dc-f52ee7969e28</link>
       <guid isPermaLink="false">1cab92ceff624794</guid>
@@ -220,13 +220,6 @@
       <link>https://jobs.dropbox.com/listing/7758123?gh_jid=7758123</link>
       <guid isPermaLink="false">8cd9ed1206929774</guid>
       <description>Remote - Mexico · other · 5d</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Dropbox — Infrastructure Software Engineer, Orchestration</title>
-      <link>https://jobs.dropbox.com/listing/8394046?gh_jid=8394046</link>
-      <guid isPermaLink="false">52ec1dda87076ff5</guid>
-      <description>Remote - Poland · other · 5d</description>
       <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1822,91 +1815,79 @@
       <title>NVIDIA — Senior Compute Platform Engineer, LSF - EDA Infrastructure</title>
       <link>https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-Compute-Platform-Engineer--LSF-_JR2023960</link>
       <guid isPermaLink="false">0b2b7870116d0bf5</guid>
-      <description>US, CA, Remote +2 more · mid_level · 1d</description>
+      <description>US, CA, Remote +2 more · mid_level · 2d</description>
     </item>
     <item>
       <title>NVIDIA — Senior Software Engineer — Active Safety for Autonomous Vehicles</title>
       <link>https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Remote/Senior-Software-Engineer---Active-Safety-for-Autonomous-Vehicles_JR2028382</link>
       <guid isPermaLink="false">173061d3aa175e2f</guid>
-      <description>Germany, Remote · mid_level · 2d</description>
+      <description>Germany, Remote · mid_level · 3d</description>
     </item>
     <item>
       <title>NVIDIA — Senior Software Engineer — Parking for Autonomous Vehicles</title>
       <link>https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Remote/Senior-Software-Engineer---Parking-for-Autonomous-Vehicles_JR2028385-1</link>
       <guid isPermaLink="false">893e2d1c40555357</guid>
-      <description>Germany, Remote · mid_level · 2d</description>
+      <description>Germany, Remote · mid_level · 3d</description>
     </item>
     <item>
       <title>NVIDIA — AI Infrastructure Engineer - NVIS</title>
       <link>https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Remote/AI-Infrastructure-Engineer---NVIS_JR2030522</link>
       <guid isPermaLink="false">1d0bd6813328056c</guid>
-      <description>US, TX, Remote +5 more · other · 3d</description>
+      <description>US, TX, Remote +5 more · other · 4d</description>
     </item>
     <item>
       <title>NVIDIA — Manager, Systems Software Engineering - GPU</title>
       <link>https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Manager--Systems-Software-Engineering---GPU_JR2028913</link>
       <guid isPermaLink="false">6036f8ce452bcd1b</guid>
-      <description>US, CA, Santa Clara +1 more · mid_level · 4d</description>
+      <description>US, CA, Santa Clara +1 more · mid_level · 5d</description>
     </item>
     <item>
       <title>NVIDIA — Senior Compiler Engineer - AI</title>
       <link>https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Compiler-Engineer---AI_JR2029239-1</link>
       <guid isPermaLink="false">72f8367d80fae23e</guid>
-      <description>US, CA, Santa Clara +2 more · mid_level · 4d</description>
+      <description>US, CA, Santa Clara +2 more · mid_level · 5d</description>
     </item>
     <item>
       <title>NVIDIA — Senior Compiler Engineer, Agentic Compiler Systems</title>
       <link>https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Compiler-Engineer--Agentic-Compiler-Systems_JR2029015</link>
       <guid isPermaLink="false">77aad1ce074ca08b</guid>
-      <description>US, CA, Santa Clara +5 more · mid_level · 4d</description>
+      <description>US, CA, Santa Clara +5 more · mid_level · 5d</description>
     </item>
     <item>
       <title>NVIDIA — Senior Software Developer - Autonomous Vehicles</title>
       <link>https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Software-Developer---Autonomous-Vehicles_JR2030353</link>
       <guid isPermaLink="false">46d7e625418d7070</guid>
-      <description>US, CA, Santa Clara +1 more · mid_level · 4d</description>
-    </item>
-    <item>
-      <title>NVIDIA — Senior Software Engineer, World Model - Autonomous Vehicles</title>
-      <link>https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Software-Engineer---Autonomous-Vehicles_JR2029366</link>
-      <guid isPermaLink="false">b312910969e8faad</guid>
-      <description>US, CA, Santa Clara +4 more · mid_level · 4d</description>
-    </item>
-    <item>
-      <title>NVIDIA — Senior Software System Architect, AI Factory Management</title>
-      <link>https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Netherlands-Remote/Senior-Software-System-Architect--AI-Factory-Management_JR2029083</link>
-      <guid isPermaLink="false">e412349cdccbe805</guid>
-      <description>Netherlands, Remote · mid_level · 4d</description>
+      <description>US, CA, Santa Clara +1 more · mid_level · 5d</description>
     </item>
     <item>
       <title>Unity — Développeur(se) logiciel sénior, écosystème Android | Senior Software Developer, Android Ecosystem</title>
       <link>https://unitytech.wd1.myworkdayjobs.com/unity/job/Montreal-Canada/Dveloppeur-se--logiciel-snior--cosystme-Android---Senior-Software-Developer--Android-Ecosystem_JOBREQ-2616439</link>
       <guid isPermaLink="false">c3c0ba00c591925c</guid>
-      <description>Montreal, Canada +4 more · mid_level · 4d</description>
+      <description>Montreal, Canada +4 more · mid_level · 5d</description>
     </item>
     <item>
       <title>Visa — Senior Software Engineer, Seller Management</title>
       <link>https://visa.wd5.myworkdayjobs.com/Visa/job/BR---Remote---Brazil/Senior-Software-Engineer--Seller-Management_REF090428W</link>
       <guid isPermaLink="false">1543e76284860f57</guid>
-      <description>BR - Remote - Brazil · mid_level · 4d</description>
+      <description>BR - Remote - Brazil · mid_level · 5d</description>
     </item>
     <item>
       <title>Workday — Account Executive, Platform - Medium Enterprise Diversified Industries</title>
       <link>https://workday.wd5.myworkdayjobs.com/Workday/job/USA-GA-Atlanta/Account-Executive--Platform---Medium-Enterprise-Diversified-Industries_JR-0111006</link>
       <guid isPermaLink="false">b92efafd267b25cd</guid>
-      <description>USA, GA, Atlanta +8 more · mid_level · 5d</description>
+      <description>USA, GA, Atlanta +8 more · mid_level · 6d</description>
     </item>
     <item>
       <title>Unity — Développeur(se) logiciel sénior, écosystème Android | Senior Software Developer, Android Ecosystem</title>
       <link>https://unitytech.wd1.myworkdayjobs.com/unity/job/Montreal-Canada/Senior-Software-Engineer_JOBREQ-2616441</link>
       <guid isPermaLink="false">0f77dcc4c5b53bd6</guid>
-      <description>Montreal, Canada +4 more · mid_level · 10d</description>
+      <description>Montreal, Canada +4 more · mid_level · 11d</description>
     </item>
     <item>
       <title>Unity — Développeuse ou développeur SDK sénior, Monétisation / Senior SDK Developer, Monetization</title>
       <link>https://unitytech.wd1.myworkdayjobs.com/unity/job/Montreal-Canada/Dveloppeuse-ou-dveloppeur-SDK-snior--Montisation---Senior-SDK-Developer--Monetization_JOBREQ-2515475-1</link>
       <guid isPermaLink="false">150918586f47a3ef</guid>
-      <description>Montreal, Canada +1 more · mid_level · 20d</description>
+      <description>Montreal, Canada +1 more · mid_level · 21d</description>
     </item>
     <item>
       <title>Unity — Développeur(se) de logiciels | Software Developer</title>

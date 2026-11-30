@@ -1,21 +1,7 @@
 {
-  "updated_at": "2026-11-30T00:12:16Z",
+  "updated_at": "2026-11-30T08:19:46Z",
   "retention_days": 90,
   "snapshots": [
-    {
-      "at": "2026-09-01T05:09:22Z",
-      "curated_roles": 195,
-      "public_opportunities": 2710,
-      "jobs_total": 2482,
-      "hackathons_total": 202,
-      "events_total": 4,
-      "total_items": 2688,
-      "level_counts": {
-        "internship": 131,
-        "early_career": 105,
-        "mid_level": 2246
-      }
-    },
     {
       "at": "2026-09-01T10:09:06Z",
       "curated_roles": 199,
@@ -49337,6 +49323,132 @@
           "OpenAI": 118,
           "Apple": 114,
           "Stripe": 106,
+          "Coupang": 79,
+          "Coinbase": 77,
+          "MongoDB": 76,
+          "Snowflake": 76,
+          "Cloudflare": 68,
+          "Sony Interactive Entertainment": 67,
+          "ClickHouse": 56,
+          "Robinhood": 54,
+          "DoorDash": 44
+        }
+      }
+    },
+    {
+      "at": "2026-11-30T08:19:46Z",
+      "curated_roles": 1425,
+      "public_opportunities": 3702,
+      "jobs_total": 4252,
+      "hackathons_total": 153,
+      "events_total": 143,
+      "total_items": 4548,
+      "level_counts": {
+        "internship": 282,
+        "early_career": 83,
+        "mid_level": 3887
+      },
+      "dimensions": {
+        "by_level": {
+          "unknown": 730,
+          "internship": 268,
+          "new_grad": 53,
+          "entry_level": 26,
+          "mid_level": 2197,
+          "junior": 2,
+          "other": 957
+        },
+        "by_region": {
+          "north_america": 2205,
+          "europe": 589,
+          "unknown": 505,
+          "remote": 278,
+          "apac": 493,
+          "mena": 106,
+          "latam": 57
+        },
+        "by_remote_type": {
+          "onsite": 1129,
+          "remote": 2,
+          "hybrid": 3,
+          "unknown": 3099
+        },
+        "by_role_type": {
+          "software_engineer": 2457,
+          "machine_learning": 89,
+          "security": 48,
+          "infrastructure": 465,
+          "frontend": 74,
+          "platform": 446,
+          "mobile": 177,
+          "backend": 253,
+          "full_stack": 224
+        },
+        "by_category": {
+          "faang": 940,
+          "big_tech": 24,
+          "product_saas": 17,
+          "ai_research": 3,
+          "fintech": 33,
+          "more_global_tech": 44,
+          "microsoft_group": 16,
+          "consulting_finance": 7,
+          "ride_delivery": 17,
+          "apac_tech": 31,
+          "cloud_infra": 2,
+          "uncategorized": 3099
+        },
+        "by_country": {
+          "United States": 2012,
+          "Unknown": 648,
+          "India": 319,
+          "Canada": 281,
+          "United Kingdom": 147,
+          "Ireland": 99,
+          "China": 66,
+          "Germany": 50,
+          "Spain": 47,
+          "Poland": 44,
+          "South Korea": 42,
+          "Egypt": 41,
+          "France": 37,
+          "Brazil": 35,
+          "Israel": 33
+        },
+        "by_source": {
+          "amazon": 808,
+          "greenhouse:spacex": 434,
+          "greenhouse:databricks": 163,
+          "greenhouse:elastic": 145,
+          "greenhouse:okta": 145,
+          "jibe:careers.se.com": 140,
+          "greenhouse:roblox": 125,
+          "greenhouse:anthropic": 119,
+          "ashby:openai": 118,
+          "apple": 111,
+          "greenhouse:stripe": 98,
+          "derec4_newgrad": 90,
+          "greenhouse:coupang": 79,
+          "ashby:snowflake": 76,
+          "greenhouse:mongodb": 76,
+          "greenhouse:coinbase": 74,
+          "greenhouse:cloudflare": 68,
+          "greenhouse:sonyinteractiveentertainmentglobal": 63,
+          "ashby:clickhouse": 56,
+          "greenhouse:robinhood": 54
+        },
+        "top_companies": {
+          "Amazon": 823,
+          "SpaceX": 434,
+          "Databricks": 164,
+          "Okta": 146,
+          "Elastic": 145,
+          "Schneider Electric": 140,
+          "Roblox": 128,
+          "Anthropic": 119,
+          "OpenAI": 118,
+          "Apple": 111,
+          "Stripe": 105,
           "Coupang": 79,
           "Coinbase": 77,
           "MongoDB": 76,
