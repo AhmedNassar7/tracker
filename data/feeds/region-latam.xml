@@ -4,7 +4,21 @@
     <title>tracker — Latin America Jobs</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>Software engineering jobs in Latin America tracker currently tracks.</description>
-    <lastBuildDate>Fri, 04 Dec 2026 08:38:10 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 17:57:16 GMT</lastBuildDate>
+    <item>
+      <title>Databricks — Sr. IT Site Reliability Software Engineer</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8493168002</link>
+      <guid isPermaLink="false">0016755eae88bf17</guid>
+      <description>Costa Rica · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Epic Games — Senior Mobile Programmer</title>
+      <link>https://epicgames.com/careers/jobs/6193433004?gh_jid=6193433004</link>
+      <guid isPermaLink="false">d16153e2ab757b57</guid>
+      <description>Porto Alegre,Rio Grande do Sul,Brazil · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Amazon — Software Development Engineer II, Amazon 1P Lending</title>
       <link>https://www.amazon.jobs/en/jobs/10620436/software-development-engineer-ii-amazon-1p-lending</link>
@@ -104,13 +118,6 @@
       <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Epic Games — Senior Mobile Programmer</title>
-      <link>https://epicgames.com/careers/jobs/6193433004?gh_jid=6193433004</link>
-      <guid isPermaLink="false">d16153e2ab757b57</guid>
-      <description>Porto Alegre,Rio Grande do Sul,Brazil · mid_level · 9d</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Epic Games — Senior UI Programmer</title>
       <link>https://epicgames.com/careers/jobs/5658563004?gh_jid=5658563004</link>
       <guid isPermaLink="false">46865db3e25361ef</guid>
@@ -144,13 +151,6 @@
       <guid isPermaLink="false">5313a15e28d02fb2</guid>
       <description>NAMER and LatAm · other · 14d</description>
       <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Databricks — Sr. IT Site Reliability Software Engineer</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8493168002</link>
-      <guid isPermaLink="false">0016755eae88bf17</guid>
-      <description>Costa Rica · mid_level · 15d</description>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Kraken — Software Engineer II - Rust - Pro</title>
@@ -224,6 +224,13 @@
     </item>
     <item>
       <title>Amazon — Software Development Engineer II, Amazon 1P Lending</title>
+      <link>https://www.amazon.jobs/en/jobs/10596122/software-development-engineer-ii-amazon-1p-lending</link>
+      <guid isPermaLink="false">09d9e3d6abe4ee4f</guid>
+      <description>Sao Paulo, Sao Paulo, BRA · mid_level · 30d</description>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Amazon — Software Development Engineer II, Amazon 1P Lending</title>
       <link>https://www.amazon.jobs/en/jobs/10596123/software-development-engineer-ii-amazon-1p-lending</link>
       <guid isPermaLink="false">c55f5a2c4cb392f7</guid>
       <description>Sao Paulo, Sao Paulo, BRA · mid_level · 30d</description>
@@ -233,13 +240,6 @@
       <title>Amazon — Software Development Engineer II, Amazon 1P Lending</title>
       <link>https://www.amazon.jobs/en/jobs/10596121/software-development-engineer-ii-amazon-1p-lending</link>
       <guid isPermaLink="false">b54ce4de6e474d1c</guid>
-      <description>Sao Paulo, Sao Paulo, BRA · mid_level · 30d</description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Amazon — Software Development Engineer II, Amazon 1P Lending</title>
-      <link>https://www.amazon.jobs/en/jobs/10596122/software-development-engineer-ii-amazon-1p-lending</link>
-      <guid isPermaLink="false">09d9e3d6abe4ee4f</guid>
       <description>Sao Paulo, Sao Paulo, BRA · mid_level · 30d</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
     </item>
@@ -319,13 +319,6 @@
       <guid isPermaLink="false">7153c403e9018e6e</guid>
       <description>Mexico, Mexico · mid_level · 74d</description>
       <pubDate>Mon, 21 Sep 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Kraken — Software Engineer II - React Native - Krak</title>
-      <link>https://jobs.ashbyhq.com/kraken.com/2ea95678-fe02-4fb6-b85c-b25d8cba46b8</link>
-      <guid isPermaLink="false">6633d1060418d7cf</guid>
-      <description>Brazil · mid_level · 93d</description>
-      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>ClickHouse — Senior Cloud Software Engineer - Efficiency Engineering</title>
