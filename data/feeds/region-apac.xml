@@ -4,12 +4,26 @@
     <title>tracker — Asia-Pacific Jobs</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>Software engineering jobs in Asia-Pacific tracker currently tracks.</description>
-    <lastBuildDate>Fri, 04 Dec 2026 08:38:10 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 17:57:16 GMT</lastBuildDate>
     <item>
       <title>Amazon — Software Development Engineer II, Amazon Business</title>
       <link>https://www.amazon.jobs/en/jobs/10620731/software-development-engineer-ii-amazon-business</link>
       <guid isPermaLink="false">609ced42711b4445</guid>
       <description>Hyderabad, Telangana, IND · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>JPMorgan Chase — Software Engineer II - Java - Springboot, React, RDBMS, Kubernetes</title>
+      <link>https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210802523</link>
+      <guid isPermaLink="false">2c20c89652e6a765</guid>
+      <description>Mumbai, Maharashtra, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>JPMorgan Chase — Software Engineer II - Python Backend</title>
+      <link>https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210813917</link>
+      <guid isPermaLink="false">32548e1984ba16aa</guid>
+      <description>Mumbai, Maharashtra, India · mid_level · 0d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -27,10 +41,619 @@
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Databricks — Director of Engineering (Data Infrastructure)</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8290810002</link>
+      <guid isPermaLink="false">9f4dd2b5c7baaf87</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Databricks — Forward Deployed Engineer (Full-stack)</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8741922002</link>
+      <guid isPermaLink="false">cb91122e64acb8f4</guid>
+      <description>Tokyo, Japan · other · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Databricks — Senior Engineering Manager - Backend</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7495457002</link>
+      <guid isPermaLink="false">812c05e6f0ffdaeb</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Databricks — Senior Software Engineer - Backend Infrastructure</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7647294002</link>
+      <guid isPermaLink="false">cdd62ea24110a723</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Databricks — Senior Staff Software Engineer (Backend)</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7651326002</link>
+      <guid isPermaLink="false">b3a035b1a45ded99</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Databricks — Senior Staff Software Engineer (Backend)</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7651345002</link>
+      <guid isPermaLink="false">26c45b01561219a9</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Databricks — Senior Staff Software Engineer - Backend</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8421894002</link>
+      <guid isPermaLink="false">40d8baae75ae9776</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Databricks — Senior Staff Software Engineer- Networking</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8433583002</link>
+      <guid isPermaLink="false">8448f4d2dda80f87</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Databricks — Senior Staff Software Engineer- Search Quality</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8439350002</link>
+      <guid isPermaLink="false">4d4b7fb6fd5f4a4e</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Databricks — Software Engineer (Infrastructure)</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002</link>
+      <guid isPermaLink="false">3e27d9087f13a6ff</guid>
+      <description>Bengaluru, India · other · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Databricks — Sr Software Engineer - Agentic Applications (Full Stack)</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8679982002</link>
+      <guid isPermaLink="false">aaa35e17283a1e89</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Databricks — Sr Staff Software Engineer (Backend)</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7630152002</link>
+      <guid isPermaLink="false">f4f55fb4e44ca199</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Databricks — Sr. Forward Deployed Engineer (Full-stack)</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8741925002</link>
+      <guid isPermaLink="false">331c7680b724aa0b</guid>
+      <description>Tokyo, Japan · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Databricks — Sr. Software Engineer - Observability</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7925560002</link>
+      <guid isPermaLink="false">dbbf3dd7f13439da</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Databricks — Sr. Software Engineer- Databricks AI</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8924868002</link>
+      <guid isPermaLink="false">4d1fbfcb73139d1c</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Databricks — Sr.Staff Software Engineer- Network Platform</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8462811002</link>
+      <guid isPermaLink="false">491115c3bfa49650</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Databricks — Staff Software Engineer</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7651346002</link>
+      <guid isPermaLink="false">0108dfae788643f5</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Databricks — Staff Software Engineer (Data Platform)</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7652016002</link>
+      <guid isPermaLink="false">8e3513a774ab0d60</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Databricks — Staff Software Engineer (Search Ranking)</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7958688002</link>
+      <guid isPermaLink="false">5d9eee47fd5abc83</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Databricks — Staff Software Engineer - Data Platform</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7601572002</link>
+      <guid isPermaLink="false">e983291b117d4bf8</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Databricks — Staff Software Engineer - Databases</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7601565002</link>
+      <guid isPermaLink="false">6227199fd2d2f425</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Databricks — Staff Software Engineer - Ingestion</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8201686002</link>
+      <guid isPermaLink="false">804d4ef9c1560c7d</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Databricks — Staff Software Engineer - Ingestion</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8200692002</link>
+      <guid isPermaLink="false">6ea1b1d0cdebc630</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Databricks — Staff Software Engineer - Search Platform</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7841778002</link>
+      <guid isPermaLink="false">6f35a9a8ee6f47b4</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Databricks — Staff Software Engineer- Databricks AI</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8926498002</link>
+      <guid isPermaLink="false">93479ffcb9d53888</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Databricks — Staff Software Engineer- Networking</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7648669002</link>
+      <guid isPermaLink="false">1d286ce57b320953</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Databricks — Staff Software Engineer- Search Quality</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8439348002</link>
+      <guid isPermaLink="false">964b4101783f9548</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Databricks — Team Lead - Platform Monitoring Engineer</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8788176002</link>
+      <guid isPermaLink="false">d2d133feb8c3c145</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Manager, Site Reliability Engineer</title>
+      <link>https://www.okta.com/company/careers/opportunity/7247309?gh_jid=7247309</link>
+      <guid isPermaLink="false">eafdd29261f99201</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Manager, Site Reliability Engineer</title>
+      <link>https://www.okta.com/company/careers/opportunity/8432323?gh_jid=8432323</link>
+      <guid isPermaLink="false">be38b0b1bb88bd53</guid>
+      <description>Bengaluru · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Principal Software Engineer</title>
+      <link>https://www.okta.com/company/careers/opportunity/7781674?gh_jid=7781674</link>
+      <guid isPermaLink="false">d287749893376873</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Principal Software Engineer</title>
+      <link>https://www.okta.com/company/careers/opportunity/7696955?gh_jid=7696955</link>
+      <guid isPermaLink="false">0465cbdfb32be206</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Principal Software Engineer</title>
+      <link>https://www.okta.com/company/careers/opportunity/7849955?gh_jid=7849955</link>
+      <guid isPermaLink="false">cb9266ad97c9c850</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Principal Software Engineer</title>
+      <link>https://www.okta.com/company/careers/opportunity/7741663?gh_jid=7741663</link>
+      <guid isPermaLink="false">20d89117016c3b11</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Principal Software Engineer</title>
+      <link>https://www.okta.com/company/careers/opportunity/8071508?gh_jid=8071508</link>
+      <guid isPermaLink="false">0bcb587ee8344cfb</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Principal Software Engineer - Backend, Identity Threat Protection</title>
+      <link>https://www.okta.com/company/careers/opportunity/8358102?gh_jid=8358102</link>
+      <guid isPermaLink="false">1c0f2d72057fe4a8</guid>
+      <description>Bengaluru · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Principal Software Engineer - macOS</title>
+      <link>https://www.okta.com/company/careers/opportunity/8007078?gh_jid=8007078</link>
+      <guid isPermaLink="false">044ebff4df5bf795</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Principal Software Engineer - PAM</title>
+      <link>https://www.okta.com/company/careers/opportunity/8127234?gh_jid=8127234</link>
+      <guid isPermaLink="false">c4de3cf7597ccf58</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Principal Software Engineer in Test</title>
+      <link>https://www.okta.com/company/careers/opportunity/8045905?gh_jid=8045905</link>
+      <guid isPermaLink="false">4582a0a68141784a</guid>
+      <description>Bengaluru · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Principal UI Software Engineer</title>
+      <link>https://www.okta.com/company/careers/opportunity/8229910?gh_jid=8229910</link>
+      <guid isPermaLink="false">40636db104f57ea3</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Okta — Senior DevSecOps Engineer, Enterprise Technology</title>
       <link>https://www.okta.com/company/careers/opportunity/8130056?gh_jid=8130056</link>
       <guid isPermaLink="false">1c8afdc0bf8856d9</guid>
       <description>Bengaluru · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Senior Fullstack Engineer (Java Heavy + Front End)</title>
+      <link>https://www.okta.com/company/careers/opportunity/8239244?gh_jid=8239244</link>
+      <guid isPermaLink="false">0e30ba7c3baec831</guid>
+      <description>Bengaluru · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Senior Site Reliability Engineer</title>
+      <link>https://www.okta.com/company/careers/opportunity/7963271?gh_jid=7963271</link>
+      <guid isPermaLink="false">4174c2cc4a38286c</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Senior Site Reliability Engineer</title>
+      <link>https://www.okta.com/company/careers/opportunity/8242984?gh_jid=8242984</link>
+      <guid isPermaLink="false">c14594b55d24b1eb</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Senior Site Reliability Engineer</title>
+      <link>https://www.okta.com/company/careers/opportunity/8260950?gh_jid=8260950</link>
+      <guid isPermaLink="false">6da5ca6a48d38cdf</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Senior Site Reliability Engineer - Kubernetes &amp; AWS</title>
+      <link>https://www.okta.com/company/careers/opportunity/8255907?gh_jid=8255907</link>
+      <guid isPermaLink="false">dc66336e7eadf33f</guid>
+      <description>Bengaluru · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Senior Software Development Engineer in Test</title>
+      <link>https://www.okta.com/company/careers/opportunity/8440234?gh_jid=8440234</link>
+      <guid isPermaLink="false">d1478ff76eb0f6bd</guid>
+      <description>Bengaluru · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Senior Software Engineer</title>
+      <link>https://www.okta.com/company/careers/opportunity/8432329?gh_jid=8432329</link>
+      <guid isPermaLink="false">38d7e6ac02f65e9a</guid>
+      <description>Bengaluru · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Senior Software Engineer</title>
+      <link>https://www.okta.com/company/careers/opportunity/8039085?gh_jid=8039085</link>
+      <guid isPermaLink="false">c9d6280c915f6dc9</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Senior Software Engineer</title>
+      <link>https://www.okta.com/company/careers/opportunity/8345577?gh_jid=8345577</link>
+      <guid isPermaLink="false">9f75afeb5f8ed167</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Senior Software Engineer</title>
+      <link>https://www.okta.com/company/careers/opportunity/8441023?gh_jid=8441023</link>
+      <guid isPermaLink="false">fde944d037983d77</guid>
+      <description>Bengaluru · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Senior Software Engineer (NetSuite Developer)</title>
+      <link>https://www.okta.com/company/careers/opportunity/8154916?gh_jid=8154916</link>
+      <guid isPermaLink="false">dba3805b64aa82d6</guid>
+      <description>Bengaluru · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Senior Software Engineer - Advanced Threat Protection</title>
+      <link>https://www.okta.com/company/careers/opportunity/8242443?gh_jid=8242443</link>
+      <guid isPermaLink="false">c04ccd79d148269c</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Senior Software Engineer - Android</title>
+      <link>https://www.okta.com/company/careers/opportunity/8333118?gh_jid=8333118</link>
+      <guid isPermaLink="false">a6d9f776dd3175b3</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Senior Software Engineer - Full Stack</title>
+      <link>https://www.okta.com/company/careers/opportunity/8317731?gh_jid=8317731</link>
+      <guid isPermaLink="false">27ce18ec01f8bce3</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Senior Software Engineer - Full Stack Developer</title>
+      <link>https://www.okta.com/company/careers/opportunity/8358353?gh_jid=8358353</link>
+      <guid isPermaLink="false">db030c5e6e78f4d0</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Senior Software Engineer - Fullstack</title>
+      <link>https://www.okta.com/company/careers/opportunity/8203481?gh_jid=8203481</link>
+      <guid isPermaLink="false">dc662fd9ebe768f5</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Senior Software Engineer - Java Developer</title>
+      <link>https://www.okta.com/company/careers/opportunity/7529446?gh_jid=7529446</link>
+      <guid isPermaLink="false">151acb5c50c39769</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Senior Software Engineer in Test</title>
+      <link>https://www.okta.com/company/careers/opportunity/7744555?gh_jid=7744555</link>
+      <guid isPermaLink="false">0ab855d2c3e6c497</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Senior Software Engineer Salesforce</title>
+      <link>https://www.okta.com/company/careers/opportunity/8223817?gh_jid=8223817</link>
+      <guid isPermaLink="false">24da807d466d5957</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Senior Software Engineer – Tooling &amp; Platform (Terraform)</title>
+      <link>https://www.okta.com/company/careers/opportunity/7765038?gh_jid=7765038</link>
+      <guid isPermaLink="false">d6ff5bb21c04df9c</guid>
+      <description>Bengaluru · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Senior Software Engineer, Customer Dev Tools (Auth0)</title>
+      <link>https://www.okta.com/company/careers/opportunity/8113501?gh_jid=8113501</link>
+      <guid isPermaLink="false">375afa3f7e0e4a9a</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Software Architect, Java Backend</title>
+      <link>https://www.okta.com/company/careers/opportunity/7882676?gh_jid=7882676</link>
+      <guid isPermaLink="false">9f762c4e4ca50f4a</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Software Backend Architect</title>
+      <link>https://www.okta.com/company/careers/opportunity/7233212?gh_jid=7233212</link>
+      <guid isPermaLink="false">f531341fa44ce80d</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Staff Engineer - Fullstack</title>
+      <link>https://www.okta.com/company/careers/opportunity/7593555?gh_jid=7593555</link>
+      <guid isPermaLink="false">08f0087e0e507693</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Staff Full-Stack Engineer</title>
+      <link>https://www.okta.com/company/careers/opportunity/7471202?gh_jid=7471202</link>
+      <guid isPermaLink="false">16a2902d8e69e52e</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Staff FullStack Engineer</title>
+      <link>https://www.okta.com/company/careers/opportunity/8242227?gh_jid=8242227</link>
+      <guid isPermaLink="false">d7f7837fdee5429c</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Staff Site Reliability Engineer</title>
+      <link>https://www.okta.com/company/careers/opportunity/8242975?gh_jid=8242975</link>
+      <guid isPermaLink="false">e18679f008d757a0</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Staff Software Engineer</title>
+      <link>https://www.okta.com/company/careers/opportunity/7599312?gh_jid=7599312</link>
+      <guid isPermaLink="false">b7ba2c228e41ff06</guid>
+      <description>Bengaluru · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Staff Software Engineer</title>
+      <link>https://www.okta.com/company/careers/opportunity/8266577?gh_jid=8266577</link>
+      <guid isPermaLink="false">5b2fbdecffb565d2</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Staff Software Engineer</title>
+      <link>https://www.okta.com/company/careers/opportunity/8236504?gh_jid=8236504</link>
+      <guid isPermaLink="false">eb5acd91786c5490</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Staff Software Engineer</title>
+      <link>https://www.okta.com/company/careers/opportunity/8220634?gh_jid=8220634</link>
+      <guid isPermaLink="false">1efca24879682190</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Staff Software Engineer</title>
+      <link>https://www.okta.com/company/careers/opportunity/8147075?gh_jid=8147075</link>
+      <guid isPermaLink="false">a77a76a750512e03</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Staff Software Engineer</title>
+      <link>https://www.okta.com/company/careers/opportunity/8345801?gh_jid=8345801</link>
+      <guid isPermaLink="false">a481ce015b7e97fa</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Staff Software Engineer</title>
+      <link>https://www.okta.com/company/careers/opportunity/8161278?gh_jid=8161278</link>
+      <guid isPermaLink="false">d20f69529360035b</guid>
+      <description>Bengaluru · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Staff Software Engineer</title>
+      <link>https://www.okta.com/company/careers/opportunity/8236496?gh_jid=8236496</link>
+      <guid isPermaLink="false">96fd02d49e90b104</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Staff Software Engineer</title>
+      <link>https://www.okta.com/company/careers/opportunity/8081016?gh_jid=8081016</link>
+      <guid isPermaLink="false">1b7920aa8efcc92e</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Staff Software Engineer</title>
+      <link>https://www.okta.com/company/careers/opportunity/7893046?gh_jid=7893046</link>
+      <guid isPermaLink="false">989b7ab2d0af515b</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Staff Software Engineer - Advanced Threat Protection</title>
+      <link>https://www.okta.com/company/careers/opportunity/8242386?gh_jid=8242386</link>
+      <guid isPermaLink="false">9a17a27d3a1239b5</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Staff Software Engineer - Backend</title>
+      <link>https://www.okta.com/company/careers/opportunity/8242317?gh_jid=8242317</link>
+      <guid isPermaLink="false">7db539cca483291f</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Staff Software Engineer - Backend, Identity Threat Protection</title>
+      <link>https://www.okta.com/company/careers/opportunity/8358096?gh_jid=8358096</link>
+      <guid isPermaLink="false">eeb5077f072da062</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Staff Software Engineer - Full Stack</title>
+      <link>https://www.okta.com/company/careers/opportunity/8236508?gh_jid=8236508</link>
+      <guid isPermaLink="false">45c660725ad6be5e</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Staff Software Engineer - Full Stack</title>
+      <link>https://www.okta.com/company/careers/opportunity/8242301?gh_jid=8242301</link>
+      <guid isPermaLink="false">2ffb6cc6730a477d</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Staff Software Engineer - Windows</title>
+      <link>https://www.okta.com/company/careers/opportunity/8007091?gh_jid=8007091</link>
+      <guid isPermaLink="false">db8d69dc292a0989</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Staff Software Engineer, Identity Administration (Full Stack)</title>
+      <link>https://www.okta.com/company/careers/opportunity/7831189?gh_jid=7831189</link>
+      <guid isPermaLink="false">17c80428ed37e3b3</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Staff Software Engineer, Lifecycle Management</title>
+      <link>https://www.okta.com/company/careers/opportunity/8236530?gh_jid=8236530</link>
+      <guid isPermaLink="false">0d506a75d3b7c672</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Staff Software Engineer, Platform &amp; Infrastructure</title>
+      <link>https://www.okta.com/company/careers/opportunity/8258803?gh_jid=8258803</link>
+      <guid isPermaLink="false">cb358406833e772b</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Staff SRE for K8s Platform Team (AWS, Kubernetes, Platform Creation, Helm, Karpenter, Istio)</title>
+      <link>https://www.okta.com/company/careers/opportunity/8102369?gh_jid=8102369</link>
+      <guid isPermaLink="false">d43ff643d55e5695</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -175,16 +798,16 @@
     </item>
     <item>
       <title>MongoDB — Software Engineer 3</title>
-      <link>https://www.mongodb.com/careers/job/?gh_jid=8208074</link>
-      <guid isPermaLink="false">c64ab765bd23d6d4</guid>
-      <description>Gurugram · other · 1d</description>
+      <link>https://www.mongodb.com/careers/job/?gh_jid=8092317</link>
+      <guid isPermaLink="false">5da37839012eee44</guid>
+      <description>Sydney · other · 1d</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>MongoDB — Software Engineer 3</title>
-      <link>https://www.mongodb.com/careers/job/?gh_jid=8092317</link>
-      <guid isPermaLink="false">5da37839012eee44</guid>
-      <description>Sydney · other · 1d</description>
+      <link>https://www.mongodb.com/careers/job/?gh_jid=8208074</link>
+      <guid isPermaLink="false">c64ab765bd23d6d4</guid>
+      <description>Gurugram · other · 1d</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -206,419 +829,6 @@
       <link>https://www.mongodb.com/careers/job/?gh_jid=8194603</link>
       <guid isPermaLink="false">96d70e2b466533b6</guid>
       <description>Sydney · other · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Manager, Site Reliability Engineer</title>
-      <link>https://www.okta.com/company/careers/opportunity/7247309?gh_jid=7247309</link>
-      <guid isPermaLink="false">eafdd29261f99201</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Manager, Site Reliability Engineer</title>
-      <link>https://www.okta.com/company/careers/opportunity/8432323?gh_jid=8432323</link>
-      <guid isPermaLink="false">be38b0b1bb88bd53</guid>
-      <description>Bengaluru · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Principal Software Engineer</title>
-      <link>https://www.okta.com/company/careers/opportunity/7781674?gh_jid=7781674</link>
-      <guid isPermaLink="false">d287749893376873</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Principal Software Engineer</title>
-      <link>https://www.okta.com/company/careers/opportunity/7741663?gh_jid=7741663</link>
-      <guid isPermaLink="false">20d89117016c3b11</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Principal Software Engineer</title>
-      <link>https://www.okta.com/company/careers/opportunity/7849955?gh_jid=7849955</link>
-      <guid isPermaLink="false">cb9266ad97c9c850</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Principal Software Engineer</title>
-      <link>https://www.okta.com/company/careers/opportunity/7696955?gh_jid=7696955</link>
-      <guid isPermaLink="false">0465cbdfb32be206</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Principal Software Engineer</title>
-      <link>https://www.okta.com/company/careers/opportunity/8071508?gh_jid=8071508</link>
-      <guid isPermaLink="false">0bcb587ee8344cfb</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Principal Software Engineer - Backend, Identity Threat Protection</title>
-      <link>https://www.okta.com/company/careers/opportunity/8358102?gh_jid=8358102</link>
-      <guid isPermaLink="false">1c0f2d72057fe4a8</guid>
-      <description>Bengaluru · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Principal Software Engineer - macOS</title>
-      <link>https://www.okta.com/company/careers/opportunity/8007078?gh_jid=8007078</link>
-      <guid isPermaLink="false">044ebff4df5bf795</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Principal Software Engineer - PAM</title>
-      <link>https://www.okta.com/company/careers/opportunity/8127234?gh_jid=8127234</link>
-      <guid isPermaLink="false">c4de3cf7597ccf58</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Principal Software Engineer in Test</title>
-      <link>https://www.okta.com/company/careers/opportunity/8045905?gh_jid=8045905</link>
-      <guid isPermaLink="false">4582a0a68141784a</guid>
-      <description>Bengaluru · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Principal UI Software Engineer</title>
-      <link>https://www.okta.com/company/careers/opportunity/8229910?gh_jid=8229910</link>
-      <guid isPermaLink="false">40636db104f57ea3</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Senior Fullstack Engineer (Java Heavy + Front End)</title>
-      <link>https://www.okta.com/company/careers/opportunity/8239244?gh_jid=8239244</link>
-      <guid isPermaLink="false">0e30ba7c3baec831</guid>
-      <description>Bengaluru · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Senior Site Reliability Engineer</title>
-      <link>https://www.okta.com/company/careers/opportunity/7963271?gh_jid=7963271</link>
-      <guid isPermaLink="false">4174c2cc4a38286c</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Senior Site Reliability Engineer</title>
-      <link>https://www.okta.com/company/careers/opportunity/8242984?gh_jid=8242984</link>
-      <guid isPermaLink="false">c14594b55d24b1eb</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Senior Site Reliability Engineer</title>
-      <link>https://www.okta.com/company/careers/opportunity/8260950?gh_jid=8260950</link>
-      <guid isPermaLink="false">6da5ca6a48d38cdf</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Senior Site Reliability Engineer - Kubernetes &amp; AWS</title>
-      <link>https://www.okta.com/company/careers/opportunity/8255907?gh_jid=8255907</link>
-      <guid isPermaLink="false">dc66336e7eadf33f</guid>
-      <description>Bengaluru · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Senior Software Engineer</title>
-      <link>https://www.okta.com/company/careers/opportunity/8039085?gh_jid=8039085</link>
-      <guid isPermaLink="false">c9d6280c915f6dc9</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Senior Software Engineer</title>
-      <link>https://www.okta.com/company/careers/opportunity/8432329?gh_jid=8432329</link>
-      <guid isPermaLink="false">38d7e6ac02f65e9a</guid>
-      <description>Bengaluru · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Senior Software Engineer</title>
-      <link>https://www.okta.com/company/careers/opportunity/8345577?gh_jid=8345577</link>
-      <guid isPermaLink="false">9f75afeb5f8ed167</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Senior Software Engineer</title>
-      <link>https://www.okta.com/company/careers/opportunity/8441023?gh_jid=8441023</link>
-      <guid isPermaLink="false">fde944d037983d77</guid>
-      <description>Bengaluru · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Senior Software Engineer (NetSuite Developer)</title>
-      <link>https://www.okta.com/company/careers/opportunity/8154916?gh_jid=8154916</link>
-      <guid isPermaLink="false">dba3805b64aa82d6</guid>
-      <description>Bengaluru · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Senior Software Engineer - Advanced Threat Protection</title>
-      <link>https://www.okta.com/company/careers/opportunity/8242443?gh_jid=8242443</link>
-      <guid isPermaLink="false">c04ccd79d148269c</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Senior Software Engineer - Android</title>
-      <link>https://www.okta.com/company/careers/opportunity/8333118?gh_jid=8333118</link>
-      <guid isPermaLink="false">a6d9f776dd3175b3</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Senior Software Engineer - Full Stack</title>
-      <link>https://www.okta.com/company/careers/opportunity/8317731?gh_jid=8317731</link>
-      <guid isPermaLink="false">27ce18ec01f8bce3</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Senior Software Engineer - Full Stack Developer</title>
-      <link>https://www.okta.com/company/careers/opportunity/8358353?gh_jid=8358353</link>
-      <guid isPermaLink="false">db030c5e6e78f4d0</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Senior Software Engineer - Fullstack</title>
-      <link>https://www.okta.com/company/careers/opportunity/8203481?gh_jid=8203481</link>
-      <guid isPermaLink="false">dc662fd9ebe768f5</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Senior Software Engineer - Java Developer</title>
-      <link>https://www.okta.com/company/careers/opportunity/7529446?gh_jid=7529446</link>
-      <guid isPermaLink="false">151acb5c50c39769</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Senior Software Engineer in Test</title>
-      <link>https://www.okta.com/company/careers/opportunity/7744555?gh_jid=7744555</link>
-      <guid isPermaLink="false">0ab855d2c3e6c497</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Senior Software Engineer Salesforce</title>
-      <link>https://www.okta.com/company/careers/opportunity/8223817?gh_jid=8223817</link>
-      <guid isPermaLink="false">24da807d466d5957</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Senior Software Engineer – Tooling &amp; Platform (Terraform)</title>
-      <link>https://www.okta.com/company/careers/opportunity/7765038?gh_jid=7765038</link>
-      <guid isPermaLink="false">d6ff5bb21c04df9c</guid>
-      <description>Bengaluru · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Senior Software Engineer, Customer Dev Tools (Auth0)</title>
-      <link>https://www.okta.com/company/careers/opportunity/8113501?gh_jid=8113501</link>
-      <guid isPermaLink="false">375afa3f7e0e4a9a</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Software Architect, Java Backend</title>
-      <link>https://www.okta.com/company/careers/opportunity/7882676?gh_jid=7882676</link>
-      <guid isPermaLink="false">9f762c4e4ca50f4a</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Software Backend Architect</title>
-      <link>https://www.okta.com/company/careers/opportunity/7233212?gh_jid=7233212</link>
-      <guid isPermaLink="false">f531341fa44ce80d</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Software Engineering Manager - Core &amp; Resilience Engineering</title>
-      <link>https://www.okta.com/company/careers/opportunity/8001002?gh_jid=8001002</link>
-      <guid isPermaLink="false">349d3a2f65b716d7</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Staff Engineer - Fullstack</title>
-      <link>https://www.okta.com/company/careers/opportunity/7593555?gh_jid=7593555</link>
-      <guid isPermaLink="false">08f0087e0e507693</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Staff Full-Stack Engineer</title>
-      <link>https://www.okta.com/company/careers/opportunity/7471202?gh_jid=7471202</link>
-      <guid isPermaLink="false">16a2902d8e69e52e</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Staff FullStack Engineer</title>
-      <link>https://www.okta.com/company/careers/opportunity/8242227?gh_jid=8242227</link>
-      <guid isPermaLink="false">d7f7837fdee5429c</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Staff Site Reliability Engineer</title>
-      <link>https://www.okta.com/company/careers/opportunity/8242975?gh_jid=8242975</link>
-      <guid isPermaLink="false">e18679f008d757a0</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Staff Software Engineer</title>
-      <link>https://www.okta.com/company/careers/opportunity/8220634?gh_jid=8220634</link>
-      <guid isPermaLink="false">1efca24879682190</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Staff Software Engineer</title>
-      <link>https://www.okta.com/company/careers/opportunity/8345801?gh_jid=8345801</link>
-      <guid isPermaLink="false">a481ce015b7e97fa</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Staff Software Engineer</title>
-      <link>https://www.okta.com/company/careers/opportunity/8147075?gh_jid=8147075</link>
-      <guid isPermaLink="false">a77a76a750512e03</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Staff Software Engineer</title>
-      <link>https://www.okta.com/company/careers/opportunity/8161278?gh_jid=8161278</link>
-      <guid isPermaLink="false">d20f69529360035b</guid>
-      <description>Bengaluru · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Staff Software Engineer</title>
-      <link>https://www.okta.com/company/careers/opportunity/7599312?gh_jid=7599312</link>
-      <guid isPermaLink="false">b7ba2c228e41ff06</guid>
-      <description>Bengaluru · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Staff Software Engineer</title>
-      <link>https://www.okta.com/company/careers/opportunity/8236504?gh_jid=8236504</link>
-      <guid isPermaLink="false">eb5acd91786c5490</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Staff Software Engineer</title>
-      <link>https://www.okta.com/company/careers/opportunity/8236496?gh_jid=8236496</link>
-      <guid isPermaLink="false">96fd02d49e90b104</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Staff Software Engineer</title>
-      <link>https://www.okta.com/company/careers/opportunity/8266577?gh_jid=8266577</link>
-      <guid isPermaLink="false">5b2fbdecffb565d2</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Staff Software Engineer</title>
-      <link>https://www.okta.com/company/careers/opportunity/8081016?gh_jid=8081016</link>
-      <guid isPermaLink="false">1b7920aa8efcc92e</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Staff Software Engineer</title>
-      <link>https://www.okta.com/company/careers/opportunity/7893046?gh_jid=7893046</link>
-      <guid isPermaLink="false">989b7ab2d0af515b</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Staff Software Engineer - Advanced Threat Protection</title>
-      <link>https://www.okta.com/company/careers/opportunity/8242386?gh_jid=8242386</link>
-      <guid isPermaLink="false">9a17a27d3a1239b5</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Staff Software Engineer - Backend</title>
-      <link>https://www.okta.com/company/careers/opportunity/8242317?gh_jid=8242317</link>
-      <guid isPermaLink="false">7db539cca483291f</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Staff Software Engineer - Backend, Identity Threat Protection</title>
-      <link>https://www.okta.com/company/careers/opportunity/8358096?gh_jid=8358096</link>
-      <guid isPermaLink="false">eeb5077f072da062</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Staff Software Engineer - Full Stack</title>
-      <link>https://www.okta.com/company/careers/opportunity/8242301?gh_jid=8242301</link>
-      <guid isPermaLink="false">2ffb6cc6730a477d</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Staff Software Engineer - Full Stack</title>
-      <link>https://www.okta.com/company/careers/opportunity/8236508?gh_jid=8236508</link>
-      <guid isPermaLink="false">45c660725ad6be5e</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Staff Software Engineer - Windows</title>
-      <link>https://www.okta.com/company/careers/opportunity/8007091?gh_jid=8007091</link>
-      <guid isPermaLink="false">db8d69dc292a0989</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Staff Software Engineer, Identity Administration (Full Stack)</title>
-      <link>https://www.okta.com/company/careers/opportunity/7831189?gh_jid=7831189</link>
-      <guid isPermaLink="false">17c80428ed37e3b3</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Staff Software Engineer, Lifecycle Management</title>
-      <link>https://www.okta.com/company/careers/opportunity/8236530?gh_jid=8236530</link>
-      <guid isPermaLink="false">0d506a75d3b7c672</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Staff Software Engineer, Platform &amp; Infrastructure</title>
-      <link>https://www.okta.com/company/careers/opportunity/8258803?gh_jid=8258803</link>
-      <guid isPermaLink="false">cb358406833e772b</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Staff SRE for K8s Platform Team (AWS, Kubernetes, Platform Creation, Helm, Karpenter, Istio)</title>
-      <link>https://www.okta.com/company/careers/opportunity/8102369?gh_jid=8102369</link>
-      <guid isPermaLink="false">d43ff643d55e5695</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -648,6 +858,13 @@
       <guid isPermaLink="false">bf0e295003c020da</guid>
       <description>Hyderabad, India · mid_level · 1d</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>JPMorgan Chase — Software Engineer II - Python</title>
+      <link>https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210812503</link>
+      <guid isPermaLink="false">dadc40f0643e731d</guid>
+      <description>Mumbai, Maharashtra, India · mid_level · 2d</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer, Buyer Fraud Prevention</title>
@@ -689,13 +906,6 @@
       <link>https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/352278</link>
       <guid isPermaLink="false">3dcec684d4b1fb98</guid>
       <description>BENGALURU, KARNATAKA, India · mid_level · 2d</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>JPMorgan Chase — Software Engineer II - Python</title>
-      <link>https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210812503</link>
-      <guid isPermaLink="false">dadc40f0643e731d</guid>
-      <description>Mumbai, Maharashtra, India · mid_level · 2d</description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -746,13 +956,6 @@
       <guid isPermaLink="false">cc01b864eb61abe2</guid>
       <description>Singapore, Singapore · mid_level · 2d</description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Apple — Junior Fullstack Engineer - ETS</title>
-      <link>https://jobs.apple.com/en-us/details/200694892/junior-fullstack-engineer-ets</link>
-      <guid isPermaLink="false">a441e9b21742f6d4</guid>
-      <description>Hyderabad, India · junior · 3d</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer II, AB ESI</title>
@@ -930,20 +1133,6 @@
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Databricks — Software Engineer (Infrastructure)</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002</link>
-      <guid isPermaLink="false">3e27d9087f13a6ff</guid>
-      <description>Bengaluru, India · other · 5d</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Databricks — Sr Software Engineer - Agentic Applications (Full Stack)</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8679982002</link>
-      <guid isPermaLink="false">aaa35e17283a1e89</guid>
-      <description>Bengaluru, India · mid_level · 5d</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Coupang — Senior, Android Engineer (Coupang Eats)</title>
       <link>https://www.coupang.jobs/en/jobs/?gh_jid=8395151</link>
       <guid isPermaLink="false">2573a5c9ecc21ab6</guid>
@@ -1056,20 +1245,6 @@
       <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Wise — Senior Software Engineer - APAC Expansion</title>
-      <link>https://jobs.smartrecruiters.com/Wise/744000163816860</link>
-      <guid isPermaLink="false">c384aac31e581f2f</guid>
-      <description>Singapore, Singapore · mid_level · 8d</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Wise — Senior Software Engineer - Cards API team</title>
-      <link>https://jobs.smartrecruiters.com/Wise/744000163856530</link>
-      <guid isPermaLink="false">2ed564e8829f1d6d</guid>
-      <description>Singapore, Singapore · mid_level · 8d</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Oracle — Data Systems Software Engineer 2</title>
       <link>https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351420</link>
       <guid isPermaLink="false">9cfa0d812a448f58</guid>
@@ -1084,104 +1259,6 @@
       <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Databricks — Senior Engineering Manager - Backend</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7495457002</link>
-      <guid isPermaLink="false">812c05e6f0ffdaeb</guid>
-      <description>Bengaluru, India · mid_level · 9d</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Databricks — Senior Staff Software Engineer (Backend)</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7651345002</link>
-      <guid isPermaLink="false">26c45b01561219a9</guid>
-      <description>Bengaluru, India · mid_level · 9d</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Databricks — Senior Staff Software Engineer (Backend)</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7651326002</link>
-      <guid isPermaLink="false">b3a035b1a45ded99</guid>
-      <description>Bengaluru, India · mid_level · 9d</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Databricks — Senior Staff Software Engineer- Networking</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8433583002</link>
-      <guid isPermaLink="false">8448f4d2dda80f87</guid>
-      <description>Bengaluru, India · mid_level · 9d</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Databricks — Senior Staff Software Engineer- Search Quality</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8439350002</link>
-      <guid isPermaLink="false">4d4b7fb6fd5f4a4e</guid>
-      <description>Bengaluru, India · mid_level · 9d</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Databricks — Sr Staff Software Engineer (Backend)</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7630152002</link>
-      <guid isPermaLink="false">f4f55fb4e44ca199</guid>
-      <description>Bengaluru, India · mid_level · 9d</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Databricks — Sr.Staff Software Engineer- Network Platform</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8462811002</link>
-      <guid isPermaLink="false">491115c3bfa49650</guid>
-      <description>Bengaluru, India · mid_level · 9d</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Databricks — Staff Software Engineer</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7651346002</link>
-      <guid isPermaLink="false">0108dfae788643f5</guid>
-      <description>Bengaluru, India · mid_level · 9d</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Databricks — Staff Software Engineer (Search Ranking)</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7958688002</link>
-      <guid isPermaLink="false">5d9eee47fd5abc83</guid>
-      <description>Bengaluru, India · mid_level · 9d</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Databricks — Staff Software Engineer - Data Platform</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7601572002</link>
-      <guid isPermaLink="false">e983291b117d4bf8</guid>
-      <description>Bengaluru, India · mid_level · 9d</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Databricks — Staff Software Engineer - Databases</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7601565002</link>
-      <guid isPermaLink="false">6227199fd2d2f425</guid>
-      <description>Bengaluru, India · mid_level · 9d</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Databricks — Staff Software Engineer - Ingestion</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8200692002</link>
-      <guid isPermaLink="false">6ea1b1d0cdebc630</guid>
-      <description>Bengaluru, India · mid_level · 9d</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Databricks — Staff Software Engineer - Search Platform</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7841778002</link>
-      <guid isPermaLink="false">6f35a9a8ee6f47b4</guid>
-      <description>Bengaluru, India · mid_level · 9d</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Databricks — Staff Software Engineer- Search Quality</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8439348002</link>
-      <guid isPermaLink="false">964b4101783f9548</guid>
-      <description>Bengaluru, India · mid_level · 9d</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Jane Street — Infrastructure Automation Specialist</title>
       <link>https://www.janestreet.com/join-jane-street/apply/4760538002?gh_jid=4760538002</link>
       <guid isPermaLink="false">55c4d682643ef294</guid>
@@ -1190,22 +1267,8 @@
     </item>
     <item>
       <title>Jane Street — Software Engineer</title>
-      <link>https://www.janestreet.com/join-jane-street/apply/8646746002?gh_jid=8646746002</link>
-      <guid isPermaLink="false">b240a874233a5963</guid>
-      <description>Singapore · other · 9d</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Jane Street — Software Engineer</title>
-      <link>https://www.janestreet.com/join-jane-street/apply/8637960002?gh_jid=8637960002</link>
-      <guid isPermaLink="false">7241be41b2e939e1</guid>
-      <description>Hong Kong, Hong Kong · other · 9d</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Jane Street — Software Engineer</title>
-      <link>https://www.janestreet.com/join-jane-street/apply/8632392002?gh_jid=8632392002</link>
-      <guid isPermaLink="false">ca9336c1abf029de</guid>
+      <link>https://www.janestreet.com/join-jane-street/apply/5791948002?gh_jid=5791948002</link>
+      <guid isPermaLink="false">24a8cfb5be5007f9</guid>
       <description>Singapore · other · 9d</description>
       <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
     </item>
@@ -1218,8 +1281,22 @@
     </item>
     <item>
       <title>Jane Street — Software Engineer</title>
-      <link>https://www.janestreet.com/join-jane-street/apply/5791948002?gh_jid=5791948002</link>
-      <guid isPermaLink="false">24a8cfb5be5007f9</guid>
+      <link>https://www.janestreet.com/join-jane-street/apply/8637960002?gh_jid=8637960002</link>
+      <guid isPermaLink="false">7241be41b2e939e1</guid>
+      <description>Hong Kong, Hong Kong · other · 9d</description>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Jane Street — Software Engineer</title>
+      <link>https://www.janestreet.com/join-jane-street/apply/8646746002?gh_jid=8646746002</link>
+      <guid isPermaLink="false">b240a874233a5963</guid>
+      <description>Singapore · other · 9d</description>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Jane Street — Software Engineer</title>
+      <link>https://www.janestreet.com/join-jane-street/apply/8632392002?gh_jid=8632392002</link>
+      <guid isPermaLink="false">ca9336c1abf029de</guid>
       <description>Singapore · other · 9d</description>
       <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
     </item>
@@ -1305,41 +1382,6 @@
       <link>https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210808827</link>
       <guid isPermaLink="false">af9cd75631ffd419</guid>
       <description>Mumbai, Maharashtra, India · entry_level · 10d</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Databricks — Senior Software Engineer - Backend Infrastructure</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7647294002</link>
-      <guid isPermaLink="false">cdd62ea24110a723</guid>
-      <description>Bengaluru, India · mid_level · 10d</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Databricks — Senior Staff Software Engineer - Backend</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8421894002</link>
-      <guid isPermaLink="false">40d8baae75ae9776</guid>
-      <description>Bengaluru, India · mid_level · 10d</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Databricks — Sr. Software Engineer - Observability</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7925560002</link>
-      <guid isPermaLink="false">dbbf3dd7f13439da</guid>
-      <description>Bengaluru, India · mid_level · 10d</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Databricks — Staff Software Engineer - Ingestion</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8201686002</link>
-      <guid isPermaLink="false">804d4ef9c1560c7d</guid>
-      <description>Bengaluru, India · mid_level · 10d</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Databricks — Staff Software Engineer- Networking</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7648669002</link>
-      <guid isPermaLink="false">1d286ce57b320953</guid>
-      <description>Bengaluru, India · mid_level · 10d</description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1449,15 +1491,15 @@
     </item>
     <item>
       <title>Coupang — Staff Back-end Engineer (Rocket Pay)</title>
-      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8345259</link>
-      <guid isPermaLink="false">f48d79d021f2eb30</guid>
+      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8236155</link>
+      <guid isPermaLink="false">1dec286f162f86c6</guid>
       <description>Seoul, South Korea · mid_level · 11d</description>
       <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Coupang — Staff Back-end Engineer (Rocket Pay)</title>
-      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8236155</link>
-      <guid isPermaLink="false">1dec286f162f86c6</guid>
+      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8345259</link>
+      <guid isPermaLink="false">f48d79d021f2eb30</guid>
       <description>Seoul, South Korea · mid_level · 11d</description>
       <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
     </item>
@@ -1480,13 +1522,6 @@
       <link>https://www.coupang.jobs/en/jobs/?gh_jid=8394940</link>
       <guid isPermaLink="false">a05aa95d0ee2b65c</guid>
       <description>Seoul, South Korea · mid_level · 11d</description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Databricks — Staff Software Engineer (Data Platform)</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7652016002</link>
-      <guid isPermaLink="false">8e3513a774ab0d60</guid>
-      <description>Bengaluru, India · mid_level · 11d</description>
       <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1557,48 +1592,6 @@
       <link>https://www.coupang.jobs/en/jobs/?gh_jid=8401523</link>
       <guid isPermaLink="false">0e200cfe81630567</guid>
       <description>Seoul, South Korea · mid_level · 15d</description>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Databricks — Director of Engineering (Data Infrastructure)</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8290810002</link>
-      <guid isPermaLink="false">9f4dd2b5c7baaf87</guid>
-      <description>Bengaluru, India · mid_level · 15d</description>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Databricks — Forward Deployed Engineer (Full-stack)</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8741922002</link>
-      <guid isPermaLink="false">cb91122e64acb8f4</guid>
-      <description>Tokyo, Japan · other · 15d</description>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Databricks — Sr. Forward Deployed Engineer (Full-stack)</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8741925002</link>
-      <guid isPermaLink="false">331c7680b724aa0b</guid>
-      <description>Tokyo, Japan · mid_level · 15d</description>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Databricks — Sr. Software Engineer- Databricks AI</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8924868002</link>
-      <guid isPermaLink="false">4d1fbfcb73139d1c</guid>
-      <description>Bengaluru, India · mid_level · 15d</description>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Databricks — Staff Software Engineer- Databricks AI</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8926498002</link>
-      <guid isPermaLink="false">93479ffcb9d53888</guid>
-      <description>Bengaluru, India · mid_level · 15d</description>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Databricks — Team Lead - Platform Monitoring Engineer</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8788176002</link>
-      <guid isPermaLink="false">d2d133feb8c3c145</guid>
-      <description>Bengaluru, India · mid_level · 15d</description>
       <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1757,15 +1750,15 @@
     </item>
     <item>
       <title>Coupang — Sr. Director, Back-End Engineering</title>
-      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8118861</link>
-      <guid isPermaLink="false">dcedf4c9c8a0c807</guid>
+      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8118859</link>
+      <guid isPermaLink="false">4c63e9a34c143091</guid>
       <description>Seoul, South Korea · mid_level · 16d</description>
       <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Coupang — Sr. Director, Back-End Engineering</title>
-      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8118859</link>
-      <guid isPermaLink="false">4c63e9a34c143091</guid>
+      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8118861</link>
+      <guid isPermaLink="false">dcedf4c9c8a0c807</guid>
       <description>Seoul, South Korea · mid_level · 16d</description>
       <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
     </item>
@@ -1837,13 +1830,6 @@
       <link>https://www.amazon.jobs/en/jobs/10605712/software-development-engineer-amazon-business-india</link>
       <guid isPermaLink="false">d5cc411722bc7d8b</guid>
       <description>Bengaluru, Karnataka, IND · unknown · 18d</description>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Apple — Forward Deployed Software Engineer - Platforms Engineering</title>
-      <link>https://jobs.apple.com/en-us/details/200694243/forward-deployed-software-engineer-platforms-engineering</link>
-      <guid isPermaLink="false">b4465e0842490ce5</guid>
-      <description>Shanghai, China · unknown · 18d</description>
       <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2316,6 +2302,13 @@
       <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Amazon — Software Development Engineer, Amazon Photos</title>
+      <link>https://www.amazon.jobs/en/jobs/10587759/software-development-engineer-amazon-photos</link>
+      <guid isPermaLink="false">640794100cbabbc6</guid>
+      <description>Bengaluru, Karnataka, IND · unknown · 42d</description>
+      <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Amazon — Software Development Engineer, Finance Technology</title>
       <link>https://www.amazon.jobs/en/jobs/10583673/software-development-engineer-finance-technology</link>
       <guid isPermaLink="false">8d29d1e71c16de87</guid>
@@ -2456,13 +2449,6 @@
       <pubDate>Thu, 15 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Schneider Electric — Senior Engineer I, Embedded Software Design</title>
-      <link>https://careers.se.com/jobs/128957</link>
-      <guid isPermaLink="false">a698189460bfdcb6</guid>
-      <description>Shanghai, China · mid_level · 50d</description>
-      <pubDate>Thu, 15 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Amazon — Software Development Engineer, AI Trust &amp; Innovation</title>
       <link>https://www.amazon.jobs/en/jobs/10578602/software-development-engineer-ai-trust-innovation</link>
       <guid isPermaLink="false">e4473f6cc44a82e4</guid>
@@ -2596,25 +2582,11 @@
       <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Amazon — Software Development Engineer, Amazon</title>
-      <link>https://www.amazon.jobs/en/jobs/10573003/software-development-engineer-amazon</link>
-      <guid isPermaLink="false">9b1fd63a9c9d943f</guid>
-      <description>Bengaluru, Karnataka, IND · unknown · 57d</description>
-      <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Schneider Electric — Application Engineer (Digital Energy)</title>
       <link>https://careers.se.com/jobs/136408</link>
       <guid isPermaLink="false">b4a27cff5ad114a8</guid>
       <description>Japan · other · 57d</description>
       <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Amazon — Software Development Engineer</title>
-      <link>https://www.amazon.jobs/en/jobs/10571784/software-development-engineer</link>
-      <guid isPermaLink="false">729493073a1a9973</guid>
-      <description>Bengaluru, Karnataka, IND · unknown · 58d</description>
-      <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer</title>
@@ -2627,6 +2599,13 @@
       <title>Amazon — Software Development Engineer</title>
       <link>https://www.amazon.jobs/en/jobs/10571786/software-development-engineer</link>
       <guid isPermaLink="false">73ef365f6121a8a3</guid>
+      <description>Bengaluru, Karnataka, IND · unknown · 58d</description>
+      <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Amazon — Software Development Engineer</title>
+      <link>https://www.amazon.jobs/en/jobs/10571784/software-development-engineer</link>
+      <guid isPermaLink="false">729493073a1a9973</guid>
       <description>Bengaluru, Karnataka, IND · unknown · 58d</description>
       <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
     </item>
@@ -2838,13 +2817,6 @@
       <link>https://www.amazon.jobs/en/jobs/10557470/software-development-engineer-ww-services-tech</link>
       <guid isPermaLink="false">ade6bb7c1dfb9e03</guid>
       <description>Hyderabad, Telangana, IND · unknown · 72d</description>
-      <pubDate>Wed, 23 Sep 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Amazon — WiFi Software Development Engineer, eero</title>
-      <link>https://www.amazon.jobs/en/jobs/10558339/wifi-software-development-engineer-eero</link>
-      <guid isPermaLink="false">a65f4486043f2af6</guid>
-      <description>Chennai, Tamil Nadu, IND · unknown · 72d</description>
       <pubDate>Wed, 23 Sep 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -3177,52 +3149,10 @@
       <pubDate>Thu, 18 Jun 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Salesforce — Software Engineering, SMTS/MTS (Backend + Kubernetes/Docker/Helm)</title>
-      <link>https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-MTS_JR338172-1</link>
-      <guid isPermaLink="false">6349c143a1b1f546</guid>
-      <description>India - Hyderabad +1 more · other · 0d</description>
-    </item>
-    <item>
-      <title>Visa — Data platform Engineer-REF089928W Java, Scala,Hadoop,Hive,Spark,Trino, StarRocks,ClickHouse,Data Engineering-1-2yrs</title>
-      <link>https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Data-platform-Engineer-REF089928W-Java--Scala-Hadoop-Hive-Spark-Trino--StarRocks-ClickHouse-Data-Engineering-1-2yrs_REF091214W</link>
-      <guid isPermaLink="false">f74514a6dee25905</guid>
-      <description>IN - Bengaluru, India · other · 0d</description>
-    </item>
-    <item>
-      <title>Visa — Sr. Data Platform Engineer</title>
-      <link>https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-Data-Engineer_REF089135W-1</link>
-      <guid isPermaLink="false">bf7e2b803b02acc3</guid>
-      <description>IN - Bengaluru, India · mid_level · 1d</description>
-    </item>
-    <item>
-      <title>Visa — Sr. SW Engineer</title>
-      <link>https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-SW-Engineer_REF091202W</link>
-      <guid isPermaLink="false">86d1818af134d32c</guid>
-      <description>IN - Bengaluru, India · mid_level · 1d</description>
-    </item>
-    <item>
-      <title>Visa — Staff Software Engineer (7+ years, Java, GenAI)</title>
-      <link>https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Staff-Software-Engineer--7--years--Java--GenAI-_REF090926W</link>
-      <guid isPermaLink="false">ba3bc79a9776a689</guid>
-      <description>IN - Bengaluru, India · mid_level · 1d</description>
-    </item>
-    <item>
-      <title>Expedia Group — Software Development Engineer III</title>
-      <link>https://expedia.wd108.myworkdayjobs.com/search/job/India---Bangalore/Software-Development-Engineer-III_R-111572</link>
-      <guid isPermaLink="false">2d1ff7153f3b97f3</guid>
-      <description>India - Bangalore · other · 3d</description>
-    </item>
-    <item>
-      <title>Expedia Group — Senior Software Development Engineer</title>
-      <link>https://expedia.wd108.myworkdayjobs.com/search/job/India---Bangalore/Senior-Software-Development-Engineer_R-111146</link>
-      <guid isPermaLink="false">740bada033dba655</guid>
-      <description>India - Bangalore · mid_level · 7d</description>
-    </item>
-    <item>
-      <title>Expedia Group — Director, Software Development Engineering</title>
-      <link>https://expedia.wd108.myworkdayjobs.com/search/job/India---Gurgaon/Director--Software-Development-Engineering_R-108882</link>
-      <guid isPermaLink="false">a087ebd8902a497a</guid>
-      <description>India - Gurgaon · mid_level · 8d</description>
+      <title>Adobe — Software Development Engineer 3</title>
+      <link>https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Software-Development-Engineer-3_R173673</link>
+      <guid isPermaLink="false">e324cb2d756337d7</guid>
+      <description>Noida · other · 7d</description>
     </item>
     <item>
       <title>Sequoia Applied Technologies — Automation Software Engineer - Python Pytest</title>
