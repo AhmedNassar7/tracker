@@ -1,259 +1,7 @@
 {
-  "updated_at": "2026-12-04T17:57:16Z",
+  "updated_at": "2026-12-05T00:58:56Z",
   "retention_days": 90,
   "snapshots": [
-    {
-      "at": "2026-09-05T18:20:50Z",
-      "curated_roles": 1069,
-      "public_opportunities": 2672,
-      "jobs_total": 3374,
-      "hackathons_total": 103,
-      "events_total": 6,
-      "total_items": 3483,
-      "level_counts": {
-        "internship": 172,
-        "early_career": 118,
-        "mid_level": 3084
-      }
-    },
-    {
-      "at": "2026-09-05T18:28:24Z",
-      "curated_roles": 1071,
-      "public_opportunities": 2620,
-      "jobs_total": 3376,
-      "hackathons_total": 55,
-      "events_total": 2,
-      "total_items": 3433,
-      "level_counts": {
-        "internship": 172,
-        "early_career": 120,
-        "mid_level": 3084
-      }
-    },
-    {
-      "at": "2026-09-05T18:28:51Z",
-      "curated_roles": 1071,
-      "public_opportunities": 2620,
-      "jobs_total": 3376,
-      "hackathons_total": 55,
-      "events_total": 2,
-      "total_items": 3433,
-      "level_counts": {
-        "internship": 172,
-        "early_career": 120,
-        "mid_level": 3084
-      }
-    },
-    {
-      "at": "2026-09-05T20:06:22Z",
-      "curated_roles": 1064,
-      "public_opportunities": 2622,
-      "jobs_total": 3323,
-      "hackathons_total": 103,
-      "events_total": 2,
-      "total_items": 3428,
-      "level_counts": {
-        "internship": 163,
-        "early_career": 116,
-        "mid_level": 3044
-      }
-    },
-    {
-      "at": "2026-09-05T20:26:21Z",
-      "curated_roles": 1066,
-      "public_opportunities": 2622,
-      "jobs_total": 3325,
-      "hackathons_total": 103,
-      "events_total": 2,
-      "total_items": 3430,
-      "level_counts": {
-        "internship": 166,
-        "early_career": 116,
-        "mid_level": 3043
-      }
-    },
-    {
-      "at": "2026-09-05T20:32:02Z",
-      "curated_roles": 1066,
-      "public_opportunities": 2623,
-      "jobs_total": 3326,
-      "hackathons_total": 103,
-      "events_total": 2,
-      "total_items": 3431,
-      "level_counts": {
-        "internship": 166,
-        "early_career": 116,
-        "mid_level": 3044
-      }
-    },
-    {
-      "at": "2026-09-05T20:51:32Z",
-      "curated_roles": 1064,
-      "public_opportunities": 2623,
-      "jobs_total": 3324,
-      "hackathons_total": 103,
-      "events_total": 2,
-      "total_items": 3429,
-      "level_counts": {
-        "internship": 163,
-        "early_career": 116,
-        "mid_level": 3045
-      }
-    },
-    {
-      "at": "2026-09-05T20:53:52Z",
-      "curated_roles": 1064,
-      "public_opportunities": 2623,
-      "jobs_total": 3324,
-      "hackathons_total": 103,
-      "events_total": 2,
-      "total_items": 3429,
-      "level_counts": {
-        "internship": 163,
-        "early_career": 116,
-        "mid_level": 3045
-      }
-    },
-    {
-      "at": "2026-09-05T20:54:59Z",
-      "curated_roles": 1064,
-      "public_opportunities": 2623,
-      "jobs_total": 3324,
-      "hackathons_total": 103,
-      "events_total": 2,
-      "total_items": 3429,
-      "level_counts": {
-        "internship": 163,
-        "early_career": 116,
-        "mid_level": 3045
-      }
-    },
-    {
-      "at": "2026-09-05T21:14:59Z",
-      "curated_roles": 1061,
-      "public_opportunities": 2627,
-      "jobs_total": 3321,
-      "hackathons_total": 103,
-      "events_total": 6,
-      "total_items": 3430,
-      "level_counts": {
-        "internship": 163,
-        "early_career": 116,
-        "mid_level": 3042
-      }
-    },
-    {
-      "at": "2026-09-05T22:35:27Z",
-      "curated_roles": 1084,
-      "public_opportunities": 2656,
-      "jobs_total": 3369,
-      "hackathons_total": 103,
-      "events_total": 10,
-      "total_items": 3482,
-      "level_counts": {
-        "internship": 164,
-        "early_career": 138,
-        "mid_level": 3067
-      }
-    },
-    {
-      "at": "2026-09-05T22:38:01Z",
-      "curated_roles": 1084,
-      "public_opportunities": 2656,
-      "jobs_total": 3355,
-      "hackathons_total": 103,
-      "events_total": 10,
-      "total_items": 3468,
-      "level_counts": {
-        "internship": 154,
-        "early_career": 134,
-        "mid_level": 3067
-      }
-    },
-    {
-      "at": "2026-09-05T22:39:38Z",
-      "curated_roles": 1084,
-      "public_opportunities": 2656,
-      "jobs_total": 3355,
-      "hackathons_total": 103,
-      "events_total": 10,
-      "total_items": 3468,
-      "level_counts": {
-        "internship": 154,
-        "early_career": 134,
-        "mid_level": 3067
-      }
-    },
-    {
-      "at": "2026-09-05T22:41:43Z",
-      "curated_roles": 1084,
-      "public_opportunities": 2656,
-      "jobs_total": 3355,
-      "hackathons_total": 103,
-      "events_total": 10,
-      "total_items": 3468,
-      "level_counts": {
-        "internship": 154,
-        "early_career": 134,
-        "mid_level": 3067
-      }
-    },
-    {
-      "at": "2026-09-05T22:57:34Z",
-      "curated_roles": 1094,
-      "public_opportunities": 2658,
-      "jobs_total": 3368,
-      "hackathons_total": 103,
-      "events_total": 12,
-      "total_items": 3483,
-      "level_counts": {
-        "internship": 162,
-        "early_career": 136,
-        "mid_level": 3070
-      }
-    },
-    {
-      "at": "2026-09-05T23:19:31Z",
-      "curated_roles": 999,
-      "public_opportunities": 2656,
-      "jobs_total": 3272,
-      "hackathons_total": 103,
-      "events_total": 10,
-      "total_items": 3385,
-      "level_counts": {
-        "internship": 135,
-        "early_career": 68,
-        "mid_level": 3069
-      }
-    },
-    {
-      "at": "2026-09-05T23:33:03Z",
-      "curated_roles": 999,
-      "public_opportunities": 2607,
-      "jobs_total": 3273,
-      "hackathons_total": 55,
-      "events_total": 8,
-      "total_items": 3336,
-      "level_counts": {
-        "internship": 135,
-        "early_career": 68,
-        "mid_level": 3070
-      }
-    },
-    {
-      "at": "2026-09-06T00:57:03Z",
-      "curated_roles": 1000,
-      "public_opportunities": 2656,
-      "jobs_total": 3275,
-      "hackathons_total": 101,
-      "events_total": 10,
-      "total_items": 3386,
-      "level_counts": {
-        "internship": 135,
-        "early_career": 69,
-        "mid_level": 3071
-      }
-    },
     {
       "at": "2026-09-06T05:57:35Z",
       "curated_roles": 999,
@@ -49848,6 +49596,132 @@
           "Cloudflare": 71,
           "ClickHouse": 61,
           "Robinhood": 61,
+          "Sony Interactive Entertainment": 58,
+          "DoorDash": 45
+        }
+      }
+    },
+    {
+      "at": "2026-12-05T00:58:56Z",
+      "curated_roles": 1495,
+      "public_opportunities": 3555,
+      "jobs_total": 4145,
+      "hackathons_total": 145,
+      "events_total": 131,
+      "total_items": 4421,
+      "level_counts": {
+        "internship": 275,
+        "early_career": 90,
+        "mid_level": 3780
+      },
+      "dimensions": {
+        "by_level": {
+          "internship": 261,
+          "unknown": 719,
+          "mid_level": 2103,
+          "new_grad": 54,
+          "junior": 3,
+          "entry_level": 31,
+          "other": 953
+        },
+        "by_region": {
+          "north_america": 2195,
+          "europe": 542,
+          "unknown": 525,
+          "remote": 272,
+          "apac": 461,
+          "latam": 48,
+          "mena": 81
+        },
+        "by_remote_type": {
+          "onsite": 1146,
+          "remote": 8,
+          "hybrid": 3,
+          "unknown": 2967
+        },
+        "by_role_type": {
+          "machine_learning": 126,
+          "software_engineer": 2367,
+          "full_stack": 208,
+          "security": 51,
+          "platform": 441,
+          "infrastructure": 460,
+          "mobile": 178,
+          "backend": 223,
+          "frontend": 70
+        },
+        "by_category": {
+          "faang": 951,
+          "microsoft_group": 27,
+          "big_tech": 55,
+          "cloud_infra": 3,
+          "product_saas": 15,
+          "ai_research": 4,
+          "fintech": 18,
+          "ride_delivery": 26,
+          "apac_tech": 8,
+          "more_global_tech": 31,
+          "consulting_finance": 19,
+          "uncategorized": 2967
+        },
+        "by_country": {
+          "United States": 1986,
+          "Unknown": 695,
+          "India": 301,
+          "Canada": 266,
+          "United Kingdom": 122,
+          "Ireland": 92,
+          "China": 65,
+          "Germany": 49,
+          "Spain": 49,
+          "France": 40,
+          "Egypt": 37,
+          "South Korea": 37,
+          "Poland": 36,
+          "Brazil": 29,
+          "Sweden": 28
+        },
+        "by_source": {
+          "amazon": 800,
+          "greenhouse:spacex": 524,
+          "greenhouse:elastic": 157,
+          "greenhouse:databricks": 156,
+          "greenhouse:okta": 148,
+          "jibe:careers.se.com": 144,
+          "greenhouse:anthropic": 126,
+          "greenhouse:roblox": 123,
+          "apple": 114,
+          "ashby:openai": 114,
+          "greenhouse:stripe": 91,
+          "ashby:snowflake": 76,
+          "greenhouse:coupang": 76,
+          "greenhouse:mongodb": 76,
+          "greenhouse:coinbase": 72,
+          "greenhouse:cloudflare": 68,
+          "ashby:clickhouse": 61,
+          "greenhouse:robinhood": 56,
+          "greenhouse:sonyinteractiveentertainmentglobal": 55,
+          "ambicuity": 47
+        },
+        "top_companies": {
+          "Amazon": 819,
+          "SpaceX": 524,
+          "Elastic": 157,
+          "Databricks": 156,
+          "Okta": 151,
+          "Schneider Electric": 144,
+          "Roblox": 129,
+          "Anthropic": 126,
+          "Apple": 114,
+          "OpenAI": 114,
+          "Stripe": 97,
+          "Coupang": 76,
+          "MongoDB": 76,
+          "Snowflake": 76,
+          "Coinbase": 75,
+          "Cloudflare": 68,
+          "ClickHouse": 61,
+          "Robinhood": 60,
           "Sony Interactive Entertainment": 58,
           "DoorDash": 45
         }
