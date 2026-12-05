@@ -1,21 +1,7 @@
 {
-  "updated_at": "2026-12-05T00:58:56Z",
+  "updated_at": "2026-12-05T09:02:01Z",
   "retention_days": 90,
   "snapshots": [
-    {
-      "at": "2026-09-06T05:57:35Z",
-      "curated_roles": 999,
-      "public_opportunities": 2659,
-      "jobs_total": 3278,
-      "hackathons_total": 100,
-      "events_total": 10,
-      "total_items": 3388,
-      "level_counts": {
-        "internship": 134,
-        "early_career": 69,
-        "mid_level": 3075
-      }
-    },
     {
       "at": "2026-09-06T10:57:41Z",
       "curated_roles": 1000,
@@ -49724,6 +49710,132 @@
           "Robinhood": 60,
           "Sony Interactive Entertainment": 58,
           "DoorDash": 45
+        }
+      }
+    },
+    {
+      "at": "2026-12-05T09:02:01Z",
+      "curated_roles": 1505,
+      "public_opportunities": 3562,
+      "jobs_total": 4164,
+      "hackathons_total": 147,
+      "events_total": 131,
+      "total_items": 4442,
+      "level_counts": {
+        "internship": 279,
+        "early_career": 92,
+        "mid_level": 3793
+      },
+      "dimensions": {
+        "by_level": {
+          "internship": 265,
+          "mid_level": 2116,
+          "unknown": 719,
+          "new_grad": 56,
+          "junior": 3,
+          "entry_level": 31,
+          "other": 953
+        },
+        "by_region": {
+          "north_america": 2220,
+          "europe": 543,
+          "unknown": 518,
+          "remote": 271,
+          "apac": 462,
+          "latam": 48,
+          "mena": 81
+        },
+        "by_remote_type": {
+          "onsite": 1161,
+          "remote": 8,
+          "hybrid": 2,
+          "unknown": 2972
+        },
+        "by_role_type": {
+          "machine_learning": 127,
+          "software_engineer": 2381,
+          "full_stack": 208,
+          "security": 50,
+          "platform": 442,
+          "infrastructure": 460,
+          "mobile": 184,
+          "backend": 222,
+          "frontend": 69
+        },
+        "by_category": {
+          "faang": 956,
+          "microsoft_group": 27,
+          "big_tech": 61,
+          "cloud_infra": 4,
+          "product_saas": 15,
+          "ai_research": 4,
+          "fintech": 20,
+          "ride_delivery": 26,
+          "apac_tech": 8,
+          "more_global_tech": 30,
+          "consulting_finance": 20,
+          "uncategorized": 2972
+        },
+        "by_country": {
+          "United States": 2004,
+          "Unknown": 689,
+          "India": 305,
+          "Canada": 271,
+          "United Kingdom": 124,
+          "Ireland": 91,
+          "China": 64,
+          "Germany": 49,
+          "Spain": 49,
+          "France": 40,
+          "Egypt": 37,
+          "South Korea": 37,
+          "Poland": 36,
+          "Brazil": 29,
+          "Sweden": 28
+        },
+        "by_source": {
+          "amazon": 801,
+          "greenhouse:spacex": 524,
+          "greenhouse:elastic": 157,
+          "greenhouse:databricks": 156,
+          "greenhouse:okta": 147,
+          "jibe:careers.se.com": 143,
+          "greenhouse:anthropic": 126,
+          "greenhouse:roblox": 123,
+          "apple": 114,
+          "ashby:openai": 114,
+          "greenhouse:stripe": 91,
+          "ashby:snowflake": 76,
+          "greenhouse:coupang": 76,
+          "greenhouse:mongodb": 76,
+          "greenhouse:coinbase": 72,
+          "greenhouse:cloudflare": 68,
+          "ashby:clickhouse": 61,
+          "ambicuity": 57,
+          "greenhouse:robinhood": 56,
+          "greenhouse:sonyinteractiveentertainmentglobal": 55
+        },
+        "top_companies": {
+          "Amazon": 824,
+          "SpaceX": 524,
+          "Elastic": 157,
+          "Databricks": 156,
+          "Okta": 151,
+          "Schneider Electric": 143,
+          "Roblox": 129,
+          "Anthropic": 126,
+          "Apple": 114,
+          "OpenAI": 114,
+          "Stripe": 97,
+          "Coupang": 76,
+          "MongoDB": 76,
+          "Snowflake": 76,
+          "Coinbase": 74,
+          "Cloudflare": 68,
+          "ClickHouse": 61,
+          "Robinhood": 60,
+          "Sony Interactive Entertainment": 58,
+          "DoorDash": 46
         }
       }
     }
