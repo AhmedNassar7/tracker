@@ -1,7 +1,22 @@
 {
-  "generated_at": "2026-12-06T07:28:47Z",
-  "total": 3569,
+  "generated_at": "2026-12-06T17:05:46Z",
+  "total": 3566,
   "jobs": [
+    {
+      "id": "62dc84f0eeaca208",
+      "kind": "job",
+      "company": "Salesforce",
+      "title": "Senior Software Engineer - Enterprise Knowledge",
+      "location": "Israel - Tel Aviv",
+      "level": "mid_level",
+      "region": "mena",
+      "role_type": "software_engineer",
+      "date": "0d",
+      "posted_at": "",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Senior-Software-Engineer---Enterprise-Knowledge_JR370117-1",
+      "source": "workday:salesforce",
+      "source_url": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
+    },
     {
       "id": "67b5b1b4b198b9bb",
       "kind": "job",
@@ -621,21 +636,6 @@
         "currency": "USD",
         "period": "year"
       }
-    },
-    {
-      "id": "8650d618f3c95a0f",
-      "kind": "job",
-      "company": "Cisco",
-      "title": "Lead Backend Engineer, AI Defense (Hybrid)",
-      "location": "Milpitas, California, US",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "backend",
-      "date": "1d",
-      "posted_at": "",
-      "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Milpitas-California-US/Lead-Backend-Engineer--AI-Defense--Hybrid-_2032802",
-      "source": "workday:cisco",
-      "source_url": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
     },
     {
       "id": "d5b82bb1676bb852",
@@ -2572,51 +2572,6 @@
       }
     },
     {
-      "id": "34d0c3eddab3d388",
-      "kind": "job",
-      "company": "Expedia Group",
-      "title": "Principal Software Development Engineer - Business to Agent",
-      "location": "Washington - Seattle Campus",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "1d",
-      "posted_at": "",
-      "url": "https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Principal-Software-Development-Engineer---Business-to-Agent_R-106238-2",
-      "source": "workday:expedia",
-      "source_url": "https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/search/jobs"
-    },
-    {
-      "id": "b0f760aee67e55fe",
-      "kind": "job",
-      "company": "Expedia Group",
-      "title": "Senior Software Development Engineer",
-      "location": "India - Gurgaon",
-      "level": "mid_level",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "1d",
-      "posted_at": "",
-      "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Gurgaon/Senior-Software-Development-Engineer_R-111465",
-      "source": "workday:expedia",
-      "source_url": "https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/search/jobs"
-    },
-    {
-      "id": "dc557e80aac7904a",
-      "kind": "job",
-      "company": "Expedia Group",
-      "title": "Software Development Engineer III",
-      "location": "Washington - Seattle Campus",
-      "level": "other",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "1d",
-      "posted_at": "",
-      "url": "https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Software-Development-Engineer-III_R-111493",
-      "source": "workday:expedia",
-      "source_url": "https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/search/jobs"
-    },
-    {
       "id": "e57d4077612bbdbd",
       "kind": "job",
       "company": "Mercor",
@@ -2836,141 +2791,6 @@
       }
     },
     {
-      "id": "88c393b7b7bafff2",
-      "kind": "job",
-      "company": "Salesforce",
-      "title": "Director, Enterprise Data Platform Reliability",
-      "location": "California - San Francisco",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "platform",
-      "date": "1d",
-      "posted_at": "",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Director--Enterprise-Data-Platform-Reliability_JR368832",
-      "source": "workday:salesforce",
-      "source_url": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
-    },
-    {
-      "id": "1b5e49bbdf3bfb30",
-      "kind": "job",
-      "company": "Salesforce",
-      "title": "Director, Product Management, Core Platform",
-      "location": "<details><summary><strong>9 locations</strong></summary>California - San Francisco<br>Indiana - Remote<br>Illinois - Chicago<br>California - San Francisco Metro - Remote<br>California - Remote<br>Illinois - Remote<br>Indiana - Indianapolis<br>Illinois - Chicago Metro - Remote<br>Indiana - Chicago Metro - Remote</details>",
-      "level": "mid_level",
-      "region": "remote",
-      "role_type": "platform",
-      "date": "1d",
-      "posted_at": "",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Director--Product-Management--Core-Platform_JR369486",
-      "source": "workday:salesforce",
-      "source_url": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
-    },
-    {
-      "id": "49aec6dbea628e7f",
-      "kind": "job",
-      "company": "Salesforce",
-      "title": "Lead Software Engineer - Platform Services",
-      "location": "<details><summary><strong>6 locations</strong></summary>California - San Francisco<br>California - Palo Alto<br>Illinois - Chicago<br>New York - New York<br>Washington - Seattle<br>Indiana - Indianapolis</details>",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "platform",
-      "date": "1d",
-      "posted_at": "",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Lead-Software-Engineer---Platform-Services_JR370059-1",
-      "source": "workday:salesforce",
-      "source_url": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
-    },
-    {
-      "id": "20390155bd4507e3",
-      "kind": "job",
-      "company": "Salesforce",
-      "title": "Principal Software Engineer (PMTS), Research & Insights",
-      "location": "<details><summary><strong>2 locations</strong></summary>California - San Francisco<br>Washington - Bellevue</details>",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "1d",
-      "posted_at": "",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Principal-Software-Engineer--PMTS---Research---Insights_JR369872",
-      "source": "workday:salesforce",
-      "source_url": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
-    },
-    {
-      "id": "932583bb3568ca30",
-      "kind": "job",
-      "company": "Salesforce",
-      "title": "Software Architect",
-      "location": "<details><summary><strong>4 locations</strong></summary>California - San Francisco<br>California - Palo Alto<br>Washington - Seattle<br>Washington - Bellevue</details>",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "1d",
-      "posted_at": "",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Architect_JR252142",
-      "source": "workday:salesforce",
-      "source_url": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
-    },
-    {
-      "id": "bb140973414b2aee",
-      "kind": "job",
-      "company": "Salesforce",
-      "title": "Software Engineer: Customer Centric Engineering",
-      "location": "<details><summary><strong>4 locations</strong></summary>California - San Francisco<br>California - Palo Alto<br>Washington - Seattle<br>Indiana - Indianapolis</details>",
-      "level": "other",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "1d",
-      "posted_at": "",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineer--Customer-Centric-Engineering_JR368681",
-      "source": "workday:salesforce",
-      "source_url": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
-    },
-    {
-      "id": "8ca744f35757a769",
-      "kind": "job",
-      "company": "Salesforce",
-      "title": "Software Engineering LMTS",
-      "location": "<details><summary><strong>2 locations</strong></summary>California - San Francisco<br>Washington - Bellevue</details>",
-      "level": "other",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "1d",
-      "posted_at": "",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-LMTS_JR370010",
-      "source": "workday:salesforce",
-      "source_url": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
-    },
-    {
-      "id": "cfe681b1d20b48fd",
-      "kind": "job",
-      "company": "Salesforce",
-      "title": "Software Engineering MTS",
-      "location": "California - San Francisco",
-      "level": "other",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "1d",
-      "posted_at": "",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-MTS_JR370331",
-      "source": "workday:salesforce",
-      "source_url": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
-    },
-    {
-      "id": "847f236cac09ec13",
-      "kind": "job",
-      "company": "Salesforce",
-      "title": "Software Engineering PMTS",
-      "location": "<details><summary><strong>2 locations</strong></summary>Washington - Bellevue<br>California - San Francisco</details>",
-      "level": "other",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "1d",
-      "posted_at": "",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Software-Engineering-PMTS_JR369665",
-      "source": "workday:salesforce",
-      "source_url": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
-    },
-    {
       "id": "98703266a9bb599e",
       "kind": "job",
       "company": "Twilio",
@@ -3173,6 +2993,23 @@
       }
     },
     {
+      "id": "fb7d891747e8ac4e",
+      "kind": "job",
+      "company": "Cloudflare",
+      "title": "Events Manager, Developer Platform",
+      "location": "Hybrid",
+      "level": "mid_level",
+      "region": "unknown",
+      "role_type": "platform",
+      "date": "2d",
+      "posted_at": "2026-12-04",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8411710?gh_jid=8411710",
+      "source": "greenhouse:cloudflare",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs?content=true",
+      "visa_sponsorship": false,
+      "min_years_experience": 6
+    },
+    {
       "id": "a9a2ef5c999d543b",
       "kind": "job",
       "company": "Cloudflare",
@@ -3194,23 +3031,6 @@
         "currency": "USD",
         "period": "year"
       }
-    },
-    {
-      "id": "fb7d891747e8ac4e",
-      "kind": "job",
-      "company": "Cloudflare",
-      "title": "Events Manager, Developer Platform",
-      "location": "Hybrid",
-      "level": "mid_level",
-      "region": "unknown",
-      "role_type": "platform",
-      "date": "2d",
-      "posted_at": "2026-12-04",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8411710?gh_jid=8411710",
-      "source": "greenhouse:cloudflare",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs?content=true",
-      "visa_sponsorship": false,
-      "min_years_experience": 6
     },
     {
       "id": "0fc2c009f4fa300c",
@@ -4765,28 +4585,6 @@
       "visa_sponsorship": false
     },
     {
-      "id": "6fc151d91a1a6756",
-      "kind": "job",
-      "company": "Cloudflare",
-      "title": "Strategic Account Director, Developer Platform",
-      "location": "Hybrid",
-      "level": "mid_level",
-      "region": "unknown",
-      "role_type": "platform",
-      "date": "2d",
-      "posted_at": "2026-12-04",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8376042?gh_jid=8376042",
-      "source": "greenhouse:cloudflare",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs?content=true",
-      "tech_tags": [
-        "AWS",
-        "GCP",
-        "MongoDB",
-        "SQL"
-      ],
-      "visa_sponsorship": false
-    },
-    {
       "id": "ec77408d84e97d6b",
       "kind": "job",
       "company": "Cloudflare",
@@ -4813,6 +4611,28 @@
         "currency": "USD",
         "period": "year"
       }
+    },
+    {
+      "id": "6fc151d91a1a6756",
+      "kind": "job",
+      "company": "Cloudflare",
+      "title": "Strategic Account Director, Developer Platform",
+      "location": "Hybrid",
+      "level": "mid_level",
+      "region": "unknown",
+      "role_type": "platform",
+      "date": "2d",
+      "posted_at": "2026-12-04",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8376042?gh_jid=8376042",
+      "source": "greenhouse:cloudflare",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs?content=true",
+      "tech_tags": [
+        "AWS",
+        "GCP",
+        "MongoDB",
+        "SQL"
+      ],
+      "visa_sponsorship": false
     },
     {
       "id": "165fa511f3473b97",
@@ -5530,6 +5350,38 @@
       }
     },
     {
+      "id": "b988dd06ebf8702f",
+      "kind": "job",
+      "company": "Databricks",
+      "title": "Senior Software Engineer - Backend",
+      "location": "Vancouver, Canada",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "backend",
+      "date": "2d",
+      "posted_at": "2026-12-04",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8093295002",
+      "source": "greenhouse:databricks",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "C++",
+        "Scala",
+        "Kubernetes",
+        "Docker",
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "degree_required": false,
+      "salary": {
+        "min": 146200,
+        "max": 201100,
+        "currency": "USD",
+        "period": "year"
+      }
+    },
+    {
       "id": "ded4910a9d51e04a",
       "kind": "job",
       "company": "Databricks",
@@ -5541,6 +5393,64 @@
       "date": "2d",
       "posted_at": "2026-12-04",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6544435002",
+      "source": "greenhouse:databricks",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "C++",
+        "Scala",
+        "Kubernetes",
+        "Docker",
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "degree_required": false,
+      "salary": {
+        "min": 166000,
+        "max": 225000,
+        "currency": "USD",
+        "period": "year"
+      }
+    },
+    {
+      "id": "e1262f4b1afb16ec",
+      "kind": "job",
+      "company": "Databricks",
+      "title": "Senior Software Engineer - Backend",
+      "location": "Berlin, Germany",
+      "level": "mid_level",
+      "region": "europe",
+      "role_type": "backend",
+      "date": "2d",
+      "posted_at": "2026-12-04",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7477087002",
+      "source": "greenhouse:databricks",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
+      "tech_tags": [
+        "Python",
+        "Java",
+        "Go",
+        "C++",
+        "Scala",
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "degree_required": false
+    },
+    {
+      "id": "7b4e0f43956fbe01",
+      "kind": "job",
+      "company": "Databricks",
+      "title": "Senior Software Engineer - Backend",
+      "location": "San Francisco, California",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "backend",
+      "date": "2d",
+      "posted_at": "2026-12-04",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=4799387002",
       "source": "greenhouse:databricks",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
       "tech_tags": [
@@ -5583,17 +5493,17 @@
       "degree_required": false
     },
     {
-      "id": "7b4e0f43956fbe01",
+      "id": "1bf877368f091a05",
       "kind": "job",
       "company": "Databricks",
       "title": "Senior Software Engineer - Backend",
-      "location": "San Francisco, California",
+      "location": "Amsterdam, Netherlands",
       "level": "mid_level",
-      "region": "north_america",
+      "region": "europe",
       "role_type": "backend",
       "date": "2d",
       "posted_at": "2026-12-04",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=4799387002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8029671002",
       "source": "greenhouse:databricks",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
       "tech_tags": [
@@ -5601,18 +5511,10 @@
         "C++",
         "Scala",
         "Kubernetes",
-        "Docker",
         "AWS",
-        "GCP",
-        "Azure"
-      ],
-      "degree_required": false,
-      "salary": {
-        "min": 166000,
-        "max": 225000,
-        "currency": "USD",
-        "period": "year"
-      }
+        "Azure",
+        "SQL"
+      ]
     },
     {
       "id": "76e92a54692eda56",
@@ -5642,88 +5544,6 @@
       "salary": {
         "min": 157700,
         "max": 213800,
-        "currency": "USD",
-        "period": "year"
-      }
-    },
-    {
-      "id": "1bf877368f091a05",
-      "kind": "job",
-      "company": "Databricks",
-      "title": "Senior Software Engineer - Backend",
-      "location": "Amsterdam, Netherlands",
-      "level": "mid_level",
-      "region": "europe",
-      "role_type": "backend",
-      "date": "2d",
-      "posted_at": "2026-12-04",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8029671002",
-      "source": "greenhouse:databricks",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "C++",
-        "Scala",
-        "Kubernetes",
-        "AWS",
-        "Azure",
-        "SQL"
-      ]
-    },
-    {
-      "id": "e1262f4b1afb16ec",
-      "kind": "job",
-      "company": "Databricks",
-      "title": "Senior Software Engineer - Backend",
-      "location": "Berlin, Germany",
-      "level": "mid_level",
-      "region": "europe",
-      "role_type": "backend",
-      "date": "2d",
-      "posted_at": "2026-12-04",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7477087002",
-      "source": "greenhouse:databricks",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
-      "tech_tags": [
-        "Python",
-        "Java",
-        "Go",
-        "C++",
-        "Scala",
-        "AWS",
-        "GCP",
-        "Azure"
-      ],
-      "degree_required": false
-    },
-    {
-      "id": "b988dd06ebf8702f",
-      "kind": "job",
-      "company": "Databricks",
-      "title": "Senior Software Engineer - Backend",
-      "location": "Vancouver, Canada",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "backend",
-      "date": "2d",
-      "posted_at": "2026-12-04",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8093295002",
-      "source": "greenhouse:databricks",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "C++",
-        "Scala",
-        "Kubernetes",
-        "Docker",
-        "AWS",
-        "GCP",
-        "Azure"
-      ],
-      "degree_required": false,
-      "salary": {
-        "min": 146200,
-        "max": 201100,
         "currency": "USD",
         "period": "year"
       }
@@ -5817,59 +5637,6 @@
       }
     },
     {
-      "id": "70ceaf862c9a606b",
-      "kind": "job",
-      "company": "Databricks",
-      "title": "Senior Software Engineer - Distributed Data Systems",
-      "location": "Belgrade, Serbia",
-      "level": "mid_level",
-      "region": "europe",
-      "role_type": "software_engineer",
-      "date": "2d",
-      "posted_at": "2026-12-04",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8012800002",
-      "source": "greenhouse:databricks",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "C++",
-        "Scala",
-        "Spark"
-      ],
-      "degree_required": false
-    },
-    {
-      "id": "de8da72858c799ef",
-      "kind": "job",
-      "company": "Databricks",
-      "title": "Senior Software Engineer - Distributed Data Systems",
-      "location": "Mountain View, California",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "2d",
-      "posted_at": "2026-12-04",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6544325002",
-      "source": "greenhouse:databricks",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "C++",
-        "Scala",
-        "AWS",
-        "Azure",
-        "Spark",
-        "SQL"
-      ],
-      "degree_required": false,
-      "salary": {
-        "min": 166000,
-        "max": 225000,
-        "currency": "USD",
-        "period": "year"
-      }
-    },
-    {
       "id": "1ce87d2206ccfe41",
       "kind": "job",
       "company": "Databricks",
@@ -5899,6 +5666,28 @@
         "currency": "USD",
         "period": "year"
       }
+    },
+    {
+      "id": "70ceaf862c9a606b",
+      "kind": "job",
+      "company": "Databricks",
+      "title": "Senior Software Engineer - Distributed Data Systems",
+      "location": "Belgrade, Serbia",
+      "level": "mid_level",
+      "region": "europe",
+      "role_type": "software_engineer",
+      "date": "2d",
+      "posted_at": "2026-12-04",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8012800002",
+      "source": "greenhouse:databricks",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "C++",
+        "Scala",
+        "Spark"
+      ],
+      "degree_required": false
     },
     {
       "id": "72e912f039a6d6b9",
@@ -5932,17 +5721,48 @@
       }
     },
     {
-      "id": "7cc274516ed9b66b",
+      "id": "de8da72858c799ef",
+      "kind": "job",
+      "company": "Databricks",
+      "title": "Senior Software Engineer - Distributed Data Systems",
+      "location": "Mountain View, California",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "2d",
+      "posted_at": "2026-12-04",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6544325002",
+      "source": "greenhouse:databricks",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "C++",
+        "Scala",
+        "AWS",
+        "Azure",
+        "Spark",
+        "SQL"
+      ],
+      "degree_required": false,
+      "salary": {
+        "min": 166000,
+        "max": 225000,
+        "currency": "USD",
+        "period": "year"
+      }
+    },
+    {
+      "id": "2e094679bca63e8b",
       "kind": "job",
       "company": "Databricks",
       "title": "Senior Software Engineer - Fullstack",
-      "location": "Vancouver, Canada",
+      "location": "Mountain View, California; San Francisco, California",
       "level": "mid_level",
       "region": "north_america",
       "role_type": "full_stack",
       "date": "2d",
       "posted_at": "2026-12-04",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8099342002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=5445641002",
       "source": "greenhouse:databricks",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
       "tech_tags": [
@@ -5965,8 +5785,8 @@
       ],
       "min_years_experience": 5,
       "salary": {
-        "min": 146200,
-        "max": 201100,
+        "min": 166000,
+        "max": 225000,
         "currency": "USD",
         "period": "year"
       }
@@ -6007,6 +5827,46 @@
       "salary": {
         "min": 157700,
         "max": 213800,
+        "currency": "USD",
+        "period": "year"
+      }
+    },
+    {
+      "id": "7cc274516ed9b66b",
+      "kind": "job",
+      "company": "Databricks",
+      "title": "Senior Software Engineer - Fullstack",
+      "location": "Vancouver, Canada",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "full_stack",
+      "date": "2d",
+      "posted_at": "2026-12-04",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8099342002",
+      "source": "greenhouse:databricks",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
+      "tech_tags": [
+        "React",
+        "Vue.js",
+        "Angular",
+        "Node.js",
+        "JavaScript",
+        "Python",
+        "Java",
+        "C++",
+        "C#",
+        "Scala",
+        "Kubernetes",
+        "Docker",
+        "AWS",
+        "GCP",
+        "Azure",
+        "SQL"
+      ],
+      "min_years_experience": 5,
+      "salary": {
+        "min": 146200,
+        "max": 201100,
         "currency": "USD",
         "period": "year"
       }
@@ -6054,46 +5914,6 @@
         "Python",
         "Java",
         "Go",
-        "Scala",
-        "Kubernetes",
-        "Docker",
-        "AWS",
-        "GCP",
-        "Azure",
-        "SQL"
-      ],
-      "min_years_experience": 5,
-      "salary": {
-        "min": 166000,
-        "max": 225000,
-        "currency": "USD",
-        "period": "year"
-      }
-    },
-    {
-      "id": "2e094679bca63e8b",
-      "kind": "job",
-      "company": "Databricks",
-      "title": "Senior Software Engineer - Fullstack",
-      "location": "Mountain View, California; San Francisco, California",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "full_stack",
-      "date": "2d",
-      "posted_at": "2026-12-04",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=5445641002",
-      "source": "greenhouse:databricks",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
-      "tech_tags": [
-        "React",
-        "Vue.js",
-        "Angular",
-        "Node.js",
-        "JavaScript",
-        "Python",
-        "Java",
-        "C++",
-        "C#",
         "Scala",
         "Kubernetes",
         "Docker",
@@ -6330,6 +6150,28 @@
       "degree_required": false
     },
     {
+      "id": "d9be831edfe51857",
+      "kind": "job",
+      "company": "Databricks",
+      "title": "Senior Staff Software Engineer - Delta",
+      "location": "Berlin, Germany",
+      "level": "mid_level",
+      "region": "europe",
+      "role_type": "software_engineer",
+      "date": "2d",
+      "posted_at": "2026-12-04",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7319791002",
+      "source": "greenhouse:databricks",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "Go",
+        "C++",
+        "Scala"
+      ],
+      "degree_required": false
+    },
+    {
       "id": "893d8bdfdabf2b1c",
       "kind": "job",
       "company": "Databricks",
@@ -6385,28 +6227,6 @@
       "date": "2d",
       "posted_at": "2026-12-04",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8303015002",
-      "source": "greenhouse:databricks",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "Go",
-        "C++",
-        "Scala"
-      ],
-      "degree_required": false
-    },
-    {
-      "id": "d9be831edfe51857",
-      "kind": "job",
-      "company": "Databricks",
-      "title": "Senior Staff Software Engineer - Delta",
-      "location": "Berlin, Germany",
-      "level": "mid_level",
-      "region": "europe",
-      "role_type": "software_engineer",
-      "date": "2d",
-      "posted_at": "2026-12-04",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7319791002",
       "source": "greenhouse:databricks",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
       "tech_tags": [
@@ -7487,6 +7307,31 @@
       }
     },
     {
+      "id": "706161d42d11bf58",
+      "kind": "job",
+      "company": "Databricks",
+      "title": "Sr. Staff Software Engineer — Observability, Insights & Governance",
+      "location": "Mountain View, California; San Francisco, California",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "2d",
+      "posted_at": "2026-12-04",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8575248002",
+      "source": "greenhouse:databricks",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
+      "tech_tags": [
+        "SQL"
+      ],
+      "degree_required": false,
+      "salary": {
+        "min": 228600,
+        "max": 314250,
+        "currency": "USD",
+        "period": "year"
+      }
+    },
+    {
       "id": "105be2d3dfcc1298",
       "kind": "job",
       "company": "Databricks",
@@ -7512,26 +7357,22 @@
       }
     },
     {
-      "id": "706161d42d11bf58",
+      "id": "3edc25accb256561",
       "kind": "job",
       "company": "Databricks",
-      "title": "Sr. Staff Software Engineer — Observability, Insights & Governance",
-      "location": "Mountain View, California; San Francisco, California",
+      "title": "Sr. Staff Software Engineer, Agentic Applications",
+      "location": "Mountain View, California",
       "level": "mid_level",
       "region": "north_america",
       "role_type": "software_engineer",
       "date": "2d",
       "posted_at": "2026-12-04",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8575248002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8635182002",
       "source": "greenhouse:databricks",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
-      "tech_tags": [
-        "SQL"
-      ],
-      "degree_required": false,
       "salary": {
-        "min": 228600,
-        "max": 314250,
+        "min": 198200,
+        "max": 272600,
         "currency": "USD",
         "period": "year"
       }
@@ -7562,27 +7403,6 @@
       "salary": {
         "min": 233900,
         "max": 321650,
-        "currency": "USD",
-        "period": "year"
-      }
-    },
-    {
-      "id": "3edc25accb256561",
-      "kind": "job",
-      "company": "Databricks",
-      "title": "Sr. Staff Software Engineer, Agentic Applications",
-      "location": "Mountain View, California",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "2d",
-      "posted_at": "2026-12-04",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8635182002",
-      "source": "greenhouse:databricks",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
-      "salary": {
-        "min": 198200,
-        "max": 272600,
         "currency": "USD",
         "period": "year"
       }
@@ -7822,38 +7642,6 @@
       }
     },
     {
-      "id": "495ed840808fffe2",
-      "kind": "job",
-      "company": "Databricks",
-      "title": "Staff Software Engineer - Backend",
-      "location": "San Francisco, California",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "backend",
-      "date": "2d",
-      "posted_at": "2026-12-04",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=5408888002",
-      "source": "greenhouse:databricks",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "C++",
-        "Scala",
-        "Kubernetes",
-        "Docker",
-        "AWS",
-        "GCP",
-        "Azure"
-      ],
-      "degree_required": false,
-      "salary": {
-        "min": 192000,
-        "max": 260000,
-        "currency": "USD",
-        "period": "year"
-      }
-    },
-    {
       "id": "fb40916992e1a363",
       "kind": "job",
       "company": "Databricks",
@@ -7878,30 +7666,6 @@
       ]
     },
     {
-      "id": "cee270926d3d303b",
-      "kind": "job",
-      "company": "Databricks",
-      "title": "Staff Software Engineer - Backend",
-      "location": "Belgrade, Serbia",
-      "level": "mid_level",
-      "region": "europe",
-      "role_type": "backend",
-      "date": "2d",
-      "posted_at": "2026-12-04",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8012814002",
-      "source": "greenhouse:databricks",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "C++",
-        "Scala",
-        "AWS",
-        "GCP",
-        "Azure"
-      ],
-      "degree_required": false
-    },
-    {
       "id": "ef6f23c47c8166fe",
       "kind": "job",
       "company": "Databricks",
@@ -7923,38 +7687,6 @@
         "Azure"
       ],
       "degree_required": false
-    },
-    {
-      "id": "f51c9989663a679f",
-      "kind": "job",
-      "company": "Databricks",
-      "title": "Staff Software Engineer - Backend",
-      "location": "Seattle, Washington",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "backend",
-      "date": "2d",
-      "posted_at": "2026-12-04",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6779232002",
-      "source": "greenhouse:databricks",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "C++",
-        "Scala",
-        "Kubernetes",
-        "Docker",
-        "AWS",
-        "GCP",
-        "Azure"
-      ],
-      "degree_required": false,
-      "salary": {
-        "min": 182400,
-        "max": 247000,
-        "currency": "USD",
-        "period": "year"
-      }
     },
     {
       "id": "8dfe1193df322fd7",
@@ -7989,6 +7721,62 @@
       }
     },
     {
+      "id": "cee270926d3d303b",
+      "kind": "job",
+      "company": "Databricks",
+      "title": "Staff Software Engineer - Backend",
+      "location": "Belgrade, Serbia",
+      "level": "mid_level",
+      "region": "europe",
+      "role_type": "backend",
+      "date": "2d",
+      "posted_at": "2026-12-04",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8012814002",
+      "source": "greenhouse:databricks",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "C++",
+        "Scala",
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "degree_required": false
+    },
+    {
+      "id": "495ed840808fffe2",
+      "kind": "job",
+      "company": "Databricks",
+      "title": "Staff Software Engineer - Backend",
+      "location": "San Francisco, California",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "backend",
+      "date": "2d",
+      "posted_at": "2026-12-04",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=5408888002",
+      "source": "greenhouse:databricks",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "C++",
+        "Scala",
+        "Kubernetes",
+        "Docker",
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "degree_required": false,
+      "salary": {
+        "min": 192000,
+        "max": 260000,
+        "currency": "USD",
+        "period": "year"
+      }
+    },
+    {
       "id": "f5fd51870e015b24",
       "kind": "job",
       "company": "Databricks",
@@ -8016,6 +7804,38 @@
       "salary": {
         "min": 192000,
         "max": 260000,
+        "currency": "USD",
+        "period": "year"
+      }
+    },
+    {
+      "id": "f51c9989663a679f",
+      "kind": "job",
+      "company": "Databricks",
+      "title": "Staff Software Engineer - Backend",
+      "location": "Seattle, Washington",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "backend",
+      "date": "2d",
+      "posted_at": "2026-12-04",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6779232002",
+      "source": "greenhouse:databricks",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "C++",
+        "Scala",
+        "Kubernetes",
+        "Docker",
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "degree_required": false,
+      "salary": {
+        "min": 182400,
+        "max": 247000,
         "currency": "USD",
         "period": "year"
       }
@@ -8138,6 +7958,25 @@
       }
     },
     {
+      "id": "84aaf8c3aead9571",
+      "kind": "job",
+      "company": "Databricks",
+      "title": "Staff Software Engineer - Database Engine Internals",
+      "location": "Belgrade, Serbia",
+      "level": "mid_level",
+      "region": "europe",
+      "role_type": "software_engineer",
+      "date": "2d",
+      "posted_at": "2026-12-04",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8012818002",
+      "source": "greenhouse:databricks",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
+      "tech_tags": [
+        "Spark"
+      ],
+      "min_years_experience": 7
+    },
+    {
       "id": "48f46a7a19ddad19",
       "kind": "job",
       "company": "Databricks",
@@ -8163,25 +8002,6 @@
       }
     },
     {
-      "id": "84aaf8c3aead9571",
-      "kind": "job",
-      "company": "Databricks",
-      "title": "Staff Software Engineer - Database Engine Internals",
-      "location": "Belgrade, Serbia",
-      "level": "mid_level",
-      "region": "europe",
-      "role_type": "software_engineer",
-      "date": "2d",
-      "posted_at": "2026-12-04",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8012818002",
-      "source": "greenhouse:databricks",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
-      "tech_tags": [
-        "Spark"
-      ],
-      "min_years_experience": 7
-    },
-    {
       "id": "6227199fd2d2f425",
       "kind": "job",
       "company": "Databricks",
@@ -8199,6 +8019,68 @@
         "MySQL"
       ],
       "degree_required": false
+    },
+    {
+      "id": "bfaca1ec851dd8b4",
+      "kind": "job",
+      "company": "Databricks",
+      "title": "Staff Software Engineer - Distributed Data Systems",
+      "location": "Mountain View, California",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "2d",
+      "posted_at": "2026-12-04",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6544364002",
+      "source": "greenhouse:databricks",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "C++",
+        "Scala",
+        "AWS",
+        "Azure",
+        "Spark",
+        "SQL"
+      ],
+      "degree_required": false,
+      "salary": {
+        "min": 192000,
+        "max": 260000,
+        "currency": "USD",
+        "period": "year"
+      }
+    },
+    {
+      "id": "408b5364750c7afe",
+      "kind": "job",
+      "company": "Databricks",
+      "title": "Staff Software Engineer - Distributed Data Systems",
+      "location": "San Francisco, California",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "2d",
+      "posted_at": "2026-12-04",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=5646855002",
+      "source": "greenhouse:databricks",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "C++",
+        "Scala",
+        "AWS",
+        "Azure",
+        "Spark",
+        "SQL"
+      ],
+      "degree_required": false,
+      "salary": {
+        "min": 192000,
+        "max": 260000,
+        "currency": "USD",
+        "period": "year"
+      }
     },
     {
       "id": "f88ed55e40ffc257",
@@ -8249,68 +8131,6 @@
       "salary": {
         "min": 182400,
         "max": 247000,
-        "currency": "USD",
-        "period": "year"
-      }
-    },
-    {
-      "id": "408b5364750c7afe",
-      "kind": "job",
-      "company": "Databricks",
-      "title": "Staff Software Engineer - Distributed Data Systems",
-      "location": "San Francisco, California",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "2d",
-      "posted_at": "2026-12-04",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=5646855002",
-      "source": "greenhouse:databricks",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "C++",
-        "Scala",
-        "AWS",
-        "Azure",
-        "Spark",
-        "SQL"
-      ],
-      "degree_required": false,
-      "salary": {
-        "min": 192000,
-        "max": 260000,
-        "currency": "USD",
-        "period": "year"
-      }
-    },
-    {
-      "id": "bfaca1ec851dd8b4",
-      "kind": "job",
-      "company": "Databricks",
-      "title": "Staff Software Engineer - Distributed Data Systems",
-      "location": "Mountain View, California",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "2d",
-      "posted_at": "2026-12-04",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6544364002",
-      "source": "greenhouse:databricks",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "C++",
-        "Scala",
-        "AWS",
-        "Azure",
-        "Spark",
-        "SQL"
-      ],
-      "degree_required": false,
-      "salary": {
-        "min": 192000,
-        "max": 260000,
         "currency": "USD",
         "period": "year"
       }
@@ -8457,25 +8277,6 @@
       }
     },
     {
-      "id": "6ea1b1d0cdebc630",
-      "kind": "job",
-      "company": "Databricks",
-      "title": "Staff Software Engineer - Ingestion",
-      "location": "Bengaluru, India",
-      "level": "mid_level",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "2d",
-      "posted_at": "2026-12-04",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8200692002",
-      "source": "greenhouse:databricks",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
-      "tech_tags": [
-        "SQL"
-      ],
-      "degree_required": false
-    },
-    {
       "id": "804d4ef9c1560c7d",
       "kind": "job",
       "company": "Databricks",
@@ -8494,6 +8295,25 @@
         "Go",
         "C++",
         "Scala"
+      ],
+      "degree_required": false
+    },
+    {
+      "id": "6ea1b1d0cdebc630",
+      "kind": "job",
+      "company": "Databricks",
+      "title": "Staff Software Engineer - Ingestion",
+      "location": "Bengaluru, India",
+      "level": "mid_level",
+      "region": "apac",
+      "role_type": "software_engineer",
+      "date": "2d",
+      "posted_at": "2026-12-04",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8200692002",
+      "source": "greenhouse:databricks",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
+      "tech_tags": [
+        "SQL"
       ],
       "degree_required": false
     },
@@ -9028,27 +8848,6 @@
       "degree_required": false
     },
     {
-      "id": "47ef52b2be5e53d5",
-      "kind": "job",
-      "company": "Databricks",
-      "title": "Systems PhD - Software Engineer",
-      "location": "Bellevue, Washington; Seattle, Washington",
-      "level": "other",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "2d",
-      "posted_at": "2026-12-04",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8482086002",
-      "source": "greenhouse:databricks",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
-      "salary": {
-        "min": 140000,
-        "max": 180000,
-        "currency": "USD",
-        "period": "year"
-      }
-    },
-    {
       "id": "0a3043963e425f5c",
       "kind": "job",
       "company": "Databricks",
@@ -9065,6 +8864,27 @@
       "salary": {
         "min": 150000,
         "max": 190000,
+        "currency": "USD",
+        "period": "year"
+      }
+    },
+    {
+      "id": "47ef52b2be5e53d5",
+      "kind": "job",
+      "company": "Databricks",
+      "title": "Systems PhD - Software Engineer",
+      "location": "Bellevue, Washington; Seattle, Washington",
+      "level": "other",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "2d",
+      "posted_at": "2026-12-04",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8482086002",
+      "source": "greenhouse:databricks",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
+      "salary": {
+        "min": 140000,
+        "max": 180000,
         "currency": "USD",
         "period": "year"
       }
@@ -9470,47 +9290,47 @@
       }
     },
     {
-      "id": "ec5bdc046dd4d56d",
+      "id": "34d0c3eddab3d388",
       "kind": "job",
       "company": "Expedia Group",
-      "title": "Senior Software Development Engineer, Loyalty - Full Stack",
-      "location": "USA - California - San Jose",
+      "title": "Principal Software Development Engineer - Business to Agent",
+      "location": "Washington - Seattle Campus",
       "level": "mid_level",
       "region": "north_america",
-      "role_type": "full_stack",
+      "role_type": "software_engineer",
       "date": "2d",
       "posted_at": "",
-      "url": "https://expedia.wd108.myworkdayjobs.com/search/job/USA---California---San-Jose/Sr-Software-Development-Engineer--Loyalty---Full-Stack_R-103344-1",
+      "url": "https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Principal-Software-Development-Engineer---Business-to-Agent_R-106238-2",
       "source": "workday:expedia",
       "source_url": "https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/search/jobs"
     },
     {
-      "id": "a8ea42cc75894cbe",
+      "id": "b0f760aee67e55fe",
       "kind": "job",
       "company": "Expedia Group",
-      "title": "Software Development Engineer II",
-      "location": "Washington - Seattle Campus",
+      "title": "Senior Software Development Engineer",
+      "location": "India - Gurgaon",
       "level": "mid_level",
-      "region": "north_america",
+      "region": "apac",
       "role_type": "software_engineer",
       "date": "2d",
       "posted_at": "",
-      "url": "https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Software-Development-Engineer-II_R-110595",
+      "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Gurgaon/Senior-Software-Development-Engineer_R-111465",
       "source": "workday:expedia",
-      "source_url": "https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/private/jobs"
+      "source_url": "https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/search/jobs"
     },
     {
-      "id": "a67a64a4b4eef323",
+      "id": "dc557e80aac7904a",
       "kind": "job",
       "company": "Expedia Group",
-      "title": "Software Development Engineer II",
+      "title": "Software Development Engineer III",
       "location": "Washington - Seattle Campus",
-      "level": "mid_level",
+      "level": "other",
       "region": "north_america",
       "role_type": "software_engineer",
       "date": "2d",
       "posted_at": "",
-      "url": "https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Software-Development-Engineer-II_R-110595-1",
+      "url": "https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Software-Development-Engineer-III_R-111493",
       "source": "workday:expedia",
       "source_url": "https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/search/jobs"
     },
@@ -13958,17 +13778,137 @@
       }
     },
     {
-      "id": "d6ac54b91af4060e",
+      "id": "88c393b7b7bafff2",
       "kind": "job",
       "company": "Salesforce",
-      "title": "Senior Staff Software Engineer, Android",
-      "location": "<details><summary><strong>3 locations</strong></summary>California - San Francisco<br>Washington - Seattle<br>New York - New York</details>",
+      "title": "Director, Enterprise Data Platform Reliability",
+      "location": "California - San Francisco",
       "level": "mid_level",
       "region": "north_america",
-      "role_type": "mobile",
+      "role_type": "platform",
       "date": "2d",
       "posted_at": "",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Senior-Staff-Software-Engineer--Android_JR367800-1",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Director--Enterprise-Data-Platform-Reliability_JR368832",
+      "source": "workday:salesforce",
+      "source_url": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
+    },
+    {
+      "id": "1b5e49bbdf3bfb30",
+      "kind": "job",
+      "company": "Salesforce",
+      "title": "Director, Product Management, Core Platform",
+      "location": "<details><summary><strong>9 locations</strong></summary>California - San Francisco<br>Indiana - Remote<br>Illinois - Chicago<br>California - San Francisco Metro - Remote<br>California - Remote<br>Illinois - Remote<br>Indiana - Indianapolis<br>Illinois - Chicago Metro - Remote<br>Indiana - Chicago Metro - Remote</details>",
+      "level": "mid_level",
+      "region": "remote",
+      "role_type": "platform",
+      "date": "2d",
+      "posted_at": "",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Director--Product-Management--Core-Platform_JR369486",
+      "source": "workday:salesforce",
+      "source_url": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
+    },
+    {
+      "id": "49aec6dbea628e7f",
+      "kind": "job",
+      "company": "Salesforce",
+      "title": "Lead Software Engineer - Platform Services",
+      "location": "<details><summary><strong>6 locations</strong></summary>California - San Francisco<br>California - Palo Alto<br>Illinois - Chicago<br>New York - New York<br>Washington - Seattle<br>Indiana - Indianapolis</details>",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "platform",
+      "date": "2d",
+      "posted_at": "",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Lead-Software-Engineer---Platform-Services_JR370059-1",
+      "source": "workday:salesforce",
+      "source_url": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
+    },
+    {
+      "id": "20390155bd4507e3",
+      "kind": "job",
+      "company": "Salesforce",
+      "title": "Principal Software Engineer (PMTS), Research & Insights",
+      "location": "<details><summary><strong>2 locations</strong></summary>California - San Francisco<br>Washington - Bellevue</details>",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "2d",
+      "posted_at": "",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Principal-Software-Engineer--PMTS---Research---Insights_JR369872",
+      "source": "workday:salesforce",
+      "source_url": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
+    },
+    {
+      "id": "932583bb3568ca30",
+      "kind": "job",
+      "company": "Salesforce",
+      "title": "Software Architect",
+      "location": "<details><summary><strong>4 locations</strong></summary>California - San Francisco<br>California - Palo Alto<br>Washington - Seattle<br>Washington - Bellevue</details>",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "2d",
+      "posted_at": "",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Architect_JR252142",
+      "source": "workday:salesforce",
+      "source_url": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
+    },
+    {
+      "id": "bb140973414b2aee",
+      "kind": "job",
+      "company": "Salesforce",
+      "title": "Software Engineer: Customer Centric Engineering",
+      "location": "<details><summary><strong>4 locations</strong></summary>California - San Francisco<br>California - Palo Alto<br>Washington - Seattle<br>Indiana - Indianapolis</details>",
+      "level": "other",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "2d",
+      "posted_at": "",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineer--Customer-Centric-Engineering_JR368681",
+      "source": "workday:salesforce",
+      "source_url": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
+    },
+    {
+      "id": "8ca744f35757a769",
+      "kind": "job",
+      "company": "Salesforce",
+      "title": "Software Engineering LMTS",
+      "location": "<details><summary><strong>2 locations</strong></summary>California - San Francisco<br>Washington - Bellevue</details>",
+      "level": "other",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "2d",
+      "posted_at": "",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-LMTS_JR370010",
+      "source": "workday:salesforce",
+      "source_url": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
+    },
+    {
+      "id": "cfe681b1d20b48fd",
+      "kind": "job",
+      "company": "Salesforce",
+      "title": "Software Engineering MTS",
+      "location": "California - San Francisco",
+      "level": "other",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "2d",
+      "posted_at": "",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-MTS_JR370331",
+      "source": "workday:salesforce",
+      "source_url": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
+    },
+    {
+      "id": "847f236cac09ec13",
+      "kind": "job",
+      "company": "Salesforce",
+      "title": "Software Engineering PMTS",
+      "location": "<details><summary><strong>2 locations</strong></summary>Washington - Bellevue<br>California - San Francisco</details>",
+      "level": "other",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "2d",
+      "posted_at": "",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Software-Engineering-PMTS_JR369665",
       "source": "workday:salesforce",
       "source_url": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
     },
@@ -14850,7 +14790,7 @@
       "source_url": "https://boards-api.greenhouse.io/v1/boards/coupang/jobs?content=true"
     },
     {
-      "id": "d5c9f2fd54ec80cb",
+      "id": "8b87db76368cb55b",
       "kind": "job",
       "company": "Coupang",
       "title": "Senior Staff Cloud Backend Engineer",
@@ -14860,7 +14800,7 @@
       "role_type": "backend",
       "date": "3d",
       "posted_at": "2026-12-03",
-      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8436646",
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8205728",
       "source": "greenhouse:coupang",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/coupang/jobs?content=true",
       "tech_tags": [
@@ -14876,7 +14816,7 @@
       "min_years_experience": 8
     },
     {
-      "id": "8b87db76368cb55b",
+      "id": "d5c9f2fd54ec80cb",
       "kind": "job",
       "company": "Coupang",
       "title": "Senior Staff Cloud Backend Engineer",
@@ -14886,7 +14826,7 @@
       "role_type": "backend",
       "date": "3d",
       "posted_at": "2026-12-03",
-      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8205728",
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8436646",
       "source": "greenhouse:coupang",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/coupang/jobs?content=true",
       "tech_tags": [
@@ -15104,32 +15044,47 @@
       }
     },
     {
-      "id": "e89166afea011d56",
+      "id": "ec5bdc046dd4d56d",
       "kind": "job",
       "company": "Expedia Group",
-      "title": "Senior Software Development Engineer - Payments",
-      "location": "Austin Domain 11 - HomeAway",
+      "title": "Senior Software Development Engineer, Loyalty - Full Stack",
+      "location": "USA - California - San Jose",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "full_stack",
+      "date": "3d",
+      "posted_at": "",
+      "url": "https://expedia.wd108.myworkdayjobs.com/search/job/USA---California---San-Jose/Sr-Software-Development-Engineer--Loyalty---Full-Stack_R-103344-1",
+      "source": "workday:expedia",
+      "source_url": "https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/search/jobs"
+    },
+    {
+      "id": "a8ea42cc75894cbe",
+      "kind": "job",
+      "company": "Expedia Group",
+      "title": "Software Development Engineer II",
+      "location": "Washington - Seattle Campus",
       "level": "mid_level",
       "region": "north_america",
       "role_type": "software_engineer",
       "date": "3d",
       "posted_at": "",
-      "url": "https://expedia.wd108.myworkdayjobs.com/private/job/Austin-Domain-11---HomeAway/Senior-Software-Development-Engineer---Payments_R-111334",
+      "url": "https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Software-Development-Engineer-II_R-110595",
       "source": "workday:expedia",
       "source_url": "https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/private/jobs"
     },
     {
-      "id": "2e19367518777f69",
+      "id": "a67a64a4b4eef323",
       "kind": "job",
       "company": "Expedia Group",
-      "title": "Senior Software Development Engineer - Payments",
-      "location": "Austin Domain 11 - HomeAway",
+      "title": "Software Development Engineer II",
+      "location": "Washington - Seattle Campus",
       "level": "mid_level",
       "region": "north_america",
       "role_type": "software_engineer",
       "date": "3d",
       "posted_at": "",
-      "url": "https://expedia.wd108.myworkdayjobs.com/search/job/Austin-Domain-11---HomeAway/Senior-Software-Development-Engineer---Payments_R-111334-1",
+      "url": "https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Software-Development-Engineer-II_R-110595-1",
       "source": "workday:expedia",
       "source_url": "https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/search/jobs"
     },
@@ -17632,6 +17587,21 @@
       }
     },
     {
+      "id": "d6ac54b91af4060e",
+      "kind": "job",
+      "company": "Salesforce",
+      "title": "Senior Staff Software Engineer, Android",
+      "location": "<details><summary><strong>3 locations</strong></summary>California - San Francisco<br>Washington - Seattle<br>New York - New York</details>",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "mobile",
+      "date": "3d",
+      "posted_at": "",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Senior-Staff-Software-Engineer--Android_JR367800-1",
+      "source": "workday:salesforce",
+      "source_url": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
+    },
+    {
       "id": "c36564e1209964ab",
       "kind": "job",
       "company": "Schneider Electric",
@@ -18843,21 +18813,6 @@
       }
     },
     {
-      "id": "86bfba6fb272e06a",
-      "kind": "job",
-      "company": "Cisco",
-      "title": "Software Engineering Technical Leader - Embedded Systems",
-      "location": "Milpitas, California, US",
-      "level": "other",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "4d",
-      "posted_at": "",
-      "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Milpitas-California-US/Software-Engineering-Technical-Leader---Embedded-Systems_2027138",
-      "source": "workday:cisco",
-      "source_url": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
-    },
-    {
       "id": "13d8cd37d94d48fc",
       "kind": "job",
       "company": "Coinbase",
@@ -19097,32 +19052,32 @@
       ]
     },
     {
-      "id": "0dd7aa0e5af88c79",
+      "id": "e89166afea011d56",
       "kind": "job",
       "company": "Expedia Group",
-      "title": "Principal Platform Solutions Architect",
-      "location": "Washington - Seattle Campus",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "platform",
-      "date": "4d",
-      "posted_at": "",
-      "url": "https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Principal-Platform-Solutions-Architect_R-111483-1",
-      "source": "workday:expedia",
-      "source_url": "https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/search/jobs"
-    },
-    {
-      "id": "0d55b2c3322d630f",
-      "kind": "job",
-      "company": "Expedia Group",
-      "title": "Senior Software Engineer",
-      "location": "Washington - Seattle Campus",
+      "title": "Senior Software Development Engineer - Payments",
+      "location": "Austin Domain 11 - HomeAway",
       "level": "mid_level",
       "region": "north_america",
       "role_type": "software_engineer",
       "date": "4d",
       "posted_at": "",
-      "url": "https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Senior-Software-Engineer_R-111344",
+      "url": "https://expedia.wd108.myworkdayjobs.com/private/job/Austin-Domain-11---HomeAway/Senior-Software-Development-Engineer---Payments_R-111334",
+      "source": "workday:expedia",
+      "source_url": "https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/private/jobs"
+    },
+    {
+      "id": "2e19367518777f69",
+      "kind": "job",
+      "company": "Expedia Group",
+      "title": "Senior Software Development Engineer - Payments",
+      "location": "Austin Domain 11 - HomeAway",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "4d",
+      "posted_at": "",
+      "url": "https://expedia.wd108.myworkdayjobs.com/search/job/Austin-Domain-11---HomeAway/Senior-Software-Development-Engineer---Payments_R-111334-1",
       "source": "workday:expedia",
       "source_url": "https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/search/jobs"
     },
@@ -24947,36 +24902,6 @@
       }
     },
     {
-      "id": "b7a03964b45c7964",
-      "kind": "job",
-      "company": "Cisco",
-      "title": "Distinguished Software Engineer, AI Software & Platform (Hybrid)",
-      "location": "Milpitas, California, US",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "platform",
-      "date": "5d",
-      "posted_at": "",
-      "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Milpitas-California-US/Distinguished-Software-Engineer--AI-Software---Platform--Hybrid-_2022586",
-      "source": "workday:cisco",
-      "source_url": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
-    },
-    {
-      "id": "61b45ab9bbfbb762",
-      "kind": "job",
-      "company": "Cisco",
-      "title": "Lead Backend Engineer, Studio (Hybrid)",
-      "location": "Milpitas, California, US",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "backend",
-      "date": "5d",
-      "posted_at": "",
-      "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Milpitas-California-US/Lead-Backend-Engineer---Studio--Hybrid-_2029193-1",
-      "source": "workday:cisco",
-      "source_url": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
-    },
-    {
       "id": "bfb98fdec9cb01cc",
       "kind": "job",
       "company": "ClickHouse",
@@ -26736,62 +26661,32 @@
       ]
     },
     {
-      "id": "1da69d21a55eef4c",
+      "id": "0dd7aa0e5af88c79",
       "kind": "job",
       "company": "Expedia Group",
-      "title": "Senior Manager, Software Development Engineering",
-      "location": "UK - London",
+      "title": "Principal Platform Solutions Architect",
+      "location": "Washington - Seattle Campus",
       "level": "mid_level",
-      "region": "europe",
-      "role_type": "software_engineer",
+      "region": "north_america",
+      "role_type": "platform",
       "date": "5d",
       "posted_at": "",
-      "url": "https://expedia.wd108.myworkdayjobs.com/private/job/UK---London/Senior-Manager--Software-Development-Engineering_R-111582",
-      "source": "workday:expedia",
-      "source_url": "https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/private/jobs"
-    },
-    {
-      "id": "7024ceb98905a29c",
-      "kind": "job",
-      "company": "Expedia Group",
-      "title": "Senior Manager, Software Development Engineering",
-      "location": "UK - London",
-      "level": "mid_level",
-      "region": "europe",
-      "role_type": "software_engineer",
-      "date": "5d",
-      "posted_at": "",
-      "url": "https://expedia.wd108.myworkdayjobs.com/search/job/UK---London/Senior-Manager--Software-Development-Engineering_R-111582-1",
+      "url": "https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Principal-Platform-Solutions-Architect_R-111483-1",
       "source": "workday:expedia",
       "source_url": "https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/search/jobs"
     },
     {
-      "id": "46bd9d756a3e6b26",
+      "id": "0d55b2c3322d630f",
       "kind": "job",
       "company": "Expedia Group",
-      "title": "Senior Software Development Engineer - GenAI",
-      "location": "USA - Illinois - Chicago",
+      "title": "Senior Software Engineer",
+      "location": "Washington - Seattle Campus",
       "level": "mid_level",
       "region": "north_america",
       "role_type": "software_engineer",
       "date": "5d",
       "posted_at": "",
-      "url": "https://expedia.wd108.myworkdayjobs.com/search/job/USA---Illinois---Chicago/Senior-Software-Development-Engineer---GenAI_R-109437-1",
-      "source": "workday:expedia",
-      "source_url": "https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/search/jobs"
-    },
-    {
-      "id": "5da0258808afc875",
-      "kind": "job",
-      "company": "Expedia Group",
-      "title": "Sr. Software Development Engineer",
-      "location": "Austin Domain 11 - HomeAway",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "5d",
-      "posted_at": "",
-      "url": "https://expedia.wd108.myworkdayjobs.com/search/job/Austin-Domain-11---HomeAway/Sr-Software-Development-Engineer_R-111345",
+      "url": "https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Senior-Software-Engineer_R-111344",
       "source": "workday:expedia",
       "source_url": "https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/search/jobs"
     },
@@ -31203,6 +31098,66 @@
       }
     },
     {
+      "id": "1da69d21a55eef4c",
+      "kind": "job",
+      "company": "Expedia Group",
+      "title": "Senior Manager, Software Development Engineering",
+      "location": "UK - London",
+      "level": "mid_level",
+      "region": "europe",
+      "role_type": "software_engineer",
+      "date": "6d",
+      "posted_at": "",
+      "url": "https://expedia.wd108.myworkdayjobs.com/private/job/UK---London/Senior-Manager--Software-Development-Engineering_R-111582",
+      "source": "workday:expedia",
+      "source_url": "https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/private/jobs"
+    },
+    {
+      "id": "7024ceb98905a29c",
+      "kind": "job",
+      "company": "Expedia Group",
+      "title": "Senior Manager, Software Development Engineering",
+      "location": "UK - London",
+      "level": "mid_level",
+      "region": "europe",
+      "role_type": "software_engineer",
+      "date": "6d",
+      "posted_at": "",
+      "url": "https://expedia.wd108.myworkdayjobs.com/search/job/UK---London/Senior-Manager--Software-Development-Engineering_R-111582-1",
+      "source": "workday:expedia",
+      "source_url": "https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/search/jobs"
+    },
+    {
+      "id": "46bd9d756a3e6b26",
+      "kind": "job",
+      "company": "Expedia Group",
+      "title": "Senior Software Development Engineer - GenAI",
+      "location": "USA - Illinois - Chicago",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "6d",
+      "posted_at": "",
+      "url": "https://expedia.wd108.myworkdayjobs.com/search/job/USA---Illinois---Chicago/Senior-Software-Development-Engineer---GenAI_R-109437-1",
+      "source": "workday:expedia",
+      "source_url": "https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/search/jobs"
+    },
+    {
+      "id": "5da0258808afc875",
+      "kind": "job",
+      "company": "Expedia Group",
+      "title": "Sr. Software Development Engineer",
+      "location": "Austin Domain 11 - HomeAway",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "6d",
+      "posted_at": "",
+      "url": "https://expedia.wd108.myworkdayjobs.com/search/job/Austin-Domain-11---HomeAway/Sr-Software-Development-Engineer_R-111345",
+      "source": "workday:expedia",
+      "source_url": "https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/search/jobs"
+    },
+    {
       "id": "36916d77361b0145",
       "kind": "job",
       "company": "Lyft",
@@ -33907,21 +33862,6 @@
       ]
     },
     {
-      "id": "740bada033dba655",
-      "kind": "job",
-      "company": "Expedia Group",
-      "title": "Senior Software Development Engineer",
-      "location": "India - Bangalore",
-      "level": "mid_level",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "8d",
-      "posted_at": "",
-      "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Bangalore/Senior-Software-Development-Engineer_R-111146",
-      "source": "workday:expedia",
-      "source_url": "https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/search/jobs"
-    },
-    {
       "id": "bb6811d9a3cf9b80",
       "kind": "job",
       "company": "Coinbase",
@@ -34006,17 +33946,17 @@
       ]
     },
     {
-      "id": "a087ebd8902a497a",
+      "id": "740bada033dba655",
       "kind": "job",
       "company": "Expedia Group",
-      "title": "Director, Software Development Engineering",
-      "location": "India - Gurgaon",
+      "title": "Senior Software Development Engineer",
+      "location": "India - Bangalore",
       "level": "mid_level",
       "region": "apac",
       "role_type": "software_engineer",
       "date": "9d",
       "posted_at": "",
-      "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Gurgaon/Director--Software-Development-Engineering_R-108882",
+      "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Bangalore/Senior-Software-Development-Engineer_R-111146",
       "source": "workday:expedia",
       "source_url": "https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/search/jobs"
     },
@@ -34393,6 +34333,21 @@
       ],
       "degree_required": false,
       "min_years_experience": 8
+    },
+    {
+      "id": "a087ebd8902a497a",
+      "kind": "job",
+      "company": "Expedia Group",
+      "title": "Director, Software Development Engineering",
+      "location": "India - Gurgaon",
+      "level": "mid_level",
+      "region": "apac",
+      "role_type": "software_engineer",
+      "date": "10d",
+      "posted_at": "",
+      "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Gurgaon/Director--Software-Development-Engineering_R-108882",
+      "source": "workday:expedia",
+      "source_url": "https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/search/jobs"
     },
     {
       "id": "87520af883545f75",
@@ -35036,21 +34991,6 @@
       "tech_tags": [
         "C++"
       ]
-    },
-    {
-      "id": "d6cf8cd792961970",
-      "kind": "job",
-      "company": "Expedia Group",
-      "title": "Software Development Engineer III",
-      "location": "<details><summary><strong>2 locations</strong></summary>Washington - Seattle Campus<br>USA - Illinois - Chicago</details>",
-      "level": "other",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "11d",
-      "posted_at": "",
-      "url": "https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Software-Development-Engineer-III_R-111585-1",
-      "source": "workday:expedia",
-      "source_url": "https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/private/jobs"
     },
     {
       "id": "3867510acd167819",
@@ -44910,6 +44850,21 @@
       "min_years_experience": 5
     },
     {
+      "id": "d6cf8cd792961970",
+      "kind": "job",
+      "company": "Expedia Group",
+      "title": "Software Development Engineer III",
+      "location": "<details><summary><strong>2 locations</strong></summary>Washington - Seattle Campus<br>USA - Illinois - Chicago</details>",
+      "level": "other",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "12d",
+      "posted_at": "",
+      "url": "https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Software-Development-Engineer-III_R-111585-1",
+      "source": "workday:expedia",
+      "source_url": "https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/private/jobs"
+    },
+    {
       "id": "3a2977f98f6690b3",
       "kind": "job",
       "company": "GoCardless",
@@ -45913,26 +45868,6 @@
       ]
     },
     {
-      "id": "1dec286f162f86c6",
-      "kind": "job",
-      "company": "Coupang",
-      "title": "Staff Back-end Engineer (Rocket Pay)",
-      "location": "Seoul, South Korea",
-      "level": "mid_level",
-      "region": "apac",
-      "role_type": "backend",
-      "date": "13d",
-      "posted_at": "2026-11-23",
-      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8236155",
-      "source": "greenhouse:coupang",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/coupang/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "Spring",
-        "Kotlin"
-      ]
-    },
-    {
       "id": "f48d79d021f2eb30",
       "kind": "job",
       "company": "Coupang",
@@ -45944,6 +45879,26 @@
       "date": "13d",
       "posted_at": "2026-11-23",
       "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8345259",
+      "source": "greenhouse:coupang",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/coupang/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "Spring",
+        "Kotlin"
+      ]
+    },
+    {
+      "id": "1dec286f162f86c6",
+      "kind": "job",
+      "company": "Coupang",
+      "title": "Staff Back-end Engineer (Rocket Pay)",
+      "location": "Seoul, South Korea",
+      "level": "mid_level",
+      "region": "apac",
+      "role_type": "backend",
+      "date": "13d",
+      "posted_at": "2026-11-23",
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8236155",
       "source": "greenhouse:coupang",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/coupang/jobs?content=true",
       "tech_tags": [
@@ -47212,21 +47167,6 @@
       "min_years_experience": 2
     },
     {
-      "id": "a61fa0fc3ecc649d",
-      "kind": "job",
-      "company": "Expedia Group",
-      "title": "Cloud Infrastructure Development Engineer III - Service Mesh",
-      "location": "<details><summary><strong>2 locations</strong></summary>USA - Illinois - Chicago<br>Austin Domain 11 - HomeAway</details>",
-      "level": "other",
-      "region": "north_america",
-      "role_type": "infrastructure",
-      "date": "15d",
-      "posted_at": "",
-      "url": "https://expedia.wd108.myworkdayjobs.com/private/job/USA---Illinois---Chicago/Cloud-Infrastructure-Development-Engineer-III---Kubernetes_R-107548-1",
-      "source": "workday:expedia",
-      "source_url": "https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/private/jobs"
-    },
-    {
       "id": "81aa1a73eb6ec2f3",
       "kind": "job",
       "company": "Mercor",
@@ -48201,6 +48141,36 @@
       ]
     },
     {
+      "id": "a61fa0fc3ecc649d",
+      "kind": "job",
+      "company": "Expedia Group",
+      "title": "Cloud Infrastructure Development Engineer III - Service Mesh",
+      "location": "<details><summary><strong>2 locations</strong></summary>USA - Illinois - Chicago<br>Austin Domain 11 - HomeAway</details>",
+      "level": "other",
+      "region": "north_america",
+      "role_type": "infrastructure",
+      "date": "16d",
+      "posted_at": "",
+      "url": "https://expedia.wd108.myworkdayjobs.com/private/job/USA---Illinois---Chicago/Cloud-Infrastructure-Development-Engineer-III---Kubernetes_R-107548-1",
+      "source": "workday:expedia",
+      "source_url": "https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/private/jobs"
+    },
+    {
+      "id": "76fc29bc71cb67d3",
+      "kind": "job",
+      "company": "Expedia Group",
+      "title": "Cloud Infrastructure Development Engineer III - Service Mesh",
+      "location": "<details><summary><strong>2 locations</strong></summary>USA - Illinois - Chicago<br>Austin Domain 11 - HomeAway</details>",
+      "level": "other",
+      "region": "north_america",
+      "role_type": "infrastructure",
+      "date": "16d",
+      "posted_at": "",
+      "url": "https://expedia.wd108.myworkdayjobs.com/search/job/USA---Illinois---Chicago/Cloud-Infrastructure-Development-Engineer-III---Kubernetes_R-107548-2",
+      "source": "workday:expedia",
+      "source_url": "https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/search/jobs"
+    },
+    {
       "id": "7fee3f04a1c60261",
       "kind": "job",
       "company": "Lyft",
@@ -48333,17 +48303,17 @@
       ]
     },
     {
-      "id": "f294a5abe28d09c8",
+      "id": "9813148fc092fe7c",
       "kind": "job",
       "company": "Coupang",
       "title": "Senior Staff Backend Engineer - Cloud Infrastructure",
-      "location": "Mountain View, USA",
+      "location": "Seattle, USA",
       "level": "mid_level",
       "region": "north_america",
       "role_type": "backend",
       "date": "17d",
       "posted_at": "2026-11-19",
-      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=7962133",
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=7438944",
       "source": "greenhouse:coupang",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/coupang/jobs?content=true",
       "tech_tags": [
@@ -48358,17 +48328,17 @@
       "min_years_experience": 7
     },
     {
-      "id": "9813148fc092fe7c",
+      "id": "f294a5abe28d09c8",
       "kind": "job",
       "company": "Coupang",
       "title": "Senior Staff Backend Engineer - Cloud Infrastructure",
-      "location": "Seattle, USA",
+      "location": "Mountain View, USA",
       "level": "mid_level",
       "region": "north_america",
       "role_type": "backend",
       "date": "17d",
       "posted_at": "2026-11-19",
-      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=7438944",
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=7962133",
       "source": "greenhouse:coupang",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/coupang/jobs?content=true",
       "tech_tags": [
@@ -50547,25 +50517,6 @@
       "min_years_experience": 12
     },
     {
-      "id": "4c63e9a34c143091",
-      "kind": "job",
-      "company": "Coupang",
-      "title": "Sr. Director, Back-End Engineering",
-      "location": "Seoul, South Korea",
-      "level": "mid_level",
-      "region": "apac",
-      "role_type": "backend",
-      "date": "18d",
-      "posted_at": "2026-11-18",
-      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8118859",
-      "source": "greenhouse:coupang",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/coupang/jobs?content=true",
-      "tech_tags": [
-        "Kubernetes"
-      ],
-      "min_years_experience": 15
-    },
-    {
       "id": "dcedf4c9c8a0c807",
       "kind": "job",
       "company": "Coupang",
@@ -50583,6 +50534,25 @@
         "Kubernetes"
       ],
       "min_years_experience": 12
+    },
+    {
+      "id": "4c63e9a34c143091",
+      "kind": "job",
+      "company": "Coupang",
+      "title": "Sr. Director, Back-End Engineering",
+      "location": "Seoul, South Korea",
+      "level": "mid_level",
+      "region": "apac",
+      "role_type": "backend",
+      "date": "18d",
+      "posted_at": "2026-11-18",
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8118859",
+      "source": "greenhouse:coupang",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/coupang/jobs?content=true",
+      "tech_tags": [
+        "Kubernetes"
+      ],
+      "min_years_experience": 15
     },
     {
       "id": "66c65ed87ef2e46d",
@@ -51951,21 +51921,6 @@
       "source_url": "https://api.ashbyhq.com/posting-api/job-board/elevenlabs"
     },
     {
-      "id": "79915c1cb87b74c7",
-      "kind": "job",
-      "company": "Expedia Group",
-      "title": "Software Development Engineer II - Core AI Experiences",
-      "location": "USA - California - San Jose",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "19d",
-      "posted_at": "",
-      "url": "https://expedia.wd108.myworkdayjobs.com/private/job/USA---California---San-Jose/Software-Development-Engineer-II---Core-AI-Experiences_R-111158-1",
-      "source": "workday:expedia",
-      "source_url": "https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/private/jobs"
-    },
-    {
       "id": "bf5afae9ce0021c4",
       "kind": "job",
       "company": "Lovable",
@@ -52541,6 +52496,21 @@
         "Spring",
         "AWS"
       ]
+    },
+    {
+      "id": "79915c1cb87b74c7",
+      "kind": "job",
+      "company": "Expedia Group",
+      "title": "Software Development Engineer II - Core AI Experiences",
+      "location": "USA - California - San Jose",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "20d",
+      "posted_at": "",
+      "url": "https://expedia.wd108.myworkdayjobs.com/private/job/USA---California---San-Jose/Software-Development-Engineer-II---Core-AI-Experiences_R-111158-1",
+      "source": "workday:expedia",
+      "source_url": "https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/private/jobs"
     },
     {
       "id": "d83f9743033ef9ab",
@@ -53719,21 +53689,6 @@
       }
     },
     {
-      "id": "622a0885fff47275",
-      "kind": "job",
-      "company": "Salesforce",
-      "title": "Software Engineering AMTS (College Grad)",
-      "location": "<details><summary><strong>7 locations</strong></summary>California - San Francisco<br>California - Palo Alto<br>New York - New York<br>Washington - Seattle<br>Washington - Bellevue<br>Texas - Dallas<br>Indiana - Indianapolis</details>",
-      "level": "other",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "24d",
-      "posted_at": "",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047",
-      "source": "workday:salesforce",
-      "source_url": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/Futureforce_NewGradRoles/jobs"
-    },
-    {
       "id": "f27ded7dde147b6a",
       "kind": "job",
       "company": "Schneider Electric",
@@ -54334,6 +54289,21 @@
         "AWS",
         "Azure"
       ]
+    },
+    {
+      "id": "622a0885fff47275",
+      "kind": "job",
+      "company": "Salesforce",
+      "title": "Software Engineering AMTS (College Grad)",
+      "location": "<details><summary><strong>7 locations</strong></summary>California - San Francisco<br>California - Palo Alto<br>New York - New York<br>Washington - Seattle<br>Washington - Bellevue<br>Texas - Dallas<br>Indiana - Indianapolis</details>",
+      "level": "other",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "25d",
+      "posted_at": "",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047",
+      "source": "workday:salesforce",
+      "source_url": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/Futureforce_NewGradRoles/jobs"
     },
     {
       "id": "890d1ce1efea54e1",
@@ -56685,6 +56655,32 @@
       ]
     },
     {
+      "id": "d78b101d7fb380d4",
+      "kind": "job",
+      "company": "Coupang",
+      "title": "Staff Engineer - Cloud Backend Engineering",
+      "location": "Bengaluru",
+      "level": "mid_level",
+      "region": "apac",
+      "role_type": "backend",
+      "date": "31d",
+      "posted_at": "2026-11-05",
+      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8338332",
+      "source": "greenhouse:coupang",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/coupang/jobs?content=true",
+      "tech_tags": [
+        "Python",
+        "Go",
+        "Kubernetes",
+        "Docker",
+        "Terraform",
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "min_years_experience": 10
+    },
+    {
       "id": "20828d33d403e630",
       "kind": "job",
       "company": "Coupang",
@@ -56722,32 +56718,6 @@
       "date": "31d",
       "posted_at": "2026-11-05",
       "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8338330",
-      "source": "greenhouse:coupang",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/coupang/jobs?content=true",
-      "tech_tags": [
-        "Python",
-        "Go",
-        "Kubernetes",
-        "Docker",
-        "Terraform",
-        "AWS",
-        "GCP",
-        "Azure"
-      ],
-      "min_years_experience": 10
-    },
-    {
-      "id": "d78b101d7fb380d4",
-      "kind": "job",
-      "company": "Coupang",
-      "title": "Staff Engineer - Cloud Backend Engineering",
-      "location": "Bengaluru",
-      "level": "mid_level",
-      "region": "apac",
-      "role_type": "backend",
-      "date": "31d",
-      "posted_at": "2026-11-05",
-      "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8338332",
       "source": "greenhouse:coupang",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/coupang/jobs?content=true",
       "tech_tags": [
@@ -65973,33 +65943,6 @@
       ]
     },
     {
-      "id": "8fc90f02cbfad7fa",
-      "kind": "job",
-      "company": "Axis",
-      "title": "Backend Software Engineer",
-      "location": "Cairo, Egypt",
-      "level": "other",
-      "region": "mena",
-      "role_type": "backend",
-      "date": "88d",
-      "posted_at": "2026-09-09",
-      "url": "https://axisapp.teamtailor.com/jobs/8351217-backend-software-engineer",
-      "source": "teamtailor:axisapp.teamtailor.com",
-      "source_url": "https://axisapp.teamtailor.com/jobs.json",
-      "tech_tags": [
-        "Node.js",
-        "TypeScript",
-        "JavaScript",
-        "Java",
-        "Spring",
-        "Go",
-        "Kubernetes",
-        "Docker",
-        "MongoDB",
-        "Kafka"
-      ]
-    },
-    {
       "id": "a60867b2cb3ce8d2",
       "kind": "job",
       "company": "OpenAI",
@@ -68915,28 +68858,6 @@
         "Python"
       ],
       "relocation": true
-    },
-    {
-      "id": "9df0986869f223ba",
-      "kind": "job",
-      "company": "Paymob",
-      "title": "Cloud Engineer",
-      "location": "Cairo, Egypt",
-      "level": "other",
-      "region": "mena",
-      "role_type": "software_engineer",
-      "date": "152d",
-      "posted_at": "2026-07-07",
-      "url": "https://app.recruitera.ai/careers/paymob/cloud-engineer-paymob-cairo-egypt-3400",
-      "source": "recruitera:paymob",
-      "source_url": "https://app.recruitera.ai/careers/paymob/",
-      "tech_tags": [
-        "Terraform",
-        "AWS",
-        "Azure",
-        "Elasticsearch"
-      ],
-      "min_years_experience": 1
     },
     {
       "id": "0e7804975948c1ab",
@@ -76590,60 +76511,12 @@
       "source_url": "https://devfolio.co/hackathons"
     },
     {
-      "id": "2bf8a460b7535893",
-      "kind": "hackathon",
-      "company": "Econet Wireless Zimbabwe",
-      "title": "Econet E-Novate Hackathon 2026",
-      "location": "Rainbow Towers, Harare",
-      "date": "about 1 hour left",
-      "posted_at": "2026-12-06",
-      "url": "https://econet-e-novate-hackathon-2026.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
-      "id": "7d71829dfdadb370",
-      "kind": "hackathon",
-      "company": "Monta Vista",
-      "title": "Artificiathon 2026",
-      "location": "Online",
-      "date": "about 2 hours left",
-      "posted_at": "2026-12-06",
-      "url": "https://artificiathon-2026.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
-      "id": "8803385857037b40",
-      "kind": "hackathon",
-      "company": "HackSussex",
-      "title": "HackSussex GameJam 2026",
-      "location": "Brighton",
-      "date": "about 4 hours left",
-      "posted_at": "2026-12-06",
-      "url": "https://hacksussex-gamejam-2026.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
-      "id": "7cc0c168546b7827",
-      "kind": "hackathon",
-      "company": "ACM",
-      "title": "Hack Cats 2026",
-      "location": "Online",
-      "date": "about 7 hours left",
-      "posted_at": "2026-12-06",
-      "url": "https://hack-cats-2026.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
       "id": "6017de554bca163f",
       "kind": "hackathon",
       "company": "Kaya AI",
       "title": "The Dawn of Superintelligence | Kaya AI Grand Challenge",
       "location": "Mumbai",
-      "date": "about 11 hours left",
+      "date": "about 1 hour left",
       "posted_at": "2026-12-06",
       "url": "https://kaya-ai-grand-challenge.devpost.com/",
       "source": "devpost",
@@ -76655,21 +76528,21 @@
       "company": "NeuroTech@UIUC",
       "title": "NeuroHack Fall 2026 - Rewiring Pathways: Innovative Neuroscience",
       "location": "Online",
-      "date": "about 12 hours left",
+      "date": "about 2 hours left",
       "posted_at": "2026-12-06",
       "url": "https://neurohack-fall-2026.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
     },
     {
-      "id": "ad52530dc1ec8956",
+      "id": "c58bc800fa34ad8e",
       "kind": "hackathon",
-      "company": "Creators AI",
-      "title": "Creators AI Winter Challenge",
-      "location": "Online",
-      "date": "about 15 hours left",
+      "company": "Nucleate",
+      "title": "Women's Health Research Acceleration Challenge",
+      "location": "Yale Labs",
+      "date": "about 5 hours left",
       "posted_at": "2026-12-06",
-      "url": "https://creators-ai-winter-challenge.devpost.com/",
+      "url": "https://whrac.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
     },
@@ -76679,7 +76552,7 @@
       "company": "Silicon Hills Project",
       "title": "Hack the Waveform",
       "location": "Silicon Hills Project",
-      "date": "about 15 hours left",
+      "date": "about 5 hours left",
       "posted_at": "2026-12-06",
       "url": "https://hackthewaveform.devpost.com/",
       "source": "devpost",
@@ -76691,21 +76564,57 @@
       "company": "Stan",
       "title": "Hack AI x Stan",
       "location": "Stan HQ - Toronto",
-      "date": "about 15 hours left",
+      "date": "about 5 hours left",
       "posted_at": "2026-12-06",
       "url": "https://hackai-toronto.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
     },
     {
-      "id": "c58bc800fa34ad8e",
+      "id": "ad52530dc1ec8956",
       "kind": "hackathon",
-      "company": "Nucleate",
-      "title": "Women's Health Research Acceleration Challenge",
-      "location": "Yale Labs",
-      "date": "about 18 hours left",
+      "company": "Creators AI",
+      "title": "Creators AI Winter Challenge",
+      "location": "Online",
+      "date": "about 7 hours left",
       "posted_at": "2026-12-06",
-      "url": "https://whrac.devpost.com/",
+      "url": "https://creators-ai-winter-challenge.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "7635103f47bf26cd",
+      "kind": "hackathon",
+      "company": "Open Health AI Collective",
+      "title": "AI for Medicine: A Global Student Hackathon on the Future of Care",
+      "location": "Online",
+      "date": "about 12 hours left",
+      "posted_at": "2026-12-06",
+      "url": "https://ai-for-medicine.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "7f12749dad92c8fa",
+      "kind": "hackathon",
+      "company": "Zero-G CAD",
+      "title": "Zero-G Hacks",
+      "location": "Online",
+      "date": "about 15 hours left",
+      "posted_at": "2026-12-06",
+      "url": "https://zero-g-hacks.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "edf362b2c306251a",
+      "kind": "hackathon",
+      "company": "GlushkovCompany",
+      "title": "Minimalist Hack",
+      "location": "Online",
+      "date": "about 22 hours left",
+      "posted_at": "2026-12-06",
+      "url": "https://minimum-hack.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
     },
@@ -76718,18 +76627,6 @@
       "date": "1 day left",
       "posted_at": "2026-12-06",
       "url": "https://learn-specs.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
-      "id": "edf362b2c306251a",
-      "kind": "hackathon",
-      "company": "GlushkovCompany",
-      "title": "Minimalist Hack",
-      "location": "Online",
-      "date": "1 day left",
-      "posted_at": "2026-12-06",
-      "url": "https://minimum-hack.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
     },
@@ -76758,38 +76655,50 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
-      "id": "7635103f47bf26cd",
-      "kind": "hackathon",
-      "company": "Open Health AI Collective",
-      "title": "AI for Medicine: A Global Student Hackathon on the Future of Care",
-      "location": "Online",
-      "date": "about 24 hours left",
-      "posted_at": "2026-12-06",
-      "url": "https://ai-for-medicine.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
-      "id": "7f12749dad92c8fa",
-      "kind": "hackathon",
-      "company": "Zero-G CAD",
-      "title": "Zero-G Hacks",
-      "location": "Online",
-      "date": "1 day left",
-      "posted_at": "2026-12-06",
-      "url": "https://zero-g-hacks.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
       "id": "55bf136b55ef8fa3",
       "kind": "hackathon",
       "company": "Devfolio",
       "title": "MakerSpark",
       "location": "Thiruvananthapuram, India",
-      "date": "3 days left",
+      "date": "2 days left",
       "posted_at": "2026-12-06",
       "url": "https://makerspark.devfolio.co",
+      "source": "devfolio",
+      "source_url": "https://devfolio.co/hackathons"
+    },
+    {
+      "id": "34fb0938b01fbc6e",
+      "kind": "hackathon",
+      "company": "reddit",
+      "title": "Reddit’s Game of the Day Hackathon",
+      "location": "Online",
+      "date": "2 days left",
+      "posted_at": "2026-12-06",
+      "url": "https://redditgameofday2026.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "bc2349d22f78b72a",
+      "kind": "hackathon",
+      "company": "Vishwakarma Institute Of Technology, Pune",
+      "title": "Webverse 2026",
+      "location": "Offline",
+      "date": "2 days left",
+      "posted_at": "2026-12-06",
+      "url": "https://unstop.com/hackathons/webverse-vishwakarma-institute-of-technology-pune-1837898",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "07912a0ba6d0f3bc",
+      "kind": "hackathon",
+      "company": "Devfolio",
+      "title": "promptwaves",
+      "location": "Online",
+      "date": "3 days left",
+      "posted_at": "2026-12-06",
+      "url": "https://promptwaves.devfolio.co",
       "source": "devfolio",
       "source_url": "https://devfolio.co/hackathons"
     },
@@ -76806,40 +76715,40 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
-      "id": "34fb0938b01fbc6e",
+      "id": "c65901b21fb7e1f5",
       "kind": "hackathon",
-      "company": "reddit",
-      "title": "Reddit’s Game of the Day Hackathon",
+      "company": "Yasir Insights",
+      "title": "Build Your First AI App",
       "location": "Online",
       "date": "3 days left",
       "posted_at": "2026-12-06",
-      "url": "https://redditgameofday2026.devpost.com/",
+      "url": "https://build-your-first-ai-app.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
     },
     {
-      "id": "bc2349d22f78b72a",
+      "id": "ec13c310a7f62626",
       "kind": "hackathon",
-      "company": "Vishwakarma Institute Of Technology, Pune",
-      "title": "Webverse 2026",
-      "location": "Offline",
-      "date": "3 days left",
-      "posted_at": "2026-12-06",
-      "url": "https://unstop.com/hackathons/webverse-vishwakarma-institute-of-technology-pune-1837898",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "07912a0ba6d0f3bc",
-      "kind": "hackathon",
-      "company": "Devfolio",
-      "title": "promptwaves",
+      "company": "bayhacks",
+      "title": "Peninsula Innovation Hackathon",
       "location": "Online",
       "date": "4 days left",
       "posted_at": "2026-12-06",
-      "url": "https://promptwaves.devfolio.co",
-      "source": "devfolio",
-      "source_url": "https://devfolio.co/hackathons"
+      "url": "https://peninsula-innovation-hackathon.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "c4d41b39d589cdf3",
+      "kind": "hackathon",
+      "company": "HackathonForEveryone",
+      "title": "Green Shift Hacks",
+      "location": "Online",
+      "date": "4 days left",
+      "posted_at": "2026-12-06",
+      "url": "https://green-shift-hacks.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
     },
     {
       "id": "26d5b9a00d09f8de",
@@ -76854,18 +76763,6 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "c65901b21fb7e1f5",
-      "kind": "hackathon",
-      "company": "Yasir Insights",
-      "title": "Build Your First AI App",
-      "location": "Online",
-      "date": "4 days left",
-      "posted_at": "2026-12-06",
-      "url": "https://build-your-first-ai-app.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
       "id": "fcdfcf2122988f7d",
       "kind": "hackathon",
       "company": "AI OpenBuild",
@@ -76878,26 +76775,38 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
-      "id": "ec13c310a7f62626",
-      "kind": "hackathon",
-      "company": "bayhacks",
-      "title": "Peninsula Innovation Hackathon",
-      "location": "Online",
-      "date": "5 days left",
-      "posted_at": "2026-12-06",
-      "url": "https://peninsula-innovation-hackathon.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
       "id": "ee2eab3a3828add5",
       "kind": "hackathon",
       "company": "AWS",
       "title": "AWS MSP AI Hackathon",
       "location": "Online",
-      "date": "6 days left",
+      "date": "5 days left",
       "posted_at": "2026-12-06",
       "url": "https://aws-agentic-msp.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "354f3db0f497f59a",
+      "kind": "hackathon",
+      "company": "HackathonForEveryone",
+      "title": "Taskforge",
+      "location": "Online",
+      "date": "5 days left",
+      "posted_at": "2026-12-06",
+      "url": "https://taskforge.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "ee4026c431c7f40c",
+      "kind": "hackathon",
+      "company": "Neo4j",
+      "title": "Relate by Neo4j Hackathon",
+      "location": "Online",
+      "date": "5 days left",
+      "posted_at": "2026-12-06",
+      "url": "https://relate.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
     },
@@ -76914,6 +76823,18 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
+      "id": "280cddeae94f058a",
+      "kind": "hackathon",
+      "company": "CS4ALL",
+      "title": "BUILD 4 ALL",
+      "location": "Online",
+      "date": "6 days left",
+      "posted_at": "2026-12-06",
+      "url": "https://build4all.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
       "id": "d553006f7fba567c",
       "kind": "hackathon",
       "company": "Devfolio",
@@ -76924,18 +76845,6 @@
       "url": "https://hackodisha-6a.devfolio.co",
       "source": "devfolio",
       "source_url": "https://devfolio.co/hackathons"
-    },
-    {
-      "id": "ee4026c431c7f40c",
-      "kind": "hackathon",
-      "company": "Neo4j",
-      "title": "Relate by Neo4j Hackathon",
-      "location": "Online",
-      "date": "6 days left",
-      "posted_at": "2026-12-06",
-      "url": "https://relate.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
     },
     {
       "id": "44e9df1c9b098656",
@@ -76950,14 +76859,26 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
-      "id": "280cddeae94f058a",
+      "id": "09f18fcf51e367fe",
       "kind": "hackathon",
-      "company": "CS4ALL",
-      "title": "BUILD 4 ALL",
+      "company": "Westlake High School",
+      "title": "Westlake_Chaparrals_Hack",
+      "location": "Online",
+      "date": "6 days left",
+      "posted_at": "2026-12-06",
+      "url": "https://chaparrals.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "77f2bf441475a6e0",
+      "kind": "hackathon",
+      "company": "Girls Who Code",
+      "title": "InnovateHER Hackathon: Girls Who Code",
       "location": "Online",
       "date": "7 days left",
       "posted_at": "2026-12-06",
-      "url": "https://build4all.devpost.com/",
+      "url": "https://hackathon-girls-who-code.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
     },
@@ -76986,18 +76907,6 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "09f18fcf51e367fe",
-      "kind": "hackathon",
-      "company": "Westlake High School",
-      "title": "Westlake_Chaparrals_Hack",
-      "location": "Online",
-      "date": "7 days left",
-      "posted_at": "2026-12-06",
-      "url": "https://chaparrals.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
       "id": "34dedb9d3cac14e5",
       "kind": "hackathon",
       "company": "Droidecks",
@@ -77008,18 +76917,6 @@
       "url": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "77f2bf441475a6e0",
-      "kind": "hackathon",
-      "company": "Girls Who Code",
-      "title": "InnovateHER Hackathon: Girls Who Code",
-      "location": "Online",
-      "date": "8 days left",
-      "posted_at": "2026-12-06",
-      "url": "https://hackathon-girls-who-code.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
     },
     {
       "id": "66aab81d02204a5c",
@@ -77094,14 +76991,14 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "97bff7d313390297",
+      "id": "65cd2ecf7fc5fb5a",
       "kind": "hackathon",
-      "company": "D.Y. Patil Ramrao Adik Institute of Technology (RAIT), Navi Mumbai",
-      "title": "Codesummit 3.0 – National Level Coding Competition",
-      "location": "Hybrid",
+      "company": "Code Variant",
+      "title": "Protocol-03 National Level Hackathon",
+      "location": "Online",
       "date": "12 days left",
       "posted_at": "2026-12-06",
-      "url": "https://unstop.com/hackathons/codesummit-30-national-level-coding-competition-dy-patil-ramrao-adik-institute-of-technology-rait-navi-mumbai-1844897",
+      "url": "https://unstop.com/hackathons/protocol-03-code-variant-1836910",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -77116,6 +77013,18 @@
       "url": "https://hackfinity27.devfolio.co",
       "source": "devfolio",
       "source_url": "https://devfolio.co/hackathons"
+    },
+    {
+      "id": "55c8348b2997a1f0",
+      "kind": "hackathon",
+      "company": "Frontend Arena",
+      "title": "The Frontier",
+      "location": "Online",
+      "date": "12 days left",
+      "posted_at": "2026-12-06",
+      "url": "https://unstop.com/hackathons/the-frontier-frontend-arena-1842146",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
     },
     {
       "id": "a176bc3ab8e32d3e",
@@ -77154,18 +77063,6 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "65cd2ecf7fc5fb5a",
-      "kind": "hackathon",
-      "company": "Code Variant",
-      "title": "Protocol-03 National Level Hackathon",
-      "location": "Online",
-      "date": "13 days left",
-      "posted_at": "2026-12-06",
-      "url": "https://unstop.com/hackathons/protocol-03-code-variant-1836910",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
       "id": "5b117535e8f8886d",
       "kind": "hackathon",
       "company": "Collzap",
@@ -77178,18 +77075,6 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "55c8348b2997a1f0",
-      "kind": "hackathon",
-      "company": "Frontend Arena",
-      "title": "The Frontier",
-      "location": "Online",
-      "date": "13 days left",
-      "posted_at": "2026-12-06",
-      "url": "https://unstop.com/hackathons/the-frontier-frontend-arena-1842146",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
       "id": "9ed64ce77a107f81",
       "kind": "hackathon",
       "company": "GlobalInnovationLeague",
@@ -77198,6 +77083,30 @@
       "date": "13 days left",
       "posted_at": "2026-12-06",
       "url": "https://stem-for-tomorrow.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "241e3d4bb41e6459",
+      "kind": "hackathon",
+      "company": "Army Institute of technology, Pune",
+      "title": "Smart Mobility Innovation Challenge 2026",
+      "location": "Offline",
+      "date": "14 days left",
+      "posted_at": "2026-12-06",
+      "url": "https://unstop.com/hackathons/smart-mobility-innovation-challenge-2026-army-institute-of-technology-pune-1836830",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "73bed33bccaea603",
+      "kind": "hackathon",
+      "company": "Hackstead",
+      "title": "Hackstead: Winterfest",
+      "location": "Online",
+      "date": "14 days left",
+      "posted_at": "2026-12-06",
+      "url": "https://hackstead.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
     },
@@ -77226,14 +77135,26 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
-      "id": "241e3d4bb41e6459",
+      "id": "e26f1c7671fee7b2",
       "kind": "hackathon",
-      "company": "Army Institute of technology, Pune",
-      "title": "Smart Mobility Innovation Challenge 2026",
-      "location": "Offline",
-      "date": "15 days left",
+      "company": "Atlassian",
+      "title": "Codegeist 2026: Build with context. Ship with confidence.",
+      "location": "Online",
+      "date": "16 days left",
       "posted_at": "2026-12-06",
-      "url": "https://unstop.com/hackathons/smart-mobility-innovation-challenge-2026-army-institute-of-technology-pune-1836830",
+      "url": "https://codegeist2026.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "9795a958943ecd5a",
+      "kind": "hackathon",
+      "company": "Ofpeople Foundation",
+      "title": "OfEd Agent Engineering Hackathon 2026: Data, Evals & Optimisation – Build and Measure AI Agents",
+      "location": "Online",
+      "date": "16 days left",
+      "posted_at": "2026-12-06",
+      "url": "https://unstop.com/hackathons/ofed-agent-engineering-hackathon-2026-data-evals-optimisation-build-and-measure-ai-agents-ofpeople-foundation-1840412",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -77250,16 +77171,16 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "9795a958943ecd5a",
+      "id": "f5cd1460620e9f8e",
       "kind": "hackathon",
-      "company": "Ofpeople Foundation",
-      "title": "OfEd Agent Engineering Hackathon 2026: Data, Evals & Optimisation – Build and Measure AI Agents",
+      "company": "LoveHack",
+      "title": "FRONTIER//26",
       "location": "Online",
-      "date": "17 days left",
+      "date": "18 days left",
       "posted_at": "2026-12-06",
-      "url": "https://unstop.com/hackathons/ofed-agent-engineering-hackathon-2026-data-evals-optimisation-build-and-measure-ai-agents-ofpeople-foundation-1840412",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
+      "url": "https://frontier26.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
     },
     {
       "id": "2eec4a71985b7cd8",
@@ -77270,6 +77191,18 @@
       "date": "18 days left",
       "posted_at": "2026-12-06",
       "url": "https://inceptrix-hackathon.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "bda3cae90ed8652a",
+      "kind": "hackathon",
+      "company": "cite & slayy",
+      "title": "SLAY HACKS",
+      "location": "Online",
+      "date": "19 days left",
+      "posted_at": "2026-12-06",
+      "url": "https://slayy-hacks.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
     },
@@ -77286,16 +77219,16 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "f5cd1460620e9f8e",
+      "id": "965c8aca757081cd",
       "kind": "hackathon",
-      "company": "LoveHack",
-      "title": "FRONTIER//26",
-      "location": "Online",
+      "company": "Madan Mohan Malaviya University of Technology",
+      "title": "Mantrastra",
+      "location": "Offline",
       "date": "19 days left",
       "posted_at": "2026-12-06",
-      "url": "https://frontier26.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
+      "url": "https://unstop.com/hackathons/mantrastra-techsrijan-27-madan-mohan-malaviya-university-of-technology-1810554",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
     },
     {
       "id": "a54c69395fa860ac",
@@ -77310,18 +77243,6 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "bda3cae90ed8652a",
-      "kind": "hackathon",
-      "company": "cite & slayy",
-      "title": "SLAY HACKS",
-      "location": "Online",
-      "date": "20 days left",
-      "posted_at": "2026-12-06",
-      "url": "https://slayy-hacks.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
       "id": "3844f52b4de3e742",
       "kind": "hackathon",
       "company": "Devfolio",
@@ -77332,6 +77253,18 @@
       "url": "https://chiangmai.devfolio.co",
       "source": "devfolio",
       "source_url": "https://devfolio.co/hackathons"
+    },
+    {
+      "id": "478f46fd65cd7f9c",
+      "kind": "hackathon",
+      "company": "GlobalInnovationLeague",
+      "title": "BioDiscovery: Exploring the Science of Life",
+      "location": "Online",
+      "date": "20 days left",
+      "posted_at": "2026-12-06",
+      "url": "https://biodiscovery.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
     },
     {
       "id": "4ec1d69ebce11430",
@@ -77346,14 +77279,38 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
-      "id": "965c8aca757081cd",
+      "id": "7988dafb2992c169",
       "kind": "hackathon",
-      "company": "Madan Mohan Malaviya University of Technology",
-      "title": "Mantrastra",
-      "location": "Offline",
+      "company": "GlobalInnovationLeague",
+      "title": "NeuroQuest - Exploring the Science of the Mind",
+      "location": "Online",
       "date": "20 days left",
       "posted_at": "2026-12-06",
-      "url": "https://unstop.com/hackathons/mantrastra-techsrijan-27-madan-mohan-malaviya-university-of-technology-1810554",
+      "url": "https://neuro-quest.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "7799ce5599957e92",
+      "kind": "hackathon",
+      "company": "Shail & Sharaf",
+      "title": "GenHacks",
+      "location": "Online",
+      "date": "20 days left",
+      "posted_at": "2026-12-06",
+      "url": "https://genhacks-open.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "1b68185eaeac9955",
+      "kind": "hackathon",
+      "company": "Ghanextech",
+      "title": "Ghanex End-Of-Year Buildathon 2026",
+      "location": "Online",
+      "date": "21 days left",
+      "posted_at": "2026-12-06",
+      "url": "https://unstop.com/hackathons/ghanex-end-of-year-buildathon-2026-ghanextech-1836017",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -77370,52 +77327,16 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
-      "id": "478f46fd65cd7f9c",
+      "id": "80af3094a0f9ccf8",
       "kind": "hackathon",
       "company": "GlobalInnovationLeague",
-      "title": "BioDiscovery: Exploring the Science of Life",
-      "location": "Online",
-      "date": "21 days left",
-      "posted_at": "2026-12-06",
-      "url": "https://biodiscovery.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
-      "id": "7988dafb2992c169",
-      "kind": "hackathon",
-      "company": "GlobalInnovationLeague",
-      "title": "NeuroQuest - Exploring the Science of the Mind",
-      "location": "Online",
-      "date": "21 days left",
-      "posted_at": "2026-12-06",
-      "url": "https://neuro-quest.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
-      "id": "7799ce5599957e92",
-      "kind": "hackathon",
-      "company": "Shail & Sharaf",
-      "title": "GenHacks",
-      "location": "Online",
-      "date": "21 days left",
-      "posted_at": "2026-12-06",
-      "url": "https://genhacks-open.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
-      "id": "1b68185eaeac9955",
-      "kind": "hackathon",
-      "company": "Ghanextech",
-      "title": "Ghanex End-Of-Year Buildathon 2026",
+      "title": "UrbanForge: Engineering Tomorrow's Cities",
       "location": "Online",
       "date": "22 days left",
       "posted_at": "2026-12-06",
-      "url": "https://unstop.com/hackathons/ghanex-end-of-year-buildathon-2026-ghanextech-1836017",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
+      "url": "https://urbanforge.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
     },
     {
       "id": "cc28aeec11acad62",
@@ -77430,18 +77351,6 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "80af3094a0f9ccf8",
-      "kind": "hackathon",
-      "company": "GlobalInnovationLeague",
-      "title": "UrbanForge: Engineering Tomorrow's Cities",
-      "location": "Online",
-      "date": "23 days left",
-      "posted_at": "2026-12-06",
-      "url": "https://urbanforge.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
       "id": "2f1d9466530eaaba",
       "kind": "hackathon",
       "company": "InteractUp",
@@ -77452,6 +77361,18 @@
       "url": "https://unstop.com/hackathons/interactup-nexus-national-hackathon-interactup-1828645",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "e6269f77b80bcb07",
+      "kind": "hackathon",
+      "company": "elite coders",
+      "title": "Global Open source competition (Elite Coders Winter of Code)",
+      "location": "Online",
+      "date": "25 days left",
+      "posted_at": "2026-12-06",
+      "url": "https://ecwoc.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
     },
     {
       "id": "97c3d98d2047b088",
@@ -77466,16 +77387,16 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
-      "id": "e6269f77b80bcb07",
+      "id": "97bff7d313390297",
       "kind": "hackathon",
-      "company": "elite coders",
-      "title": "Global Open source competition (Elite Coders Winter of Code)",
-      "location": "Online",
+      "company": "D.Y. Patil Ramrao Adik Institute of Technology (RAIT), Navi Mumbai",
+      "title": "Codesummit 3.0 – National Level Coding Competition",
+      "location": "Hybrid",
       "date": "26 days left",
       "posted_at": "2026-12-06",
-      "url": "https://ecwoc.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
+      "url": "https://unstop.com/hackathons/codesummit-30-national-level-coding-competition-dy-patil-ramrao-adik-institute-of-technology-rait-navi-mumbai-1844897",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
     },
     {
       "id": "bafea36a215be592",
@@ -77543,9 +77464,21 @@
       "company": "IITM",
       "title": "NOC Zero: Learn. Build. Fix.",
       "location": "Offline",
-      "date": "29 days left",
+      "date": "28 days left",
       "posted_at": "2026-12-06",
       "url": "https://unstop.com/hackathons/noc-zero-learn-build-fix-iitm-1834785",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "24fe1e89680f399f",
+      "kind": "hackathon",
+      "company": "Indian Institute of Technology (IIT), Madras",
+      "title": "NOC Zero: Learn. Build. Fix.",
+      "location": "Offline",
+      "date": "29 days left",
+      "posted_at": "2026-12-06",
+      "url": "https://unstop.com/hackathons/noc-zero-learn-build-fix-iit-madras-1836653",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -77574,14 +77507,14 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
-      "id": "24fe1e89680f399f",
+      "id": "a6be3b40f772c671",
       "kind": "hackathon",
-      "company": "Indian Institute of Technology (IIT), Madras",
-      "title": "NOC Zero: Learn. Build. Fix.",
-      "location": "Offline",
+      "company": "haX baby",
+      "title": "Clone Hackathon",
+      "location": "Online",
       "date": "30 days left",
       "posted_at": "2026-12-06",
-      "url": "https://unstop.com/hackathons/noc-zero-learn-build-fix-iit-madras-1836653",
+      "url": "https://unstop.com/hackathons/clone-hackathon-hax-baby-1838869",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -77598,14 +77531,14 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "a6be3b40f772c671",
+      "id": "0a550c9bcaad0248",
       "kind": "hackathon",
-      "company": "haX baby",
-      "title": "Clone Hackathon",
+      "company": "BuildVerse Community",
+      "title": "VERSEHACK 1.0 -Open Innovation Hackathon",
       "location": "Online",
       "date": "31 days left",
       "posted_at": "2026-12-06",
-      "url": "https://unstop.com/hackathons/clone-hackathon-hax-baby-1838869",
+      "url": "https://unstop.com/hackathons/versehack-10-open-innovation-hackathon-buildverse-community-1845342",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -77615,9 +77548,33 @@
       "company": "Hindustan Institute of Technology and Science (HITS), Chennai",
       "title": "Protothon 2k26",
       "location": "Offline",
-      "date": "33 days left",
+      "date": "32 days left",
       "posted_at": "2026-12-06",
       "url": "https://unstop.com/hackathons/protothon-2k26-hindustan-institute-of-technology-and-science-hits-chennai-1814983",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "736b628983875273",
+      "kind": "hackathon",
+      "company": "Code-A-Nova",
+      "title": "PROJECT ZERO 2027 | International 36-Hour Online Hackathon – From Zero to Startup",
+      "location": "Online",
+      "date": "34 days left",
+      "posted_at": "2026-12-06",
+      "url": "https://unstop.com/hackathons/project-zero-2027-international-36-hour-online-hackathon-from-zero-to-startup-code-a-nova-1846518",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "2ba7c60d86d1ddfe",
+      "kind": "hackathon",
+      "company": "Gyan Setu",
+      "title": "Build Setu 2026: National Prototype & AI Hackathon",
+      "location": "Online",
+      "date": "34 days left",
+      "posted_at": "2026-12-06",
+      "url": "https://unstop.com/hackathons/build-setu-2026-national-prototype-ai-hackathon-gyan-setu-1837448",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -77646,24 +77603,12 @@
       "source_url": "https://devfolio.co/hackathons"
     },
     {
-      "id": "2ba7c60d86d1ddfe",
-      "kind": "hackathon",
-      "company": "Gyan Setu",
-      "title": "Build Setu 2026: National Prototype & AI Hackathon",
-      "location": "Online",
-      "date": "35 days left",
-      "posted_at": "2026-12-06",
-      "url": "https://unstop.com/hackathons/build-setu-2026-national-prototype-ai-hackathon-gyan-setu-1837448",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
       "id": "06179ee9608ae2a8",
       "kind": "hackathon",
       "company": "Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi",
       "title": "Dunesday",
       "location": "Hybrid",
-      "date": "36 days left",
+      "date": "35 days left",
       "posted_at": "2026-12-06",
       "url": "https://unstop.com/hackathons/dunesday-igdtuw-delhi-1843390",
       "source": "unstop",
@@ -77675,7 +77620,7 @@
       "company": "GRAB THE TECH",
       "title": "GRAB THE TECH X The Code Vibes Hackathon 2026–27",
       "location": "Offline",
-      "date": "38 days left",
+      "date": "37 days left",
       "posted_at": "2026-12-06",
       "url": "https://unstop.com/hackathons/grab-the-tech-hackathon-2026-27-grab-the-tech-1842145",
       "source": "unstop",
@@ -77687,9 +77632,21 @@
       "company": "Devfolio",
       "title": "Techacks 5.0",
       "location": "Rajpura, India",
-      "date": "41 days left",
+      "date": "40 days left",
       "posted_at": "2026-12-06",
       "url": "https://techacks05.devfolio.co",
+      "source": "devfolio",
+      "source_url": "https://devfolio.co/hackathons"
+    },
+    {
+      "id": "87aaa3365df9c9e6",
+      "kind": "hackathon",
+      "company": "Devfolio",
+      "title": "GOA BUILDATHON 27",
+      "location": "India",
+      "date": "41 days left",
+      "posted_at": "2026-12-06",
+      "url": "https://goa-buildathon.devfolio.co",
       "source": "devfolio",
       "source_url": "https://devfolio.co/hackathons"
     },
@@ -77704,18 +77661,6 @@
       "url": "https://unstop.com/hackathons/genisys-esummit27-malaviya-national-institute-of-technology-mnit-jaipur-1833609",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "87aaa3365df9c9e6",
-      "kind": "hackathon",
-      "company": "Devfolio",
-      "title": "GOA BUILDATHON 27",
-      "location": "India",
-      "date": "42 days left",
-      "posted_at": "2026-12-06",
-      "url": "https://goa-buildathon.devfolio.co",
-      "source": "devfolio",
-      "source_url": "https://devfolio.co/hackathons"
     },
     {
       "id": "d2943a9d9895a8ab",
@@ -77738,6 +77683,30 @@
       "date": "44 days left",
       "posted_at": "2026-12-06",
       "url": "https://woc6.devfolio.co",
+      "source": "devfolio",
+      "source_url": "https://devfolio.co/hackathons"
+    },
+    {
+      "id": "95b87941bccaeb7f",
+      "kind": "hackathon",
+      "company": "M.H. Saboo Siddik College Of Engineering",
+      "title": "WEBATHON 3.0",
+      "location": "Hybrid",
+      "date": "45 days left",
+      "posted_at": "2026-12-06",
+      "url": "https://unstop.com/hackathons/webathon-30-mh-saboo-siddik-college-of-engineering-1842576",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "6b71f6fd35eadfb7",
+      "kind": "hackathon",
+      "company": "Devfolio",
+      "title": "DevNexus Vidisha",
+      "location": "Vidisha, India",
+      "date": "48 days left",
+      "posted_at": "2026-12-06",
+      "url": "https://devnexus-3.devfolio.co",
       "source": "devfolio",
       "source_url": "https://devfolio.co/hackathons"
     },
@@ -77766,16 +77735,16 @@
       "source_url": "https://devfolio.co/hackathons"
     },
     {
-      "id": "6b71f6fd35eadfb7",
+      "id": "21d1b68ee62a0df0",
       "kind": "hackathon",
-      "company": "Devfolio",
-      "title": "DevNexus Vidisha",
-      "location": "Vidisha, India",
-      "date": "49 days left",
+      "company": "National Institute of Technology (NIT), Rourkela",
+      "title": "AlgoUtsav 2027",
+      "location": "Hybrid",
+      "date": "48 days left",
       "posted_at": "2026-12-06",
-      "url": "https://devnexus-3.devfolio.co",
-      "source": "devfolio",
-      "source_url": "https://devfolio.co/hackathons"
+      "url": "https://unstop.com/hackathons/algoutsav-2027-nit-rourkela-1798284",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
     },
     {
       "id": "910b4226fb4c9056",
@@ -77786,18 +77755,6 @@
       "date": "49 days left",
       "posted_at": "2026-12-06",
       "url": "https://unstop.com/hackathons/kalpa-2026-deep-tech-hackathon-kairos-creative-1829531",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "21d1b68ee62a0df0",
-      "kind": "hackathon",
-      "company": "National Institute of Technology (NIT), Rourkela",
-      "title": "AlgoUtsav 2027",
-      "location": "Hybrid",
-      "date": "49 days left",
-      "posted_at": "2026-12-06",
-      "url": "https://unstop.com/hackathons/algoutsav-2027-nit-rourkela-1798284",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -77819,11 +77776,23 @@
       "company": "Devfolio",
       "title": "Health Hackathon 3.0",
       "location": "Kothri Kalan, India",
-      "date": "54 days left",
+      "date": "53 days left",
       "posted_at": "2026-12-06",
       "url": "https://health-hackathon.devfolio.co",
       "source": "devfolio",
       "source_url": "https://devfolio.co/hackathons"
+    },
+    {
+      "id": "b277587b786eeb74",
+      "kind": "hackathon",
+      "company": "AlGloryThm",
+      "title": "The Algo of Delhi 2026 – National Hackathon by AlGloryThm",
+      "location": "Offline",
+      "date": "54 days left",
+      "posted_at": "2026-12-06",
+      "url": "https://unstop.com/hackathons/the-algo-of-delhi-2026-national-hackathon-by-al-glory-thm-alglorythm-1817243",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
     },
     {
       "id": "8fc6a055eee7c960",
@@ -77838,18 +77807,6 @@
       "source_url": "https://devfolio.co/hackathons"
     },
     {
-      "id": "b277587b786eeb74",
-      "kind": "hackathon",
-      "company": "AlGloryThm",
-      "title": "The Algo of Delhi 2026 – National Hackathon by AlGloryThm",
-      "location": "Offline",
-      "date": "55 days left",
-      "posted_at": "2026-12-06",
-      "url": "https://unstop.com/hackathons/the-algo-of-delhi-2026-national-hackathon-by-al-glory-thm-alglorythm-1817243",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
       "id": "b5b6b5207571db00",
       "kind": "hackathon",
       "company": "Anna University (AU), Chennai",
@@ -77862,6 +77819,18 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
+      "id": "8511b89e52526ebd",
+      "kind": "hackathon",
+      "company": "Devfolio",
+      "title": "Hack Nexus 2027",
+      "location": "Nagpur, India",
+      "date": "55 days left",
+      "posted_at": "2026-12-06",
+      "url": "https://hack-nexus.devfolio.co",
+      "source": "devfolio",
+      "source_url": "https://devfolio.co/hackathons"
+    },
+    {
       "id": "9db5413e02aee418",
       "kind": "hackathon",
       "company": "Devfolio",
@@ -77872,6 +77841,18 @@
       "url": "https://makeathon-9.devfolio.co",
       "source": "devfolio",
       "source_url": "https://devfolio.co/hackathons"
+    },
+    {
+      "id": "4e23a3ed2402fd45",
+      "kind": "hackathon",
+      "company": "Interloop Consulting",
+      "title": "Interloop AI Hackathon",
+      "location": "Offline",
+      "date": "55 days left",
+      "posted_at": "2026-12-06",
+      "url": "https://unstop.com/hackathons/interloop-ai-hackathon-interloop-consulting-1842005",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
     },
     {
       "id": "d77850cd7bf47a22",
@@ -77898,18 +77879,6 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "8511b89e52526ebd",
-      "kind": "hackathon",
-      "company": "Devfolio",
-      "title": "Hack Nexus 2027",
-      "location": "Nagpur, India",
-      "date": "56 days left",
-      "posted_at": "2026-12-06",
-      "url": "https://hack-nexus.devfolio.co",
-      "source": "devfolio",
-      "source_url": "https://devfolio.co/hackathons"
-    },
-    {
       "id": "2afb96a361bd3904",
       "kind": "hackathon",
       "company": "Indian Institute of Technology Roorkee",
@@ -77918,18 +77887,6 @@
       "date": "56 days left",
       "posted_at": "2026-12-06",
       "url": "https://unstop.com/hackathons/dataforge-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1832285",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "4e23a3ed2402fd45",
-      "kind": "hackathon",
-      "company": "Interloop Consulting",
-      "title": "Interloop AI Hackathon",
-      "location": "Offline",
-      "date": "56 days left",
-      "posted_at": "2026-12-06",
-      "url": "https://unstop.com/hackathons/interloop-ai-hackathon-interloop-consulting-1842005",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -78035,11 +77992,143 @@
       "company": "Devfolio",
       "title": "Hacksprint 3.0",
       "location": "Various",
-      "date": "62 days left",
+      "date": "61 days left",
       "posted_at": "2026-12-06",
       "url": "https://hacksprint-3.devfolio.co",
       "source": "devfolio",
       "source_url": "https://devfolio.co/hackathons"
+    },
+    {
+      "id": "f9064a68d07e43cf",
+      "kind": "hackathon",
+      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
+      "title": "Craft N Code (Andhra Pradesh)",
+      "location": "Online",
+      "date": "61 days left",
+      "posted_at": "2026-12-06",
+      "url": "https://unstop.com/hackathons/craft-n-code-andhra-pradesh-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technol-1831381",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "a7e6506f101f598f",
+      "kind": "hackathon",
+      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
+      "title": "Craft N Code (Bihar)",
+      "location": "Online",
+      "date": "61 days left",
+      "posted_at": "2026-12-06",
+      "url": "https://unstop.com/hackathons/craft-n-code-bihar-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit--1831393",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "e4bcfb7f3bf4592c",
+      "kind": "hackathon",
+      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
+      "title": "Craft N Code (Delhi)",
+      "location": "Online",
+      "date": "61 days left",
+      "posted_at": "2026-12-06",
+      "url": "https://unstop.com/hackathons/craft-n-code-delhi-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit--1746233",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "608d8c4840365587",
+      "kind": "hackathon",
+      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
+      "title": "Craft N Code (Haryana)",
+      "location": "Online",
+      "date": "61 days left",
+      "posted_at": "2026-12-06",
+      "url": "https://unstop.com/hackathons/craft-n-code-haryana-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iii-1746142",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "58f01bb0fa1093e2",
+      "kind": "hackathon",
+      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
+      "title": "Craft N Code (Jharkhand)",
+      "location": "Online",
+      "date": "61 days left",
+      "posted_at": "2026-12-06",
+      "url": "https://unstop.com/hackathons/craft-n-code-jharkhand-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-i-1831390",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "3e4ada635d63a732",
+      "kind": "hackathon",
+      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
+      "title": "Craft N Code (Madhya Pradesh)",
+      "location": "Online",
+      "date": "61 days left",
+      "posted_at": "2026-12-06",
+      "url": "https://unstop.com/hackathons/craft-n-code-madhya-pradesh-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technol-1831389",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "8a4303e8a46de942",
+      "kind": "hackathon",
+      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
+      "title": "Craft N Code (Odisha)",
+      "location": "Offline",
+      "date": "61 days left",
+      "posted_at": "2026-12-06",
+      "url": "https://unstop.com/hackathons/craft-n-code-odisha-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-1773246",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "48f508a2a89b6056",
+      "kind": "hackathon",
+      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
+      "title": "Craft N Code (Punjab)",
+      "location": "Online",
+      "date": "61 days left",
+      "posted_at": "2026-12-06",
+      "url": "https://unstop.com/hackathons/craft-n-code-punjab-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-1831394",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "a893befbb20934fd",
+      "kind": "hackathon",
+      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
+      "title": "Craft N Code (Tamil Nadu)",
+      "location": "Online",
+      "date": "61 days left",
+      "posted_at": "2026-12-06",
+      "url": "https://unstop.com/hackathons/craft-n-code-tamil-nadu-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology--1746234",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "072041f211cf6bcd",
+      "kind": "hackathon",
+      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
+      "title": "Craft N Code (Telangana)",
+      "location": "Online",
+      "date": "61 days left",
+      "posted_at": "2026-12-06",
+      "url": "https://unstop.com/hackathons/craft-n-code-telangana-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-i-1746232",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "ac95873c81f396df",
+      "kind": "hackathon",
+      "company": "Christ College of Engineering, Irinjalakuda",
+      "title": "BeachHack Season 8",
+      "location": "Offline",
+      "date": "62 days left",
+      "posted_at": "2026-12-06",
+      "url": "https://unstop.com/hackathons/beachhack-season-8-christ-college-of-engineering-irinjalakuda-1759192",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
     },
     {
       "id": "dface47c81ecb069",
@@ -78054,138 +78143,6 @@
       "source_url": "https://devfolio.co/hackathons"
     },
     {
-      "id": "f9064a68d07e43cf",
-      "kind": "hackathon",
-      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
-      "title": "Craft N Code (Andhra Pradesh)",
-      "location": "Online",
-      "date": "62 days left",
-      "posted_at": "2026-12-06",
-      "url": "https://unstop.com/hackathons/craft-n-code-andhra-pradesh-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technol-1831381",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "a7e6506f101f598f",
-      "kind": "hackathon",
-      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
-      "title": "Craft N Code (Bihar)",
-      "location": "Online",
-      "date": "62 days left",
-      "posted_at": "2026-12-06",
-      "url": "https://unstop.com/hackathons/craft-n-code-bihar-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit--1831393",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "e4bcfb7f3bf4592c",
-      "kind": "hackathon",
-      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
-      "title": "Craft N Code (Delhi)",
-      "location": "Online",
-      "date": "62 days left",
-      "posted_at": "2026-12-06",
-      "url": "https://unstop.com/hackathons/craft-n-code-delhi-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit--1746233",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "608d8c4840365587",
-      "kind": "hackathon",
-      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
-      "title": "Craft N Code (Haryana)",
-      "location": "Online",
-      "date": "62 days left",
-      "posted_at": "2026-12-06",
-      "url": "https://unstop.com/hackathons/craft-n-code-haryana-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iii-1746142",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "58f01bb0fa1093e2",
-      "kind": "hackathon",
-      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
-      "title": "Craft N Code (Jharkhand)",
-      "location": "Online",
-      "date": "62 days left",
-      "posted_at": "2026-12-06",
-      "url": "https://unstop.com/hackathons/craft-n-code-jharkhand-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-i-1831390",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "3e4ada635d63a732",
-      "kind": "hackathon",
-      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
-      "title": "Craft N Code (Madhya Pradesh)",
-      "location": "Online",
-      "date": "62 days left",
-      "posted_at": "2026-12-06",
-      "url": "https://unstop.com/hackathons/craft-n-code-madhya-pradesh-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technol-1831389",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "8a4303e8a46de942",
-      "kind": "hackathon",
-      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
-      "title": "Craft N Code (Odisha)",
-      "location": "Offline",
-      "date": "62 days left",
-      "posted_at": "2026-12-06",
-      "url": "https://unstop.com/hackathons/craft-n-code-odisha-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-1773246",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "48f508a2a89b6056",
-      "kind": "hackathon",
-      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
-      "title": "Craft N Code (Punjab)",
-      "location": "Online",
-      "date": "62 days left",
-      "posted_at": "2026-12-06",
-      "url": "https://unstop.com/hackathons/craft-n-code-punjab-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-1831394",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "a893befbb20934fd",
-      "kind": "hackathon",
-      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
-      "title": "Craft N Code (Tamil Nadu)",
-      "location": "Online",
-      "date": "62 days left",
-      "posted_at": "2026-12-06",
-      "url": "https://unstop.com/hackathons/craft-n-code-tamil-nadu-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology--1746234",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "072041f211cf6bcd",
-      "kind": "hackathon",
-      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
-      "title": "Craft N Code (Telangana)",
-      "location": "Online",
-      "date": "62 days left",
-      "posted_at": "2026-12-06",
-      "url": "https://unstop.com/hackathons/craft-n-code-telangana-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-i-1746232",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "ac95873c81f396df",
-      "kind": "hackathon",
-      "company": "Christ College of Engineering, Irinjalakuda",
-      "title": "BeachHack Season 8",
-      "location": "Offline",
-      "date": "63 days left",
-      "posted_at": "2026-12-06",
-      "url": "https://unstop.com/hackathons/beachhack-season-8-christ-college-of-engineering-irinjalakuda-1759192",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
       "id": "a563acfc2d8b4834",
       "kind": "hackathon",
       "company": "Karunya Institute of Technology and Sciences (KITS), Coimbatore",
@@ -78196,6 +78153,30 @@
       "url": "https://unstop.com/hackathons/aurelion-20-international-ai-innovation-camp-and-hackathon-karunya-institute-of-technology-and-sciences-kits--1839104",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "40eba816a255c32f",
+      "kind": "hackathon",
+      "company": "TechHybr",
+      "title": "HackGround INDIA 2.0",
+      "location": "Offline",
+      "date": "68 days left",
+      "posted_at": "2026-12-06",
+      "url": "https://unstop.com/hackathons/hackground-india-20-techhybr-1839990",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "12a4a4599626679c",
+      "kind": "hackathon",
+      "company": "Devfolio",
+      "title": "CODERAVE 2.0",
+      "location": "Various",
+      "date": "69 days left",
+      "posted_at": "2026-12-06",
+      "url": "https://coderave-2.devfolio.co",
+      "source": "devfolio",
+      "source_url": "https://devfolio.co/hackathons"
     },
     {
       "id": "fa3df00625e243e9",
@@ -78210,36 +78191,12 @@
       "source_url": "https://devfolio.co/hackathons"
     },
     {
-      "id": "40eba816a255c32f",
-      "kind": "hackathon",
-      "company": "TechHybr",
-      "title": "HackGround INDIA 2.0",
-      "location": "Offline",
-      "date": "69 days left",
-      "posted_at": "2026-12-06",
-      "url": "https://unstop.com/hackathons/hackground-india-20-techhybr-1839990",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "12a4a4599626679c",
-      "kind": "hackathon",
-      "company": "Devfolio",
-      "title": "CODERAVE 2.0",
-      "location": "Various",
-      "date": "70 days left",
-      "posted_at": "2026-12-06",
-      "url": "https://coderave-2.devfolio.co",
-      "source": "devfolio",
-      "source_url": "https://devfolio.co/hackathons"
-    },
-    {
       "id": "608f819db0bbd078",
       "kind": "hackathon",
       "company": "Devfolio",
       "title": "Texus 2027",
       "location": "Chennai, India",
-      "date": "70 days left",
+      "date": "69 days left",
       "posted_at": "2026-12-06",
       "url": "https://texus27.devfolio.co",
       "source": "devfolio",
@@ -78275,7 +78232,7 @@
       "company": "Faculty of Engineering and Technology, Jain Deemed to be University",
       "title": "Inceptrix 3.0",
       "location": "Hybrid",
-      "date": "76 days left",
+      "date": "75 days left",
       "posted_at": "2026-12-06",
       "url": "https://unstop.com/hackathons/inceptrix-30-faculty-of-engineering-and-technology-jain-deemed-to-be-university-1794479",
       "source": "unstop",
@@ -78323,7 +78280,7 @@
       "company": "Devfolio",
       "title": "Diversion 2k27",
       "location": "Bidhannagar, India",
-      "date": "91 days left",
+      "date": "90 days left",
       "posted_at": "2026-12-06",
       "url": "https://diversion2k27.devfolio.co",
       "source": "devfolio",
@@ -79880,18 +79837,6 @@
       "source_url": "https://luma.com/discover"
     },
     {
-      "id": "d307b71de4686f34",
-      "kind": "event",
-      "company": "Luma",
-      "title": "Follow DC Data & AI Events Washington · Washington D.C. Data & AI Events! Managed by Data Community DC. www.dc2.org",
-      "location": "Global",
-      "date": "",
-      "posted_at": "2026-12-06",
-      "url": "/DC2?k=c",
-      "source": "luma",
-      "source_url": "https://luma.com/discover"
-    },
-    {
       "id": "a55b3bdcd72bf05f",
       "kind": "event",
       "company": "Luma",
@@ -79912,18 +79857,6 @@
       "date": "",
       "posted_at": "2026-12-06",
       "url": "/southparkcommons-events?k=c",
-      "source": "luma",
-      "source_url": "https://luma.com/discover"
-    },
-    {
-      "id": "d0a49f1be49b91d7",
-      "kind": "event",
-      "company": "Luma",
-      "title": "Follow STATION DC Washington · DC's newest tech hub - breaking down the barriers between government and tech.",
-      "location": "Global",
-      "date": "",
-      "posted_at": "2026-12-06",
-      "url": "/stationdc?k=c",
       "source": "luma",
       "source_url": "https://luma.com/discover"
     }
