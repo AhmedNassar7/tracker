@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-06T00:02:41Z",
+  "generated_at": "2026-12-06T07:31:18Z",
   "cards": [
     {
       "id": "internship-trend",
       "title": "This month",
-      "detail": "Internships down 28%",
+      "detail": "Internships down 26%",
       "filter": {
         "kind": "job",
         "levels": [
