@@ -4,41 +4,48 @@
     <title>tracker — Latin America Jobs</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>Software engineering jobs in Latin America tracker currently tracks.</description>
-    <lastBuildDate>Mon, 07 Dec 2026 08:05:25 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 21:54:16 GMT</lastBuildDate>
     <item>
       <title>Airbnb — Senior Software Engineer, Analytics Infrastructure</title>
       <link>https://careers.airbnb.com/positions/8263282?gh_jid=8263282</link>
       <guid isPermaLink="false">bfbb8fce7e758989</guid>
-      <description>Brazil · mid_level · 1d</description>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Brazil · mid_level · 0d</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Airbnb — Senior Software Engineer, Experimentation Interfaces</title>
       <link>https://careers.airbnb.com/positions/8325603?gh_jid=8325603</link>
       <guid isPermaLink="false">72ac8d3c4ca806ad</guid>
-      <description>Brazil · mid_level · 1d</description>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Brazil · mid_level · 0d</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Airbnb — Senior Software Engineer, Experimentation Platform</title>
       <link>https://careers.airbnb.com/positions/8334880?gh_jid=8334880</link>
       <guid isPermaLink="false">3f73add403fcfc1e</guid>
-      <description>Brazil · mid_level · 1d</description>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Brazil · mid_level · 0d</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Airbnb — Senior Software Engineer, Service Tools</title>
       <link>https://careers.airbnb.com/positions/8024057?gh_jid=8024057</link>
       <guid isPermaLink="false">3f45aa67818d87c7</guid>
-      <description>Brazil · mid_level · 1d</description>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Brazil · mid_level · 0d</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Airbnb — Software Engineer, Analytics Infrastructure</title>
       <link>https://careers.airbnb.com/positions/8263303?gh_jid=8263303</link>
       <guid isPermaLink="false">378ee75255b43b52</guid>
-      <description>Brazil · other · 1d</description>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Brazil · other · 0d</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Schneider Electric — Application Engineer EAE (EcoStruxure Automation Expert)</title>
+      <link>https://careers.se.com/jobs/143798</link>
+      <guid isPermaLink="false">d53b465256ce2a39</guid>
+      <description>San Luis Potosí, Mexico (Remote) · mid_level · 0d</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Elastic — Full Stack Technical Developer</title>
@@ -139,27 +146,6 @@
       <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Schneider Electric — Application Engineer EAE (EcoStruxure Automation Expert)</title>
-      <link>https://careers.se.com/jobs/143798</link>
-      <guid isPermaLink="false">d53b465256ce2a39</guid>
-      <description>San Luis Potosí, Mexico (Remote) · mid_level · 12d</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>SumUp — Android Engineer</title>
-      <link>https://sumup.com/careers/positions/8348937002?gh_jid=8348937002</link>
-      <guid isPermaLink="false">c45e139aadd48b12</guid>
-      <description>São Paulo, São Paulo, Brazil · other · 12d</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>ClickHouse — Cloud Data Infrastructure Engineer</title>
-      <link>https://jobs.ashbyhq.com/clickhouse/b8799d90-9d53-40c7-be9b-6fb9cc061be0</link>
-      <guid isPermaLink="false">5313a15e28d02fb2</guid>
-      <description>NAMER and LatAm · other · 17d</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Kraken — Software Engineer II - Rust - Pro</title>
       <link>https://jobs.ashbyhq.com/kraken.com/225dd840-3938-4fe4-84cd-cca280efafc2</link>
       <guid isPermaLink="false">9d0a1938942f6b04</guid>
@@ -188,13 +174,6 @@
       <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>SumUp — Software Engineer II - LatAm</title>
-      <link>https://sumup.com/careers/positions/8940482002?gh_jid=8940482002</link>
-      <guid isPermaLink="false">8e5b176dcf9b95fb</guid>
-      <description>Santiago, Chile · mid_level · 19d</description>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Lyft — Software Engineer Intern, Backend (Summer 2027 - Mexico)</title>
       <link>https://app.careerpuck.com/job-board/lyft/job/8767715002?gh_jid=8767715002</link>
       <guid isPermaLink="false">06c7ae5c9f6f65f4</guid>
@@ -217,13 +196,6 @@
     </item>
     <item>
       <title>Amazon — Software Development Engineer II, Amazon 1P Lending</title>
-      <link>https://www.amazon.jobs/en/jobs/10596122/software-development-engineer-ii-amazon-1p-lending</link>
-      <guid isPermaLink="false">09d9e3d6abe4ee4f</guid>
-      <description>Sao Paulo, Sao Paulo, BRA · mid_level · 33d</description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Amazon — Software Development Engineer II, Amazon 1P Lending</title>
       <link>https://www.amazon.jobs/en/jobs/10596123/software-development-engineer-ii-amazon-1p-lending</link>
       <guid isPermaLink="false">c55f5a2c4cb392f7</guid>
       <description>Sao Paulo, Sao Paulo, BRA · mid_level · 33d</description>
@@ -233,6 +205,13 @@
       <title>Amazon — Software Development Engineer II, Amazon 1P Lending</title>
       <link>https://www.amazon.jobs/en/jobs/10596121/software-development-engineer-ii-amazon-1p-lending</link>
       <guid isPermaLink="false">b54ce4de6e474d1c</guid>
+      <description>Sao Paulo, Sao Paulo, BRA · mid_level · 33d</description>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Amazon — Software Development Engineer II, Amazon 1P Lending</title>
+      <link>https://www.amazon.jobs/en/jobs/10596122/software-development-engineer-ii-amazon-1p-lending</link>
+      <guid isPermaLink="false">09d9e3d6abe4ee4f</guid>
       <description>Sao Paulo, Sao Paulo, BRA · mid_level · 33d</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
     </item>
@@ -329,23 +308,10 @@
     </item>
     <item>
       <title>Amazon — Software Development Engineer, Amazon 1P Credito</title>
-      <link>https://www.amazon.jobs/en/jobs/10499422/software-development-engineer-amazon-1p-credito</link>
-      <guid isPermaLink="false">a4968370574bd1fd</guid>
-      <description>Sao Paulo, Sao Paulo, BRA · unknown · 117d</description>
-      <pubDate>Wed, 12 Aug 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Amazon — Software Development Engineer, Amazon 1P Credito</title>
       <link>https://www.amazon.jobs/en/jobs/10499417/software-development-engineer-amazon-1p-credito</link>
       <guid isPermaLink="false">0e75b261035994f9</guid>
       <description>Sao Paulo, Sao Paulo, BRA · unknown · 117d</description>
       <pubDate>Wed, 12 Aug 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Mastercard — Vice President, Software Engineering</title>
-      <link>https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Mexico-City-Mexico/Vice-President--Software-Engineering_R-296010-1</link>
-      <guid isPermaLink="false">4c089d4cdc6f3384</guid>
-      <description>Mexico City, Mexico · mid_level · 3d</description>
     </item>
   </channel>
 </rss>
