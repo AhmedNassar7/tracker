@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T21:51:23Z",
+ "generated_at": "2026-12-08T07:40:24Z",
  "entries": {
   "/DC2?k=c": {
    "alive": true,
@@ -16,6 +16,26 @@
   "/deepmind?k=c": {
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
+  },
+  "/frontiertower?k=c": {
+   "alive": true,
+   "at": "2026-12-08T07:40:24Z"
+  },
+  "/genai-sf?k=c": {
+   "alive": true,
+   "at": "2026-12-08T07:40:24Z"
+  },
+  "/jpm-healthcare-conference?k=c": {
+   "alive": true,
+   "at": "2026-12-08T07:40:24Z"
+  },
+  "/sf-hackersquad?k=c": {
+   "alive": true,
+   "at": "2026-12-08T07:40:24Z"
+  },
+  "/sf-hardware-meetup?k=c": {
+   "alive": true,
+   "at": "2026-12-08T07:40:24Z"
   },
   "/southparkcommons-events?k=c": {
    "alive": true,
@@ -149,10 +169,6 @@
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
   },
-  "https://305veteransnov2026.devpost.com/": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
-  },
   "https://abap.bettercode.eu": {
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
@@ -197,10 +213,6 @@
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
   },
-  "https://accountable-agents.devpost.com/": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
-  },
   "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Software-Development-Engineer-3_R173822": {
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
@@ -216,10 +228,6 @@
   "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Software-Development-Engineer-3_R173715": {
    "alive": true,
    "at": "2026-12-05T17:57:30Z"
-  },
-  "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Software-Development-Engineer-3_R173717": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
   },
   "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/Senior-Software-Development-Engineer_R171470": {
    "alive": true,
@@ -344,10 +352,6 @@
   "https://amazon.jobs/en/jobs/10558915/software-development-engineer-i-annapurna-labs-early-career-2027?utm_source=Simplify&ref=Simplify": {
    "alive": true,
    "at": "2026-12-07T21:50:43Z"
-  },
-  "https://amazon.jobs/en/jobs/10559746/software-development-engineer-intern-summer-2027-usa-amazon-dedicated-cloud-adc?utm_source=Simplify&ref=Simplify": {
-   "alive": true,
-   "at": "2026-11-30T22:30:06Z"
   },
   "https://amazon.jobs/en/jobs/10565667/software-development-engineer-intern-aws-database-2027-us?utm_source=Simplify&ref=Simplify": {
    "alive": true,
@@ -545,10 +549,6 @@
    "alive": true,
    "at": "2026-12-01T11:45:21Z"
   },
-  "https://apply.careers.microsoft.com/careers/job/1970393557037859?utm_source=Simplify&ref=Simplify": {
-   "alive": true,
-   "at": "2026-11-30T22:30:06Z"
-  },
   "https://apply.careers.microsoft.com/careers/job/1970393557040333": {
    "alive": true,
    "at": "2026-12-07T21:50:43Z"
@@ -576,6 +576,10 @@
   "https://apply.careers.microsoft.com/careers/job/1970393557097217": {
    "alive": true,
    "at": "2026-12-07T21:50:43Z"
+  },
+  "https://apply.careers.microsoft.com/careers/job/1970393557114913": {
+   "alive": true,
+   "at": "2026-12-08T07:40:06Z"
   },
   "https://apply.careers.microsoft.com/careers/job/1970393557114913?utm_source=Simplify&ref=Simplify": {
    "alive": true,
@@ -3373,10 +3377,6 @@
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
   },
-  "https://boards.greenhouse.io/spacex/jobs/8962666002?gh_jid=8962666002": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
-  },
   "https://boards.greenhouse.io/spacex/jobs/8962668002?gh_jid=8962668002": {
    "alive": true,
    "at": "2026-12-02T10:48:40Z"
@@ -4013,6 +4013,10 @@
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
   },
+  "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/352642": {
+   "alive": true,
+   "at": "2026-12-08T07:40:06Z"
+  },
   "https://careers.qualcomm.com/careers/job/446720740525": {
    "alive": true,
    "at": "2026-12-07T21:50:43Z"
@@ -4172,10 +4176,6 @@
   "https://careers.roblox.com/jobs/8052466?gh_jid=8052466": {
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
-  },
-  "https://careers.roblox.com/jobs/8056362?gh_jid=8056362": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
   },
   "https://careers.roblox.com/jobs/8072244?gh_jid=8072244": {
    "alive": true,
@@ -4937,10 +4937,6 @@
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
   },
-  "https://careers.se.com/jobs/136822": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
-  },
   "https://careers.se.com/jobs/136856": {
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
@@ -5008,10 +5004,6 @@
   "https://careers.se.com/jobs/138810": {
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
-  },
-  "https://careers.se.com/jobs/139063": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
   },
   "https://careers.se.com/jobs/139411": {
    "alive": true,
@@ -5161,6 +5153,10 @@
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
   },
+  "https://careers.se.com/jobs/149894": {
+   "alive": true,
+   "at": "2026-12-08T07:40:24Z"
+  },
   "https://careers.se.com/jobs/149973": {
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
@@ -5193,6 +5189,10 @@
    "alive": true,
    "at": "2026-12-06T23:20:15Z"
   },
+  "https://careers.se.com/jobs/154374": {
+   "alive": true,
+   "at": "2026-12-08T07:40:24Z"
+  },
   "https://careers.se.com/jobs/156000": {
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
@@ -5205,9 +5205,13 @@
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
   },
+  "https://circuitbreak-2026.devpost.com/": {
+   "alive": true,
+   "at": "2026-12-08T07:40:24Z"
+  },
   "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Boulder-Colorado-US/Site-Reliability-Engineer-II--Full-Time----United-States_2027109": {
    "alive": true,
-   "at": "2026-12-07T08:03:07Z"
+   "at": "2026-12-08T07:40:06Z"
   },
   "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bratislava-Slovakia/Senior-Software-Engineer---Webex-Native-Client_2028676": {
    "alive": true,
@@ -5315,7 +5319,7 @@
   },
   "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/San-Jose-California-US/Software-Engineer-II--Full-Time----United-States-CX-Engineering_2032332": {
    "alive": true,
-   "at": "2026-12-07T08:03:07Z"
+   "at": "2026-12-08T07:40:06Z"
   },
   "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Stockholm-Sweden/Software-Engineer_2020686": {
    "alive": true,
@@ -5332,10 +5336,6 @@
   "https://code-for-change-global.devpost.com/": {
    "alive": true,
    "at": "2026-12-01T11:46:11Z"
-  },
-  "https://code-for-dfw.devpost.com/": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
   },
   "https://code-for-humanity.devpost.com/": {
    "alive": true,
@@ -6153,6 +6153,10 @@
    "alive": true,
    "at": "2026-12-07T21:50:43Z"
   },
+  "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/341695": {
+   "alive": true,
+   "at": "2026-12-08T07:40:06Z"
+  },
   "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348196": {
    "alive": true,
    "at": "2026-12-03T13:20:01Z"
@@ -6385,6 +6389,10 @@
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
   },
+  "https://expedia.wd108.myworkdayjobs.com/private/job/India---Gurgaon/Principal-Software-Development-Engineer--GenAI-Platform_R-109400-2": {
+   "alive": true,
+   "at": "2026-12-08T07:40:24Z"
+  },
   "https://expedia.wd108.myworkdayjobs.com/private/job/UK---London/Applied-Science-Intern---PhD---2027---London_R-110737-2?utm_source=Simplify&ref=Simplify": {
    "alive": true,
    "at": "2026-12-07T21:50:43Z"
@@ -6521,6 +6529,10 @@
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
   },
+  "https://expedia.wd108.myworkdayjobs.com/search/job/India---Gurgaon/Principal-Software-Development-Engineer--GenAI-Platform_R-109400": {
+   "alive": true,
+   "at": "2026-12-08T07:40:24Z"
+  },
   "https://expedia.wd108.myworkdayjobs.com/search/job/India---Gurgaon/Senior-Software-Development-Engineer_R-111465": {
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
@@ -6607,7 +6619,7 @@
   },
   "https://explore.jobs.netflix.net/careers/job/790316431938": {
    "alive": true,
-   "at": "2026-12-06T23:19:33Z"
+   "at": "2026-12-08T07:40:06Z"
   },
   "https://explore.jobs.netflix.net/careers/job/790318904468": {
    "alive": true,
@@ -6696,10 +6708,6 @@
   "https://go.vansh.nyc/149?utm_source=github-vansh-ouckah": {
    "alive": true,
    "at": "2026-12-07T21:50:43Z"
-  },
-  "https://go.vansh.nyc/14C?utm_source=github-vansh-ouckah": {
-   "alive": true,
-   "at": "2026-11-30T22:30:06Z"
   },
   "https://go.vansh.nyc/14a?utm_source=github-vansh-ouckah": {
    "alive": true,
@@ -7289,10 +7297,6 @@
    "alive": true,
    "at": "2026-12-06T17:05:46Z"
   },
-  "https://hackathon-draft-32215.devpost.com/": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
-  },
   "https://hackathon-girls-who-code.devpost.com/": {
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
@@ -7332,6 +7336,10 @@
   "https://hacksussex-gamejam-2026.devpost.com/": {
    "alive": true,
    "at": "2026-12-06T07:28:47Z"
+  },
+  "https://hackthefashion-global-26.devpost.com/": {
+   "alive": true,
+   "at": "2026-12-08T07:40:24Z"
   },
   "https://hackthewaveform.devpost.com/": {
    "alive": true,
@@ -7473,10 +7481,6 @@
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
   },
-  "https://idealab-hacks.devpost.com/": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
-  },
   "https://img.shields.io/badge/-Apply-blue?style=for-the-badge": {
    "alive": true,
    "at": "2026-12-07T21:50:43Z"
@@ -7492,6 +7496,10 @@
   "https://in.indeed.com/viewjob?jk=6a768338145f0464": {
    "alive": true,
    "at": "2026-12-06T23:19:33Z"
+  },
+  "https://in.indeed.com/viewjob?jk=c1c85b8ea171e9d4": {
+   "alive": true,
+   "at": "2026-12-08T07:40:06Z"
   },
   "https://in.indeed.com/viewjob?jk=e3031154a8cf98bb": {
    "alive": true,
@@ -7636,6 +7644,14 @@
   "https://instacart.careers/job/?gh_jid=8448622": {
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
+  },
+  "https://instacart.careers/job/?gh_jid=8458413": {
+   "alive": true,
+   "at": "2026-12-08T07:40:24Z"
+  },
+  "https://instacart.careers/job/?gh_jid=8458414": {
+   "alive": true,
+   "at": "2026-12-08T07:40:24Z"
   },
   "https://it-security-summit.com/berlin": {
    "alive": true,
@@ -8236,6 +8252,10 @@
   "https://job-boards.greenhouse.io/anthropic/jobs/5500970008": {
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
+  },
+  "https://job-boards.greenhouse.io/anthropic/jobs/5504497008": {
+   "alive": true,
+   "at": "2026-12-08T07:40:24Z"
   },
   "https://job-boards.greenhouse.io/baidu/jobs/3391016": {
    "alive": true,
@@ -9377,10 +9397,6 @@
    "alive": true,
    "at": "2026-12-07T21:50:43Z"
   },
-  "https://jobs.apple.com/en-us/details/200676168/frontend-engineer-ee-p-is-t-early-career": {
-   "alive": true,
-   "at": "2026-11-30T22:30:06Z"
-  },
   "https://jobs.apple.com/en-us/details/200677279/sre-engineer": {
    "alive": true,
    "at": "2026-12-07T21:50:43Z"
@@ -9400,6 +9416,18 @@
   "https://jobs.apple.com/en-us/details/200682498/ai-ml-engineer-system-rf-data-ecosystem": {
    "alive": true,
    "at": "2026-12-06T23:19:33Z"
+  },
+  "https://jobs.apple.com/en-us/details/200685186/software-engineer-information-systems-technology": {
+   "alive": true,
+   "at": "2026-12-08T07:40:06Z"
+  },
+  "https://jobs.apple.com/en-us/details/200685188/software-engineer-information-systems-technology": {
+   "alive": true,
+   "at": "2026-12-08T07:40:06Z"
+  },
+  "https://jobs.apple.com/en-us/details/200686466/machine-learning-engineer-proactive": {
+   "alive": true,
+   "at": "2026-12-08T07:40:06Z"
   },
   "https://jobs.apple.com/en-us/details/200687151/core-os-software-engineer-usb4-thunderbolt": {
    "alive": true,
@@ -9485,10 +9513,6 @@
    "alive": true,
    "at": "2026-12-05T00:55:42Z"
   },
-  "https://jobs.apple.com/en-us/details/200693935/systems-software-engineer-human-interface-devices": {
-   "alive": true,
-   "at": "2026-11-30T22:30:06Z"
-  },
   "https://jobs.apple.com/en-us/details/200694037/machine-learning-engineering-intern-personal-agentic-search": {
    "alive": true,
    "at": "2026-12-07T21:50:43Z"
@@ -9517,13 +9541,9 @@
    "alive": true,
    "at": "2026-12-07T21:50:43Z"
   },
-  "https://jobs.apple.com/en-us/details/200694513/software-development-engineer-vision-products-software": {
+  "https://jobs.apple.com/en-us/details/200694595/wireless-bluetooth-software-engineer-wireless-technologies-ecosystems": {
    "alive": true,
-   "at": "2026-11-30T22:30:06Z"
-  },
-  "https://jobs.apple.com/en-us/details/200694656/machine-learning-researcher-agentic-post-training-for-on-device-models": {
-   "alive": true,
-   "at": "2026-11-30T22:30:06Z"
+   "at": "2026-12-08T07:40:06Z"
   },
   "https://jobs.apple.com/en-us/details/200694682/software-engineer-data-ai-data-platforms": {
    "alive": true,
@@ -9997,6 +10017,14 @@
    "alive": true,
    "at": "2026-12-07T21:50:43Z"
   },
+  "https://jobs.apple.com/en-us/details/200698235/software-engineer-production-systems": {
+   "alive": true,
+   "at": "2026-12-08T07:40:06Z"
+  },
+  "https://jobs.apple.com/en-us/details/200698391/hardware-systems-validation-test-automation-engineer": {
+   "alive": true,
+   "at": "2026-12-08T07:40:06Z"
+  },
   "https://jobs.ashbyhq.com/ElevenLabs/0547cf3a-856f-4db2-8307-73db634c4096": {
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
@@ -10052,14 +10080,6 @@
   "https://jobs.ashbyhq.com/ElevenLabs/c7d59014-b918-4c15-ae33-79f5c9f2cf9f": {
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
-  },
-  "https://jobs.ashbyhq.com/ElevenLabs/ce3d5a59-fb8c-482b-bc3f-60e44576c5e0": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
-  },
-  "https://jobs.ashbyhq.com/ElevenLabs/e4e0450f-d139-4f8e-b210-2f326a680d90": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
   },
   "https://jobs.ashbyhq.com/ElevenLabs/e6924f60-c8cc-42b3-9d05-2442ec30e12d": {
    "alive": true,
@@ -10641,10 +10661,6 @@
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
   },
-  "https://jobs.ashbyhq.com/kraken.com/9a798851-3fb0-42ff-9b0c-4c116bfb6e47": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
-  },
   "https://jobs.ashbyhq.com/kraken.com/b2a32764-7b75-4c6d-a45a-58b7af0887ad": {
    "alive": true,
    "at": "2026-12-01T11:46:11Z"
@@ -11008,10 +11024,6 @@
   "https://jobs.ashbyhq.com/notion/297b4ece-765f-4eea-b1b8-46057cb6501f": {
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
-  },
-  "https://jobs.ashbyhq.com/notion/2b587e66-deac-421a-a824-9415ba78b5a7": {
-   "alive": true,
-   "at": "2026-11-30T22:30:06Z"
   },
   "https://jobs.ashbyhq.com/notion/3979a6f5-2abb-447b-bd3a-0565b06bae24": {
    "alive": true,
@@ -11521,10 +11533,6 @@
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
   },
-  "https://jobs.ashbyhq.com/openai/88654e7f-4e23-4e75-8e54-18c10d09b093": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
-  },
   "https://jobs.ashbyhq.com/openai/88e65467-7e19-4164-a1de-1d49d3f2dd52": {
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
@@ -11780,10 +11788,6 @@
   "https://jobs.ashbyhq.com/openai/ed9255f0-981f-49e9-8b01-9fd203141929": {
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
-  },
-  "https://jobs.ashbyhq.com/openai/eefeb527-4e36-432e-a787-88e4672e29e1": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
   },
   "https://jobs.ashbyhq.com/openai/f3f3ba4c-cc37-44fe-a8b1-5aa4553c3092": {
    "alive": true,
@@ -12928,6 +12932,10 @@
   "https://jobs.elastic.co/jobs?gh_jid=8346209&gh_jid=8346209": {
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
+  },
+  "https://jobs.elastic.co/jobs?gh_jid=8350342&gh_jid=8350342": {
+   "alive": true,
+   "at": "2026-12-08T07:40:24Z"
   },
   "https://jobs.elastic.co/jobs?gh_jid=8352180&gh_jid=8352180": {
    "alive": true,
@@ -14173,6 +14181,10 @@
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
   },
+  "https://jobs.lever.co/spotify/65d6caca-6d7c-4049-8256-a128e0e7249e": {
+   "alive": true,
+   "at": "2026-12-08T07:40:24Z"
+  },
   "https://jobs.lever.co/spotify/785989a6-b219-43b1-92d9-750a67054f24": {
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
@@ -14187,7 +14199,7 @@
   },
   "https://jobs.lever.co/spotify/9899871a-4307-4367-9f74-039569d7a650": {
    "alive": true,
-   "at": "2026-12-06T23:20:15Z"
+   "at": "2026-12-08T07:40:24Z"
   },
   "https://jobs.lever.co/spotify/99bb307d-40e7-4559-ab85-a7fbe6c9093f": {
    "alive": true,
@@ -14332,10 +14344,6 @@
   "https://jobs.smartrecruiters.com/ValU1/743999993459635": {
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
-  },
-  "https://jobs.smartrecruiters.com/Wise/744000162609551": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
   },
   "https://jobs.smartrecruiters.com/Wise/744000162755434": {
    "alive": true,
@@ -14619,7 +14627,7 @@
   },
   "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Arlington-Virginia/Software-Engineer-II---Blockchain_R-290740": {
    "alive": true,
-   "at": "2026-12-07T08:03:07Z"
+   "at": "2026-12-08T07:40:06Z"
   },
   "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Dublin-Ireland-One-South-CountyInactive/Principal--Platform-Architecture_R-295475": {
    "alive": true,
@@ -14640,10 +14648,6 @@
   "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Harrogate-England-Vocalink/Manager--Site-Reliability-Engineering_R-284575-1": {
    "alive": true,
    "at": "2026-12-01T11:46:11Z"
-  },
-  "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Lisbon-Portugal-DeHouse/Senior-Software-Engineer_R-290748": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
   },
   "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Mexico-City-Mexico/Senior-Cloud-Platform-Engineer_R-287260": {
    "alive": true,
@@ -14675,7 +14679,11 @@
   },
   "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/OFallon-Missouri/Software-Engineer-II_R-290657": {
    "alive": true,
-   "at": "2026-12-07T08:03:07Z"
+   "at": "2026-12-08T07:40:06Z"
+  },
+  "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/OFallon-Missouri/Software-Engineer-II_R-294519": {
+   "alive": true,
+   "at": "2026-12-08T07:40:06Z"
   },
   "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Engineering-Manager---Software-Engineering_R-293579": {
    "alive": true,
@@ -14688,10 +14696,6 @@
   "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Software-Engineer---Full-Stack_R-289580": {
    "alive": true,
    "at": "2026-12-01T11:46:11Z"
-  },
-  "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Software-Engineer---Java-Spring-Boot--Kafka-and-Event-Driven-Architecture_R-294147": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
   },
   "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Software-Engineer--Connex-_R-295709": {
    "alive": true,
@@ -14757,10 +14761,6 @@
    "alive": true,
    "at": "2026-12-07T08:03:32Z"
   },
-  "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Senior-Software-Engineer_R-290391": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
-  },
   "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Senior-Software-Engineer_R-291731": {
    "alive": true,
    "at": "2026-12-01T11:46:11Z"
@@ -14780,10 +14780,6 @@
   "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Senior-Vice-President--Software-Engineering---Authentication_R-293272-1": {
    "alive": true,
    "at": "2026-12-02T10:48:40Z"
-  },
-  "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Software-Engineer-II_R-293529": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
   },
   "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Software-Engineer-I_R-293577-1": {
    "alive": true,
@@ -14869,10 +14865,6 @@
    "alive": true,
    "at": "2026-12-05T17:57:30Z"
   },
-  "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Solution-Architect---ISV-for-AI-Infra_JR2019425-1": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
-  },
   "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/France-Remote/Senior-Software-and-System-Architect_JR1997578": {
    "alive": true,
    "at": "2026-12-07T08:03:32Z"
@@ -14909,25 +14901,9 @@
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
   },
-  "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/Senior-Infrastructure-Manufacture-Engineer_JR2030085": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
-  },
   "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/Senior-Systems-Software-Engineer_JR2021126": {
    "alive": true,
    "at": "2026-12-01T11:46:11Z"
-  },
-  "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Raanana/Senior-SONiC-Software-Engineer---Python_JR2014087": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
-  },
-  "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Raanana/Senior-Software-Engineer---SONiC-Design-Group_JR2008620": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
-  },
-  "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Raanana/Software-Design-Engineer---SONiC-Group_JR2005323": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
   },
   "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Raanana/Software-Engineer---SONiC-Verification_JR2022775": {
    "alive": true,
@@ -14944,18 +14920,6 @@
   "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Senior-Software-Developer_JR2004997": {
    "alive": true,
    "at": "2026-12-07T08:03:32Z"
-  },
-  "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Senior-Software-Engineer---Networking-Platforms--Diagnostics-Tools-and-Performance_JR2015633": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
-  },
-  "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Senior-Software-Engineer--BlueField-platform_JR2024932": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
-  },
-  "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Senior-Software-Engineer--DOCA-HBN_JR2028676": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
   },
   "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Senior-Software-Solutions-Architect--NVIS_JR2030791": {
    "alive": true,
@@ -14977,10 +14941,6 @@
    "alive": true,
    "at": "2026-12-01T11:46:11Z"
   },
-  "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-Infrastructure-ME-Test-Board-Manager_JR2030145": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
-  },
   "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-QA-Automation-Engineer--Network-Simulation-Platform_JR2030741": {
    "alive": true,
    "at": "2026-12-02T10:48:40Z"
@@ -14993,17 +14953,9 @@
    "alive": true,
    "at": "2026-12-06T23:20:15Z"
   },
-  "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-Software-Engineer--DOCA-SDK_JR2025266": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
-  },
   "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Software-Developer---Networking_JR2024804": {
    "alive": true,
    "at": "2026-12-01T11:46:11Z"
-  },
-  "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Software-Engineer--Cloud-Platforms_JR2025037": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
   },
   "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Software-Engineer--NIC-firmware_JR2030599": {
    "alive": true,
@@ -15213,10 +15165,6 @@
    "alive": true,
    "at": "2026-12-05T17:57:30Z"
   },
-  "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Remote/AI-Infrastructure-Engineer---NVIS_JR2030522": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
-  },
   "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Redmond/Compiler-Software-Engineering-Intern---Summer-2027_JR2028607?utm_source=Simplify&ref=Simplify": {
    "alive": true,
    "at": "2026-12-07T21:50:43Z"
@@ -15341,10 +15289,6 @@
    "alive": true,
    "at": "2026-12-07T08:03:32Z"
   },
-  "https://paypal.wd1.myworkdayjobs.com/jobs/job/Central-Singapore-Singapore/Software-Engineer_R0138956-1": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
-  },
   "https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Senior-Software-Engineer---Backend--Java--_R0137278": {
    "alive": true,
    "at": "2026-12-02T10:48:40Z"
@@ -15384,10 +15328,6 @@
   "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Sr-Staff-Software-Engineer_R0138913-1": {
    "alive": true,
    "at": "2026-12-02T10:48:40Z"
-  },
-  "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Staff-Software-Engineer--Backend-Python_R0138939": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
   },
   "https://paypal.wd1.myworkdayjobs.com/jobs/job/Tel-Aviv-Tel-Aviv-District-Israel/Sr-Backend-Developer_R0138303": {
    "alive": true,
@@ -15569,6 +15509,10 @@
    "alive": true,
    "at": "2026-12-01T11:46:11Z"
   },
+  "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-PMTS_JR370329": {
+   "alive": true,
+   "at": "2026-12-08T07:40:24Z"
+  },
   "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-SMTS_JR365940": {
    "alive": true,
    "at": "2026-12-02T10:48:40Z"
@@ -15597,9 +15541,9 @@
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
   },
-  "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/MTS-SMTS-LMTS--Software-Engineer_JR345413": {
+  "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-LMTS_JR338174": {
    "alive": true,
-   "at": "2026-11-30T22:30:48Z"
+   "at": "2026-12-08T07:40:24Z"
   },
   "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Member-of-Technical-Staff--Software-Engineering_JR356805": {
    "alive": true,
@@ -16473,10 +16417,6 @@
    "alive": true,
    "at": "2026-12-01T11:46:11Z"
   },
-  "https://unitytech.wd1.myworkdayjobs.com/unity/job/Brighton-United-Kingdom/Senior-Software-Engineer--Embedded-Android_JOBREQ-2616244": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
-  },
   "https://unitytech.wd1.myworkdayjobs.com/unity/job/Brighton-United-Kingdom/Senior-Software-Engineer--Embedded_JOBREQ-2616386": {
    "alive": true,
    "at": "2026-12-04T08:35:23Z"
@@ -16644,10 +16584,6 @@
   "https://unstop.com/hackathons/bitathon-2027-goa-institute-of-management-gim-goa-1842626": {
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
-  },
-  "https://unstop.com/hackathons/blackpanda-labs-ctf-2026-free-international-cybersecurity-competition-blackpandalabs-1825506": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
   },
   "https://unstop.com/hackathons/bot-folio-indian-institute-of-management-iim-kozhikode-kochi-campus-1837310": {
    "alive": true,
@@ -16901,10 +16837,6 @@
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
   },
-  "https://unstop.com/hackathons/java-coding-assessment-01-12-2026-aditya-university-1836060": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
-  },
   "https://unstop.com/hackathons/kairos-2027-kairos-2027-sathyabama-institute-of-science-and-technology-chennai-tamil-nadu-1832179": {
    "alive": true,
    "at": "2026-12-06T23:20:15Z"
@@ -16957,17 +16889,13 @@
    "alive": true,
    "at": "2026-12-02T10:48:40Z"
   },
-  "https://unstop.com/hackathons/openverse-26-campus-code-1821473": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
-  },
   "https://unstop.com/hackathons/operation-blackout-doomsday-protocol-ctf-operation-blackout-doomsday-protocol-ctf-exoquest-1841367": {
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
   },
-  "https://unstop.com/hackathons/parallax-hackathon-2026-invoqe-1826157": {
+  "https://unstop.com/hackathons/orbitx-premier-hackathon-by-cosmos-the-science-club-manipal-university-mu-jaipur-1801235": {
    "alive": true,
-   "at": "2026-11-30T22:30:48Z"
+   "at": "2026-12-08T07:40:24Z"
   },
   "https://unstop.com/hackathons/project-zero-2027-international-36-hour-online-hackathon-from-zero-to-startup-code-a-nova-1846518": {
    "alive": true,
@@ -17001,6 +16929,10 @@
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
   },
+  "https://unstop.com/hackathons/skillinf-app-design-challenge-2026-design-the-future-of-skillinf-skillinf-1849209": {
+   "alive": true,
+   "at": "2026-12-08T07:40:24Z"
+  },
   "https://unstop.com/hackathons/skyvex26-technocrats-institute-of-technology-1839159": {
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
@@ -17024,6 +16956,10 @@
   "https://unstop.com/hackathons/techfiesta27-pune-institute-of-computer-technology-pict-pune-1842625": {
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
+  },
+  "https://unstop.com/hackathons/technika-27-birla-institute-of-technology-bit-mesra-patna-campus-1848793": {
+   "alive": true,
+   "at": "2026-12-08T07:40:24Z"
   },
   "https://unstop.com/hackathons/the-algo-of-delhi-2026-national-hackathon-by-al-glory-thm-alglorythm-1817243": {
    "alive": true,
@@ -17237,10 +17173,6 @@
    "alive": true,
    "at": "2026-12-06T17:05:46Z"
   },
-  "https://whs-build.devpost.com/": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
-  },
   "https://wics-pava-idea-to-startup.devpost.com/": {
    "alive": true,
    "at": "2026-12-05T17:57:30Z"
@@ -17268,10 +17200,6 @@
   "https://workday.wd5.myworkdayjobs.com/Workday/job/Ireland-Dublin/Senior-Software-Engineer---Workday-Orchestrate-AI-Engineering_JR-0111998": {
    "alive": true,
    "at": "2026-12-04T17:55:46Z"
-  },
-  "https://workday.wd5.myworkdayjobs.com/Workday/job/Sweden-Stockholm/Sr-QA-Engineer---Sana_JR-0111740-1": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
   },
   "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-Home-Office/Account-Executive--Platform---Large-Enterprise-Diversified-Industries_JR-0111005": {
    "alive": true,
@@ -19953,6 +19881,10 @@
    "alive": true,
    "at": "2026-12-07T21:50:43Z"
   },
+  "https://www.amazon.jobs/en/jobs/10597235/software-development-engineer-aws-builder-acceleration": {
+   "alive": true,
+   "at": "2026-12-08T07:40:06Z"
+  },
   "https://www.amazon.jobs/en/jobs/10597286/software-development-engineer-aws-border-network-engineering": {
    "alive": true,
    "at": "2026-12-07T21:50:43Z"
@@ -20004,10 +19936,6 @@
   "https://www.amazon.jobs/en/jobs/10598128/software-development-engineer-ii-aws-secrets-management": {
    "alive": true,
    "at": "2026-12-07T21:50:43Z"
-  },
-  "https://www.amazon.jobs/en/jobs/10598335/software-development-engineer": {
-   "alive": true,
-   "at": "2026-11-30T22:30:06Z"
   },
   "https://www.amazon.jobs/en/jobs/10598335/software-development-engineer-device-ad-products": {
    "alive": true,
@@ -20829,6 +20757,10 @@
    "alive": true,
    "at": "2026-12-07T21:50:43Z"
   },
+  "https://www.amazon.jobs/en/jobs/10615106/software-development-engineer-ii-prime-benefits": {
+   "alive": true,
+   "at": "2026-12-08T07:40:06Z"
+  },
   "https://www.amazon.jobs/en/jobs/10615108/software-development-engineer-ii-prime-benefits": {
    "alive": true,
    "at": "2026-12-07T21:50:43Z"
@@ -21009,6 +20941,10 @@
    "alive": true,
    "at": "2026-12-07T21:50:43Z"
   },
+  "https://www.amazon.jobs/en/jobs/10619560/software-development-engineer-amazon-leo-e-commerce": {
+   "alive": true,
+   "at": "2026-12-08T07:40:06Z"
+  },
   "https://www.amazon.jobs/en/jobs/10619561/software-development-engineer-amazon-leo-e-commerce": {
    "alive": true,
    "at": "2026-12-07T21:50:43Z"
@@ -21173,6 +21109,26 @@
    "alive": true,
    "at": "2026-12-07T21:50:43Z"
   },
+  "https://www.amazon.jobs/en/jobs/10622720/software-development-engineer-region-reliability-engineering": {
+   "alive": true,
+   "at": "2026-12-08T07:40:06Z"
+  },
+  "https://www.amazon.jobs/en/jobs/10622799/software-development-engineer-us-adc-security": {
+   "alive": true,
+   "at": "2026-12-08T07:40:06Z"
+  },
+  "https://www.amazon.jobs/en/jobs/10622807/software-development-engineer-leo-manufacturing-software-systems": {
+   "alive": true,
+   "at": "2026-12-08T07:40:06Z"
+  },
+  "https://www.amazon.jobs/en/jobs/10622826/software-development-engineer-fintech-ledger-technology": {
+   "alive": true,
+   "at": "2026-12-08T07:40:06Z"
+  },
+  "https://www.amazon.jobs/en/jobs/10622919/software-development-engineer-device-os": {
+   "alive": true,
+   "at": "2026-12-08T07:40:06Z"
+  },
   "https://www.amazon.jobs/en/jobs/3136815/robotics-software-development-engineer-intern-2026-toronto": {
    "alive": true,
    "at": "2026-12-03T13:20:01Z"
@@ -21228,10 +21184,6 @@
   "https://www.amazon.jobs/en/jobs/3193935/software-development-engineer-amazon-books": {
    "alive": true,
    "at": "2026-12-07T21:50:43Z"
-  },
-  "https://www.amazon.jobs/en/jobs/3201597/software-development-engineer-atlas": {
-   "alive": true,
-   "at": "2026-11-30T22:30:06Z"
   },
   "https://www.amazon.jobs/en/jobs/3202055/software-development-engineer-ii-amazon-pay": {
    "alive": true,
@@ -21548,10 +21500,6 @@
   "https://www.coinbase.com/careers/positions/8177946?gh_jid=8177946": {
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
-  },
-  "https://www.coinbase.com/careers/positions/8193862?gh_jid=8193862": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
   },
   "https://www.coinbase.com/careers/positions/8204243?gh_jid=8204243": {
    "alive": true,
@@ -21889,10 +21837,6 @@
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
   },
-  "https://www.coupang.jobs/en/jobs/?gh_jid=8222501": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
-  },
   "https://www.coupang.jobs/en/jobs/?gh_jid=8236155": {
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
@@ -22060,6 +22004,10 @@
   "https://www.coupang.jobs/en/jobs/?gh_jid=8445746": {
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
+  },
+  "https://www.coupang.jobs/en/jobs/?gh_jid=8460992": {
+   "alive": true,
+   "at": "2026-12-08T07:40:24Z"
   },
   "https://www.developerweek.com": {
    "alive": true,
@@ -22399,7 +22347,7 @@
   },
   "https://www.mongodb.com/careers/job/?gh_jid=8107301": {
    "alive": true,
-   "at": "2026-12-06T23:20:15Z"
+   "at": "2026-12-08T07:40:24Z"
   },
   "https://www.mongodb.com/careers/job/?gh_jid=8122751": {
    "alive": true,
@@ -22989,10 +22937,6 @@
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
   },
-  "https://www.okta.com/company/careers/opportunity/8263825?gh_jid=8263825": {
-   "alive": true,
-   "at": "2026-11-30T22:30:48Z"
-  },
   "https://www.okta.com/company/careers/opportunity/8264443?gh_jid=8264443": {
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
@@ -23321,10 +23265,6 @@
    "alive": true,
    "at": "2026-12-04T08:34:37Z"
   },
-  "https://www.pinterestcareers.com/jobs/?gh_jid=7838577&utm_source=Simplify&ref=Simplify": {
-   "alive": true,
-   "at": "2026-11-30T22:30:06Z"
-  },
   "https://www.pinterestcareers.com/jobs/?gh_jid=7957635": {
    "alive": true,
    "at": "2026-12-03T13:20:44Z"
@@ -23377,10 +23317,6 @@
    "alive": true,
    "at": "2026-12-07T21:50:43Z"
   },
-  "https://www.pinterestcareers.com/jobs/?gh_jid=8140140&utm_source=Simplify&ref=Simplify": {
-   "alive": true,
-   "at": "2026-11-30T22:30:06Z"
-  },
   "https://www.pinterestcareers.com/jobs/?gh_jid=8162539": {
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
@@ -23429,6 +23365,10 @@
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
   },
+  "https://www.pinterestcareers.com/jobs/?gh_jid=8443043&utm_source=Simplify&ref=Simplify": {
+   "alive": true,
+   "at": "2026-12-08T07:40:06Z"
+  },
   "https://www.rsaconference.com/usa": {
    "alive": true,
    "at": "2026-12-07T21:51:23Z"
@@ -23452,10 +23392,6 @@
   "https://www.sharepointeurope.com": {
    "alive": true,
    "at": "2026-12-01T11:46:11Z"
-  },
-  "https://www.shopify.com/careers/applied-machine-learning-engineering-internships-summer-2027_1d6b9bb9-a132-4ad9-b33f-3e55d2cfc536?utm_source=Simplify&ref=Simplify": {
-   "alive": true,
-   "at": "2026-11-30T22:30:06Z"
   },
   "https://www.shopify.com/careers/can-software-engineering-internships-summer-2027_7ebb28da-0f4a-40ae-b41f-f5de60f3ca2a?utm_source=Simplify&ref=Simplify": {
    "alive": true,
@@ -23508,10 +23444,6 @@
   "https://zapply.jobs/l/d/amazon-26da23c5-c25b-4c2f-858e-3ff3bc0cf29b?s=gh-new-grad-jobs-2027": {
    "alive": true,
    "at": "2026-12-01T11:45:21Z"
-  },
-  "https://zapply.jobs/l/d/amazon-2b72be15-a4df-43a5-b980-44706e7c5f23?s=gh-internships-2027": {
-   "alive": true,
-   "at": "2026-11-30T22:30:06Z"
   },
   "https://zapply.jobs/l/d/amazon-2b72be15-a4df-43a5-b980-44706e7c5f23?s=gh-new-grad-software-engineering-jobs-2027": {
    "alive": true,
@@ -23617,6 +23549,10 @@
    "alive": true,
    "at": "2026-12-07T21:50:43Z"
   },
+  "https://zapply.jobs/l/d/bytedance-7672922348676647221?s=gh-new-grad-software-engineering-jobs-2027": {
+   "alive": true,
+   "at": "2026-12-08T07:40:06Z"
+  },
   "https://zapply.jobs/l/d/bytedance-7672922352988342533?s=gh-new-grad-software-engineering-jobs-2027": {
    "alive": true,
    "at": "2026-12-07T21:50:43Z"
@@ -23656,6 +23592,18 @@
   "https://zapply.jobs/l/d/bytedance-7714132455716948277?s=gh-new-grad-software-engineering-jobs-2027": {
    "alive": true,
    "at": "2026-12-07T21:50:43Z"
+  },
+  "https://zapply.jobs/l/d/bytedance-7714139341548554501?s=gh-internships-2027": {
+   "alive": true,
+   "at": "2026-12-08T07:40:06Z"
+  },
+  "https://zapply.jobs/l/d/bytedance-7714139341548554501?s=gh-new-grad-jobs-2027": {
+   "alive": true,
+   "at": "2026-12-08T07:40:06Z"
+  },
+  "https://zapply.jobs/l/d/bytedance-7714139341548554501?s=gh-new-grad-software-engineering-jobs-2027": {
+   "alive": true,
+   "at": "2026-12-08T07:40:06Z"
   },
   "https://zapply.jobs/l/d/bytedance-7714218114375764277?s=gh-new-grad-jobs-2027": {
    "alive": true,
@@ -23860,6 +23808,18 @@
   "https://zapply.jobs/l/d/greenhouse-roblox-8386080?s=gh-canada-jobs-2027": {
    "alive": true,
    "at": "2026-12-07T21:50:43Z"
+  },
+  "https://zapply.jobs/l/d/greenhouse-samsungsemiconductor-8227801003?s=gh-internships-2027": {
+   "alive": true,
+   "at": "2026-12-08T07:40:06Z"
+  },
+  "https://zapply.jobs/l/d/greenhouse-samsungsemiconductor-8227801003?s=gh-new-grad-jobs-2027": {
+   "alive": true,
+   "at": "2026-12-08T07:40:06Z"
+  },
+  "https://zapply.jobs/l/d/greenhouse-samsungsemiconductor-8227801003?s=gh-new-grad-software-engineering-jobs-2027": {
+   "alive": true,
+   "at": "2026-12-08T07:40:06Z"
   },
   "https://zapply.jobs/l/d/greenhouse-scaleai-4735665005?s=gh-new-grad-data-science-jobs-2027": {
    "alive": true,
