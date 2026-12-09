@@ -4,7 +4,14 @@
     <title>tracker — Middle East &amp; Africa Jobs</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>Software engineering jobs in Middle East &amp; Africa tracker currently tracks.</description>
-    <lastBuildDate>Wed, 09 Dec 2026 05:43:42 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:57:11 GMT</lastBuildDate>
+    <item>
+      <title>Scale AI — Site Reliability Engineer, AI Systems</title>
+      <link>https://job-boards.greenhouse.io/scaleai/jobs/4725133005</link>
+      <guid isPermaLink="false">3140dd684db37434</guid>
+      <description>Doha, Qatar · other · 0d</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Blabs — Senior Backend Engineer (Python)</title>
       <link>https://apply.workable.com/j/99B482550F</link>
@@ -46,27 +53,6 @@
       <guid isPermaLink="false">12166e867bb440ae</guid>
       <description>Riyadh, Saudi Arabia · other · 2d</description>
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Thndr — Senior Backend Engineer - Money Movements Squad</title>
-      <link>https://jobs.ashbyhq.com/thndr/a017ffae-eeb1-49a7-8842-f2339f220ce0</link>
-      <guid isPermaLink="false">424f85b36f7c8653</guid>
-      <description>Cairo Office · mid_level · 7d</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Thndr — Senior Backend Engineer - Experience squad</title>
-      <link>https://jobs.ashbyhq.com/thndr/3125ec5f-4ff3-4ed0-9b71-b69b5295159c</link>
-      <guid isPermaLink="false">5b6e6c8ba8b0679c</guid>
-      <description>Cairo Office · mid_level · 15d</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Thndr — Senior Backend Engineer - Feed Squad</title>
-      <link>https://jobs.ashbyhq.com/thndr/63a4b1b3-da9b-4501-88c1-4f635e519339</link>
-      <guid isPermaLink="false">850d5fd024f3366c</guid>
-      <description>Cairo Office · mid_level · 15d</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer</title>
@@ -440,13 +426,6 @@
       <pubDate>Thu, 10 Sep 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Axis — Senior Backend Software Engineer</title>
-      <link>https://axisapp.teamtailor.com/jobs/8326182-senior-backend-software-engineer</link>
-      <guid isPermaLink="false">fbcdf8f843792f85</guid>
-      <description>Cairo, Egypt · mid_level · 94d</description>
-      <pubDate>Sun, 06 Sep 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Axis — Senior SDET (Software Development Engineer in Test)</title>
       <link>https://axisapp.teamtailor.com/jobs/8326179-senior-sdet-software-development-engineer-in-test</link>
       <guid isPermaLink="false">f0c3cf6a15e3ca43</guid>
@@ -552,13 +531,6 @@
       <pubDate>Mon, 29 Jun 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Yassir — Senior Mobile IOS Engineer - Financial Services</title>
-      <link>https://jobs.lever.co/Yassir/8215b4ee-ee19-4498-956e-9a75b2400749</link>
-      <guid isPermaLink="false">4b0f8dde5d2fd69e</guid>
-      <description>Cairo, Egypt · mid_level · 163d</description>
-      <pubDate>Mon, 29 Jun 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Yassir — Staff Backend Engineer - Financial Services</title>
       <link>https://jobs.lever.co/Yassir/f10f9a15-5f80-4d12-8f38-3e933dd65893</link>
       <guid isPermaLink="false">27473a486425ce5a</guid>
@@ -569,7 +541,7 @@
       <title>Salesforce — Software Engineering Architect</title>
       <link>https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Software-Engineering-Architect_JR370610</link>
       <guid isPermaLink="false">bf3b5a502d0304cd</guid>
-      <description>Israel - Tel Aviv · mid_level · 0d</description>
+      <description>Israel - Tel Aviv · mid_level · 1d</description>
     </item>
   </channel>
 </rss>
