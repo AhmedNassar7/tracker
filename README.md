@@ -4,29 +4,29 @@
 
 <p align="center"><i>Software engineering jobs, internships, hackathons, and events — free, updated hourly.</i></p>
 
-[![Hourly Global Tech Roles PR](https://github.com/AhmedNassar7/tracker/actions/workflows/hourly-global-roles.yml/badge.svg)](https://github.com/AhmedNassar7/tracker/actions/workflows/hourly-global-roles.yml) [![CI](https://github.com/AhmedNassar7/tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/AhmedNassar7/tracker/actions/workflows/ci.yml) [![Deploy site](https://github.com/AhmedNassar7/tracker/actions/workflows/deploy-site.yml/badge.svg)](https://github.com/AhmedNassar7/tracker/actions/workflows/deploy-site.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Total opportunities 4383](https://img.shields.io/badge/Total%20opportunities-4383-brightgreen.svg)](data/README.md) [![Jobs 4090](https://img.shields.io/badge/Jobs-4090-16a34a.svg)](data/README.md#jobs) [![Last updated 2026-12-08](https://img.shields.io/badge/Last%20updated-2026--12--08-grey.svg)](LAST_UPDATED)
+[![Hourly Global Tech Roles PR](https://github.com/AhmedNassar7/tracker/actions/workflows/hourly-global-roles.yml/badge.svg)](https://github.com/AhmedNassar7/tracker/actions/workflows/hourly-global-roles.yml) [![CI](https://github.com/AhmedNassar7/tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/AhmedNassar7/tracker/actions/workflows/ci.yml) [![Deploy site](https://github.com/AhmedNassar7/tracker/actions/workflows/deploy-site.yml/badge.svg)](https://github.com/AhmedNassar7/tracker/actions/workflows/deploy-site.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Total opportunities 4370](https://img.shields.io/badge/Total%20opportunities-4370-brightgreen.svg)](data/README.md) [![Jobs 4076](https://img.shields.io/badge/Jobs-4076-16a34a.svg)](data/README.md#jobs) [![Last updated 2026-12-09](https://img.shields.io/badge/Last%20updated-2026--12--09-grey.svg)](LAST_UPDATED)
 
-[![Internship 260](https://img.shields.io/badge/Internship-260-22c55e.svg)](data/README.md#internship) [![Early Career 84](https://img.shields.io/badge/Early%20Career-84-0ea5e9.svg)](data/README.md#early-career) [![Mid-Level and Above 3746](https://img.shields.io/badge/Mid--Level%20and%20Above-3746-dc2626.svg)](data/README.md#mid-level-and-above) [![Hackathons 168](https://img.shields.io/badge/Hackathons-168-f59e0b.svg)](data/README.md#hackathons) [![Events 125](https://img.shields.io/badge/Events-125-8b5cf6.svg)](data/README.md#events)
+[![Internship 265](https://img.shields.io/badge/Internship-265-22c55e.svg)](data/README.md#internship) [![Early Career 80](https://img.shields.io/badge/Early%20Career-80-0ea5e9.svg)](data/README.md#early-career) [![Mid-Level and Above 3731](https://img.shields.io/badge/Mid--Level%20and%20Above-3731-dc2626.svg)](data/README.md#mid-level-and-above) [![Hackathons 168](https://img.shields.io/badge/Hackathons-168-f59e0b.svg)](data/README.md#hackathons) [![Events 126](https://img.shields.io/badge/Events-126-8b5cf6.svg)](data/README.md#events)
 
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB.svg?logo=python&logoColor=white)](scripts/) [![stdlib only](https://img.shields.io/badge/dependencies-stdlib%20only-informational.svg)](CLAUDE.md) [![Astro site](https://img.shields.io/badge/site-Astro%20%2B%20React-ff5d01.svg?logo=astro&logoColor=white)](site/)
 
-### 👉 [**Open the full list of 4383 opportunities**](data/README.md)
+### 👉 [**Open the full list of 4370 opportunities**](data/README.md)
 
 That page has everything: jobs, internships, hackathons, and events, each with a direct apply link. No account needed, just click and go.
 
 ## Snapshot
 
-_As of 2026-12-08._
+_As of 2026-12-09._
 
 | Category | Count | Link |
 |---|---:|---|
-| Internship | 260 | [View](data/README.md#internship) |
-| Early Career | 84 | [View](data/README.md#early-career) |
-| Mid-Level and Above | 3746 | [View](data/README.md#mid-level-and-above) |
-| **Jobs total** | **4090** | [View](data/README.md#jobs) |
+| Internship | 265 | [View](data/README.md#internship) |
+| Early Career | 80 | [View](data/README.md#early-career) |
+| Mid-Level and Above | 3731 | [View](data/README.md#mid-level-and-above) |
+| **Jobs total** | **4076** | [View](data/README.md#jobs) |
 | Hackathons | 168 | [View](data/README.md#hackathons) |
-| Events | 125 | [View](data/README.md#events) |
-| **Grand total** | **4383** | [View](data/README.md) |
+| Events | 126 | [View](data/README.md#events) |
+| **Grand total** | **4370** | [View](data/README.md) |
 
 ## Features
 
