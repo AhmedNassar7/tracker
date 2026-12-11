@@ -2056,10 +2056,20 @@ def main():
         max_workers=SHARED_HOST_WORKERS,
     ))
 
+    # Plain boards (newest-100 walk) in parallel as before. Search-text boards
+    # are long paced walks (~40-50 pages each); run them one after another
+    # afterwards, since Workday's throttle was observed to span tenants — three
+    # 1s-paced walks at once is 3 req/s, and only 1 req/s was seen to run clean.
     rows.extend(_run_concurrently(
         _fetch_workday_board,
-        [(host, site, company, workday_search.get((host, site), "")) for (host, site), company in sorted(workday.items())],
+        [(host, site, company, "") for (host, site), company in sorted(workday.items())
+         if (host, site) not in workday_search],
     ))
+    for (host, site), search_text in sorted(workday_search.items()):
+        try:
+            rows.extend(fetch_workday_jobs(host, site, workday[(host, site)], search_text=search_text))
+        except Exception as exc:
+            log_warn(f"Workday deep walk failed for {host}/{site}: {exc}")
     if workday:
         log_info(f"Fetched Workday postings from {len(workday)} discovered host(s)")
 

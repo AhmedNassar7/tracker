@@ -305,7 +305,8 @@ workday:
   - Mastercard | mastercard.wd1.myworkdayjobs.com | CorporateCareers        # 325 SWE results
   - Accenture | accenture.wd103.myworkdayjobs.com | accenturecareers        # verified 2026-09-10, 2000+ postings (IT-services consultancy — is_software_job() filters to the SWE rows)
   - Workday | workday.wd5.myworkdayjobs.com | Workday                       # 153 SWE results
-  - Valeo | valeo.wd3.myworkdayjobs.com | valeo_jobs                        # verified 2026-09-07, 1020 total incl. real Cairo posting (AI Engineer, AI4ALL)
+  - Valeo | valeo.wd3.myworkdayjobs.com | valeo_jobs | software             # verified 2026-09-07, 1020 total incl. real Cairo posting (AI Engineer, AI4ALL); search added 2026-12-11 — newest-100 missed 30+-day-old Cairo GISACC roles (REQ2025051662/REQ2025059081, also listed on matchmycv.valeo.com); "software" = 171 rows → 29 SWE incl. both
+  - PwC | pwc.wd3.myworkdayjobs.com | Global_Experienced_Careers | software   # verified 2026-12-11: experienced-hire site (3,634 open) — "software" = 797 rows → 92 SWE incl. ~50 Cairo ETIC roles (713444WD, 729621WD)
   - PwC | pwc.wd3.myworkdayjobs.com | Global_Campus_Careers                 # verified 2026-09-07, 83 total, real campus/early-career postings incl. Egypt (Cairo - ETIC)
   # Optional 4th field = search text, for a tenant too big for the default
   # newest-100 walk: narrows server-side and pages through every match (paced
