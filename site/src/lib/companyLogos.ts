@@ -79,6 +79,8 @@ const COMPANY_DOMAINS: Record<string, string> = {
   // Verified 2026-09-11 (content-confirmed, not just domain-resolves)
   cequens: "cequens.com", mozn: "mozn.ai", yassir: "yassir.com", trendyol: "trendyol.com",
   hala: "hala.com", accenture: "accenture.com", procore: "procore.com",
+  // Verified 2026-12-11
+  capgemini: "capgemini.com", hitachi: "hitachi.com",
   // More global tech
   valeo: "valeo.com",
   tesla: "tesla.com", spacex: "spacex.com", "palo alto networks": "paloaltonetworks.com",

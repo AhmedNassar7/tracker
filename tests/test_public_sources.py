@@ -950,6 +950,29 @@ def main():
         and wd_call_count == 2,
     ))
 
+    # A config line's 4th field (search text) filters server-side and walks
+    # past the default 5-page cap — Hitachi's tenant has 2,000+ open postings,
+    # so the newest 100 unfiltered rows are under a day of postings.
+    def wd_full_page(i):
+        return {"jobPostings": [
+            {"title": f"Software Engineer {i}-{j}", "locationsText": "Cairo, Egypt",
+             "postedOn": "Posted 18 Days Ago", "externalPath": f"/job/Cairo/SE_{i}_{j}"}
+            for j in range(20)
+        ]}
+    wd_search_pages = [wd_full_page(i) for i in range(7)] + [{"jobPostings": []}]
+    with patch.object(mod, "fetch_json_post", side_effect=wd_search_pages) as wd_search_mock, \
+            patch.object(mod, "WORKDAY_SEARCH_PAGE_DELAY_SECONDS", 0):
+        wd_search_rows = mod.fetch_workday_jobs("acme.wd1.myworkdayjobs.com", "acme", "Acme", search_text="software")
+        wd_search_payloads = [c.args[1] for c in wd_search_mock.call_args_list]
+    run("workday search_text filters server-side and walks past the default 5 pages", lambda: check(
+        "workday search walk",
+        len(wd_search_rows) == 140
+        and len(wd_search_payloads) == 8
+        and all(pl["searchText"] == "software" for pl in wd_search_payloads)
+        and wd_search_payloads[7]["offset"] == 140,
+        details=f"rows={len(wd_search_rows)} calls={len(wd_search_payloads)}",
+    ))
+
     run("workday posted-on parsing", lambda: check(
         "workday posted-on parsing",
         mod.parse_workday_posted_on("Posted Today") == "0d"
@@ -1006,7 +1029,9 @@ def main():
             "recruitera:\n  - paymob  # Cairo\n\n"
             "jibe:\n  - careers.se.com  # Schneider\n  - bareword  # no dot → rejected\n\n"
             "workday:\n  - Salesforce | salesforce.wd12.myworkdayjobs.com | External_Career_Site  # 527 SWE results\n"
-            "  - bad workday line with no pipes\n",
+            "  - Hitachi | hitachi.wd1.myworkdayjobs.com | hitachi | software  # 4th field = search text\n"
+            "  - bad workday line with no pipes\n"
+            "  - Too | many | pipes | in | this\n",
             encoding="utf-8",
         )
         with patch.object(mod, "ROOT", Path(tmp)):
@@ -1041,9 +1066,12 @@ def main():
         run("load extra job boards config parses jibe hosts and rejects a bare token", lambda: check(
             "jibe section parsed", boards["jibe"] == ["careers.se.com"], details=str(boards["jibe"]),
         ))
-        run("workday section parses 'Company | host | site' triples and skips malformed lines", lambda: check(
-            "workday triples parsed",
-            boards["workday"] == [("Salesforce", "salesforce.wd12.myworkdayjobs.com", "External_Career_Site")],
+        run("workday section parses 'Company | host | site [| search]' and skips malformed lines", lambda: check(
+            "workday lines parsed",
+            boards["workday"] == [
+                ("Salesforce", "salesforce.wd12.myworkdayjobs.com", "External_Career_Site", ""),
+                ("Hitachi", "hitachi.wd1.myworkdayjobs.com", "hitachi", "software"),
+            ],
             details=str(boards["workday"]),
         ))
         run("an inline '# comment' on a company line doesn't get folded into the token", lambda: check(

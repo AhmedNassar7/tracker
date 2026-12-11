@@ -875,6 +875,72 @@ def main():
         and apple_by_title["Machine Learning Engineer Internship - Cork"]["posted_at"] == "2026-09-07",
     ))
 
+    # The allowlist loader once kept a line's trailing "# why" comment as part
+    # of the name ("capgemini # bespoke wordpress …"), which never matched —
+    # Nokia/Vodafone/Orange/PwC/Capgemini were silently not allowlisted.
+    run("allowlist entries with an inline '# comment' load as the bare name", lambda: check(
+        "allowlist inline comments stripped",
+        {"capgemini", "nokia", "pwc"} <= set(fetch.ALLOWLIST)
+        and not any("#" in name for name in fetch.ALLOWLIST),
+        details=str([n for n in fetch.ALLOWLIST if "#" in n][:3]),
+    ))
+
+    # --- Capgemini (direct, keyless cg-jobstream-api job index) ---
+    def cg_row(job_id, title, location, country_code, experience_level, contract_type="Permanent", **extra):
+        row = {
+            "id": job_id, "title": title, "location": location, "country_code": country_code,
+            "experience_level": experience_level, "contract_type": contract_type, "status": "1",
+            "deleted_at": "", "indexed_at": "2026-11-26T10:00:00.000Z",
+            "description_stripped": "Build services in Java and Spring Boot on AWS.",
+        }
+        row.update(extra)
+        return row
+
+    capgemini_pages = {1: {"count": 7, "data": [
+        # No level word in the title -> Capgemini's own experience_level field.
+        cg_row("603172-en_US_SAPBTP", "Java Full Stack Engineer", "Cairo", "en-eg", "Experienced Professionals"),
+        # Localized student level + internship contract -> internship.
+        cg_row("700001-fr_FR_SAPBTP", "Stage - Développeur Java", "Paris", "fr-fr", "Etudiants/ Jeunes diplômés", "Stage"),
+        # Locale is country-first for Sweden; all-caps city gets title-cased.
+        cg_row("700002-en_GB_SAPBTP", "Software Engineer", "STOCKHOLM", "se-en", "Students/Graduates​"),
+        # Senior title -> dropped (SENIOR_TITLE_RE).
+        cg_row("700003-en_GB_SAPBTP", "Senior Software Engineer", "Cairo", "en-eg", "Experienced Professionals"),
+        # Executive level with no level word -> stays unknown -> dropped.
+        cg_row("700004-en_GB_SAPBTP", "Software Engineering Director", "Paris", "fr-fr", "Executives"),
+        # Not a software title -> dropped by ROLE_RE.
+        cg_row("700005-en_GB_SAPBTP", "Talent Acquisition Specialist", "Paris", "fr-fr", "Experienced Professionals"),
+        # Withdrawn from the index -> dropped.
+        cg_row("700006-en_GB_SAPBTP", "Java Developer", "Pune", "en-in", "Experienced Professionals", deleted_at="2026-12-01"),
+    ]}}
+    with patch.object(fetch, "_capgemini_page", side_effect=lambda page, _size: capgemini_pages.get(page, {"data": []})), \
+            patch.object(fetch, "ALLOWLIST", ["capgemini"]):
+        capgemini_rows = fetch.fetch_capgemini(max_pages=3)
+    cg_by_title = {r["title"]: r for r in capgemini_rows}
+    run("capgemini fetch uses its own job index, levels from experience_level, country from the locale code", lambda: check(
+        "capgemini direct fetch",
+        sorted(cg_by_title) == ["Java Full Stack Engineer", "Software Engineer", "Stage - Développeur Java"]
+        and all(r["source"] == "capgemini" and r["company"] == "Capgemini" for r in capgemini_rows)
+        and cg_by_title["Java Full Stack Engineer"]["level"] == "mid_level"
+        and cg_by_title["Java Full Stack Engineer"]["location"] == "Cairo, Egypt"
+        and cg_by_title["Java Full Stack Engineer"]["country"] == "Egypt"
+        and cg_by_title["Java Full Stack Engineer"]["region"] == "mena"
+        and cg_by_title["Java Full Stack Engineer"]["url"] == "https://www.capgemini.com/jobs/603172-en_US_SAPBTP/"
+        and cg_by_title["Java Full Stack Engineer"]["posted_at"] == "2026-11-26"
+        and "Java" in cg_by_title["Java Full Stack Engineer"].get("tech_tags", [])
+        and cg_by_title["Stage - Développeur Java"]["level"] == "internship"
+        and cg_by_title["Software Engineer"]["level"] == "new_grad"
+        and cg_by_title["Software Engineer"]["location"] == "Stockholm, Sweden",
+        details=str({t: (r["level"], r["location"]) for t, r in cg_by_title.items()}),
+    ))
+    run("capgemini locale codes map to countries (incl. bare and country-first forms)", lambda: check(
+        "capgemini locale -> country",
+        fetch._capgemini_country("en-in") == "India"
+        and fetch._capgemini_country("ar-sa") == "Saudi Arabia"
+        and fetch._capgemini_country("se-en") == "Sweden"
+        and fetch._capgemini_country("DE") == "Germany"
+        and fetch._capgemini_country("") == "",
+    ))
+
     arbeitsagentur_payload = {
         "ergebnisliste": [
             {

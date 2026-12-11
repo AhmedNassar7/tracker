@@ -34,6 +34,7 @@ import html
 import json
 import re
 import sys
+import time
 import traceback
 import urllib.error
 import urllib.request
@@ -1116,6 +1117,10 @@ def fetch_jibe_jobs(host):
     return jobs
 
 
+def _fetch_workday_board(host, site, company_name, search_text):
+    return fetch_workday_jobs(host, site, company_name, search_text=search_text)
+
+
 def fetch_smartrecruiters_jobs(company_slug, company_name):
     api_url = f"https://api.smartrecruiters.com/v1/companies/{company_slug}/postings?limit=100"
     try:
@@ -1180,6 +1185,17 @@ def parse_workday_posted_on(text):
 
 WORKDAY_LOCATION_COUNT_RE = re.compile(r"^\d+\s+locations?$", re.I)
 
+# A hand-seeded Workday line may carry a 4th field, a search term, for a
+# tenant too big for the default walk: the newest 100 rows of an unfiltered
+# board can be under a day of postings (Hitachi's group-wide tenant has 2,000+
+# open), so a role posted last week is never seen. With a search term the walk
+# narrows server-side and goes deeper — up to the whole result set. Workday
+# 429s a fast sequential walk (seen live after ~15 back-to-back pages, and
+# again when the per-job location lookups ran unpaced between pages), so every
+# request of a deep walk is paced; at 1s a 960-row walk ran clean.
+WORKDAY_SEARCH_MAX_PAGES = 60
+WORKDAY_SEARCH_PAGE_DELAY_SECONDS = 1.0
+
 
 def fetch_workday_job_locations(host, tenant, site, external_path):
     """Workday's job *listing* endpoint only ever gives a bare count like
@@ -1207,24 +1223,38 @@ def fetch_workday_job_locations(host, tenant, site, external_path):
     return locations
 
 
-def fetch_workday_jobs(host, site, company_name, max_pages=5, max_location_lookups=25):
+def fetch_workday_jobs(host, site, company_name, max_pages=5, max_location_lookups=25, search_text=""):
     """Page through the Workday CXS jobs API. The endpoint hard-caps `limit`
     at 20 per request (larger values 400), so wide coverage needs pagination
     rather than one big page like the other board fetchers use.
+
+    `search_text` (from a hand-seeded config line's 4th field) filters
+    server-side and switches to a deeper, paced walk — see
+    WORKDAY_SEARCH_MAX_PAGES.
     """
     tenant = host.split(".")[0]
     api_url = f"https://{host}/wday/cxs/{tenant}/{site}/jobs"
     page_size = 20
     location_lookups = 0
+    if search_text:
+        max_pages = max(max_pages, WORKDAY_SEARCH_MAX_PAGES)
 
     jobs = []
+    def pace():
+        if search_text:
+            time.sleep(WORKDAY_SEARCH_PAGE_DELAY_SECONDS)
+
     for page in range(max_pages):
-        payload = {"appliedFacets": {}, "limit": page_size, "offset": page * page_size, "searchText": ""}
+        if page:
+            pace()
+        payload = {"appliedFacets": {}, "limit": page_size, "offset": page * page_size, "searchText": search_text}
         try:
             result = fetch_json_post(api_url, payload)
         except Exception as exc:
             if page == 0:
                 log_warn(f"Workday fetch failed for {host}/{site}: {exc}")
+            elif search_text:
+                log_warn(f"Workday {host}/{site} search {search_text!r} stopped at page {page}: {exc}")
             break
 
         postings = result.get("jobPostings", [])
@@ -1242,6 +1272,7 @@ def fetch_workday_jobs(host, site, company_name, max_pages=5, max_location_looku
             location_details = []
             if WORKDAY_LOCATION_COUNT_RE.match(location) and location_lookups < max_location_lookups:
                 location_lookups += 1
+                pace()
                 location_details = fetch_workday_job_locations(host, tenant, site, external_path)
             display_location = format_location_display(location, location_details) if location_details else location
 
@@ -1294,8 +1325,8 @@ def load_extra_job_boards():
     # ashby/smartrecruiters/greenhouse/lever entries are a bare board token;
     # workday needs three fields (Workday has no single "token" — each tenant
     # gets its own subdomain *and* a site path), so those lines are
-    # "Company Name | host | site" and land in `boards["workday"]` as
-    # (company, host, site) tuples.
+    # "Company Name | host | site [| search text]" and land in
+    # `boards["workday"]` as (company, host, site, search_text) tuples.
     boards = {
         "ashby": [], "smartrecruiters": [], "greenhouse": [], "lever": [],
         "workday": [], "pinpoint": [], "workable": [], "recruitee": [],
@@ -1325,11 +1356,13 @@ def load_extra_job_boards():
                 if not token:
                     continue
                 if section == "workday":
+                    # "Company | host | site" plus an optional "| search
+                    # text" (see WORKDAY_SEARCH_MAX_PAGES); "" when absent.
                     parts = [p.strip() for p in token.split("|")]
-                    if len(parts) == 3 and all(parts):
-                        boards["workday"].append((parts[0], parts[1], parts[2]))
+                    if len(parts) in (3, 4) and all(parts):
+                        boards["workday"].append((parts[0], parts[1], parts[2], parts[3] if len(parts) == 4 else ""))
                     else:
-                        log_warn(f"extra_job_boards.yml: bad workday line {token!r} (need 'Company | host | site')")
+                        log_warn(f"extra_job_boards.yml: bad workday line {token!r} (need 'Company | host | site [| search]')")
                 elif section == "pinpoint":
                     # A bare token is a *.pinpointhq.com subdomain; a token
                     # with a dot is a full custom careers host.
@@ -1971,8 +2004,11 @@ def main():
     # company's own careers page instead). Hand-seeded "Company | host | site"
     # rows fill that gap — big global employers on Workday: Salesforce,
     # NVIDIA, Adobe, Visa, Mastercard, Workday itself, …
-    for company, host, site in extra_boards["workday"]:
+    workday_search = {}
+    for company, host, site, search_text in extra_boards["workday"]:
         workday.setdefault((host, site), company)
+        if search_text:
+            workday_search[(host, site)] = search_text
 
     log_info(
         f"Discovered {len(greenhouse)} Greenhouse boards, {len(lever)} Lever boards, "
@@ -2021,8 +2057,8 @@ def main():
     ))
 
     rows.extend(_run_concurrently(
-        fetch_workday_jobs,
-        [(host, site, company) for (host, site), company in sorted(workday.items())],
+        _fetch_workday_board,
+        [(host, site, company, workday_search.get((host, site), "")) for (host, site), company in sorted(workday.items())],
     ))
     if workday:
         log_info(f"Fetched Workday postings from {len(workday)} discovered host(s)")

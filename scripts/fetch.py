@@ -6,6 +6,7 @@ New-Grad-Jobs, speedyapply (SWE + AI), zapplyjobs, hanzili (Canada),
 negarprh/Canadian-Tech-Internships (Canada), DereC4/internships-and-newgrad, Amazon
 (direct from amazon.jobs' own API), Netflix (direct from its Eightfold-hosted
 careers API), Apple (direct from jobs.apple.com's own keyless search API),
+Capgemini (direct from the keyless job index behind capgemini.com's job search),
 Arbeitsagentur (direct from Germany's Bundesagentur für Arbeit Jobsuche API)
 Scope: US, Canada, EMEA + Remote | Levels: Internship/New Grad/Junior/Entry/Mid
 Companies: Top-tier allowlist only
@@ -15,6 +16,7 @@ import json
 import re
 import hashlib
 import datetime
+import urllib.parse
 import urllib.request
 import urllib.error
 import sys
@@ -31,6 +33,7 @@ from patterns import (
     FETCH_REMOTE_RE,
     FETCH_ROLE_RE,
     SENIOR_TITLE_RE,
+    country_from_iso2,
     detect_country,
     detect_level,
     detect_region,
@@ -93,8 +96,11 @@ else:
     try:
         current_category = None
         for line in ALLOWLIST_PATH.read_text(encoding="utf-8").splitlines():
-            s = line.strip()
-            if not s or s.startswith("#"):
+            # Drop a trailing "# why this company is here" comment before
+            # anything else — kept in, it became part of the name ("nokia    #
+            # careers site is …") and that entry silently never matched.
+            s = line.split("#", 1)[0].strip()
+            if not s:
                 continue
             if s.endswith(":"):
                 current_category = s[:-1].strip()
@@ -1191,6 +1197,182 @@ def fetch_apple(max_pages=20, page_size=20):
     return out
 
 
+# --- Capgemini (direct) ----------------------------------------------------
+
+# The search page on capgemini.com is a WordPress plugin whose React bundle
+# reads from this keyless JSON API (the URL is in the bundle as
+# `cg_jobs_jobstream_url`). One flat index of every Capgemini brand's open
+# postings (Capgemini, Capgemini Engineering, Capgemini Invent, Sogeti, frog),
+# full HTML description inline.
+_CAPGEMINI_API_URL = "https://cg-jobstream-api.azurewebsites.net/api/job-search"
+_CAPGEMINI_PAGE_SIZE = 200
+_CAPGEMINI_MAX_PAGES = 30
+_CAPGEMINI_MAX_CONSECUTIVE_FAILURES = 3
+# Filtered server-side (a comma list is OR'd) to the professions that hold
+# software roles: of ~6.5k postings, these four carry ~86% of the titles
+# ROLE_RE accepts in ~36% of the rows (and of the bytes — each row is ~14KB of
+# description). The rest is consulting, finance, HR, manufacturing, …
+_CAPGEMINI_COMMUNITIES = (
+    "Software Engineering",
+    "Data & AI",
+    "Cloud Infrastructure Management",
+    "Quality Engineering & Testing",
+)
+# `country_code` is the careers-site locale, not a clean ISO code: mostly
+# "<lang>-<country>" (en-in, fr-fr, ar-sa), but Sweden is "se-en", Germany and
+# Denmark also appear bare ("DE", "DK"), and "en-gu" is Guatemala (every row
+# says "Guatemala City"; ISO GU is Guam).
+_CAPGEMINI_ISO2_OVERRIDES = {"gu": "GT"}
+
+# `experience_level` is the posting's own level field, localized per country
+# site. A title that names its level wins (detect_level); this is only the
+# fallback for the ~2/3 of Capgemini titles that don't ("Java Full Stack
+# Engineer"). Matched on lower-cased substrings so every translation lands.
+_CAPGEMINI_STUDENT_MARKERS = ("student", "graduate", "diplôm", "absolvent", "estudiante", "studenti", "laureat")
+_CAPGEMINI_EXPERIENCED_MARKERS = ("experienced", "professional", "expériment", "berufserfahren",
+                                  "con experiencia", "com experiência", "esperti", "経験者")
+_CAPGEMINI_INTERN_CONTRACT_RE = re.compile(r"intern|stage|praktik|prácticas|tirocinio", re.IGNORECASE)
+
+
+def _capgemini_country(code):
+    code = (code or "").strip().lower()
+    if not code:
+        return ""
+    parts = code.split("-")
+    if len(parts) == 1:
+        iso = parts[0]
+    else:
+        iso = parts[0] if parts[1] == "en" else parts[1]
+    return country_from_iso2(_CAPGEMINI_ISO2_OVERRIDES.get(iso, iso).upper())
+
+
+def _capgemini_level(title, experience_level, contract_type):
+    """Level from the title first; else from Capgemini's own experience_level
+    field. "Executives"/"Vice President"/anything unrecognised stays
+    "unknown", which include_job drops for this source (a senior/lead title
+    is dropped there regardless of level)."""
+    level = detect_level(title)
+    if level != "unknown":
+        return level
+    exp = (experience_level or "").lower()
+    if any(m in exp for m in _CAPGEMINI_STUDENT_MARKERS):
+        return "internship" if _CAPGEMINI_INTERN_CONTRACT_RE.search(contract_type or "") else "new_grad"
+    if any(m in exp for m in _CAPGEMINI_EXPERIENCED_MARKERS):
+        return "mid_level"
+    if _CAPGEMINI_INTERN_CONTRACT_RE.search(contract_type or ""):
+        return "internship"
+    return "unknown"
+
+
+def _capgemini_page(page, page_size=_CAPGEMINI_PAGE_SIZE):
+    query = urllib.parse.urlencode({
+        "professional_communities": ",".join(_CAPGEMINI_COMMUNITIES),
+        "size": page_size,
+        "page": page,
+    })
+    req = urllib.request.Request(
+        f"{_CAPGEMINI_API_URL}?{query}",
+        headers={"User-Agent": "tracker-bot/1.0", "Accept": "application/json"},
+    )
+    _status, data = fetch_with_retry(req, 40)
+    return json.loads(data.decode("utf-8", errors="replace"))
+
+
+def fetch_capgemini(max_pages=_CAPGEMINI_MAX_PAGES, page_size=_CAPGEMINI_PAGE_SIZE):
+    """Fetch directly from Capgemini's own keyless job index — the API behind
+    capgemini.com/careers/join-capgemini/job-search/ — rather than only the
+    Cairo link-out in config/aggregate_links.yml. Capgemini runs a bespoke
+    WordPress careers site over SAP SuccessFactors (apply links go to
+    careers.capgemini.com), so no public-layer ATS fetcher can reach it.
+
+    ``GET /api/job-search?professional_communities=…&size=N&page=N`` returns
+    ``{count, data:[…]}``; each row has id, title, location (city list, no
+    country), country_code (locale — see _capgemini_country),
+    experience_level, contract_type, indexed_at/updated_at, and the full
+    description. Verified live 2026-12-11: 6,526 postings, 2,356 in the four
+    software professions, `page` is 1-based, sizes up to 1000 accepted.
+
+    Dates: the feed has no posting date. ``indexed_at`` is when the posting
+    first entered this index (it predates ``updated_at`` on every row, so it
+    isn't reset by edits) — the closest honest stand-in. The public page is
+    https://www.capgemini.com/jobs/<id>/, which 404s (GET and HEAD) once a
+    posting is gone, so the normal dead-link check works on it.
+    """
+    out = []
+    log_info("Fetching Capgemini (direct)...")
+    skipped = {"role": 0, "level": 0, "region": 0, "company": 0}
+    seen_ids = set()
+    failed_pages, consecutive_failures = [], 0
+
+    for page in range(1, max_pages + 1):
+        try:
+            data = _capgemini_page(page, page_size)
+        except Exception as e:
+            # A page is ~3MB; one dropping mid-download shouldn't lose the rest.
+            log_warn(f"Capgemini: page {page} failed ({type(e).__name__}: {e})")
+            failed_pages.append(page)
+            consecutive_failures += 1
+            if consecutive_failures >= _CAPGEMINI_MAX_CONSECUTIVE_FAILURES:
+                break
+            continue
+        consecutive_failures = 0
+
+        jobs = (data or {}).get("data") or []
+        if not jobs:
+            break
+
+        for j in jobs:
+            job_id = str(j.get("id") or "").strip()
+            title = re.sub(r"\s+", " ", j.get("title") or "").strip()
+            if not (job_id and title) or job_id in seen_ids:
+                continue
+            seen_ids.add(job_id)
+            if str(j.get("status", "1")) != "1" or j.get("deleted_at"):
+                continue
+            if not ROLE_RE.search(title):
+                skipped["role"] += 1
+                continue
+
+            city = re.sub(r"\s+", " ", j.get("location") or "").strip()
+            if city.isupper():
+                city = city.title()  # "RIYADH"
+            country = _capgemini_country(j.get("country_code"))
+            location = ", ".join(p for p in (city, country) if p)
+            url_full = f"https://www.capgemini.com/jobs/{urllib.parse.quote(job_id)}/"
+            posted = (j.get("indexed_at") or "")[:10] or TODAY
+
+            row = normalize(
+                "Capgemini", title, location, url_full, posted, "capgemini",
+                "https://www.capgemini.com/careers/join-capgemini/job-search/",
+                description=j.get("description_stripped") or "",
+            )
+            level = _capgemini_level(title, j.get("experience_level"), j.get("contract_type"))
+            row["level"] = level
+
+            if not include_job(row, "Capgemini"):
+                if row["level"] not in WANTED_LEVELS and not RELAXED_MODE:
+                    skipped["level"] += 1
+                elif row["region"] not in WANTED_REGIONS and not RELAXED_MODE:
+                    skipped["region"] += 1
+                else:
+                    skipped["company"] += 1
+                continue
+
+            out.append(row)
+
+        total = (data or {}).get("count") or 0
+        if len(jobs) < page_size or (total and page * page_size >= total):
+            break
+
+    if failed_pages:
+        log_warn(f"Capgemini: skipped {len(failed_pages)} failed page(s) {failed_pages} — those rows are missing this run")
+    log_info(
+        f"Capgemini: {len(out)} matched (skipped role:{skipped['role']} "
+        f"level:{skipped['level']} region:{skipped['region']} company:{skipped['company']})"
+    )
+    return out
+
+
 _ARBEITSAGENTUR_API_KEY = "jobboerse-jobsuche"
 _ARBEITSAGENTUR_COUNTRY_MAP = {"DEUTSCHLAND": "Germany", "OESTERREICH": "Austria", "SCHWEIZ": "Switzerland"}
 
@@ -1418,6 +1600,7 @@ SOURCE_FETCHER_NAMES = [
     "fetch_amazon",
     "fetch_netflix",
     "fetch_apple",
+    "fetch_capgemini",
     "fetch_arbeitsagentur",
 ]
 
