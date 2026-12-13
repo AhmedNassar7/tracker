@@ -4,19 +4,19 @@
     <title>tracker — Middle East &amp; Africa Jobs</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>Software engineering jobs in Middle East &amp; Africa tracker currently tracks.</description>
-    <lastBuildDate>Sun, 13 Dec 2026 02:54:04 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 17:39:49 GMT</lastBuildDate>
+    <item>
+      <title>Okta — Senior Software Engineer</title>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8041857</link>
+      <guid isPermaLink="false">717b27adfa8ac559</guid>
+      <description>Tel Aviv 1 · mid_level · 0d</description>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Capgemini — Data Scientist</title>
       <link>https://www.capgemini.com/jobs/602470-en_US_SAPBTP/</link>
       <guid isPermaLink="false">73764f56db4cae8b</guid>
       <description>Cairo, Egypt · mid_level · 2d</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Staff Software Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8041857</link>
-      <guid isPermaLink="false">30181f2bd07f35c2</guid>
-      <description>Tel Aviv, Israel · mid_level · 2d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -291,13 +291,6 @@
       <guid isPermaLink="false">c0b4d50bc6ffd2a8</guid>
       <description>Maadi, Egypt · mid_level · 25d</description>
       <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Foodics — Senior Software Engineer / FDE (PAY)</title>
-      <link>https://apply.workable.com/j/B4225D8107</link>
-      <guid isPermaLink="false">8ffccb23f4f91b43</guid>
-      <description>Cairo, Egypt (Remote) · mid_level · 27d</description>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Robusta — Mid-Level FullStack Developer - Octopus by RTG - Remote - 4 Months</title>
@@ -664,10 +657,22 @@
       <pubDate>Mon, 29 Jun 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>NVIDIA — Senior SRE Engineer</title>
+      <link>https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Senior-SRE-Engineer_JR2029097</link>
+      <guid isPermaLink="false">201d093590c1b087</guid>
+      <description>Israel, Tel Aviv +1 more · mid_level · 0d</description>
+    </item>
+    <item>
+      <title>NVIDIA — Software Verification Engineer</title>
+      <link>https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Software-Verification-Engineer_JR2017219</link>
+      <guid isPermaLink="false">63b6c6bd684f476d</guid>
+      <description>Israel, Yokneam · other · 0d</description>
+    </item>
+    <item>
       <title>Salesforce — Software Engineering MTS</title>
       <link>https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Saudi-Arabia---Riyadh/Software-Engineering-MTS_JR370081</link>
       <guid isPermaLink="false">3ee4c42882e9e095</guid>
-      <description>Saudi Arabia - Riyadh · other · 1d</description>
+      <description>Saudi Arabia - Riyadh · other · 2d</description>
     </item>
   </channel>
 </rss>
