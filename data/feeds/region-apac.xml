@@ -4,12 +4,26 @@
     <title>tracker — Asia-Pacific Jobs</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>Software engineering jobs in Asia-Pacific tracker currently tracks.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 12:23:46 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 21:46:03 GMT</lastBuildDate>
+    <item>
+      <title>Amazon — Software Development Engineer II, Timehub Pay Extract</title>
+      <link>https://www.amazon.jobs/en/jobs/10629799/software-development-engineer-ii-timehub-pay-extract</link>
+      <guid isPermaLink="false">bcbf3a9408a5d2ba</guid>
+      <description>Hyderabad, Telangana, IND · mid_level · 0d</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Amazon — Software Development Engineer III, FireTV</title>
       <link>https://www.amazon.jobs/en/jobs/10630588/software-development-engineer-iii-firetv</link>
       <guid isPermaLink="false">ad8fcb473f00028d</guid>
       <description>Bengaluru, Karnataka, IND · unknown · 0d</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Apple — Java Application Support Engineer</title>
+      <link>https://jobs.apple.com/en-us/details/200699830/java-application-support-engineer</link>
+      <guid isPermaLink="false">0269bf889f0e7bd6</guid>
+      <description>Hyderabad, India · unknown · 0d</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -41,9 +55,30 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Datadog — Technical Escalations Engineer 2 (Web Platform)</title>
+      <link>https://careers.datadoghq.com/detail/8351509/?gh_jid=8351509</link>
+      <guid isPermaLink="false">f6848d6de615d3c8</guid>
+      <description>Seoul, South Korea; Sydney, Australia; Tokyo, Japan · other · 0d</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Senior Software Engineer - Advanced Threat Protection</title>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8242443</link>
+      <guid isPermaLink="false">8707e6c03ee2a333</guid>
+      <description>Bengaluru · mid_level · 0d</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Okta — Staff Software Engineer - Infra &amp; Database</title>
       <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8022950</link>
       <guid isPermaLink="false">b0e1c4c55f658229</guid>
+      <description>Bengaluru · mid_level · 0d</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Staff Software Engineer - Windows</title>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8487643</link>
+      <guid isPermaLink="false">ddbbbd27f631aea6</guid>
       <description>Bengaluru · mid_level · 0d</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -52,6 +87,13 @@
       <link>https://careers.se.com/jobs/159730</link>
       <guid isPermaLink="false">d2ae1a4d20eb4e87</guid>
       <description>Wuxi, China · mid_level · 0d</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Schneider Electric — Quality Assurance Engineer</title>
+      <link>https://careers.se.com/jobs/159433</link>
+      <guid isPermaLink="false">d287c28fe1bc8a7f</guid>
+      <description>Cikarang, Indonesia · other · 0d</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -161,15 +203,15 @@
     </item>
     <item>
       <title>Block — Software Engineer, Bank Rails</title>
-      <link>http://block.xyz/careers/jobs/5505298008?gh_jid=5505298008</link>
-      <guid isPermaLink="false">5ff3338bc9debcc7</guid>
+      <link>http://block.xyz/careers/jobs/5505326008?gh_jid=5505326008</link>
+      <guid isPermaLink="false">f05d9b64ac529a07</guid>
       <description>Melbourne, Australia · other · 1d</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Block — Software Engineer, Bank Rails</title>
-      <link>http://block.xyz/careers/jobs/5505326008?gh_jid=5505326008</link>
-      <guid isPermaLink="false">f05d9b64ac529a07</guid>
+      <link>http://block.xyz/careers/jobs/5505298008?gh_jid=5505298008</link>
+      <guid isPermaLink="false">5ff3338bc9debcc7</guid>
       <description>Melbourne, Australia · other · 1d</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -276,13 +318,6 @@
       <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8242975</link>
       <guid isPermaLink="false">39d0ac38aae93e8a</guid>
       <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Staff Software Engineer - Windows</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8487643</link>
-      <guid isPermaLink="false">ddbbbd27f631aea6</guid>
-      <description>Bengaluru · mid_level · 1d</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -532,15 +567,15 @@
     </item>
     <item>
       <title>Amazon — Software Development Engineer II, EU INTech PGX</title>
-      <link>https://www.amazon.jobs/en/jobs/10626653/software-development-engineer-ii-eu-intech-pgx</link>
-      <guid isPermaLink="false">fe37f994205f48cb</guid>
+      <link>https://www.amazon.jobs/en/jobs/10626645/software-development-engineer-ii-eu-intech-pgx</link>
+      <guid isPermaLink="false">44fe7f94b7b55b13</guid>
       <description>Bengaluru, Karnataka, IND · mid_level · 5d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer II, EU INTech PGX</title>
-      <link>https://www.amazon.jobs/en/jobs/10626645/software-development-engineer-ii-eu-intech-pgx</link>
-      <guid isPermaLink="false">44fe7f94b7b55b13</guid>
+      <link>https://www.amazon.jobs/en/jobs/10626653/software-development-engineer-ii-eu-intech-pgx</link>
+      <guid isPermaLink="false">fe37f994205f48cb</guid>
       <description>Bengaluru, Karnataka, IND · mid_level · 5d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -577,13 +612,6 @@
       <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8926498002</link>
       <guid isPermaLink="false">93479ffcb9d53888</guid>
       <description>Bengaluru, India · mid_level · 5d</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Datadog — Technical Escalations Engineer 2 (Web Platform)</title>
-      <link>https://careers.datadoghq.com/detail/8351509/?gh_jid=8351509</link>
-      <guid isPermaLink="false">f6848d6de615d3c8</guid>
-      <description>Seoul, South Korea; Sydney, Australia; Tokyo, Japan · other · 5d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -637,13 +665,6 @@
     </item>
     <item>
       <title>Okta — Principal Software Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=7781674</link>
-      <guid isPermaLink="false">a52246e4048da495</guid>
-      <description>Bengaluru, India · mid_level · 5d</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Principal Software Engineer</title>
       <link>https://www.okta.com/company/careers/job-listing/?gh_jid=7696955</link>
       <guid isPermaLink="false">03bc56e56a3be12a</guid>
       <description>Bengaluru, India · mid_level · 5d</description>
@@ -651,15 +672,22 @@
     </item>
     <item>
       <title>Okta — Principal Software Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=7741663</link>
-      <guid isPermaLink="false">c0bcba00b62c24de</guid>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=7849955</link>
+      <guid isPermaLink="false">fce0ad5674a6665d</guid>
       <description>Bengaluru, India · mid_level · 5d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Okta — Principal Software Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=7849955</link>
-      <guid isPermaLink="false">fce0ad5674a6665d</guid>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=7781674</link>
+      <guid isPermaLink="false">a52246e4048da495</guid>
+      <description>Bengaluru, India · mid_level · 5d</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Principal Software Engineer</title>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=7741663</link>
+      <guid isPermaLink="false">c0bcba00b62c24de</guid>
       <description>Bengaluru, India · mid_level · 5d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -707,13 +735,6 @@
     </item>
     <item>
       <title>Okta — Senior Site Reliability Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8260950</link>
-      <guid isPermaLink="false">4a0934860ca7f4d5</guid>
-      <description>Bengaluru, India · mid_level · 5d</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Senior Site Reliability Engineer</title>
       <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8242984</link>
       <guid isPermaLink="false">00d6acb6546383ea</guid>
       <description>Bengaluru, India · mid_level · 5d</description>
@@ -727,9 +748,9 @@
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Okta — Senior Software Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8039085</link>
-      <guid isPermaLink="false">e7314a2b5245c4b3</guid>
+      <title>Okta — Senior Site Reliability Engineer</title>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8260950</link>
+      <guid isPermaLink="false">4a0934860ca7f4d5</guid>
       <description>Bengaluru, India · mid_level · 5d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -741,17 +762,17 @@
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Okta — Senior Software Engineer</title>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8039085</link>
+      <guid isPermaLink="false">e7314a2b5245c4b3</guid>
+      <description>Bengaluru, India · mid_level · 5d</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Okta — Senior Software Engineer (NetSuite Developer)</title>
       <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8154916</link>
       <guid isPermaLink="false">34af94428e9f567f</guid>
       <description>Bengaluru · mid_level · 5d</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Senior Software Engineer - Advanced Threat Protection</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8242443</link>
-      <guid isPermaLink="false">8707e6c03ee2a333</guid>
-      <description>Bengaluru, India · mid_level · 5d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -847,9 +868,9 @@
     </item>
     <item>
       <title>Okta — Staff Software Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8266577</link>
-      <guid isPermaLink="false">b9046213395b6e6d</guid>
-      <description>Bengaluru, India · mid_level · 5d</description>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8450541</link>
+      <guid isPermaLink="false">dde885dac30dc3af</guid>
+      <description>Bengaluru · mid_level · 5d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -868,8 +889,8 @@
     </item>
     <item>
       <title>Okta — Staff Software Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8147075</link>
-      <guid isPermaLink="false">a00fc1475816fb01</guid>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8266577</link>
+      <guid isPermaLink="false">b9046213395b6e6d</guid>
       <description>Bengaluru, India · mid_level · 5d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -877,6 +898,13 @@
       <title>Okta — Staff Software Engineer</title>
       <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8236496</link>
       <guid isPermaLink="false">34fc6cddec0c1ed0</guid>
+      <description>Bengaluru, India · mid_level · 5d</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Staff Software Engineer</title>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8147075</link>
+      <guid isPermaLink="false">a00fc1475816fb01</guid>
       <description>Bengaluru, India · mid_level · 5d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -891,13 +919,6 @@
       <title>Okta — Staff Software Engineer</title>
       <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8450545</link>
       <guid isPermaLink="false">141f80227a1160c5</guid>
-      <description>Bengaluru · mid_level · 5d</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Staff Software Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8450541</link>
-      <guid isPermaLink="false">dde885dac30dc3af</guid>
       <description>Bengaluru · mid_level · 5d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -1017,20 +1038,6 @@
       <title>Schneider Electric — Senior Engineer I, Embedded Software Design</title>
       <link>https://careers.se.com/jobs/156736</link>
       <guid isPermaLink="false">926ecedd15760a1c</guid>
-      <description>Hyderabad, India · mid_level · 6d</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Senior Engineer II, Embedded Software Design</title>
-      <link>https://careers.se.com/jobs/156727</link>
-      <guid isPermaLink="false">ed20743f34b4d066</guid>
-      <description>Hyderabad, India · mid_level · 6d</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Senior Engineer II, Embedded Software Design</title>
-      <link>https://careers.se.com/jobs/156730</link>
-      <guid isPermaLink="false">9f111546a864d9f9</guid>
       <description>Hyderabad, India · mid_level · 6d</description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -1260,6 +1267,13 @@
     </item>
     <item>
       <title>Jane Street — Software Engineer</title>
+      <link>https://www.janestreet.com/join-jane-street/apply/5791948002?gh_jid=5791948002</link>
+      <guid isPermaLink="false">24a8cfb5be5007f9</guid>
+      <description>Singapore · other · 8d</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Jane Street — Software Engineer</title>
       <link>https://www.janestreet.com/join-jane-street/apply/8617298002?gh_jid=8617298002</link>
       <guid isPermaLink="false">114b12b84b6053b5</guid>
       <description>Hong Kong, Hong Kong · other · 8d</description>
@@ -1269,13 +1283,6 @@
       <title>Jane Street — Software Engineer</title>
       <link>https://www.janestreet.com/join-jane-street/apply/8632392002?gh_jid=8632392002</link>
       <guid isPermaLink="false">ca9336c1abf029de</guid>
-      <description>Singapore · other · 8d</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Jane Street — Software Engineer</title>
-      <link>https://www.janestreet.com/join-jane-street/apply/5791948002?gh_jid=5791948002</link>
-      <guid isPermaLink="false">24a8cfb5be5007f9</guid>
       <description>Singapore · other · 8d</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -1665,13 +1672,6 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Apple — Software Development Engineer - Test</title>
-      <link>https://jobs.apple.com/en-us/details/200639739/software-development-engineer-test</link>
-      <guid isPermaLink="false">95529884aa437118</guid>
-      <description>Minato, Japan · unknown · 14d</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Capgemini — .Net Full Stack Developer</title>
       <link>https://www.capgemini.com/jobs/596879-en_GB_SAPBTP/</link>
       <guid isPermaLink="false">669e5f372df425d0</guid>
@@ -1948,7 +1948,7 @@
       <title>Capgemini — Azure Fabric Data Engineer</title>
       <link>https://www.capgemini.com/jobs/605509-en_US_SAPBTP/</link>
       <guid isPermaLink="false">3aaffc8e07429b2f</guid>
-      <description>Bangalore, Chennai (ex Madras), Gurgaon, Hyderabad, Kolkata, Mumbai, Noida, Pune, India · mid_level · 20d</description>
+      <description>Mumbai, Noida, Pune, Bangalore, Chennai (ex Madras), Gurgaon, Hyderabad, Kolkata, India · mid_level · 20d</description>
       <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2328,13 +2328,6 @@
       <guid isPermaLink="false">e55da922b81692b0</guid>
       <description>Bangalore, India · mid_level · 26d</description>
       <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Amazon — Software Development Engineer II, Sales Abuse Prevention</title>
-      <link>https://www.amazon.jobs/en/jobs/10609444/software-development-engineer-ii-sales-abuse-prevention</link>
-      <guid isPermaLink="false">31b47ccd813f8f17</guid>
-      <description>Bengaluru, Karnataka, IND · mid_level · 27d</description>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Coupang — Director of Back-end Engineering (Rocket Pay)</title>
@@ -2771,13 +2764,6 @@
       <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Amazon — Software Development Engineer II, AFT Sortation, AFT Mansort</title>
-      <link>https://www.amazon.jobs/en/jobs/10592289/software-development-engineer-ii-aft-sortation-aft-mansort</link>
-      <guid isPermaLink="false">7cd5123c80a619bc</guid>
-      <description>Bengaluru, Karnataka, IND · mid_level · 48d</description>
-      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Amazon — Software Development Engineer II, Amazon Business</title>
       <link>https://www.amazon.jobs/en/jobs/10587550/software-development-engineer-ii-amazon-business</link>
       <guid isPermaLink="false">e479ece9fd844d10</guid>
@@ -3145,7 +3131,7 @@
       <title>Capgemini — Devops Engineer (GCP)</title>
       <link>https://www.capgemini.com/jobs/540007-en_GB_SAPBTP/</link>
       <guid isPermaLink="false">e54749af94f172e0</guid>
-      <description>Chennai (ex Madras), Pune, Hyderabad, Bangalore, India · mid_level · 72d</description>
+      <description>Pune, Chennai (ex Madras), Hyderabad, Bangalore, India · mid_level · 72d</description>
       <pubDate>Mon, 05 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -3597,16 +3583,10 @@
       <pubDate>Thu, 09 Jul 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Adobe — Software Quality Engineer 3</title>
-      <link>https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Software-Quality-Engineer-3_R173824</link>
-      <guid isPermaLink="false">47dc098b375472f0</guid>
-      <description>Bangalore · other · 0d</description>
-    </item>
-    <item>
-      <title>NVIDIA — System Software Engineer - GPU Profiling Engineer</title>
-      <link>https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/System-Software-Engineer---GPU-Profiling-Engineer_JR2031871</link>
-      <guid isPermaLink="false">4e1730a59498ad25</guid>
-      <description>India, Pune +1 more · other · 0d</description>
+      <title>Hitachi — Senior Software Developer - Golang</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Pune-Maharashtra-India/Senior-Software-Developer---Golang_R0152057</link>
+      <guid isPermaLink="false">a17f64d624814d87</guid>
+      <description>Pune, Maharashtra, India · mid_level · 0d</description>
     </item>
     <item>
       <title>PayPal — Senior Software Engineer - Python</title>
@@ -3615,22 +3595,10 @@
       <description>Bangalore, Karnataka, India · mid_level · 0d</description>
     </item>
     <item>
-      <title>Salesforce — Software Engineering AMTS</title>
-      <link>https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-AMTS_JR307116</link>
-      <guid isPermaLink="false">93d9da5153f03bb4</guid>
-      <description>India - Bangalore +1 more · other · 0d</description>
-    </item>
-    <item>
-      <title>Salesforce — Software Engineering LMTS - Backend Distributed Systems</title>
-      <link>https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-LMTS_JR338174</link>
-      <guid isPermaLink="false">6aac2aa1147c2989</guid>
-      <description>India - Bangalore +1 more · other · 0d</description>
-    </item>
-    <item>
-      <title>Salesforce — Software Engineering PMTS (NodeJs, Javascript, Distributed Systems)</title>
-      <link>https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-PMTS--Full-Stack-_JR368588-1</link>
-      <guid isPermaLink="false">6cb0282c58dd0a64</guid>
-      <description>India - Hyderabad · other · 0d</description>
+      <title>PayPal — Staff Software Engineer - Frontend (React.js, Node.js)</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Staff-Software-Engineer---Frontend--Reactjs--Nodejs-_R0139317</link>
+      <guid isPermaLink="false">87fcd851ec260374</guid>
+      <description>Bangalore, Karnataka, India · mid_level · 0d</description>
     </item>
     <item>
       <title>Salesforce — Summer 2027 Intern - Software Engineer</title>
@@ -3639,76 +3607,40 @@
       <description>India - Bangalore +1 more · internship · 0d</description>
     </item>
     <item>
-      <title>Visa — Sr. Software Engineer (3 - 5 years of experience in Python, JavaScript, Gen AI, SAP Ariba / Oracle EBS)</title>
-      <link>https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-Software-Engineer--3---6-years-of-experience-in-Oracle-EBS--R12-development-_REF083128W</link>
-      <guid isPermaLink="false">854a7951df223abb</guid>
-      <description>IN - Bengaluru, India · mid_level · 0d</description>
+      <title>PwC — IN_Senior Associate_Java Fullstack Developer_GCC_Advisory_Bangalore</title>
+      <link>https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Bengaluru-Millenia/IN-Senior-Associate-Product-Owner-GCC-Advisory-Bangalore_744255WD-1</link>
+      <guid isPermaLink="false">7189af8e1da13578</guid>
+      <description>Bengaluru Millenia · other · 1d</description>
     </item>
     <item>
-      <title>Mastercard — Senior Software Engineer</title>
-      <link>https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Senior-Software-Engineer_R-294542</link>
-      <guid isPermaLink="false">d09ddfc906a717e7</guid>
-      <description>Pune, India · mid_level · 1d</description>
+      <title>Hitachi — Senior Software Developer - Golang</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Pune-Maharashtra-India/Senior-Software-Developer---Golang_R0152148</link>
+      <guid isPermaLink="false">61f2a49d74b75fa2</guid>
+      <description>Pune, Maharashtra, India · mid_level · 27d</description>
     </item>
     <item>
-      <title>Mastercard — Senior Software Engineer-2</title>
-      <link>https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Vadodara-India/Senior-Software-Engineer-2_R-292981-1</link>
-      <guid isPermaLink="false">145e1697768c30a8</guid>
-      <description>Vadodara, India · mid_level · 1d</description>
+      <title>Hitachi — Senior Automation Software Engineer</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/STS-Brisbane---Office/Senior-Automation-Software-Engineer_R0150759</link>
+      <guid isPermaLink="false">68886932b00686dc</guid>
+      <description>(STS) Brisbane - Office · mid_level · 30d</description>
     </item>
     <item>
-      <title>Mastercard — Software Engineer (Database Developer)</title>
-      <link>https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Software-Engineer--Database-Developer-_R-294983</link>
-      <guid isPermaLink="false">ac6a93e7d81c2cfe</guid>
-      <description>Pune, India · other · 1d</description>
+      <title>Hitachi — Senior Software Engineer</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Kuala-Lumpur-Malaysia/Senior-Software-Engineer_R0012212</link>
+      <guid isPermaLink="false">75469674287ea2ec</guid>
+      <description>Kuala Lumpur, Malaysia · mid_level · 30d</description>
     </item>
     <item>
-      <title>PayPal — Manager, Software Engineering</title>
-      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Manager--Software-Engineering_R0138421</link>
-      <guid isPermaLink="false">258b712cf0c19394</guid>
-      <description>Bangalore, Karnataka, India · mid_level · 1d</description>
+      <title>Hitachi — Software Engineer</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Singapore-Central-Singapore-Singapore/Software-Engineer_R1012313-1</link>
+      <guid isPermaLink="false">8653fdc17951c78a</guid>
+      <description>Singapore, Central Singapore, Singapore · other · 30d</description>
     </item>
     <item>
-      <title>PayPal — Software Engineer, iOS</title>
-      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer--iOS_R0139494-1</link>
-      <guid isPermaLink="false">7fc88241d99b6d00</guid>
-      <description>Bangalore, Karnataka, India +1 more · other · 1d</description>
-    </item>
-    <item>
-      <title>PayPal — Sr Software Engineer</title>
-      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0139465</link>
-      <guid isPermaLink="false">185932e9dbe240bf</guid>
-      <description>Bangalore, Karnataka, India · mid_level · 1d</description>
-    </item>
-    <item>
-      <title>PayPal — Sr Software Engineer</title>
-      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0139397-1</link>
-      <guid isPermaLink="false">a2ad587397c26e80</guid>
-      <description>Bangalore, Karnataka, India · mid_level · 1d</description>
-    </item>
-    <item>
-      <title>Mastercard — Senior Software Engineer</title>
-      <link>https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Software-Engineer_R-292040</link>
-      <guid isPermaLink="false">e4f52cffcb6edd6c</guid>
-      <description>Pune, India · mid_level · 2d</description>
-    </item>
-    <item>
-      <title>PayPal — Staff Software Engineer</title>
-      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Central-Singapore-Singapore/Staff-Software-Engineer_R0139142-1</link>
-      <guid isPermaLink="false">3b3d7f1fd99d12e7</guid>
-      <description>Central Singapore, Singapore · mid_level · 2d</description>
-    </item>
-    <item>
-      <title>PayPal — Staff Software Engineer</title>
-      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Staff-Software-Engineer_R0139038</link>
-      <guid isPermaLink="false">9a7ef60b1010c819</guid>
-      <description>Bangalore, Karnataka, India +1 more · mid_level · 4d</description>
-    </item>
-    <item>
-      <title>Adobe — Software Development Engineer 3</title>
-      <link>https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Software-Development-Engineer-3_R173673</link>
-      <guid isPermaLink="false">e324cb2d756337d7</guid>
-      <description>Noida · other · 19d</description>
+      <title>Hitachi — Software Engineer</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Kuala-Lumpur-Malaysia/Software-Engineer_R0017061</link>
+      <guid isPermaLink="false">ebfaafbdde884b1c</guid>
+      <description>Kuala Lumpur, Malaysia · other · 30d</description>
     </item>
     <item>
       <title>Sequoia Applied Technologies — Automation Software Engineer - Python Pytest</title>
