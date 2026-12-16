@@ -4,7 +4,7 @@
     <title>tracker — Latin America Jobs</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>Software engineering jobs in Latin America tracker currently tracks.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 12:23:46 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 21:46:03 GMT</lastBuildDate>
     <item>
       <title>Capgemini — Developer Java</title>
       <link>https://www.capgemini.com/jobs/613043-en_GB_SAPBTP/</link>
@@ -13,17 +13,59 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Capgemini — Stbx-Azure DevOps</title>
+      <link>https://www.capgemini.com/jobs/616939-en_US_SAPBTP/</link>
+      <guid isPermaLink="false">b3e12005ea969295</guid>
+      <description>Buenos Aires, Argentina · mid_level · 0d</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Epic Games — Lead Gameplay Programmer</title>
+      <link>https://epicgames.com/careers/jobs/6206043004?gh_jid=6206043004</link>
+      <guid isPermaLink="false">ed7d4c8847810f72</guid>
+      <description>Porto Alegre,Rio Grande do Sul,Brazil · mid_level · 0d</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Epic Games — Senior Mobile Programmer</title>
+      <link>https://epicgames.com/careers/jobs/6193433004?gh_jid=6193433004</link>
+      <guid isPermaLink="false">d16153e2ab757b57</guid>
+      <description>Porto Alegre,Rio Grande do Sul,Brazil · mid_level · 0d</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Epic Games — Senior UI Programmer</title>
+      <link>https://epicgames.com/careers/jobs/5658563004?gh_jid=5658563004</link>
+      <guid isPermaLink="false">46865db3e25361ef</guid>
+      <description>Porto Alegre,Rio Grande do Sul,Brazil · mid_level · 0d</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Epic Games — UI Programmer</title>
+      <link>https://epicgames.com/careers/jobs/5838212004?gh_jid=5838212004</link>
+      <guid isPermaLink="false">249f9ade7dbe4104</guid>
+      <description>Porto Alegre,Rio Grande do Sul,Brazil · other · 0d</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>SumUp — Senior Backend Engineer</title>
+      <link>https://sumup.com/careers/positions/8586092002?gh_jid=8586092002</link>
+      <guid isPermaLink="false">6348fa56b0850f4d</guid>
+      <description>Florianópolis, Santa Catarina, Brazil · mid_level · 0d</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>SumUp — Senior Software Engineer</title>
+      <link>https://sumup.com/careers/positions/8690946002?gh_jid=8690946002</link>
+      <guid isPermaLink="false">39029748b226d02e</guid>
+      <description>Florianópolis, Santa Catarina, Brazil; São Paulo, São Paulo, Brazil · mid_level · 0d</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Amazon — Software Development Engineer II, Amazon 1P Lending</title>
       <link>https://www.amazon.jobs/en/jobs/10629313/software-development-engineer-ii-amazon-1p-lending</link>
       <guid isPermaLink="false">12ab62efcf280ab7</guid>
       <description>Sao Paulo, Sao Paulo, BRA · mid_level · 1d</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Desenvolvedor/ Desenvolvedora Fullstack</title>
-      <link>https://www.capgemini.com/jobs/603206-pt_BR_SAPBTP/</link>
-      <guid isPermaLink="false">0ecfd41203ecce21</guid>
-      <description>Barueri, Brazil · mid_level · 1d</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -38,13 +80,6 @@
       <link>https://stripe.com/jobs/search?gh_jid=7895284</link>
       <guid isPermaLink="false">26d4fc8ee70a49fe</guid>
       <description>Sao Paulo · other · 1d</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>SumUp — Senior Backend Engineer</title>
-      <link>https://sumup.com/careers/positions/8586092002?gh_jid=8586092002</link>
-      <guid isPermaLink="false">6348fa56b0850f4d</guid>
-      <description>Florianópolis, Santa Catarina, Brazil · mid_level · 1d</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -185,13 +220,6 @@
       <link>https://jobs.elastic.co/jobs?gh_jid=8281841&amp;gh_jid=8281841</link>
       <guid isPermaLink="false">c662a1714c49a425</guid>
       <description>Costa Rica · other · 8d</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Epic Games — Senior Mobile Programmer</title>
-      <link>https://epicgames.com/careers/jobs/6193433004?gh_jid=6193433004</link>
-      <guid isPermaLink="false">d16153e2ab757b57</guid>
-      <description>Porto Alegre,Rio Grande do Sul,Brazil · mid_level · 8d</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -374,27 +402,6 @@
       <link>https://www.capgemini.com/jobs/605400-en_US_SAPBTP/</link>
       <guid isPermaLink="false">a587498a2c096ca4</guid>
       <description>Buenos Aires, Argentina · mid_level · 21d</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Epic Games — Lead Gameplay Programmer</title>
-      <link>https://epicgames.com/careers/jobs/6206043004?gh_jid=6206043004</link>
-      <guid isPermaLink="false">ed7d4c8847810f72</guid>
-      <description>Porto Alegre,Rio Grande do Sul,Brazil · mid_level · 21d</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Epic Games — Senior UI Programmer</title>
-      <link>https://epicgames.com/careers/jobs/5658563004?gh_jid=5658563004</link>
-      <guid isPermaLink="false">46865db3e25361ef</guid>
-      <description>Porto Alegre,Rio Grande do Sul,Brazil · mid_level · 21d</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Epic Games — UI Programmer</title>
-      <link>https://epicgames.com/careers/jobs/5838212004?gh_jid=5838212004</link>
-      <guid isPermaLink="false">249f9ade7dbe4104</guid>
-      <description>Porto Alegre,Rio Grande do Sul,Brazil · other · 21d</description>
       <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -699,13 +706,6 @@
       <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>SumUp — Senior Software Engineer</title>
-      <link>https://sumup.com/careers/positions/8690946002?gh_jid=8690946002</link>
-      <guid isPermaLink="false">39029748b226d02e</guid>
-      <description>Florianópolis, Santa Catarina, Brazil; São Paulo, São Paulo, Brazil · mid_level · 56d</description>
-      <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Amazon — Software Development Engineer, Amazon 1P Credito</title>
       <link>https://www.amazon.jobs/en/jobs/10584131/software-development-engineer-amazon-1p-credito</link>
       <guid isPermaLink="false">e63e818629e21182</guid>
@@ -830,6 +830,12 @@
       <guid isPermaLink="false">abf60c4b35e4f069</guid>
       <description>Mexico City, Mexico · mid_level · 142d</description>
       <pubDate>Mon, 27 Jul 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>PwC — DevSecOps - Senior Associate</title>
+      <link>https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Mexico-City/DevSecOps---Senior-Associate_780663WD</link>
+      <guid isPermaLink="false">c2c1592aa96c3e2f</guid>
+      <description>Mexico City +3 more · mid_level · 0d</description>
     </item>
   </channel>
 </rss>
