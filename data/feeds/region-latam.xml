@@ -4,7 +4,14 @@
     <title>tracker — Latin America Jobs</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>Software engineering jobs in Latin America tracker currently tracks.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 01:12:12 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:23:46 GMT</lastBuildDate>
+    <item>
+      <title>Capgemini — Developer Java</title>
+      <link>https://www.capgemini.com/jobs/613043-en_GB_SAPBTP/</link>
+      <guid isPermaLink="false">735421395df2d02c</guid>
+      <description>Aguascalientes, Mexico · mid_level · 0d</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Amazon — Software Development Engineer II, Amazon 1P Lending</title>
       <link>https://www.amazon.jobs/en/jobs/10629313/software-development-engineer-ii-amazon-1p-lending</link>
@@ -170,13 +177,6 @@
       <title>Capgemini — Desenvolvedor(a) Java Backend | Java 17, Spring Boot e Microsserviços</title>
       <link>https://www.capgemini.com/jobs/612187-pt_BR_SAPBTP/</link>
       <guid isPermaLink="false">68a1bd732994e1bb</guid>
-      <description>Barueri, Brazil · mid_level · 8d</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Desenvolvedor/Desenvolvedora Java</title>
-      <link>https://www.capgemini.com/jobs/592331-pt_BR_SAPBTP/</link>
-      <guid isPermaLink="false">c619c0088d250ec2</guid>
       <description>Barueri, Brazil · mid_level · 8d</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -637,6 +637,13 @@
     </item>
     <item>
       <title>Amazon — Software Development Engineer II, Amazon 1P Lending</title>
+      <link>https://www.amazon.jobs/en/jobs/10596122/software-development-engineer-ii-amazon-1p-lending</link>
+      <guid isPermaLink="false">09d9e3d6abe4ee4f</guid>
+      <description>Sao Paulo, Sao Paulo, BRA · mid_level · 42d</description>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Amazon — Software Development Engineer II, Amazon 1P Lending</title>
       <link>https://www.amazon.jobs/en/jobs/10596123/software-development-engineer-ii-amazon-1p-lending</link>
       <guid isPermaLink="false">c55f5a2c4cb392f7</guid>
       <description>Sao Paulo, Sao Paulo, BRA · mid_level · 42d</description>
@@ -646,13 +653,6 @@
       <title>Amazon — Software Development Engineer II, Amazon 1P Lending</title>
       <link>https://www.amazon.jobs/en/jobs/10596121/software-development-engineer-ii-amazon-1p-lending</link>
       <guid isPermaLink="false">b54ce4de6e474d1c</guid>
-      <description>Sao Paulo, Sao Paulo, BRA · mid_level · 42d</description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Amazon — Software Development Engineer II, Amazon 1P Lending</title>
-      <link>https://www.amazon.jobs/en/jobs/10596122/software-development-engineer-ii-amazon-1p-lending</link>
-      <guid isPermaLink="false">09d9e3d6abe4ee4f</guid>
       <description>Sao Paulo, Sao Paulo, BRA · mid_level · 42d</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
     </item>
@@ -781,20 +781,6 @@
       <guid isPermaLink="false">824bff93ee350898</guid>
       <description>Aguascalientes, Mexico · mid_level · 89d</description>
       <pubDate>Fri, 18 Sep 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Guest Tech - AI/ML Engineer (QA)</title>
-      <link>https://www.capgemini.com/jobs/546109-en_US_SAPBTP/</link>
-      <guid isPermaLink="false">607f18957e54e4e4</guid>
-      <description>Aguascalientes, Mexico · mid_level · 90d</description>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Microsoft Fabric Platform Engineer</title>
-      <link>https://www.capgemini.com/jobs/540700-en_US_SAPBTP/</link>
-      <guid isPermaLink="false">e5eb3a87a0a81fd3</guid>
-      <description>Aguascalientes, Mexico · mid_level · 90d</description>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Capgemini — Software Engineer</title>

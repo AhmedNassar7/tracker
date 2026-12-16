@@ -4,7 +4,7 @@
     <title>tracker — New Grad Roles</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>New-grad software engineering roles tracker currently tracks.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 01:12:12 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:23:46 GMT</lastBuildDate>
     <item>
       <title>Stripe — Software Engineer, Early Career — Immediate Start</title>
       <link>https://stripe.com/jobs/search?gh_jid=8212517&amp;utm_source=zapply</link>
@@ -92,21 +92,35 @@
     <item>
       <title>Roblox — [2027] Engine Software Engineer, Early Career</title>
       <link>https://careers.roblox.com/jobs/8435831?gh_jid=8435831</link>
-      <guid isPermaLink="false">17d8558c0b9f0923</guid>
+      <guid isPermaLink="false">db4bdac8714d26f2</guid>
       <description>San Mateo, CA, United States · new_grad · 1d</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Roblox — [2027] Frontend Software Engineer, Early Career</title>
       <link>https://careers.roblox.com/jobs/8430269?gh_jid=8430269</link>
-      <guid isPermaLink="false">7bbbd20d7b842cea</guid>
+      <guid isPermaLink="false">e73cd1ef58c2b58c</guid>
+      <description>San Mateo, CA, United States · new_grad · 1d</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Roblox — [2027] Machine Learning Engineer, Early Career</title>
+      <link>https://careers.roblox.com/jobs/8486186?gh_jid=8486186</link>
+      <guid isPermaLink="false">2256904295200876</guid>
+      <description>San Mateo, CA, United States · new_grad · 1d</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Roblox — [2027] Security Software Engineer, Early Career</title>
+      <link>https://careers.roblox.com/jobs/8431693?gh_jid=8431693</link>
+      <guid isPermaLink="false">bdac4d0d20ae9fcc</guid>
       <description>San Mateo, CA, United States · new_grad · 1d</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Roblox — [2027] Software Engineer, Rendering - Early Career</title>
       <link>https://careers.roblox.com/jobs/8435829?gh_jid=8435829</link>
-      <guid isPermaLink="false">48dac460d882c002</guid>
+      <guid isPermaLink="false">f5079b241bd04269</guid>
       <description>Vancouver, British Columbia, Canada · new_grad · 1d</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -115,6 +129,13 @@
       <link>https://stripe.com/jobs/search?gh_jid=8212517</link>
       <guid isPermaLink="false">b7486ef9d6bfaec7</guid>
       <description>Toronto · new_grad · 1d</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Stripe — Software Engineer, New Grad</title>
+      <link>https://stripe.com/jobs/search?gh_jid=8130922</link>
+      <guid isPermaLink="false">c543a8c9860ed243</guid>
+      <description>Bucharest · new_grad · 1d</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -146,13 +167,6 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Stripe — Software Engineer, New Grad</title>
-      <link>https://stripe.com/jobs/search?gh_jid=8130922</link>
-      <guid isPermaLink="false">c543a8c9860ed243</guid>
-      <description>Bucharest · new_grad · 1d</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Stripe — Software Engineer, New Grad - Frontend</title>
       <link>https://stripe.com/jobs/search?gh_jid=8130927</link>
       <guid isPermaLink="false">3f9f51d5ac7367a1</guid>
@@ -170,13 +184,6 @@
       <title>SpaceX — New Graduate Software Engineer (Starshield)</title>
       <link>https://zapply.jobs/l/d/greenhouse-spacex-8743440002?s=gh-new-grad-software-engineering-jobs-2027</link>
       <guid isPermaLink="false">528a82eb27744cd5</guid>
-      <description>Hawthorne, CA · new_grad · 4d</description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>SpaceX — New Graduate Software Engineer (Starshield)</title>
-      <link>https://zapply.jobs/l/d/greenhouse-spacex-8743440002?s=gh-new-grad-jobs-2027</link>
-      <guid isPermaLink="false">63badaaa065b7253</guid>
       <description>Hawthorne, CA · new_grad · 4d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -203,16 +210,16 @@
     </item>
     <item>
       <title>SpaceX — New Graduate Engineer, Software (Starship)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8729121002?gh_jid=8729121002</link>
-      <guid isPermaLink="false">2941817fa5d89dfd</guid>
-      <description>Starbase, TX · new_grad · 4d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8743362002?gh_jid=8743362002</link>
+      <guid isPermaLink="false">9dd9ff0985350417</guid>
+      <description>Hawthorne, CA · new_grad · 4d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>SpaceX — New Graduate Engineer, Software (Starship)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8743362002?gh_jid=8743362002</link>
-      <guid isPermaLink="false">9dd9ff0985350417</guid>
-      <description>Hawthorne, CA · new_grad · 4d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8729121002?gh_jid=8729121002</link>
+      <guid isPermaLink="false">2941817fa5d89dfd</guid>
+      <description>Starbase, TX · new_grad · 4d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -224,16 +231,16 @@
     </item>
     <item>
       <title>SpaceX — New Graduate Engineer, Software - '26/'27 (Starlink)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8696058002?gh_jid=8696058002</link>
-      <guid isPermaLink="false">1c87f6a0fae87ba2</guid>
-      <description>Redmond, WA · new_grad · 4d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8696080002?gh_jid=8696080002</link>
+      <guid isPermaLink="false">fabdb8f412e86cee</guid>
+      <description>Palo Alto, CA · new_grad · 4d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>SpaceX — New Graduate Engineer, Software - '26/'27 (Starlink)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8696080002?gh_jid=8696080002</link>
-      <guid isPermaLink="false">fabdb8f412e86cee</guid>
-      <description>Palo Alto, CA · new_grad · 4d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8696058002?gh_jid=8696058002</link>
+      <guid isPermaLink="false">1c87f6a0fae87ba2</guid>
+      <description>Redmond, WA · new_grad · 4d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -293,13 +300,6 @@
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>ByteDance — Software Engineer Graduate (GPU Resource Efficiency) - 2027 Start</title>
-      <link>https://www.indeed.com/viewjob?jk=dc35af8f7cc285d7</link>
-      <guid isPermaLink="false">92abd65abab13850</guid>
-      <description>San Jose, CA, US · new_grad · 8d</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Databricks — Software Engineer - New Grad (2027 Start) - Aarhus</title>
       <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8133691002</link>
       <guid isPermaLink="false">401660fede219fac</guid>
@@ -312,13 +312,6 @@
       <guid isPermaLink="false">62b02fb1e3cc1271</guid>
       <description>London, United Kingdom · new_grad · 12d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Adobe — 2027 University Graduate - Machine Learning Engineer</title>
-      <link>https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173575</link>
-      <guid isPermaLink="false">6ff882e148149829</guid>
-      <description>San Jose · new_grad · 13d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Roblox — \[2027\] Data Scientist - PhD Early Career - Safety</title>
@@ -371,16 +364,16 @@
     </item>
     <item>
       <title>Scale AI — Software Engineer - New Grad</title>
-      <link>https://job-boards.greenhouse.io/scaleai/jobs/4730851005</link>
-      <guid isPermaLink="false">13659721b3995c0d</guid>
-      <description>Doha, Qatar · new_grad · 28d</description>
+      <link>https://job-boards.greenhouse.io/scaleai/jobs/4730836005</link>
+      <guid isPermaLink="false">aa7703399fd7c449</guid>
+      <description>San Francisco, CA · new_grad · 28d</description>
       <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Scale AI — Software Engineer - New Grad</title>
-      <link>https://job-boards.greenhouse.io/scaleai/jobs/4730836005</link>
-      <guid isPermaLink="false">aa7703399fd7c449</guid>
-      <description>San Francisco, CA · new_grad · 28d</description>
+      <link>https://job-boards.greenhouse.io/scaleai/jobs/4730851005</link>
+      <guid isPermaLink="false">13659721b3995c0d</guid>
+      <description>Doha, Qatar · new_grad · 28d</description>
       <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
