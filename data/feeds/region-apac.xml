@@ -4,7 +4,14 @@
     <title>tracker — Asia-Pacific Jobs</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>Software engineering jobs in Asia-Pacific tracker currently tracks.</description>
-    <lastBuildDate>Thu, 17 Dec 2026 09:49:06 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 16:34:38 GMT</lastBuildDate>
+    <item>
+      <title>Apple — Fullstack Engineer - Enterprise Business Apps</title>
+      <link>https://jobs.apple.com/en-us/details/200700703/fullstack-engineer-enterprise-business-apps</link>
+      <guid isPermaLink="false">6bfbf2fb3cc79725</guid>
+      <description>Hyderabad, India · unknown · 0d</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Capgemini — AWS &amp; Azure Multi Cloud Engineer</title>
       <link>https://www.capgemini.com/jobs/617034-en_GB_SAPBTP/</link>
@@ -20,17 +27,24 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Capgemini — Data Engineer</title>
-      <link>https://www.capgemini.com/jobs/575755-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">0fe8149fc0c17c95</guid>
-      <description>Bangalore, India · mid_level · 0d</description>
+      <title>Capgemini — Java Fullstack Developer (Java + ReactJS)</title>
+      <link>https://www.capgemini.com/jobs/596991-en_GB_SAPBTP/</link>
+      <guid isPermaLink="false">3586a56a95b8b9b3</guid>
+      <description>Chennai (ex Madras), India · mid_level · 0d</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Schneider Electric — Engineer II, Embedded Software Design</title>
-      <link>https://careers.se.com/jobs/151955</link>
-      <guid isPermaLink="false">b524f9236cccfb51</guid>
-      <description>Bangalore, India · mid_level · 0d</description>
+      <title>Capgemini — Software Engineer</title>
+      <link>https://www.capgemini.com/jobs/540281-en_GB_SAPBTP/</link>
+      <guid isPermaLink="false">d67fc31ea507861c</guid>
+      <description>Pune, India · mid_level · 0d</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Datadog — Technical Escalations Engineer 2 (Web Platform)</title>
+      <link>https://careers.datadoghq.com/detail/8351509/?gh_jid=8351509</link>
+      <guid isPermaLink="false">f6848d6de615d3c8</guid>
+      <description>Seoul, South Korea; Sydney, Australia; Tokyo, Japan · other · 0d</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -69,13 +83,6 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Datadog — Technical Escalations Engineer 2 (Web Platform)</title>
-      <link>https://careers.datadoghq.com/detail/8351509/?gh_jid=8351509</link>
-      <guid isPermaLink="false">f6848d6de615d3c8</guid>
-      <description>Seoul, South Korea; Sydney, Australia; Tokyo, Japan · other · 1d</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Okta — Senior Software Engineer - Advanced Threat Protection</title>
       <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8242443</link>
       <guid isPermaLink="false">8707e6c03ee2a333</guid>
@@ -108,20 +115,6 @@
       <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8487643</link>
       <guid isPermaLink="false">ddbbbd27f631aea6</guid>
       <description>Bengaluru · mid_level · 1d</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Product Applications Engineer II</title>
-      <link>https://careers.se.com/jobs/159730</link>
-      <guid isPermaLink="false">d2ae1a4d20eb4e87</guid>
-      <description>Wuxi, China · mid_level · 1d</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Quality Assurance Engineer</title>
-      <link>https://careers.se.com/jobs/159433</link>
-      <guid isPermaLink="false">d287c28fe1bc8a7f</guid>
-      <description>Cikarang, Indonesia · other · 1d</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -293,13 +286,6 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Databricks — Sr. Forward Deployed Engineer (Full-stack)</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8741925002</link>
-      <guid isPermaLink="false">331c7680b724aa0b</guid>
-      <description>Tokyo, Japan · mid_level · 2d</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Databricks — Team Lead - Platform Monitoring Engineer</title>
       <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8788176002</link>
       <guid isPermaLink="false">d2d133feb8c3c145</guid>
@@ -339,13 +325,6 @@
       <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8242975</link>
       <guid isPermaLink="false">39d0ac38aae93e8a</guid>
       <description>Bengaluru, India · mid_level · 2d</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Engineer I, Embedded Software Design</title>
-      <link>https://careers.se.com/jobs/160190</link>
-      <guid isPermaLink="false">5eee6cd86e6786c6</guid>
-      <description>Shanghai, China · entry_level · 2d</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -524,13 +503,6 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Schneider Electric — Assitant Software Engineer</title>
-      <link>https://careers.se.com/jobs/153426</link>
-      <guid isPermaLink="false">300dbd4723823cd5</guid>
-      <description>Hong Kong · other · 3d</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Amazon — Software Development Engineer II, Timehub Experience</title>
       <link>https://www.amazon.jobs/en/jobs/10627464/software-development-engineer-ii-timehub-experience</link>
       <guid isPermaLink="false">3153edfa99181209</guid>
@@ -583,13 +555,6 @@
       <title>Amazon — Software Development Engineer II, EU INTech PGX</title>
       <link>https://www.amazon.jobs/en/jobs/10626645/software-development-engineer-ii-eu-intech-pgx</link>
       <guid isPermaLink="false">44fe7f94b7b55b13</guid>
-      <description>Bengaluru, Karnataka, IND · mid_level · 6d</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Amazon — Software Development Engineer II, EU INTech PGX</title>
-      <link>https://www.amazon.jobs/en/jobs/10626653/software-development-engineer-ii-eu-intech-pgx</link>
-      <guid isPermaLink="false">fe37f994205f48cb</guid>
       <description>Bengaluru, Karnataka, IND · mid_level · 6d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -658,16 +623,16 @@
     </item>
     <item>
       <title>Okta — Manager, Site Reliability Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=7247309</link>
-      <guid isPermaLink="false">f7f8fbb09f5aec96</guid>
-      <description>Bengaluru, India · mid_level · 6d</description>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8432323</link>
+      <guid isPermaLink="false">6e866c63b256a87b</guid>
+      <description>Bengaluru · mid_level · 6d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Okta — Manager, Site Reliability Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8432323</link>
-      <guid isPermaLink="false">6e866c63b256a87b</guid>
-      <description>Bengaluru · mid_level · 6d</description>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=7247309</link>
+      <guid isPermaLink="false">f7f8fbb09f5aec96</guid>
+      <description>Bengaluru, India · mid_level · 6d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -686,8 +651,8 @@
     </item>
     <item>
       <title>Okta — Principal Software Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=7849955</link>
-      <guid isPermaLink="false">fce0ad5674a6665d</guid>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=7696955</link>
+      <guid isPermaLink="false">03bc56e56a3be12a</guid>
       <description>Bengaluru, India · mid_level · 6d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -700,8 +665,8 @@
     </item>
     <item>
       <title>Okta — Principal Software Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=7696955</link>
-      <guid isPermaLink="false">03bc56e56a3be12a</guid>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=7849955</link>
+      <guid isPermaLink="false">fce0ad5674a6665d</guid>
       <description>Bengaluru, India · mid_level · 6d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -749,22 +714,15 @@
     </item>
     <item>
       <title>Okta — Senior Site Reliability Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8242984</link>
-      <guid isPermaLink="false">00d6acb6546383ea</guid>
-      <description>Bengaluru, India · mid_level · 6d</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Senior Site Reliability Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=7963271</link>
-      <guid isPermaLink="false">91bcb58e31b5caad</guid>
-      <description>Bengaluru, India · mid_level · 6d</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Senior Site Reliability Engineer</title>
       <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8260950</link>
       <guid isPermaLink="false">4a0934860ca7f4d5</guid>
+      <description>Bengaluru, India · mid_level · 6d</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Senior Site Reliability Engineer</title>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8242984</link>
+      <guid isPermaLink="false">00d6acb6546383ea</guid>
       <description>Bengaluru, India · mid_level · 6d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -882,20 +840,6 @@
     </item>
     <item>
       <title>Okta — Staff Software Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8450541</link>
-      <guid isPermaLink="false">dde885dac30dc3af</guid>
-      <description>Bengaluru · mid_level · 6d</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Staff Software Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8345801</link>
-      <guid isPermaLink="false">4a24606f1c69b18b</guid>
-      <description>Bengaluru, India · mid_level · 6d</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Staff Software Engineer</title>
       <link>https://www.okta.com/company/careers/job-listing/?gh_jid=7599312</link>
       <guid isPermaLink="false">7f5d83325b9155be</guid>
       <description>Bengaluru · mid_level · 6d</description>
@@ -903,15 +847,15 @@
     </item>
     <item>
       <title>Okta — Staff Software Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8266577</link>
-      <guid isPermaLink="false">b9046213395b6e6d</guid>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8147075</link>
+      <guid isPermaLink="false">a00fc1475816fb01</guid>
       <description>Bengaluru, India · mid_level · 6d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Okta — Staff Software Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8147075</link>
-      <guid isPermaLink="false">a00fc1475816fb01</guid>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8345801</link>
+      <guid isPermaLink="false">4a24606f1c69b18b</guid>
       <description>Bengaluru, India · mid_level · 6d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -927,6 +871,20 @@
       <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8450545</link>
       <guid isPermaLink="false">141f80227a1160c5</guid>
       <description>Bengaluru · mid_level · 6d</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Staff Software Engineer</title>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8450541</link>
+      <guid isPermaLink="false">dde885dac30dc3af</guid>
+      <description>Bengaluru · mid_level · 6d</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Staff Software Engineer</title>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8266577</link>
+      <guid isPermaLink="false">b9046213395b6e6d</guid>
+      <description>Bengaluru, India · mid_level · 6d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1028,27 +986,6 @@
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Schneider Electric — Lead, Application Engineer</title>
-      <link>https://careers.se.com/jobs/128981</link>
-      <guid isPermaLink="false">8a9c0d1cc5b4f52d</guid>
-      <description>Bangalore, India · mid_level · 7d</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Senior Software Engineer I</title>
-      <link>https://careers.se.com/jobs/140951</link>
-      <guid isPermaLink="false">12203b35c713c09c</guid>
-      <description>Bangalore, India · mid_level · 7d</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Software Engineer I / Senior Software Technician I</title>
-      <link>https://careers.se.com/jobs/158185</link>
-      <guid isPermaLink="false">c2f48659379a7a80</guid>
-      <description>China · mid_level · 7d</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Snowflake — Senior Software Engineer, Cortex Tools</title>
       <link>https://jobs.ashbyhq.com/snowflake/96d20061-a887-44a4-87e7-1a033e68f2ff</link>
       <guid isPermaLink="false">e921adfde544eead</guid>
@@ -1084,6 +1021,20 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Cisco — Junior Software Engineer – System QA</title>
+      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Junior-Software-Engineer---System-QA_2032542-1</link>
+      <guid isPermaLink="false">0a82d8f0629e4808</guid>
+      <description>Bangalore, India · junior · 8d</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Cisco — Junior Software Engineer – System QA</title>
+      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Junior-Software-Engineer---System-QA_2032491-1</link>
+      <guid isPermaLink="false">00f9274ea626d9f0</guid>
+      <description>Bangalore, India · junior · 8d</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>ClickHouse — Senior Site Reliability Engineer- (APJ-Remote)</title>
       <link>https://jobs.ashbyhq.com/clickhouse/586876a1-0847-4652-b799-1680eb2ef880</link>
       <guid isPermaLink="false">90fe8d94702c1c6e</guid>
@@ -1109,13 +1060,6 @@
       <link>https://www.mongodb.com/careers/job/?gh_jid=8415284</link>
       <guid isPermaLink="false">fab882f6a4bea581</guid>
       <description>Gurugram · other · 8d</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Engineer II, Software Services</title>
-      <link>https://careers.se.com/jobs/153437</link>
-      <guid isPermaLink="false">1b4a45d2d7275b12</guid>
-      <description>Dalian, China · mid_level · 8d</description>
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1246,15 +1190,15 @@
     </item>
     <item>
       <title>Jane Street — Software Engineer</title>
-      <link>https://www.janestreet.com/join-jane-street/apply/8646746002?gh_jid=8646746002</link>
-      <guid isPermaLink="false">b240a874233a5963</guid>
-      <description>Singapore · other · 9d</description>
+      <link>https://www.janestreet.com/join-jane-street/apply/8637960002?gh_jid=8637960002</link>
+      <guid isPermaLink="false">7241be41b2e939e1</guid>
+      <description>Hong Kong, Hong Kong · other · 9d</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Jane Street — Software Engineer</title>
-      <link>https://www.janestreet.com/join-jane-street/apply/5791948002?gh_jid=5791948002</link>
-      <guid isPermaLink="false">24a8cfb5be5007f9</guid>
+      <link>https://www.janestreet.com/join-jane-street/apply/8646746002?gh_jid=8646746002</link>
+      <guid isPermaLink="false">b240a874233a5963</guid>
       <description>Singapore · other · 9d</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -1267,16 +1211,9 @@
     </item>
     <item>
       <title>Jane Street — Software Engineer</title>
-      <link>https://www.janestreet.com/join-jane-street/apply/8632392002?gh_jid=8632392002</link>
-      <guid isPermaLink="false">ca9336c1abf029de</guid>
+      <link>https://www.janestreet.com/join-jane-street/apply/5791948002?gh_jid=5791948002</link>
+      <guid isPermaLink="false">24a8cfb5be5007f9</guid>
       <description>Singapore · other · 9d</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Jane Street — Software Engineer</title>
-      <link>https://www.janestreet.com/join-jane-street/apply/8637960002?gh_jid=8637960002</link>
-      <guid isPermaLink="false">7241be41b2e939e1</guid>
-      <description>Hong Kong, Hong Kong · other · 9d</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1284,6 +1221,13 @@
       <link>https://www.janestreet.com/join-jane-street/apply/4756741002?gh_jid=4756741002</link>
       <guid isPermaLink="false">7271293dcb9d6a6c</guid>
       <description>Hong Kong, Hong Kong · other · 9d</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Jane Street — Software Engineer</title>
+      <link>https://www.janestreet.com/join-jane-street/apply/8632392002?gh_jid=8632392002</link>
+      <guid isPermaLink="false">ca9336c1abf029de</guid>
+      <description>Singapore · other · 9d</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1330,16 +1274,16 @@
     </item>
     <item>
       <title>MongoDB — Software Engineer 3</title>
-      <link>https://www.mongodb.com/careers/job/?gh_jid=8092317</link>
-      <guid isPermaLink="false">5da37839012eee44</guid>
-      <description>Sydney · other · 9d</description>
+      <link>https://www.mongodb.com/careers/job/?gh_jid=8208074</link>
+      <guid isPermaLink="false">c64ab765bd23d6d4</guid>
+      <description>Gurugram · other · 9d</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>MongoDB — Software Engineer 3</title>
-      <link>https://www.mongodb.com/careers/job/?gh_jid=8208074</link>
-      <guid isPermaLink="false">c64ab765bd23d6d4</guid>
-      <description>Gurugram · other · 9d</description>
+      <link>https://www.mongodb.com/careers/job/?gh_jid=8092317</link>
+      <guid isPermaLink="false">5da37839012eee44</guid>
+      <description>Sydney · other · 9d</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1347,27 +1291,6 @@
       <link>https://www.mongodb.com/careers/job/?gh_jid=8221290</link>
       <guid isPermaLink="false">ee049c8037a36378</guid>
       <description>Gurugram · other · 9d</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Application Engineer Intern</title>
-      <link>https://careers.se.com/jobs/149894</link>
-      <guid isPermaLink="false">f9b1788cb2fa5773</guid>
-      <description>Rayong, Thailand · internship · 9d</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Lead, Application Engineer</title>
-      <link>https://careers.se.com/jobs/138829</link>
-      <guid isPermaLink="false">af6fdb93e43a4b00</guid>
-      <description>Bangalore, India · mid_level · 9d</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Senior Engineer I, L4 Software</title>
-      <link>https://careers.se.com/jobs/154374</link>
-      <guid isPermaLink="false">bc1b003c5c40390d</guid>
-      <description>Bangalore, India · mid_level · 9d</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1444,13 +1367,6 @@
       <title>Coupang — Staff Front-end Engineer[L6-1] (Instant Commerce Web Engineering)</title>
       <link>https://www.coupang.jobs/en/jobs/?gh_jid=8370373</link>
       <guid isPermaLink="false">38c1aba4d2399010</guid>
-      <description>Shanghai, China · mid_level · 10d</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Engineer II, Embedded Software Design</title>
-      <link>https://careers.se.com/jobs/156000</link>
-      <guid isPermaLink="false">b6128cc7bbfe2510</guid>
       <description>Shanghai, China · mid_level · 10d</description>
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -1546,20 +1462,6 @@
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Schneider Electric — AI Application Engineer</title>
-      <link>https://careers.se.com/jobs/151888</link>
-      <guid isPermaLink="false">4eda200e0950504b</guid>
-      <description>Shanghai, China · other · 13d</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Engineer I, Embedded Software Test</title>
-      <link>https://careers.se.com/jobs/151889</link>
-      <guid isPermaLink="false">74d59b10ac6c0ed5</guid>
-      <description>Shanghai, China · entry_level · 13d</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Amazon — Software Development Engineer II, Prime Benefits</title>
       <link>https://www.amazon.jobs/en/jobs/10615108/software-development-engineer-ii-prime-benefits</link>
       <guid isPermaLink="false">fe75302f810210e7</guid>
@@ -1620,13 +1522,6 @@
       <link>https://www.coupang.jobs/en/jobs/?gh_jid=8436644</link>
       <guid isPermaLink="false">dfc6fb274491847d</guid>
       <description>Bengaluru · mid_level · 14d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Senior BMS/EPMS Application Engineer</title>
-      <link>https://careers.se.com/jobs/130423</link>
-      <guid isPermaLink="false">16765fb9387ce42e</guid>
-      <description>Petaling Jaya, Malaysia · mid_level · 14d</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1721,13 +1616,6 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Capgemini — Associate Software Engineer</title>
-      <link>https://www.capgemini.com/jobs/536338-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">fca3716113bc69ea</guid>
-      <description>Noida, India · entry_level · 16d</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Capgemini — AWS Python AI Developer</title>
       <link>https://www.capgemini.com/jobs/583631-en_GB_SAPBTP/</link>
       <guid isPermaLink="false">81dd00f896d618be</guid>
@@ -1763,13 +1651,6 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Schneider Electric — Senior Engineer II, Power Infrastructure Lead</title>
-      <link>https://careers.se.com/jobs/131743</link>
-      <guid isPermaLink="false">6a4c0d2a1b110f76</guid>
-      <description>Petaling Jaya, Malaysia · mid_level · 16d</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Amazon — Software Development Engineer - Contractor, RoW SC Tech</title>
       <link>https://www.amazon.jobs/en/jobs/10616535/software-development-engineer-contractor-row-sc-tech</link>
       <guid isPermaLink="false">b626f78034d198a6</guid>
@@ -1795,34 +1676,6 @@
       <link>https://www.capgemini.com/jobs/604298-en_GB_SAPBTP/</link>
       <guid isPermaLink="false">53e266ed80308783</guid>
       <description>Sydney, Australia · mid_level · 17d</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Senior Engineer I, Software Test</title>
-      <link>https://careers.se.com/jobs/131378</link>
-      <guid isPermaLink="false">ec52e3bae8474658</guid>
-      <description>India · mid_level · 17d</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Senior Engineer II, Software Technical Lead</title>
-      <link>https://careers.se.com/jobs/122099</link>
-      <guid isPermaLink="false">e719b3e157680a87</guid>
-      <description>Bangalore, India · mid_level · 17d</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Senior Software Engineer I</title>
-      <link>https://careers.se.com/jobs/131377</link>
-      <guid isPermaLink="false">d957def38fde9ff9</guid>
-      <description>India · mid_level · 17d</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Senior Software Engineer II</title>
-      <link>https://careers.se.com/jobs/125239</link>
-      <guid isPermaLink="false">8046aeeb3ea91cf2</guid>
-      <description>India · mid_level · 17d</description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1889,27 +1742,6 @@
       <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Schneider Electric — Engineer I, Embedded Software Design</title>
-      <link>https://careers.se.com/jobs/138026</link>
-      <guid isPermaLink="false">31cdde9971492c68</guid>
-      <description>Shanghai, China · entry_level · 20d</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Senior Engineer I, Embedded Software Design</title>
-      <link>https://careers.se.com/jobs/142178</link>
-      <guid isPermaLink="false">ce904049fcc9248e</guid>
-      <description>India · mid_level · 20d</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Senior Product Applications Engineer I</title>
-      <link>https://careers.se.com/jobs/145373</link>
-      <guid isPermaLink="false">0ce10c6104dae20b</guid>
-      <description>Taipei, Taiwan · mid_level · 20d</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Amazon — Software Development Engineer - II, Verification Services-Fixed</title>
       <link>https://www.amazon.jobs/en/jobs/10597580/software-development-engineer-ii-verification-services-fixed</link>
       <guid isPermaLink="false">97d3d82257fca846</guid>
@@ -1945,13 +1777,6 @@
       <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Schneider Electric — Senior Segment Application Engineer</title>
-      <link>https://careers.se.com/jobs/133752</link>
-      <guid isPermaLink="false">fb160d3106abd73f</guid>
-      <description>Guangzhou, China · mid_level · 21d</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Amazon — Software Development Engineer</title>
       <link>https://www.amazon.jobs/en/jobs/10613775/software-development-engineer</link>
       <guid isPermaLink="false">3d9f8aa6b41b30a5</guid>
@@ -1970,20 +1795,6 @@
       <link>https://www.coupang.jobs/en/jobs/?gh_jid=8166210</link>
       <guid isPermaLink="false">b63f0ab0157c8715</guid>
       <description>Seoul, South Korea · entry_level · 22d</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Application Engineer</title>
-      <link>https://careers.se.com/jobs/141779</link>
-      <guid isPermaLink="false">696cfce89a974361</guid>
-      <description>Bangkok, Thailand · other · 22d</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Senior Engineer I, Embedded Software Design</title>
-      <link>https://careers.se.com/jobs/147288</link>
-      <guid isPermaLink="false">e112e3c54c7d98da</guid>
-      <description>Wuxi, China · mid_level · 22d</description>
       <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2019,13 +1830,6 @@
       <link>https://www.capgemini.com/jobs/575598-en_GB_SAPBTP/</link>
       <guid isPermaLink="false">53564fe0ae846fd5</guid>
       <description>Pune, India · mid_level · 23d</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Senior Engineer II, DevOPs</title>
-      <link>https://careers.se.com/jobs/131874</link>
-      <guid isPermaLink="false">e79ec1404e0611d3</guid>
-      <description>Bangalore, India · mid_level · 23d</description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2114,15 +1918,15 @@
     </item>
     <item>
       <title>Coupang — Staff Back-end Engineer (Rocket Pay)</title>
-      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8236155</link>
-      <guid isPermaLink="false">1dec286f162f86c6</guid>
+      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8345259</link>
+      <guid isPermaLink="false">f48d79d021f2eb30</guid>
       <description>Seoul, South Korea · mid_level · 24d</description>
       <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Coupang — Staff Back-end Engineer (Rocket Pay)</title>
-      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8345259</link>
-      <guid isPermaLink="false">f48d79d021f2eb30</guid>
+      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8236155</link>
+      <guid isPermaLink="false">1dec286f162f86c6</guid>
       <description>Seoul, South Korea · mid_level · 24d</description>
       <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
     </item>
@@ -2138,13 +1942,6 @@
       <link>https://www.coupang.jobs/en/jobs/?gh_jid=8394940</link>
       <guid isPermaLink="false">a05aa95d0ee2b65c</guid>
       <description>Seoul, South Korea · mid_level · 24d</description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Senior Product Applications Engineer I</title>
-      <link>https://careers.se.com/jobs/145769</link>
-      <guid isPermaLink="false">2b1d81b9bf5b3347</guid>
-      <description>India · mid_level · 24d</description>
       <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2254,6 +2051,13 @@
     </item>
     <item>
       <title>Capgemini — Software Engineer</title>
+      <link>https://www.capgemini.com/jobs/555250-en_GB_SAPBTP/</link>
+      <guid isPermaLink="false">d74ec63ebf58eb90</guid>
+      <description>Pune, India · mid_level · 27d</description>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Capgemini — Software Engineer</title>
       <link>https://www.capgemini.com/jobs/516851-en_GB_SAPBTP/</link>
       <guid isPermaLink="false">7d5232777a13659a</guid>
       <description>Mumbai (ex Bombay), India · mid_level · 27d</description>
@@ -2289,13 +2093,6 @@
     </item>
     <item>
       <title>Capgemini — Test Automation Engineer</title>
-      <link>https://www.capgemini.com/jobs/555250-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">b1f9c071c25fa57d</guid>
-      <description>Pune, India · mid_level · 27d</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Test Automation Engineer</title>
       <link>https://www.capgemini.com/jobs/591848-en_GB_SAPBTP/</link>
       <guid isPermaLink="false">e55da922b81692b0</guid>
       <description>Bangalore, India · mid_level · 27d</description>
@@ -2306,20 +2103,6 @@
       <link>https://www.coupang.jobs/en/jobs/?gh_jid=8401523</link>
       <guid isPermaLink="false">0e200cfe81630567</guid>
       <description>Seoul, South Korea · mid_level · 28d</description>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Senior Product Applications Engineer I</title>
-      <link>https://careers.se.com/jobs/142229</link>
-      <guid isPermaLink="false">8bc5fff3b9dcdfac</guid>
-      <description>Beijing, China · mid_level · 28d</description>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Senior/Lead, Software engineer- AI</title>
-      <link>https://careers.se.com/jobs/138257</link>
-      <guid isPermaLink="false">398a670c79329fee</guid>
-      <description>Bangalore, India · mid_level · 28d</description>
       <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2365,45 +2148,10 @@
       <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Schneider Electric — Engineer II, Embedded Software Design</title>
-      <link>https://careers.se.com/jobs/143568</link>
-      <guid isPermaLink="false">49e4743fac313ce5</guid>
-      <description>China · mid_level · 29d</description>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Engineer II, Embedded Software Design</title>
-      <link>https://careers.se.com/jobs/143564</link>
-      <guid isPermaLink="false">4300157967974b8b</guid>
-      <description>Shanghai, China · mid_level · 29d</description>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Engineer II, Embedded Software Test</title>
-      <link>https://careers.se.com/jobs/140237</link>
-      <guid isPermaLink="false">d69f72d70d60528c</guid>
-      <description>Singapore · mid_level · 29d</description>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Senior Engineer I, Embedded Software Design</title>
-      <link>https://careers.se.com/jobs/135410</link>
-      <guid isPermaLink="false">6bce47694dfacda4</guid>
-      <description>Shanghai, China · mid_level · 29d</description>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Paytm — Area Collection Manager - Manager - Lending Collections ( Frontend)</title>
       <link>https://jobs.lever.co/paytm/8c290eb7-2f7a-40e3-9fae-f4e9b752dd85</link>
       <guid isPermaLink="false">fff5d6febe3e3baf</guid>
       <description>Hyderabad, Telangana · mid_level · 30d</description>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Senior Engineer II, Embedded Software Architect</title>
-      <link>https://careers.se.com/jobs/142361</link>
-      <guid isPermaLink="false">f0d7ad9b9d284749</guid>
-      <description>India · mid_level · 30d</description>
       <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2449,20 +2197,6 @@
       <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Schneider Electric — Senior Engineer I, Embedded Software Design</title>
-      <link>https://careers.se.com/jobs/141618</link>
-      <guid isPermaLink="false">531986c06132f5c7</guid>
-      <description>Shanghai, China · mid_level · 34d</description>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Senior Front-End Engineer – React Native</title>
-      <link>https://careers.se.com/jobs/136812</link>
-      <guid isPermaLink="false">9831275b5b099035</guid>
-      <description>Sydney - Macquarie Park, Australia · mid_level · 34d</description>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Amazon — Software Development Engineer, Region Services</title>
       <link>https://www.amazon.jobs/en/jobs/10603914/software-development-engineer-region-services</link>
       <guid isPermaLink="false">b83ca2626bf0cf0f</guid>
@@ -2491,27 +2225,6 @@
       <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Schneider Electric — Engineer II, Embedded Software Design</title>
-      <link>https://careers.se.com/jobs/140690</link>
-      <guid isPermaLink="false">890d1ce1efea54e1</guid>
-      <description>Shanghai, China · mid_level · 36d</description>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Senior Software Test Engineer</title>
-      <link>https://careers.se.com/jobs/141610</link>
-      <guid isPermaLink="false">753498830f352434</guid>
-      <description>Beijing, China · mid_level · 36d</description>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Senior Software Test Engineer</title>
-      <link>https://careers.se.com/jobs/141611</link>
-      <guid isPermaLink="false">38f4313d8915477f</guid>
-      <description>Beijing, China · mid_level · 36d</description>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Amazon — Software Development Engineer, RBS Tech</title>
       <link>https://www.amazon.jobs/en/jobs/10590909/software-development-engineer-rbs-tech</link>
       <guid isPermaLink="false">0da4a015c81ef20c</guid>
@@ -2537,13 +2250,6 @@
       <link>https://www.coupang.jobs/en/jobs/?gh_jid=8064140</link>
       <guid isPermaLink="false">a8451f4de76b2d90</guid>
       <description>Bengaluru · mid_level · 38d</description>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Product Applications Engineer (Power System)</title>
-      <link>https://careers.se.com/jobs/140703</link>
-      <guid isPermaLink="false">7c533c07a73c625a</guid>
-      <description>Vietnam · other · 38d</description>
       <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2582,13 +2288,6 @@
       <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Schneider Electric — Senior Engineer II, Embedded Software Design</title>
-      <link>https://careers.se.com/jobs/128846</link>
-      <guid isPermaLink="false">0bc03e27118ca7e5</guid>
-      <description>Taipei, Taiwan · mid_level · 42d</description>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Amazon — Software Development Engineer II, Alexa Connectivity Devices</title>
       <link>https://www.amazon.jobs/en/jobs/10596462/software-development-engineer-ii-alexa-connectivity-devices</link>
       <guid isPermaLink="false">492bfe6f45bf67b1</guid>
@@ -2597,15 +2296,15 @@
     </item>
     <item>
       <title>Amazon — Software Development Engineer II, Alexa Connectivity Devices</title>
-      <link>https://www.amazon.jobs/en/jobs/10596464/software-development-engineer-ii-alexa-connectivity-devices</link>
-      <guid isPermaLink="false">b7bc4500afa0c80e</guid>
+      <link>https://www.amazon.jobs/en/jobs/10596460/software-development-engineer-ii-alexa-connectivity-devices</link>
+      <guid isPermaLink="false">cff385cda9d8ee4c</guid>
       <description>Bengaluru, Karnataka, IND · mid_level · 43d</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer II, Alexa Connectivity Devices</title>
-      <link>https://www.amazon.jobs/en/jobs/10596460/software-development-engineer-ii-alexa-connectivity-devices</link>
-      <guid isPermaLink="false">cff385cda9d8ee4c</guid>
+      <link>https://www.amazon.jobs/en/jobs/10596464/software-development-engineer-ii-alexa-connectivity-devices</link>
+      <guid isPermaLink="false">b7bc4500afa0c80e</guid>
       <description>Bengaluru, Karnataka, IND · mid_level · 43d</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
     </item>
@@ -2631,24 +2330,17 @@
       <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Schneider Electric — Senior Engineer I, Embedded Software Design</title>
-      <link>https://careers.se.com/jobs/131980</link>
-      <guid isPermaLink="false">3404525527608f9b</guid>
-      <description>Taipei, Taiwan · mid_level · 43d</description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
+      <title>Amazon — Software Development Engineer II, Builder Foundations GRID</title>
+      <link>https://www.amazon.jobs/en/jobs/10594154/software-development-engineer-ii-builder-foundations-grid</link>
+      <guid isPermaLink="false">4ec79f1625b8e31d</guid>
+      <description>Bengaluru, Karnataka, IND · mid_level · 44d</description>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer, RBS Tech</title>
       <link>https://www.amazon.jobs/en/jobs/10590907/software-development-engineer-rbs-tech</link>
       <guid isPermaLink="false">4c46948d5128b162</guid>
       <description>Bengaluru, Karnataka, IND · unknown · 44d</description>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Engineer I, Embedded Software Design</title>
-      <link>https://careers.se.com/jobs/137774</link>
-      <guid isPermaLink="false">f410609aa3dfb470</guid>
-      <description>Shanghai, China · entry_level · 44d</description>
       <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2670,13 +2362,6 @@
       <link>https://jobs.lever.co/paytm/36c5d486-c953-401f-a5eb-5689ad86f373</link>
       <guid isPermaLink="false">5990b27017a6ab7e</guid>
       <description>Noida, Uttar Pradesh · mid_level · 45d</description>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Senior Engineer I, Software Test</title>
-      <link>https://careers.se.com/jobs/139059</link>
-      <guid isPermaLink="false">1fcdb4274cab64b7</guid>
-      <description>Bangalore, India · mid_level · 45d</description>
       <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2715,13 +2400,6 @@
       <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Schneider Electric — Senior Engineer II, Embedded Software Architect</title>
-      <link>https://careers.se.com/jobs/139845</link>
-      <guid isPermaLink="false">8ae170ab66223fd7</guid>
-      <description>Shenzhen, China · mid_level · 48d</description>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Amazon — Software Development Engineer II, Amazon Business</title>
       <link>https://www.amazon.jobs/en/jobs/10587550/software-development-engineer-ii-amazon-business</link>
       <guid isPermaLink="false">e479ece9fd844d10</guid>
@@ -2747,13 +2425,6 @@
       <link>https://www.amazon.jobs/en/jobs/10591689/software-development-engineer-ring-taipei-software-team</link>
       <guid isPermaLink="false">0ee5da331ba4ff92</guid>
       <description>Taipei City, TWN · unknown · 49d</description>
-      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Software Engineer - Middleware Development</title>
-      <link>https://careers.se.com/jobs/136856</link>
-      <guid isPermaLink="false">566a0ff7741c8636</guid>
-      <description>Chennai, India; Bangalore, India · other · 49d</description>
       <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2841,20 +2512,6 @@
       <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Schneider Electric — Senior Lead MCAD Application Engineer, APAC</title>
-      <link>https://careers.se.com/jobs/139494</link>
-      <guid isPermaLink="false">1b856f5c7e9b2549</guid>
-      <description>Shanghai, China · mid_level · 56d</description>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Supply Chain Full-Stack Application Engineer</title>
-      <link>https://careers.se.com/jobs/138810</link>
-      <guid isPermaLink="false">ae5cefba55685d0d</guid>
-      <description>Shanghai, China · other · 56d</description>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Coupang — Senior, Back-end Engineer(CX) - Coupang Play</title>
       <link>https://www.coupang.jobs/en/jobs/?gh_jid=8210828</link>
       <guid isPermaLink="false">56302e4d708577c5</guid>
@@ -2887,13 +2544,6 @@
       <link>https://www.capgemini.com/jobs/578351-en_GB_SAPBTP/</link>
       <guid isPermaLink="false">5e41d468a2a878bc</guid>
       <description>Singapore, Singapore · mid_level · 62d</description>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Senior Application Engineer I</title>
-      <link>https://careers.se.com/jobs/138584</link>
-      <guid isPermaLink="false">d755f2ca3c19b750</guid>
-      <description>Shanghai, China · mid_level · 62d</description>
       <pubDate>Fri, 16 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2939,52 +2589,10 @@
       <pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Schneider Electric — Senior Engineer I, Embedded Software Design</title>
-      <link>https://careers.se.com/jobs/135423</link>
-      <guid isPermaLink="false">a1662e9b7eee9fd1</guid>
-      <description>Shanghai, China · mid_level · 64d</description>
-      <pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Senior Engineer I, Embedded Software Design</title>
-      <link>https://careers.se.com/jobs/135940</link>
-      <guid isPermaLink="false">4acbb6a8aa7e6114</guid>
-      <description>Shanghai, China · mid_level · 64d</description>
-      <pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Senior Software Engineer I</title>
-      <link>https://careers.se.com/jobs/135941</link>
-      <guid isPermaLink="false">f4bf4564f6f65e61</guid>
-      <description>Shanghai, China · mid_level · 64d</description>
-      <pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Software Design Engineer</title>
-      <link>https://careers.se.com/jobs/136240</link>
-      <guid isPermaLink="false">ae6f9382a6be094c</guid>
-      <description>Shanghai, China · other · 64d</description>
-      <pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Product Application Engineer Intern, Digital Energy</title>
-      <link>https://careers.se.com/jobs/138025</link>
-      <guid isPermaLink="false">8fefc5d9666a9bba</guid>
-      <description>Singapore · internship · 65d</description>
-      <pubDate>Tue, 13 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Amazon — Software Development Engineer - Connectivity, Emerging Device Software</title>
       <link>https://www.amazon.jobs/en/jobs/10575929/software-development-engineer-connectivity-emerging-device-software</link>
       <guid isPermaLink="false">46c8f55e672b15fa</guid>
       <description>Bengaluru, Karnataka, IND · unknown · 66d</description>
-      <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Product Applications Engineer II</title>
-      <link>https://careers.se.com/jobs/137889</link>
-      <guid isPermaLink="false">80e59975e0026bd7</guid>
-      <description>Taipei, Taiwan · mid_level · 66d</description>
       <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -3002,32 +2610,11 @@
       <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Schneider Electric — Senior Engineer I, Embedded Software Test</title>
-      <link>https://careers.se.com/jobs/135409</link>
-      <guid isPermaLink="false">ac854817ee7319b5</guid>
-      <description>Wuxi, China · mid_level · 69d</description>
+      <title>Capgemini — Software Engineer</title>
+      <link>https://www.capgemini.com/jobs/526572-en_GB_SAPBTP/</link>
+      <guid isPermaLink="false">9c30efe9df6cc665</guid>
+      <description>Hyderabad, India · mid_level · 69d</description>
       <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Senior Engineer II, Embedded Software Design</title>
-      <link>https://careers.se.com/jobs/135407</link>
-      <guid isPermaLink="false">76988769d0692d94</guid>
-      <description>Shanghai, China · mid_level · 69d</description>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Senior Engineer II, Embedded Software Design</title>
-      <link>https://careers.se.com/jobs/135406</link>
-      <guid isPermaLink="false">ac17bdb06276456d</guid>
-      <description>Shanghai, China · mid_level · 69d</description>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Application Engineer (Digital Energy)</title>
-      <link>https://careers.se.com/jobs/136408</link>
-      <guid isPermaLink="false">b4a27cff5ad114a8</guid>
-      <description>Japan · other · 70d</description>
-      <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer</title>
@@ -3093,24 +2680,10 @@
       <pubDate>Fri, 02 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Schneider Electric — Manager - Application Engineering</title>
-      <link>https://careers.se.com/jobs/135012</link>
-      <guid isPermaLink="false">8a0b49ea8690e401</guid>
-      <description>Mumbai, India · mid_level · 76d</description>
-      <pubDate>Fri, 02 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Coupang — Senior Staff Backend Engineer (Service Mesh)</title>
       <link>https://www.coupang.jobs/en/jobs/?gh_jid=7496873</link>
       <guid isPermaLink="false">730584b6685dfa86</guid>
       <description>India · mid_level · 77d</description>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Expert, Application Engineer-.Net Developer</title>
-      <link>https://careers.se.com/jobs/135209</link>
-      <guid isPermaLink="false">2d4265a8aa959fdc</guid>
-      <description>Bangalore, India · mid_level · 77d</description>
       <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -3170,20 +2743,6 @@
       <pubDate>Thu, 24 Sep 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Schneider Electric — Senior Engineer II, Embedded Software Technical Lead</title>
-      <link>https://careers.se.com/jobs/134442</link>
-      <guid isPermaLink="false">9622b6d38d1687c0</guid>
-      <description>Shanghai, China · mid_level · 84d</description>
-      <pubDate>Thu, 24 Sep 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Senior, Data &amp; Analytics Application Engineer</title>
-      <link>https://careers.se.com/jobs/130717</link>
-      <guid isPermaLink="false">ef20c3ab9693c697</guid>
-      <description>Bangalore, India · mid_level · 84d</description>
-      <pubDate>Thu, 24 Sep 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Amazon — Software Development Engineer II, Amazon Payment Services</title>
       <link>https://www.amazon.jobs/en/jobs/10557329/software-development-engineer-ii-amazon-payment-services</link>
       <guid isPermaLink="false">fd1cc8d053fcf3b6</guid>
@@ -3212,53 +2771,11 @@
       <pubDate>Wed, 23 Sep 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Schneider Electric — Lead, DCR Application Developer</title>
-      <link>https://careers.se.com/jobs/130933</link>
-      <guid isPermaLink="false">c04e1b2f7c8a4513</guid>
-      <description>Bangalore, India · mid_level · 85d</description>
-      <pubDate>Wed, 23 Sep 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Senior Engineer I, Embedded Software Design</title>
-      <link>https://careers.se.com/jobs/135346</link>
-      <guid isPermaLink="false">0cc39d3bdf8c2717</guid>
-      <description>Shenzhen, China · mid_level · 85d</description>
-      <pubDate>Wed, 23 Sep 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Amazon — Software Development Engineer II</title>
       <link>https://www.amazon.jobs/en/jobs/10555786/software-development-engineer-ii</link>
       <guid isPermaLink="false">6fe40f6effd171e1</guid>
       <description>Bengaluru, Karnataka, IND · mid_level · 86d</description>
       <pubDate>Tue, 22 Sep 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Engineer II, Embedded Software Design</title>
-      <link>https://careers.se.com/jobs/135445</link>
-      <guid isPermaLink="false">94a496f0715d4e02</guid>
-      <description>Shanghai, China · mid_level · 86d</description>
-      <pubDate>Tue, 22 Sep 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Expert, Full Stack Developer</title>
-      <link>https://careers.se.com/jobs/127322</link>
-      <guid isPermaLink="false">163e57d1a4bd30fd</guid>
-      <description>Bangalore, India · mid_level · 87d</description>
-      <pubDate>Mon, 21 Sep 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Software Engineer</title>
-      <link>https://careers.se.com/jobs/134962</link>
-      <guid isPermaLink="false">1cf8f74cc8198316</guid>
-      <description>Shanghai, China · other · 88d</description>
-      <pubDate>Sun, 20 Sep 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Engineer I, Embedded Software Design</title>
-      <link>https://careers.se.com/jobs/135173</link>
-      <guid isPermaLink="false">91f3c171f1618e58</guid>
-      <description>Shanghai, China · entry_level · 89d</description>
-      <pubDate>Sat, 19 Sep 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer II</title>
@@ -3303,13 +2820,6 @@
       <pubDate>Wed, 16 Sep 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Schneider Electric — Senior Engineer I, Embedded Software Design</title>
-      <link>https://careers.se.com/jobs/134314</link>
-      <guid isPermaLink="false">9cdcb67b1ee838fb</guid>
-      <description>Bangalore, India · mid_level · 92d</description>
-      <pubDate>Wed, 16 Sep 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Amazon — Software Development Engineer II, Tax Services</title>
       <link>https://www.amazon.jobs/en/jobs/10541335/software-development-engineer-ii-tax-services</link>
       <guid isPermaLink="false">03f6fa6638b29663</guid>
@@ -3331,34 +2841,6 @@
       <pubDate>Sat, 12 Sep 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Schneider Electric — Senior Engineer I, Embedded Software Test</title>
-      <link>https://careers.se.com/jobs/132842</link>
-      <guid isPermaLink="false">c21fdd6bf2cf13c7</guid>
-      <description>Bangalore, India · mid_level · 97d</description>
-      <pubDate>Fri, 11 Sep 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Product Owner - Cloud Platform</title>
-      <link>https://careers.se.com/jobs/133238</link>
-      <guid isPermaLink="false">6b900cc503a0d0af</guid>
-      <description>Mumbai, India · other · 99d</description>
-      <pubDate>Wed, 09 Sep 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Product Owner - Mobile Platform</title>
-      <link>https://careers.se.com/jobs/133236</link>
-      <guid isPermaLink="false">a1aaaf368131e6e9</guid>
-      <description>Mumbai, India · other · 99d</description>
-      <pubDate>Wed, 09 Sep 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Senior Engineer I, Embedded Software Design</title>
-      <link>https://careers.se.com/jobs/130544</link>
-      <guid isPermaLink="false">b70104854ea3e94a</guid>
-      <description>Bangalore, India · mid_level · 101d</description>
-      <pubDate>Mon, 07 Sep 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Amazon — Software Development Engineer</title>
       <link>https://www.amazon.jobs/en/jobs/10530754/software-development-engineer</link>
       <guid isPermaLink="false">3314187d986a85df</guid>
@@ -3366,39 +2848,11 @@
       <pubDate>Sun, 06 Sep 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Schneider Electric — Senior Engineer II, Embedded Software Test</title>
-      <link>https://careers.se.com/jobs/133043</link>
-      <guid isPermaLink="false">4d42b4461443cd47</guid>
-      <description>Suzhou, China · mid_level · 106d</description>
-      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Senior Software Engineer I</title>
-      <link>https://careers.se.com/jobs/130511</link>
-      <guid isPermaLink="false">16ed75b6de10ff34</guid>
-      <description>Gurgaon, India · mid_level · 106d</description>
-      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Product Application Engineer (HMI）</title>
-      <link>https://careers.se.com/jobs/121303</link>
-      <guid isPermaLink="false">7fe0966b7d917dd1</guid>
-      <description>Nagoya, Japan; Osaka, Japan · other · 107d</description>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Amazon — Software Development Engineer II, IN Pharmacy</title>
       <link>https://www.amazon.jobs/en/jobs/10517918/software-development-engineer-ii-in-pharmacy</link>
       <guid isPermaLink="false">86b2f2c0f55d558d</guid>
       <description>Bengaluru, Karnataka, IND · mid_level · 111d</description>
       <pubDate>Fri, 28 Aug 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Senior Engineer I, Software Test</title>
-      <link>https://careers.se.com/jobs/130516</link>
-      <guid isPermaLink="false">eefd5c122b9c8940</guid>
-      <description>Gurgaon, India · mid_level · 114d</description>
-      <pubDate>Tue, 25 Aug 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer, Vendor Experience</title>
@@ -3426,13 +2880,6 @@
       <link>https://www.amazon.jobs/en/jobs/10499857/software-development-engineer-amazon-fulfilment-tech</link>
       <guid isPermaLink="false">54fffe0d99f30d36</guid>
       <description>Bengaluru, Karnataka, IND · unknown · 127d</description>
-      <pubDate>Wed, 12 Aug 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Schneider Electric — Senior Engineer I, Embedded Software Design</title>
-      <link>https://careers.se.com/jobs/125610</link>
-      <guid isPermaLink="false">63966799ad88e575</guid>
-      <description>Mumbai, India · mid_level · 127d</description>
       <pubDate>Wed, 12 Aug 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -3485,13 +2932,6 @@
       <pubDate>Wed, 29 Jul 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Schneider Electric — Software Reliability Engineer（软件可靠性工程师）</title>
-      <link>https://careers.se.com/jobs/129299</link>
-      <guid isPermaLink="false">60ae610acd7b5f9c</guid>
-      <description>Beijing, China · other · 141d</description>
-      <pubDate>Wed, 29 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Amazon — Software Development Engineer, Fulfillment by Amazon, FBA</title>
       <link>https://www.amazon.jobs/en/jobs/10479653/software-development-engineer-fulfillment-by-amazon-fba</link>
       <guid isPermaLink="false">7cdaef1b36c87a0e</guid>
@@ -3529,48 +2969,6 @@
       <link>https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-LMTS_JR338174</link>
       <guid isPermaLink="false">6aac2aa1147c2989</guid>
       <description>India - Bangalore +1 more · other · 0d</description>
-    </item>
-    <item>
-      <title>Salesforce — Software Engineering, SMTS/MTS (Backend + Kubernetes/Docker/Helm)</title>
-      <link>https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-MTS_JR338172-1</link>
-      <guid isPermaLink="false">6349c143a1b1f546</guid>
-      <description>India - Hyderabad +1 more · other · 0d</description>
-    </item>
-    <item>
-      <title>Hitachi — Senior Software Developer - Golang</title>
-      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Pune-Maharashtra-India/Senior-Software-Developer---Golang_R0152057</link>
-      <guid isPermaLink="false">a17f64d624814d87</guid>
-      <description>Pune, Maharashtra, India · mid_level · 1d</description>
-    </item>
-    <item>
-      <title>Hitachi — Senior Software Developer - Golang</title>
-      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Pune-Maharashtra-India/Senior-Software-Developer---Golang_R0152148</link>
-      <guid isPermaLink="false">61f2a49d74b75fa2</guid>
-      <description>Pune, Maharashtra, India · mid_level · 28d</description>
-    </item>
-    <item>
-      <title>Hitachi — Senior Automation Software Engineer</title>
-      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/STS-Brisbane---Office/Senior-Automation-Software-Engineer_R0150759</link>
-      <guid isPermaLink="false">68886932b00686dc</guid>
-      <description>(STS) Brisbane - Office · mid_level · 30d</description>
-    </item>
-    <item>
-      <title>Hitachi — Senior Software Engineer</title>
-      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Kuala-Lumpur-Malaysia/Senior-Software-Engineer_R0012212</link>
-      <guid isPermaLink="false">75469674287ea2ec</guid>
-      <description>Kuala Lumpur, Malaysia · mid_level · 30d</description>
-    </item>
-    <item>
-      <title>Hitachi — Software Engineer</title>
-      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Singapore-Central-Singapore-Singapore/Software-Engineer_R1012313-1</link>
-      <guid isPermaLink="false">8653fdc17951c78a</guid>
-      <description>Singapore, Central Singapore, Singapore · other · 30d</description>
-    </item>
-    <item>
-      <title>Hitachi — Software Engineer</title>
-      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Kuala-Lumpur-Malaysia/Software-Engineer_R0017061</link>
-      <guid isPermaLink="false">ebfaafbdde884b1c</guid>
-      <description>Kuala Lumpur, Malaysia · other · 30d</description>
     </item>
     <item>
       <title>Sequoia Applied Technologies — Automation Software Engineer - Python Pytest</title>
