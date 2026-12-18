@@ -4,7 +4,7 @@
     <title>tracker — Internships</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>Software engineering internships tracker currently tracks.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 06:35:47 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:54:24 GMT</lastBuildDate>
     <item>
       <title>Amazon — 2027 Applied Science Internship - Recommender Systems/ Information Retrieval (Machine Learning)...</title>
       <link>https://www.amazon.jobs/en/jobs/10564598/2027-applied-science-internship-recommender-systems-information-retrieval-machine-learning-united-states-phd-student-science-recruiting?utm_source=zapply</link>
@@ -104,13 +104,6 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Intel — Software Engineer Undergraduate Intern</title>
-      <link>https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Software-Engineer-Undergraduate-Intern_JR0290009?utm_source=zapply</link>
-      <guid isPermaLink="false">9ce71b79c7f1aacd</guid>
-      <description>US, Oregon, Hillsboro · internship · 2d</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Nokia — Bell Labs Machine Learning &amp; AI Intern</title>
       <link>https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42732?utm_source=zapply</link>
       <guid isPermaLink="false">1eee9c7b2170f61b</guid>
@@ -129,6 +122,13 @@
       <link>https://instacart.careers/job/?gh_jid=8487972&amp;utm_source=zapply</link>
       <guid isPermaLink="false">d40786cf0812465e</guid>
       <description>United States - Remote · internship · 2d</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Intel — Software Engineer Undergraduate Intern</title>
+      <link>https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Software-Engineer-Undergraduate-Intern_JR0290009?utm_source=zapply</link>
+      <guid isPermaLink="false">9ce71b79c7f1aacd</guid>
+      <description>US, Oregon, Hillsboro · internship · 2d</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -213,13 +213,6 @@
       <link>https://boards.greenhouse.io/figma/jobs/6238015004?gh_jid=6238015004&amp;utm_source=zapply</link>
       <guid isPermaLink="false">3a579915b8abb358</guid>
       <description>San Francisco, CA • New York, NY · internship · 1mo</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Notion — Software Engineer Intern - Frontend</title>
-      <link>https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413/application?embed=true&amp;utm_source=Simplify&amp;ref=Simplify</link>
-      <guid isPermaLink="false">e2d0865099dff5b5</guid>
-      <description>NYC · internship · 1mo</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -462,16 +455,16 @@
     </item>
     <item>
       <title>Stripe — Software Engineer, Intern</title>
-      <link>https://stripe.com/jobs/search?gh_jid=8130883</link>
-      <guid isPermaLink="false">342b3f9493acb89a</guid>
-      <description>Singapore · internship · 3d</description>
+      <link>https://stripe.com/jobs/search?gh_jid=8130867</link>
+      <guid isPermaLink="false">17d0966195e03cff</guid>
+      <description>London · internship · 3d</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Stripe — Software Engineer, Intern</title>
-      <link>https://stripe.com/jobs/search?gh_jid=8130867</link>
-      <guid isPermaLink="false">17d0966195e03cff</guid>
-      <description>London · internship · 3d</description>
+      <link>https://stripe.com/jobs/search?gh_jid=8130883</link>
+      <guid isPermaLink="false">342b3f9493acb89a</guid>
+      <description>Singapore · internship · 3d</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -755,17 +748,17 @@
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Microsoft — Software Engineer Intern - CoreAI</title>
-      <link>https://apply.careers.microsoft.com/careers/job/1970393557114913?utm_source=Simplify&amp;ref=Simplify</link>
-      <guid isPermaLink="false">9b99ab03f3eb544a</guid>
-      <description>SF Redmond, WA NYC · internship · 11d</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Pinterest — Software Engineer Intern, AI Enablement</title>
       <link>https://go.vansh.nyc/1U7?utm_source=github-vansh-ouckah</link>
       <guid isPermaLink="false">92c98541478c2a5d</guid>
       <description>San Francisco, CA, Seattle, WA · internship · 11d</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Microsoft — Software Engineer Intern - CoreAI</title>
+      <link>https://apply.careers.microsoft.com/careers/job/1970393557114913?utm_source=Simplify&amp;ref=Simplify</link>
+      <guid isPermaLink="false">9b99ab03f3eb544a</guid>
+      <description>SF Redmond, WA NYC · internship · 11d</description>
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -979,17 +972,17 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Robinhood — Software Engineer Intern - iOS</title>
-      <link>https://boards.greenhouse.io/robinhood/jobs/8417735?utm_source=Simplify&amp;ref=Simplify</link>
-      <guid isPermaLink="false">2dea60ed6f053116</guid>
-      <description>Menlo Park, CA · internship · 17d</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Qualcomm — Embedded Software Engineering Intern - Interim Engineering Intern - Systems</title>
       <link>https://qualcomm.eightfold.ai/careers/job/446722433802?utm_source=Simplify&amp;ref=Simplify</link>
       <guid isPermaLink="false">00edbb03b2711e1f</guid>
       <description>Markham, ON, Canada · internship · 17d</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Robinhood — Software Engineer Intern - iOS</title>
+      <link>https://boards.greenhouse.io/robinhood/jobs/8417735?utm_source=Simplify&amp;ref=Simplify</link>
+      <guid isPermaLink="false">2dea60ed6f053116</guid>
+      <description>Menlo Park, CA · internship · 17d</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1229,13 +1222,6 @@
       <guid isPermaLink="false">55412c7779eb8b74</guid>
       <description>San Francisco, CA, Sunnyvale, CA · internship · 1mo</description>
       <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Oracle — Software Engineer New Grad Intern</title>
-      <link>https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350821?utm_source=Simplify&amp;ref=Simplify</link>
-      <guid isPermaLink="false">96b1e2a7bbaeff5d</guid>
-      <description>Nashville, TN · internship · 30d</description>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Qualcomm — AI/Machine Learning Intern - Interim Engineering Intern - SW</title>
