@@ -4,13 +4,48 @@
     <title>tracker — New Grad Roles</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>New-grad software engineering roles tracker currently tracks.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 00:38:49 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 06:35:47 GMT</lastBuildDate>
     <item>
-      <title>Arm — Graduate Software Engineer</title>
-      <link>https://www.linkedin.com/jobs/view/4472552295</link>
-      <guid isPermaLink="false">c05a242003fa1ea9</guid>
-      <description>Budapest, Budapest, Hungary · new_grad · 1d</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Roblox — \[2027\] Engine Software Engineer, Early Career</title>
+      <link>https://careers.roblox.com/jobs/8435831?gh_jid=8435831&amp;utm_source=zapply</link>
+      <guid isPermaLink="false">096311d3a2c2e84c</guid>
+      <description>San Mateo, CA, United States · new_grad · 2d</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Roblox — \[2027\] Frontend Software Engineer, Early Career</title>
+      <link>https://careers.roblox.com/jobs/8430269?gh_jid=8430269&amp;utm_source=zapply</link>
+      <guid isPermaLink="false">441f60399271eadf</guid>
+      <description>San Mateo, CA, United States · new_grad · 2d</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Roblox — \[2027\] Machine Learning Engineer, Early Career</title>
+      <link>https://careers.roblox.com/jobs/8486186?gh_jid=8486186&amp;utm_source=zapply</link>
+      <guid isPermaLink="false">abfe1bd16b229e48</guid>
+      <description>San Mateo, CA, United States · new_grad · 2d</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Roblox — \[2027\] Security Software Engineer, Early Career</title>
+      <link>https://careers.roblox.com/jobs/8431693?gh_jid=8431693&amp;utm_source=zapply</link>
+      <guid isPermaLink="false">78410691d53311d4</guid>
+      <description>San Mateo, CA, United States · new_grad · 2d</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>SpaceX — New Graduate Software Engineer (Starshield)</title>
+      <link>https://boards.greenhouse.io/spacex/jobs/8743440002?gh_jid=8743440002&amp;utm_source=zapply</link>
+      <guid isPermaLink="false">bbb3791b90c36696</guid>
+      <description>Hawthorne, CA · new_grad · 6d</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Roblox — \[2027\] Data Scientist - PhD Early Career - Economy</title>
+      <link>https://careers.roblox.com/jobs/8379556?gh_jid=8379556&amp;utm_source=zapply</link>
+      <guid isPermaLink="false">0dc1119747528b6f</guid>
+      <description>San Mateo, CA, United States · new_grad · 0d</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Stripe — Software Engineer, New Grad</title>
@@ -31,62 +66,6 @@
       <link>https://stripe.com/jobs/search?gh_jid=8157838&amp;utm_source=zapply</link>
       <guid isPermaLink="false">2e03c4817af35ddd</guid>
       <description>Toronto · new_grad · 2d</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Roblox — \[2027\] Engine Software Engineer, Early Career</title>
-      <link>https://zapply.jobs/l/d/greenhouse-roblox-8435831?s=gh-new-grad-software-engineering-jobs-2027</link>
-      <guid isPermaLink="false">898691d5e3054867</guid>
-      <description>San Mateo, CA, United States · new_grad · 2d</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Roblox — \[2027\] Engine Software Engineer, Early Career</title>
-      <link>https://zapply.jobs/l/d/greenhouse-roblox-8435831?s=gh-new-grad-jobs-2027</link>
-      <guid isPermaLink="false">cf44d720f2f60b91</guid>
-      <description>San Mateo, CA, United States · new_grad · 2d</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Roblox — \[2027\] Frontend Software Engineer, Early Career</title>
-      <link>https://zapply.jobs/l/d/greenhouse-roblox-8430269?s=gh-new-grad-software-engineering-jobs-2027</link>
-      <guid isPermaLink="false">b820594cffec5b5b</guid>
-      <description>San Mateo, CA, United States · new_grad · 2d</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Roblox — \[2027\] Frontend Software Engineer, Early Career</title>
-      <link>https://zapply.jobs/l/d/greenhouse-roblox-8430269?s=gh-new-grad-jobs-2027</link>
-      <guid isPermaLink="false">db9c51aab355aab0</guid>
-      <description>San Mateo, CA, United States · new_grad · 2d</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Roblox — \[2027\] Machine Learning Engineer, Early Career</title>
-      <link>https://zapply.jobs/l/d/greenhouse-roblox-8486186?s=gh-new-grad-jobs-2027</link>
-      <guid isPermaLink="false">6bbae7496dd945b2</guid>
-      <description>San Mateo, CA, United States · new_grad · 2d</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Roblox — \[2027\] Machine Learning Engineer, Early Career</title>
-      <link>https://zapply.jobs/l/d/greenhouse-roblox-8486186?s=gh-new-grad-data-science-jobs-2027</link>
-      <guid isPermaLink="false">cfac6e98304d9225</guid>
-      <description>San Mateo, CA, United States · new_grad · 2d</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Roblox — \[2027\] Security Software Engineer, Early Career</title>
-      <link>https://zapply.jobs/l/d/greenhouse-roblox-8431693?s=gh-new-grad-software-engineering-jobs-2027</link>
-      <guid isPermaLink="false">c40526a7138adc57</guid>
-      <description>San Mateo, CA, United States · new_grad · 2d</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Roblox — \[2027\] Security Software Engineer, Early Career</title>
-      <link>https://zapply.jobs/l/d/greenhouse-roblox-8431693?s=gh-new-grad-jobs-2027</link>
-      <guid isPermaLink="false">31297caa3bfd119c</guid>
-      <description>San Mateo, CA, United States · new_grad · 2d</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -209,13 +188,6 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>SpaceX — New Graduate Software Engineer (Starshield)</title>
-      <link>https://zapply.jobs/l/d/greenhouse-spacex-8743440002?s=gh-new-grad-software-engineering-jobs-2027</link>
-      <guid isPermaLink="false">528a82eb27744cd5</guid>
-      <description>Hawthorne, CA · new_grad · 6d</description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>SpaceX — Campus Infrastructure Project Manager</title>
       <link>https://boards.greenhouse.io/spacex/jobs/8962160002?gh_jid=8962160002</link>
       <guid isPermaLink="false">2d53c3aa31125342</guid>
@@ -270,20 +242,6 @@
       <guid isPermaLink="false">1c87f6a0fae87ba2</guid>
       <description>Redmond, WA · new_grad · 6d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Roblox — \[2027\] Data Scientist - PhD Early Career - Economy</title>
-      <link>https://zapply.jobs/l/d/greenhouse-roblox-8379556?s=gh-new-grad-jobs-2027</link>
-      <guid isPermaLink="false">0fee0a1985263f7a</guid>
-      <description>San Mateo, CA, United States · new_grad · 7d</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Roblox — \[2027\] Data Scientist - PhD Early Career - Economy</title>
-      <link>https://zapply.jobs/l/d/greenhouse-roblox-8379556?s=gh-new-grad-data-science-jobs-2027</link>
-      <guid isPermaLink="false">fd0554dcb34f85e6</guid>
-      <description>San Mateo, CA, United States · new_grad · 7d</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Roblox — [2027] Data Scientist - PhD Early Career - Economy</title>
@@ -359,7 +317,7 @@
       <title>Capgemini — Software Engineer (w/m/d)</title>
       <link>https://www.capgemini.com/jobs/526437-de_DE_SAPBTP/</link>
       <guid isPermaLink="false">779160fc3fe6470b</guid>
-      <description>Berlin, Stuttgart, Koeln, Hamburg, Frankfurt, Nuernberg, Hannover, Erfurt, Dortmund, Ratingen, Muenchen, Karlsruhe, Ingolstadt, Germany · new_grad · 28d</description>
+      <description>Erfurt, Dortmund, Ratingen, Muenchen, Karlsruhe, Ingolstadt, Berlin, Stuttgart, Koeln, Hamburg, Frankfurt, Nuernberg, Hannover, Germany · new_grad · 28d</description>
       <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
