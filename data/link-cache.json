@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T00:35:04Z",
+ "generated_at": "2026-12-18T06:33:04Z",
  "entries": {
   "/DC2?k=c": {
    "alive": true,
@@ -189,10 +189,6 @@
    "alive": true,
    "at": "2026-12-15T05:03:12Z"
   },
-  "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Saint-Herblain-Liberty-A/AI-Native-Engineer_R00346086-1": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
   "https://accessed-hacks.devpost.com/": {
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
@@ -227,15 +223,15 @@
   },
   "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Machine-Learning-Engineer_R172085": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173575": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Software-Engineer_R172083": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Software-Engineer_R172083?utm_source=Simplify&ref=Simplify": {
    "alive": true,
@@ -268,10 +264,6 @@
   "https://ai-in-production.jumpingrivers.com": {
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
-  },
-  "https://ai-openbuild.devpost.com/": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
   },
   "https://ai-sprouts-winter-hackathon.devpost.com/": {
    "alive": true,
@@ -393,10 +385,6 @@
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
   },
-  "https://app.careerpuck.com/job-board/lyft/job/8716218002?gh_jid=8716218002": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
   "https://app.careerpuck.com/job-board/lyft/job/8743513002?gh_jid=8743513002": {
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
@@ -440,6 +428,10 @@
   "https://app.careerpuck.com/job-board/lyft/job/8817974002?gh_jid=8817974002": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
+  },
+  "https://app.careerpuck.com/job-board/lyft/job/8817974002?gh_jid=8817974002&utm_source=zapply": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://app.careerpuck.com/job-board/lyft/job/8831430002?gh_jid=8831430002": {
    "alive": true,
@@ -525,13 +517,25 @@
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
   },
+  "https://apply.careers.microsoft.com/careers/job/1970393557076159?utm_source=zapply": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
+  },
   "https://apply.careers.microsoft.com/careers/job/1970393557076215": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
   },
+  "https://apply.careers.microsoft.com/careers/job/1970393557076215?utm_source=zapply": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
+  },
   "https://apply.careers.microsoft.com/careers/job/1970393557097217": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
+  },
+  "https://apply.careers.microsoft.com/careers/job/1970393557097217?utm_source=zapply": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://apply.careers.microsoft.com/careers/job/1970393557114105?utm_source=zapply": {
    "alive": true,
@@ -676,10 +680,6 @@
   "https://astrathon.devfolio.co": {
    "alive": true,
    "at": "2026-12-17T21:11:28Z"
-  },
-  "https://aws-agentic-msp.devpost.com/": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
   },
   "https://awspartnerautomation.devpost.com/": {
    "alive": true,
@@ -987,7 +987,7 @@
   },
   "https://boards.greenhouse.io/cloudflare/jobs/8487897?gh_jid=8487897": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://boards.greenhouse.io/embed/job_app?token=6865687002&utm_source=Simplify&ref=Simplify": {
    "alive": true,
@@ -1084,6 +1084,10 @@
   "https://boards.greenhouse.io/figma/jobs/6237757004?gh_jid=6237757004": {
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
+  },
+  "https://boards.greenhouse.io/figma/jobs/6238015004?gh_jid=6238015004&utm_source=zapply": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://boards.greenhouse.io/figma/jobs/6241542004?gh_jid=6241542004": {
    "alive": true,
@@ -1399,15 +1403,15 @@
   },
   "https://boards.greenhouse.io/robinhood/jobs/8477126?t=gh_src=&gh_jid=8477126": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://boards.greenhouse.io/robinhood/jobs/8477132?t=gh_src=&gh_jid=8477132": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://boards.greenhouse.io/robinhood/jobs/8477136?t=gh_src=&gh_jid=8477136": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://boards.greenhouse.io/robinhood/jobs/8477674?t=gh_src=&gh_jid=8477674": {
    "alive": true,
@@ -1455,7 +1459,7 @@
   },
   "https://boards.greenhouse.io/robinhood/jobs/8496628?t=gh_src=&gh_jid=8496628": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://boards.greenhouse.io/spacex/jobs/8533843002?gh_jid=8533843002": {
    "alive": true,
@@ -2080,6 +2084,10 @@
   "https://boards.greenhouse.io/spacex/jobs/8743440002?gh_jid=8743440002": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
+  },
+  "https://boards.greenhouse.io/spacex/jobs/8743440002?gh_jid=8743440002&utm_source=zapply": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://boards.greenhouse.io/spacex/jobs/8746439002?gh_jid=8746439002": {
    "alive": true,
@@ -3533,6 +3541,10 @@
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
   },
+  "https://boards.greenhouse.io/spacex/jobs/8986955002?gh_jid=8986955002": {
+   "alive": true,
+   "at": "2026-12-18T06:33:04Z"
+  },
   "https://boards.greenhouse.io/spacex/jobs/8987149002?gh_jid=8987149002": {
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
@@ -3584,6 +3596,14 @@
   "https://boards.greenhouse.io/spacex/jobs/8987544002?gh_jid=8987544002": {
    "alive": true,
    "at": "2026-12-17T21:11:28Z"
+  },
+  "https://boards.greenhouse.io/spacex/jobs/8987889002?gh_jid=8987889002": {
+   "alive": true,
+   "at": "2026-12-18T06:33:04Z"
+  },
+  "https://boards.greenhouse.io/spacex/jobs/8989861002?gh_jid=8989861002": {
+   "alive": true,
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://boards.greenhouse.io/spacex/jobs/8991488002?gh_jid=8991488002": {
    "alive": true,
@@ -3703,7 +3723,7 @@
   },
   "https://careers.axisapp.com/jobs/8326179-senior-sdet-software-development-engineer-in-test": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://careers.capgemini.com/job/New-York-Junior-AI-Native-Software-Engineer/1466031033/?ats=successfactors&utm_source=Simplify&ref=Simplify": {
    "alive": true,
@@ -3716,6 +3736,10 @@
   "https://careers.cisco.com/global/en/job/CISCISGLOBAL2024111EXTERNALENGLOBAL/Software-Developer-Embedded-Systems-I-Co-op-Canada?utm_source=zapply": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
+  },
+  "https://careers.cisco.com/global/en/job/CISCISGLOBAL2030131EXTERNALENGLOBAL/Data-Engineer-I-Intern-United-States?utm_source=zapply": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://careers.datadoghq.com/detail/3851927/?gh_jid=3851927": {
    "alive": true,
@@ -3805,10 +3829,6 @@
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
   },
-  "https://careers.hellofresh.com/global/en/job/7921470?gh_jid=7921470": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
   "https://careers.hellofresh.com/global/en/job/8028067?gh_jid=8028067": {
    "alive": true,
    "at": "2026-12-14T07:50:54Z"
@@ -3820,10 +3840,6 @@
   "https://careers.hellofresh.com/global/en/job/8105156?gh_jid=8105156": {
    "alive": true,
    "at": "2026-12-17T09:46:18Z"
-  },
-  "https://careers.hellofresh.com/global/en/job/8300697?gh_jid=8300697": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
   },
   "https://careers.hellofresh.com/global/en/job/8324496?gh_jid=8324496": {
    "alive": true,
@@ -3868,6 +3884,10 @@
   "https://careers.qualcomm.com/careers/job/446720740525": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
+  },
+  "https://careers.qualcomm.com/careers/job/446720740525?utm_source=zapply": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://careers.qualcomm.com/careers/job/446721141411?utm_source=zapply": {
    "alive": true,
@@ -3964,6 +3984,10 @@
   "https://careers.roblox.com/jobs/8017415?gh_jid=8017415": {
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
+  },
+  "https://careers.roblox.com/jobs/8024627?gh_jid=8024627": {
+   "alive": true,
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://careers.roblox.com/jobs/8024947?gh_jid=8024947": {
    "alive": true,
@@ -4337,9 +4361,13 @@
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
   },
+  "https://careers.roblox.com/jobs/8379556?gh_jid=8379556&utm_source=zapply": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
+  },
   "https://careers.roblox.com/jobs/8381855?gh_jid=8381855": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://careers.roblox.com/jobs/8384186?gh_jid=8384186": {
    "alive": true,
@@ -4401,13 +4429,21 @@
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
   },
+  "https://careers.roblox.com/jobs/8430269?gh_jid=8430269&utm_source=zapply": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
+  },
   "https://careers.roblox.com/jobs/8431246?gh_jid=8431246": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://careers.roblox.com/jobs/8431693?gh_jid=8431693": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
+  },
+  "https://careers.roblox.com/jobs/8431693?gh_jid=8431693&utm_source=zapply": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://careers.roblox.com/jobs/8435829?gh_jid=8435829": {
    "alive": true,
@@ -4424,6 +4460,10 @@
   "https://careers.roblox.com/jobs/8435831?gh_jid=8435831": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
+  },
+  "https://careers.roblox.com/jobs/8435831?gh_jid=8435831&utm_source=zapply": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://careers.roblox.com/jobs/8438941?gh_jid=8438941": {
    "alive": true,
@@ -4455,11 +4495,15 @@
   },
   "https://careers.roblox.com/jobs/8470079?gh_jid=8470079": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://careers.roblox.com/jobs/8486186?gh_jid=8486186": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
+  },
+  "https://careers.roblox.com/jobs/8486186?gh_jid=8486186&utm_source=zapply": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://careers.se.com/jobs/110635": {
    "alive": true,
@@ -4496,10 +4540,6 @@
   "https://careers.se.com/jobs/123154": {
    "alive": true,
    "at": "2026-12-17T09:46:18Z"
-  },
-  "https://careers.se.com/jobs/123828": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
   },
   "https://careers.se.com/jobs/123937": {
    "alive": true,
@@ -5123,15 +5163,15 @@
   },
   "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Junior-Software-Engineer---System-QA_2032491-1": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Junior-Software-Engineer---System-QA_2032542-1": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Boulder-Colorado-US/Site-Reliability-Engineer-II--Full-Time----United-States_2027109": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bratislava-Slovakia/Senior-Software-Engineer---Mobile_2032077": {
    "alive": true,
@@ -5155,7 +5195,7 @@
   },
   "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/Junior-Software-Engineer---ETR--Israel_2031073": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Galway-Ireland/Leader---Software-Engineering_2032160-1": {
    "alive": true,
@@ -5287,7 +5327,7 @@
   },
   "https://creators-ai-winter-challenge.devpost.com/": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://csai-research-winter-26.devpost.com/": {
    "alive": true,
@@ -5427,19 +5467,7 @@
   },
   "https://databricks.com/company/careers/open-positions/job?gh_jid=7495457002": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
-  },
-  "https://databricks.com/company/careers/open-positions/job?gh_jid=7601565002": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://databricks.com/company/careers/open-positions/job?gh_jid=7601572002": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://databricks.com/company/careers/open-positions/job?gh_jid=7630152002": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://databricks.com/company/careers/open-positions/job?gh_jid=7640764002": {
    "alive": true,
@@ -5457,29 +5485,13 @@
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
   },
-  "https://databricks.com/company/careers/open-positions/job?gh_jid=7647294002": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
   "https://databricks.com/company/careers/open-positions/job?gh_jid=7648669002": {
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
   },
-  "https://databricks.com/company/careers/open-positions/job?gh_jid=7651326002": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
   "https://databricks.com/company/careers/open-positions/job?gh_jid=7651345002": {
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
-  },
-  "https://databricks.com/company/careers/open-positions/job?gh_jid=7651346002": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://databricks.com/company/careers/open-positions/job?gh_jid=7652016002": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
   },
   "https://databricks.com/company/careers/open-positions/job?gh_jid=7734812002": {
    "alive": true,
@@ -5493,17 +5505,9 @@
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
   },
-  "https://databricks.com/company/careers/open-positions/job?gh_jid=7841778002": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
   "https://databricks.com/company/careers/open-positions/job?gh_jid=7898766002": {
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
-  },
-  "https://databricks.com/company/careers/open-positions/job?gh_jid=7925560002": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
   },
   "https://databricks.com/company/careers/open-positions/job?gh_jid=7934466002": {
    "alive": true,
@@ -5605,10 +5609,6 @@
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
   },
-  "https://databricks.com/company/careers/open-positions/job?gh_jid=8201686002": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
   "https://databricks.com/company/careers/open-positions/job?gh_jid=8202698002": {
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
@@ -5632,10 +5632,6 @@
   "https://databricks.com/company/careers/open-positions/job?gh_jid=8233899002": {
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
-  },
-  "https://databricks.com/company/careers/open-positions/job?gh_jid=8290810002": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
   },
   "https://databricks.com/company/careers/open-positions/job?gh_jid=8295792002": {
    "alive": true,
@@ -5837,10 +5833,6 @@
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
   },
-  "https://databricks.com/company/careers/open-positions/job?gh_jid=8924868002": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
   "https://databricks.com/company/careers/open-positions/job?gh_jid=8926498002": {
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
@@ -5903,7 +5895,7 @@
   },
   "https://devwoc.devpost.com/": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://diversion2k27.devfolio.co": {
    "alive": true,
@@ -5967,11 +5959,11 @@
   },
   "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349084": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349085": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349928": {
    "alive": true,
@@ -6269,10 +6261,6 @@
    "alive": true,
    "at": "2026-12-14T07:50:54Z"
   },
-  "https://expedia.wd108.myworkdayjobs.com/search/job/India---Gurgaon/Senior-Software-Development-Engineer_R-111465": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
   "https://expedia.wd108.myworkdayjobs.com/search/job/India---Gurgaon/Software-Development-Engineer-II----Backend-_R-111652": {
    "alive": true,
    "at": "2026-12-14T07:50:54Z"
@@ -6335,7 +6323,7 @@
   },
   "https://explore.jobs.netflix.net/careers/job/790316431938": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://explore.jobs.netflix.net/careers/job/790318904468": {
    "alive": true,
@@ -6353,6 +6341,10 @@
    "alive": true,
    "at": "2026-12-16T21:42:04Z"
   },
+  "https://explore.jobs.netflix.net/careers/job/790319819644?utm_source=zapply": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
+  },
   "https://explore.jobs.netflix.net/careers/job/790319819645": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
@@ -6361,9 +6353,17 @@
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
   },
+  "https://explore.jobs.netflix.net/careers/job/790319819645?utm_source=zapply": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
+  },
   "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42732?utm_source=Simplify&ref=Simplify": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
+  },
+  "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42732?utm_source=zapply": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://flat-hack.devfolio.co": {
    "alive": true,
@@ -7055,7 +7055,7 @@
   },
   "https://hackpulse-the-heist.devfolio.co": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://hackrise-26.devpost.com/": {
    "alive": true,
@@ -7088,6 +7088,10 @@
   "https://haxfinity.devfolio.co": {
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
+  },
+  "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/189785?utm_source=zapply": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/169324": {
    "alive": true,
@@ -7245,17 +7249,13 @@
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
   },
-  "https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UberCareers/job/305800": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
-  },
   "https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UberCareers/job/305858": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
   },
   "https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UberCareers/job/305930": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UberCareers/job/305990": {
    "alive": true,
@@ -7287,7 +7287,7 @@
   },
   "https://in.indeed.com/viewjob?jk=72d70688c871ebe4": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://in.indeed.com/viewjob?jk=91a92579c643b5e5": {
    "alive": true,
@@ -7467,11 +7467,19 @@
   },
   "https://instacart.careers/job/?gh_jid=8487902": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
+  },
+  "https://instacart.careers/job/?gh_jid=8487902&utm_source=zapply": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://instacart.careers/job/?gh_jid=8487972": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
+  },
+  "https://instacart.careers/job/?gh_jid=8487972&utm_source=zapply": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://instacart.careers/job/?gh_jid=8488077": {
    "alive": true,
@@ -7484,6 +7492,18 @@
   "https://instacart.careers/job/?gh_jid=8488266": {
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
+  },
+  "https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Software-Application-Development-Engineer-Grade_JR0283627": {
+   "alive": true,
+   "at": "2026-12-18T06:33:04Z"
+  },
+  "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Software-Engineer-Undergraduate-Intern_JR0290009?utm_source=zapply": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
+  },
+  "https://intel.wd1.myworkdayjobs.com/External/job/US-Texas-Austin/Senior-CPU-Front-End-Methodology-Engineer_JR0286460-1": {
+   "alive": true,
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/Software-Engineer-Undergraduate-Intern_JR0290009": {
    "alive": true,
@@ -7677,10 +7697,6 @@
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
   },
-  "https://job-boards.greenhouse.io/anthropic/jobs/5211297008": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
   "https://job-boards.greenhouse.io/anthropic/jobs/5245851008": {
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
@@ -7804,10 +7820,6 @@
   "https://job-boards.greenhouse.io/anthropic/jobs/5386971008": {
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
-  },
-  "https://job-boards.greenhouse.io/anthropic/jobs/5387083008": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
   },
   "https://job-boards.greenhouse.io/anthropic/jobs/5389305008": {
    "alive": true,
@@ -7937,10 +7949,6 @@
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
   },
-  "https://job-boards.greenhouse.io/anthropic/jobs/5440427008": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
   "https://job-boards.greenhouse.io/anthropic/jobs/5441867008": {
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
@@ -8024,10 +8032,6 @@
   "https://job-boards.greenhouse.io/anthropic/jobs/5482310008": {
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
-  },
-  "https://job-boards.greenhouse.io/anthropic/jobs/5484144008": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
   },
   "https://job-boards.greenhouse.io/anthropic/jobs/5487188008": {
    "alive": true,
@@ -8177,10 +8181,6 @@
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
   },
-  "https://job-boards.greenhouse.io/doordashusa/jobs/8119303": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
   "https://job-boards.greenhouse.io/doordashusa/jobs/8122134": {
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
@@ -8253,6 +8253,10 @@
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
   },
+  "https://job-boards.greenhouse.io/doordashusa/jobs/8204111?utm_source=zapply": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
+  },
   "https://job-boards.greenhouse.io/doordashusa/jobs/8207877": {
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
@@ -8276,6 +8280,10 @@
   "https://job-boards.greenhouse.io/doordashusa/jobs/8233953": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
+  },
+  "https://job-boards.greenhouse.io/doordashusa/jobs/8233953?utm_source=zapply": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://job-boards.greenhouse.io/doordashusa/jobs/8257415": {
    "alive": true,
@@ -8324,10 +8332,6 @@
   "https://job-boards.greenhouse.io/doordashusa/jobs/8465245": {
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
-  },
-  "https://job-boards.greenhouse.io/doordashusa/jobs/8471550": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
   },
   "https://job-boards.greenhouse.io/doordashusa/jobs/8473973": {
    "alive": true,
@@ -8559,7 +8563,7 @@
   },
   "https://job-boards.greenhouse.io/reddit/jobs/8263445": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://job-boards.greenhouse.io/reddit/jobs/8282748": {
    "alive": true,
@@ -8801,6 +8805,10 @@
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
   },
+  "https://job-boards.greenhouse.io/scaleai/jobs/4735665005?utm_source=zapply": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
+  },
   "https://job-boards.greenhouse.io/scaleai/jobs/4736426005": {
    "alive": true,
    "at": "2026-12-17T09:46:18Z"
@@ -8896,10 +8904,6 @@
   "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6121689004": {
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
-  },
-  "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6127233004": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
   },
   "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6128869004": {
    "alive": true,
@@ -9081,10 +9085,6 @@
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
   },
-  "https://job-boards.greenhouse.io/twilio/jobs/8003041": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
   "https://job-boards.greenhouse.io/twilio/jobs/8007449": {
    "alive": true,
    "at": "2026-12-14T07:50:54Z"
@@ -9125,10 +9125,6 @@
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
   },
-  "https://job-boards.greenhouse.io/twilio/jobs/8400397": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
   "https://job-boards.greenhouse.io/twilio/jobs/8400404": {
    "alive": true,
    "at": "2026-12-14T07:50:54Z"
@@ -9144,10 +9140,6 @@
   "https://job-boards.greenhouse.io/twilio/jobs/8405809": {
    "alive": true,
    "at": "2026-12-14T07:50:54Z"
-  },
-  "https://job-boards.greenhouse.io/twilio/jobs/8405820": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
   },
   "https://job-boards.greenhouse.io/twilio/jobs/8406767": {
    "alive": true,
@@ -9335,7 +9327,7 @@
   },
   "https://jobs.apple.com/en-us/details/200690375/software-engineer-london": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://jobs.apple.com/en-us/details/200690603/ai-security-engineer-red-team": {
    "alive": true,
@@ -9389,22 +9381,6 @@
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
   },
-  "https://jobs.apple.com/en-us/details/200695453/internship-software-development-engineer": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
-  },
-  "https://jobs.apple.com/en-us/details/200695802/software-engineer-camera": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
-  },
-  "https://jobs.apple.com/en-us/details/200695896/systems-software-engineer-platform-architecture": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
-  },
-  "https://jobs.apple.com/en-us/details/200695981/software-development-engineer-apps-identity-management-services": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
-  },
   "https://jobs.apple.com/en-us/details/200696049/software-engineer-machine-learning-and-intelligent-engineering-workflows": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
@@ -9420,18 +9396,6 @@
   "https://jobs.apple.com/en-us/details/200696251/software-engineer-embedded-software": {
    "alive": true,
    "at": "2026-12-11T20:48:56Z"
-  },
-  "https://jobs.apple.com/en-us/details/200696331/wireless-intelligence-software-engineer-wireless-technologies-ecosystems": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
-  },
-  "https://jobs.apple.com/en-us/details/200696342/ios-springboard-engineer-lock-screen": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
-  },
-  "https://jobs.apple.com/en-us/details/200696349/hw-sw-interface-software-engineer": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
   },
   "https://jobs.apple.com/en-us/details/200696358/ios-software-engineer-system-experience-widgets-live-activities": {
    "alive": true,
@@ -9629,10 +9593,6 @@
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
   },
-  "https://jobs.apple.com/en-us/details/200698625/security-sre": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
-  },
   "https://jobs.apple.com/en-us/details/200698625/software-developer-platform-sre": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
@@ -9783,7 +9743,7 @@
   },
   "https://jobs.apple.com/en-us/details/200699911/ase-observability-software-engineer": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://jobs.apple.com/en-us/details/200700026/software-engineer-data-solutions-is-t-ai-data-platforms": {
    "alive": true,
@@ -9819,7 +9779,7 @@
   },
   "https://jobs.apple.com/en-us/details/200700325/software-engineer-forward-deployed-engineer-is-t-sap-cloud-platform": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://jobs.apple.com/en-us/details/200700397/aiml-resident-human-centered-machine-learning": {
    "alive": true,
@@ -9831,7 +9791,7 @@
   },
   "https://jobs.apple.com/en-us/details/200700503/software-development-engineer-in-test-full-stack-creativity-apps": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://jobs.apple.com/en-us/details/200700583/embedded-software-infrastructure-engineer": {
    "alive": true,
@@ -9847,7 +9807,7 @@
   },
   "https://jobs.apple.com/en-us/details/200700703/fullstack-engineer-enterprise-business-apps": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://jobs.apple.com/en-us/details/200701105/platform-engineer-security-platform-architecture-team": {
    "alive": true,
@@ -9999,27 +9959,27 @@
   },
   "https://jobs.ashbyhq.com/attio/0c324962-7ae8-4f1b-9eb4-2047babc4bd8": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://jobs.ashbyhq.com/attio/1e6c62e8-d50e-49ab-a7b2-4e54b2e7bcbb": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://jobs.ashbyhq.com/attio/433cfa12-a43d-435e-9f69-8fb8688d1b10": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://jobs.ashbyhq.com/attio/47b583e0-9d7c-4451-9c58-4fce60821d7a": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://jobs.ashbyhq.com/attio/792c4476-49aa-46eb-a77a-01e821531806": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://jobs.ashbyhq.com/attio/c05a61a4-ae7c-4d93-a920-08d60c7448ad": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://jobs.ashbyhq.com/clickhouse/00d30b77-5f95-4ae3-be98-b1c8319bcdce": {
    "alive": true,
@@ -10391,11 +10351,15 @@
   },
   "https://jobs.ashbyhq.com/cohere/4c4ca464-3613-4d3d-96e1-980dc4f6e6c8": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://jobs.ashbyhq.com/cohere/529b2dd6-4be3-49db-97cd-781f4897540b": {
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
+  },
+  "https://jobs.ashbyhq.com/cohere/52a2b83b-7537-4e88-af7b-e4e9630a96e0": {
+   "alive": true,
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://jobs.ashbyhq.com/cohere/691982e3-9357-42e4-b4c3-a65cae906935": {
    "alive": true,
@@ -10452,6 +10416,10 @@
   "https://jobs.ashbyhq.com/granola/f928eaec-2215-4811-9593-eb084eddef6c": {
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
+  },
+  "https://jobs.ashbyhq.com/kraken.com/1684f021-2d66-43fb-ae49-30feb46bbdab": {
+   "alive": true,
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://jobs.ashbyhq.com/kraken.com/225dd840-3938-4fe4-84cd-cca280efafc2": {
    "alive": true,
@@ -10811,7 +10779,7 @@
   },
   "https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413/application?embed=true&utm_source=Simplify&ref=Simplify": {
    "alive": true,
-   "at": "2026-12-17T09:45:14Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://jobs.ashbyhq.com/notion/5d8c1ec6-e9ea-416b-9715-880bf5037abc": {
    "alive": true,
@@ -11611,7 +11579,7 @@
   },
   "https://jobs.ashbyhq.com/pennylane/18f252a7-7b19-44b6-b175-6dfcaea8b2e8": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://jobs.ashbyhq.com/pennylane/aee7ca91-2914-4f12-bf27-88c2593e2c5c": {
    "alive": true,
@@ -11619,7 +11587,7 @@
   },
   "https://jobs.ashbyhq.com/pennylane/c9e2bc2f-cb01-4584-a646-aa5fd06db461": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://jobs.ashbyhq.com/pennylane/ef6211d7-777e-4fd7-ae8f-d25c17df144d": {
    "alive": true,
@@ -11756,10 +11724,6 @@
   "https://jobs.ashbyhq.com/ramp/4859cd5e-f2a9-44d7-81f7-8bfc0e62369f": {
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
-  },
-  "https://jobs.ashbyhq.com/ramp/5598f7b8-4ae2-4105-a2b4-2d0f55c54c40": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
   },
   "https://jobs.ashbyhq.com/ramp/6511d68f-b65d-4499-962f-7e2f75eabe3f": {
    "alive": true,
@@ -11925,10 +11889,6 @@
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
   },
-  "https://jobs.ashbyhq.com/snowflake/196f1cca-6ee6-4023-b2e7-9f8ba18d1dae": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
   "https://jobs.ashbyhq.com/snowflake/1a751b80-26d5-4305-81ff-04ed9136f195": {
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
@@ -12011,7 +11971,7 @@
   },
   "https://jobs.ashbyhq.com/snowflake/4458a3a8-1ccf-49a4-8887-cebd537151ec": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://jobs.ashbyhq.com/snowflake/46834516-7f0d-4b7d-be43-39c2852a9c83": {
    "alive": true,
@@ -12337,10 +12297,6 @@
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
   },
-  "https://jobs.dropbox.com/listing/6333181?gh_jid=6333181": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
   "https://jobs.dropbox.com/listing/7172701?gh_jid=7172701": {
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
@@ -12421,17 +12377,9 @@
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
   },
-  "https://jobs.dropbox.com/listing/8371054?gh_jid=8371054": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
   "https://jobs.dropbox.com/listing/8371077?gh_jid=8371077": {
    "alive": true,
    "at": "2026-12-14T07:50:54Z"
-  },
-  "https://jobs.dropbox.com/listing/8394046?gh_jid=8394046": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
   },
   "https://jobs.dropbox.com/listing/8412492?gh_jid=8412492": {
    "alive": true,
@@ -12460,14 +12408,6 @@
   "https://jobs.dropbox.com/listing/8469718?gh_jid=8469718": {
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
-  },
-  "https://jobs.dropbox.com/listing/8469722?gh_jid=8469722": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://jobs.dropbox.com/listing/8469726?gh_jid=8469726": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
   },
   "https://jobs.elastic.co/jobs?gh_jid=7447426&gh_jid=7447426": {
    "alive": true,
@@ -12655,7 +12595,7 @@
   },
   "https://jobs.elastic.co/jobs?gh_jid=8314141&gh_jid=8314141": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://jobs.elastic.co/jobs?gh_jid=8315564&gh_jid=8315564": {
    "alive": true,
@@ -12715,7 +12655,7 @@
   },
   "https://jobs.elastic.co/jobs?gh_jid=8372378&gh_jid=8372378": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://jobs.elastic.co/jobs?gh_jid=8378070&gh_jid=8378070": {
    "alive": true,
@@ -13399,7 +13339,7 @@
   },
   "https://jobs.lever.co/palantir/3fad64c5-8560-483b-a73e-c34dec2fda7b": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://jobs.lever.co/palantir/4056c8f6-0e6a-43f7-b387-4a97bd3dbb19": {
    "alive": true,
@@ -13985,13 +13925,25 @@
    "alive": true,
    "at": "2026-12-14T07:49:51Z"
   },
+  "https://jobs.smartrecruiters.com/LinkedIn3/744000162623368?utm_source=zapply": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
+  },
   "https://jobs.smartrecruiters.com/LinkedIn3/744000162623639?utm_source=Simplify&ref=Simplify": {
    "alive": true,
    "at": "2026-12-14T07:49:51Z"
   },
+  "https://jobs.smartrecruiters.com/LinkedIn3/744000162623639?utm_source=zapply": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
+  },
   "https://jobs.smartrecruiters.com/LinkedIn3/744000162628808?utm_source=Simplify&ref=Simplify": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
+  },
+  "https://jobs.smartrecruiters.com/LinkedIn3/744000162628808?utm_source=zapply": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://jobs.smartrecruiters.com/NoonAcademy/743999687752177": {
    "alive": true,
@@ -14016,10 +13968,6 @@
   "https://jobs.smartrecruiters.com/ValU1/743999993459635": {
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
-  },
-  "https://jobs.smartrecruiters.com/Wise/744000164716340": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
   },
   "https://jobs.smartrecruiters.com/Wise/744000164983629": {
    "alive": true,
@@ -14127,11 +14075,11 @@
   },
   "https://jobs.smartrecruiters.com/Wise/744000167534824": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://jobs.smartrecruiters.com/Wise/744000167629660": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://jobs.unifonic.com/o/infrastructure-engineering-manager-2": {
    "alive": true,
@@ -14140,6 +14088,10 @@
   "https://jobs.unifonic.com/o/senior-software-development-engineer-in-test": {
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
+  },
+  "https://joinbytedance.com/search/7678104426079799557?utm_source=zapply": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210747513": {
    "alive": true,
@@ -14251,7 +14203,7 @@
   },
   "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Arlington-Virginia/Software-Engineer-II---Blockchain_R-290740": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Dublin-Ireland-Two-South-CountyInactive/Software-Engineer-II_R-294629": {
    "alive": true,
@@ -14303,7 +14255,7 @@
   },
   "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/OFallon-Missouri/Software-Engineer-II_R-290657": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Software-Engineer--Architect-_R-292058": {
    "alive": true,
@@ -14312,14 +14264,6 @@
   "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Software-Engineer_R-292040": {
    "alive": true,
    "at": "2026-12-16T01:09:07Z"
-  },
-  "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Manager--Software-Engineering_R-289610-1": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Senior-Software-Engineer---Java-Full-Stack-React-Angular_R-294357": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
   },
   "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Senior-Software-Engineer_R-294362-1": {
    "alive": true,
@@ -14340,10 +14284,6 @@
   "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Toronto-Canada-Ethoca/Senior-Software-Engineer_R-294580": {
    "alive": true,
    "at": "2026-12-14T07:50:54Z"
-  },
-  "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Vadodara-India/Senior-Software-Engineer-1_R-292980-1": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
   },
   "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Vadodara-India/Senior-Software-Engineer-2_R-292981-1": {
    "alive": true,
@@ -14389,25 +14329,13 @@
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
   },
-  "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-GPU-System-Software-Engineer_JR2031309": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
   "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/Senior-Software-Test-Development-Engineer_JR2028465": {
    "alive": true,
    "at": "2026-12-15T05:03:12Z"
   },
-  "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/Senior-System-Software-Engineer---GeForce-NOW_JR2031435": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
   "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/System-Software-Engineer---GPU-Profiling-Engineer_JR2031871": {
    "alive": true,
    "at": "2026-12-16T12:21:33Z"
-  },
-  "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/System-Software-Engineer---GPU-Profiling_JR2020625": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
   },
   "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Raanana/Senior-Software-Engineer--DOCA-SDK_JR2021322": {
    "alive": true,
@@ -14449,10 +14377,6 @@
    "alive": true,
    "at": "2026-12-15T05:03:12Z"
   },
-  "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-Automation-Infrastructure-Engineer_JR2025805": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
   "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-Deep-Learning-Software-Engineer--Inference_JR2030953": {
    "alive": true,
    "at": "2026-12-16T12:21:33Z"
@@ -14469,14 +14393,6 @@
    "alive": true,
    "at": "2026-12-16T12:21:33Z"
   },
-  "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Lead-Principal-Engineer--Enterprise-Agentic-AI-Platform_JR2013809": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Manager--Software-Embedded-Engineering_JR2025294": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
   "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Principal-Block-File-Storage-Software-Engineer--Linux---DGX-Cloud_JR2024421": {
    "alive": true,
    "at": "2026-12-15T05:03:12Z"
@@ -14484,10 +14400,6 @@
   "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Principal-Databases-Infrastructure-Engineer---IT-Databases-Foundation_JR2031537": {
    "alive": true,
    "at": "2026-12-16T01:09:07Z"
-  },
-  "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Principal-Software-Engineer---Rack-Scale-Systems-Infrastructure_JR2017966": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
   },
   "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Principal-Software-Engineer--At-Scale-Reliability-and-Fleet-Intelligence---CSP-Engagements_JR2020320": {
    "alive": true,
@@ -14553,21 +14465,9 @@
    "alive": true,
    "at": "2026-12-16T01:09:07Z"
   },
-  "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-NC-Remote/Field-Application-Engineer--AI-Factory_JR2020114": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-NC-Remote/Senior-Infrastructure-Automation-Engineer--Compute-Platform_JR2023962": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
   "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Redmond/Compiler-Software-Engineering-Intern---Summer-2027_JR2028607?utm_source=Simplify&ref=Simplify": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
-  },
-  "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Redmond/Senior-Software-Engineer-Data-Ingestion---AV-and-Software-Infrastucture_JR2031576": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
   },
   "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Senior-Software-Engineer---Physical-AI_JR2031434-1": {
    "alive": true,
@@ -14596,10 +14496,6 @@
   "https://onegiantleap.com/": {
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
-  },
-  "https://open-sourcery-f26-showcase.devpost.com/": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
   },
   "https://openchainproject.org/foss-land-x-openchain-2027": {
    "alive": true,
@@ -14720,10 +14616,6 @@
   "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Senior-Software-Engineer---Python_R0137549": {
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
-  },
-  "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Senior-Software-Engineer--Backend-Java_R0139378": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
   },
   "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Senior-Staff-Engineer--Mobile--iOS--Android--Backend-_R0139287": {
    "alive": true,
@@ -14879,7 +14771,7 @@
   },
   "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Australia---Melbourne/Account-Executive---Data-Foundations_JR360698": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Australia---Sydney/Commerical-Account-Executive---Data-Foundations--Mulesoft-Informatica-_JR366387": {
    "alive": true,
@@ -14899,7 +14791,7 @@
   },
   "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Infrastructure-Service-Mesh-Principal--Software-Engineer_JR368846": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Lead-Software-Engineer--AI-Labs--Product-and-Customer-Facing-_JR364943": {
    "alive": true,
@@ -14907,7 +14799,7 @@
   },
   "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Principal-Software-Engineer---Edge-Network_JR372807": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Principal-Software-Engineer---NetSec-DDoS_JR371709-1": {
    "alive": true,
@@ -14923,7 +14815,7 @@
   },
   "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Senior-Software-Engineer---Management-Plane-Engineering_JR369964": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Senior-Software-Engineering---SIEM-Platform_JR370680": {
    "alive": true,
@@ -14941,14 +14833,6 @@
    "alive": true,
    "at": "2026-12-15T05:03:12Z"
   },
-  "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-LMTS_JR371298-2": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-PMTS_JR370329": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
   "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-SMTS_JR363304-1": {
    "alive": true,
    "at": "2026-12-17T21:11:28Z"
@@ -14961,10 +14845,6 @@
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
   },
-  "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Canada---Toronto-Metro---Remote/DevOps-Architect--CAN-_JR367615": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
   "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Germany---Berlin/Software-Engineering-Architect_JR372555": {
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
@@ -14976,10 +14856,6 @@
   "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Germany---Berlin/Software-Engineering-PMTS_JR372556": {
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
-  },
-  "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Illinois---Remote/Software-Engineering-Architect_JR371363-1": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
   },
   "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-AMTS_JR307116": {
    "alive": true,
@@ -14995,7 +14871,7 @@
   },
   "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576": {
    "alive": true,
-   "at": "2026-12-15T05:03:12Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-AMTS_JR356580": {
    "alive": true,
@@ -15015,7 +14891,7 @@
   },
   "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Software-Engineering-SMTS_JR372552": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Lead-Software-Engineer--Agentforce-Observability_JR371605": {
    "alive": true,
@@ -15043,7 +14919,7 @@
   },
   "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Software-Engineering-LMTS_JR372557": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Software-Engineering-SMTS_JR372545": {
    "alive": true,
@@ -15051,7 +14927,7 @@
   },
   "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Software-Engineering-SMTS_JR372559": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Virginia---Herndon/Site-Reliability-Engineer---Gov-Cloud_JR371273": {
    "alive": true,
@@ -15757,10 +15633,6 @@
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
   },
-  "https://sumup.com/careers/positions/8959714002?gh_jid=8959714002": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
   "https://sumup.com/careers/positions/8966820002?gh_jid=8966820002": {
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
@@ -15845,6 +15717,10 @@
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
   },
+  "https://uf-in-brazil-ai-hackathon.devpost.com/": {
+   "alive": true,
+   "at": "2026-12-18T06:33:04Z"
+  },
   "https://ugreenhackathon.devpost.com/": {
    "alive": true,
    "at": "2026-12-13T02:51:31Z"
@@ -15875,11 +15751,11 @@
   },
   "https://unstop.com/hackathons/agentic-ai-hackathon-product-space-1867330": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://unstop.com/hackathons/agentic-product-hackathon-product-space-1867451": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://unstop.com/hackathons/ai-agent-hackathon-2026-cosmicraft-labs-1852831": {
    "alive": true,
@@ -15891,15 +15767,15 @@
   },
   "https://unstop.com/hackathons/ai-agent-sprint-hackathon-product-space-1867476": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://unstop.com/hackathons/ai-agentathon-thiran-2027-sri-eshwar-college-of-engineering-sece-1855669": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://unstop.com/hackathons/ai-product-buildathon-product-space-1867352": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://unstop.com/hackathons/asia-hackathon-2027-devharbour-1859609": {
    "alive": true,
@@ -15951,15 +15827,15 @@
   },
   "https://unstop.com/hackathons/buildbreak-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1866770": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://unstop.com/hackathons/buildoff-2026-autonomous-garbage-collecting-robot-challenge-centre-of-excellence-on-biologically-inspired-rob-1869836": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://unstop.com/hackathons/buildwithprompts-hackathon-buildx-1870113": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://unstop.com/hackathons/bypass-ctf-army-institute-of-technology-ait-pune-1850647": {
    "alive": true,
@@ -15967,7 +15843,7 @@
   },
   "https://unstop.com/hackathons/caddathon-cadd-centre-sriperumbudur-1866812": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://unstop.com/hackathons/cgcu-agentforge-2027-building-the-future-of-enterprise-ai-autonomous-systems-cgc-university-mohali-1847292": {
    "alive": true,
@@ -15979,7 +15855,7 @@
   },
   "https://unstop.com/hackathons/cloudathon-cloudathon-thiran-2027-sri-eshwar-college-of-engineering-sece-1858130": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://unstop.com/hackathons/codathon-vortex-140-institute-of-chemical-technology-mumbai-1800622": {
    "alive": true,
@@ -16009,10 +15885,6 @@
    "alive": true,
    "at": "2026-12-16T01:09:07Z"
   },
-  "https://unstop.com/hackathons/codehive-open-tournament-code-hive-1848111": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
   "https://unstop.com/hackathons/codeofduty-hackathon-wecodecoders-1845013": {
    "alive": true,
    "at": "2026-12-12T11:02:36Z"
@@ -16023,7 +15895,7 @@
   },
   "https://unstop.com/hackathons/codestorm-igdtuw-delhi-1844684": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://unstop.com/hackathons/codestorm-igdtuw-delhi-1854921": {
    "alive": true,
@@ -16059,7 +15931,7 @@
   },
   "https://unstop.com/hackathons/cosmothon-junior-cosmino-1867646": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://unstop.com/hackathons/craft-n-code-andhra-pradesh-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technol-1831381": {
    "alive": true,
@@ -16067,11 +15939,11 @@
   },
   "https://unstop.com/hackathons/craft-n-code-bihar-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit--1831393": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://unstop.com/hackathons/craft-n-code-delhi-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit--1746233": {
    "alive": true,
-   "at": "2026-12-16T21:43:05Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://unstop.com/hackathons/craft-n-code-haryana-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iii-1746142": {
    "alive": true,
@@ -16137,17 +16009,13 @@
    "alive": true,
    "at": "2026-12-16T01:09:07Z"
   },
-  "https://unstop.com/hackathons/dunesday-igdtuw-delhi-1843390": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
   "https://unstop.com/hackathons/ebhigna-2k27-bug2gold-pragati-university-1856112": {
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
   },
   "https://unstop.com/hackathons/ekam-ai-build-sprint-chatbot-accuracy-challenge-ekamapps-1870094": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://unstop.com/hackathons/encode-2027-code-to-innovate-udgam27-iit-guwahati-1858368": {
    "alive": true,
@@ -16183,7 +16051,7 @@
   },
   "https://unstop.com/hackathons/hack-krmu-60-kr-mangalam-university-1867659": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://unstop.com/hackathons/hack-on-line-hack-on-line-1859718": {
    "alive": true,
@@ -16199,11 +16067,7 @@
   },
   "https://unstop.com/hackathons/hackastra10-ellusion-the-technical-society-1870235": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
-  },
-  "https://unstop.com/hackathons/hackathon-vishnu-institute-of-technology-vit-kovvada-andhra-pradesh-1851976": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://unstop.com/hackathons/hackathoncodechallenges-axis-institute-of-technology-and-management-1850693": {
    "alive": true,
@@ -16211,7 +16075,7 @@
   },
   "https://unstop.com/hackathons/hackbeyondborders-hackathon-wecodecoders-1868247": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://unstop.com/hackathons/hackcrypt-20-beyond-the-red-line-thakur-ramnarayan-college-of-arts-and-commerce-1850696": {
    "alive": true,
@@ -16219,7 +16083,7 @@
   },
   "https://unstop.com/hackathons/hackfortomorrow-hackathon-justcode-1869009": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://unstop.com/hackathons/hacknitr-80-nit-rourkela-1856976": {
    "alive": true,
@@ -16311,7 +16175,7 @@
   },
   "https://unstop.com/hackathons/mackathons-primus-2026-rs70000-prize-pool-hackathon-pravin-patil-college-of-engineering-and-technology-mira-b-1867112": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://unstop.com/hackathons/maharashtra-student-innovation-hackathon-2027-acharya-shrimannarayan-polytechnic-pipri-meghe-wardha-1862838": {
    "alive": true,
@@ -16339,7 +16203,7 @@
   },
   "https://unstop.com/hackathons/nirmaan-27-mukesh-patel-school-of-technology-management-and-engineering-nmims-mumbai-1844726": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://unstop.com/hackathons/open-source-code-camp-20-open-source-coding-competition-atal-bihari-vajpayee-indian-institute-of-information--1860594": {
    "alive": true,
@@ -16347,7 +16211,7 @@
   },
   "https://unstop.com/hackathons/open-terminal-season-1-eleccio-1867333": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://unstop.com/hackathons/orbitx-premier-hackathon-by-cosmos-the-science-club-manipal-university-mu-jaipur-1801235": {
    "alive": true,
@@ -16359,15 +16223,11 @@
   },
   "https://unstop.com/hackathons/project-zero-2027-international-36-hour-online-hackathon-code-a-nova-1870719": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://unstop.com/hackathons/project-zero-2027-international-36-hour-online-hackathon-from-zero-to-startup-code-a-nova-1846518": {
    "alive": true,
    "at": "2026-12-13T02:51:31Z"
-  },
-  "https://unstop.com/hackathons/protothon-2k26-hindustan-institute-of-technology-and-science-hits-chennai-1814983": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
   },
   "https://unstop.com/hackathons/pulse-quest-elan-nvision-2027-iit-hyderabad-1845929": {
    "alive": true,
@@ -16407,7 +16267,7 @@
   },
   "https://unstop.com/hackathons/shaastra-fedex-hackathon-2027-iit-madras-1866058": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://unstop.com/hackathons/sherlockd-a-detective-themed-capture-the-flag-challenge-rv-college-of-engineering-rvce-bangalore-1847407": {
    "alive": true,
@@ -16441,10 +16301,6 @@
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
   },
-  "https://unstop.com/hackathons/techfiesta27-pune-institute-of-computer-technology-pict-pune-1842625": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
   "https://unstop.com/hackathons/technika-27-birla-institute-of-technology-bit-mesra-patna-campus-1848793": {
    "alive": true,
    "at": "2026-12-14T07:50:54Z"
@@ -16471,7 +16327,7 @@
   },
   "https://unstop.com/hackathons/vishwanova-20-national-level-project-hackathon-mit-world-peace-university-pune-maharashtra-1858769": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652": {
    "alive": true,
@@ -16491,7 +16347,7 @@
   },
   "https://unstop.com/hackathons/wefaro-ai-creator-challenge-2027-win-a-custom-website-brand-identity-wefaro-1870723": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://unstop.com/hackathons/winter-of-code-social-2026-code-social-1841253": {
    "alive": true,
@@ -16613,17 +16469,9 @@
    "alive": true,
    "at": "2026-12-16T12:21:33Z"
   },
-  "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Staff-Data-Engineer_REF089058W": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
   "https://visa.wd5.myworkdayjobs.com/Visa/job/SG---Singapore/SW-Engineer_REF091375W": {
    "alive": true,
    "at": "2026-12-14T07:50:54Z"
-  },
-  "https://visa.wd5.myworkdayjobs.com/Visa/job/SG---Singapore/Sr-Software-Engineer_REF091410W": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
   },
   "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Staff-Software-Engineer_REF081500W-1": {
    "alive": true,
@@ -16632,14 +16480,6 @@
   "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Bellevue-WA/SW-Engineer_REF088996W": {
    "alive": true,
    "at": "2026-12-16T12:21:33Z"
-  },
-  "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Denver-CO/Software-Engineer--Agentic-Developer_REF090196W": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/SW-Engineer_REF089459W": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
   },
   "https://vivatechnology.com/": {
    "alive": true,
@@ -17271,7 +17111,7 @@
   },
   "https://www.amazon.jobs/en/jobs/10499857/software-development-engineer-amazon-fulfilment-tech": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://www.amazon.jobs/en/jobs/10500163/software-development-engineer-gen-ai-amazon-connect": {
    "alive": true,
@@ -17288,10 +17128,6 @@
   "https://www.amazon.jobs/en/jobs/10500767/software-development-engineer-strada": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
-  },
-  "https://www.amazon.jobs/en/jobs/10500968/software-development-engineer-ec2-vpc": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
   },
   "https://www.amazon.jobs/en/jobs/10501320/software-development-engineer-agentic-workspaces": {
    "alive": true,
@@ -17641,10 +17477,6 @@
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
   },
-  "https://www.amazon.jobs/en/jobs/10542215/software-development-engineer-amazon-leo-commerce": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
-  },
   "https://www.amazon.jobs/en/jobs/10542216/software-development-engineer-ii-amazon-leo-commerce": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
@@ -17729,10 +17561,6 @@
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
   },
-  "https://www.amazon.jobs/en/jobs/10553122/software-development-engineer-buyer-fraud-prevention": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
-  },
   "https://www.amazon.jobs/en/jobs/10553639/software-development-engineer-alexa-connections": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
@@ -17740,6 +17568,10 @@
   "https://www.amazon.jobs/en/jobs/10553888/software-development-engineer-aws-quick": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
+  },
+  "https://www.amazon.jobs/en/jobs/10553907/data-engineer-internship-2027-us?utm_source=zapply": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://www.amazon.jobs/en/jobs/10553947/software-development-engineer-intern-summer-2027-can": {
    "alive": true,
@@ -17805,6 +17637,10 @@
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
   },
+  "https://www.amazon.jobs/en/jobs/10557133/security-engineer-internship-2027-us?utm_source=zapply": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
+  },
   "https://www.amazon.jobs/en/jobs/10557329/software-development-engineer-ii-amazon-payment-services": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
@@ -17853,10 +17689,6 @@
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
   },
-  "https://www.amazon.jobs/en/jobs/10559486/software-development-engineer-ii-centre-for-quantum-computing": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
-  },
   "https://www.amazon.jobs/en/jobs/10559502/software-development-engineer-ii-prime-tech-rapidx": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
@@ -17880,10 +17712,6 @@
   "https://www.amazon.jobs/en/jobs/10560707/software-development-engineer-amazon-quick": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
-  },
-  "https://www.amazon.jobs/en/jobs/10560848/software-development-engineer-devices-software-services": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
   },
   "https://www.amazon.jobs/en/jobs/10561005/software-development-engineer-time-pay-innovation": {
    "alive": true,
@@ -17952,6 +17780,14 @@
   "https://www.amazon.jobs/en/jobs/10564385/software-development-engineer-ii-workplace-productivity": {
    "alive": true,
    "at": "2026-12-16T01:08:04Z"
+  },
+  "https://www.amazon.jobs/en/jobs/10564597/2027-applied-science-internship-reinforcement-learning-optimization-machine-learning-united-states-phd-student-science-recruiting?utm_source=zapply": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
+  },
+  "https://www.amazon.jobs/en/jobs/10564598/2027-applied-science-internship-recommender-systems-information-retrieval-machine-learning-united-states-phd-student-science-recruiting?utm_source=zapply": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://www.amazon.jobs/en/jobs/10565065/software-development-engineer-ii-books-purchase-payments-experience": {
    "alive": true,
@@ -18084,10 +17920,6 @@
   "https://www.amazon.jobs/en/jobs/10570674/software-development-engineer-backend-rivr": {
    "alive": true,
    "at": "2026-12-16T21:42:04Z"
-  },
-  "https://www.amazon.jobs/en/jobs/10570699/software-development-engineer-aws-dynamodb": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
   },
   "https://www.amazon.jobs/en/jobs/10570946/software-development-engineer-shopping-personalization-amazon-stores": {
    "alive": true,
@@ -18285,6 +18117,10 @@
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
   },
+  "https://www.amazon.jobs/en/jobs/10578193/software-development-engineer-sw-device-os": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
+  },
   "https://www.amazon.jobs/en/jobs/10578357/software-development-engineer": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
@@ -18320,10 +18156,6 @@
   "https://www.amazon.jobs/en/jobs/10579025/software-development-engineer-ii": {
    "alive": true,
    "at": "2026-12-17T09:45:14Z"
-  },
-  "https://www.amazon.jobs/en/jobs/10579049/software-development-engineer-fba-awd": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
   },
   "https://www.amazon.jobs/en/jobs/10579232/software-development-engineer-ii-campaign-management": {
    "alive": true,
@@ -18468,10 +18300,6 @@
   "https://www.amazon.jobs/en/jobs/10584166/software-development-engineer-inventory-accounting": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
-  },
-  "https://www.amazon.jobs/en/jobs/10584176/software-development-engineer-aws-agentic-ai": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
   },
   "https://www.amazon.jobs/en/jobs/10584437/software-development-engineer-ii-aws-emerging-planning-solutions": {
    "alive": true,
@@ -18773,10 +18601,6 @@
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
   },
-  "https://www.amazon.jobs/en/jobs/10591365/software-development-engineer-amazon-leo-live": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
-  },
   "https://www.amazon.jobs/en/jobs/10591574/software-development-engineer-ii-aws-catalog": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
@@ -18824,10 +18648,6 @@
   "https://www.amazon.jobs/en/jobs/10591860/software-development-engineer-amazon-cloud-management-foundations": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
-  },
-  "https://www.amazon.jobs/en/jobs/10591904/software-development-engineer-devices-software-services": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
   },
   "https://www.amazon.jobs/en/jobs/10591972/software-development-engineer-aws-context": {
    "alive": true,
@@ -18881,6 +18701,10 @@
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
   },
+  "https://www.amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027?utm_source=zapply": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
+  },
   "https://www.amazon.jobs/en/jobs/10593539/software-development-engineer-2027": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
@@ -18903,7 +18727,7 @@
   },
   "https://www.amazon.jobs/en/jobs/10594154/software-development-engineer-ii-builder-foundations-grid": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://www.amazon.jobs/en/jobs/10594189/software-development-engineer-ii-amazon-pay": {
    "alive": true,
@@ -19023,15 +18847,11 @@
   },
   "https://www.amazon.jobs/en/jobs/10597205/software-development-engineer-ii-cloudwatch-alarms": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://www.amazon.jobs/en/jobs/10597235/software-development-engineer-aws-builder-acceleration": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
-  },
-  "https://www.amazon.jobs/en/jobs/10597320/software-development-engineer-leo-software-and-networking-lab": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
   },
   "https://www.amazon.jobs/en/jobs/10597580/software-development-engineer-ii-verification-services-fixed": {
    "alive": true,
@@ -19060,10 +18880,6 @@
   "https://www.amazon.jobs/en/jobs/10598128/software-development-engineer-ii-aws-secrets-management": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
-  },
-  "https://www.amazon.jobs/en/jobs/10598154/software-development-engineer-amazon-demand-tech-trader-experience": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
   },
   "https://www.amazon.jobs/en/jobs/10598335/software-development-engineer-device-ad-products": {
    "alive": true,
@@ -19157,10 +18973,6 @@
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
   },
-  "https://www.amazon.jobs/en/jobs/10600939/software-development-engineer-prime-video-financial-systems": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
-  },
   "https://www.amazon.jobs/en/jobs/10601355/software-development-engineer-ii-teleoperation": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
@@ -19224,10 +19036,6 @@
   "https://www.amazon.jobs/en/jobs/10602674/software-development-engineer-special-projects": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
-  },
-  "https://www.amazon.jobs/en/jobs/10602677/software-development-engineer-gcna-d": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
   },
   "https://www.amazon.jobs/en/jobs/10602773/software-development-engineer-checkout-applications-team": {
    "alive": true,
@@ -19296,10 +19104,6 @@
   "https://www.amazon.jobs/en/jobs/10603992/software-development-engineer-in-amazon-business": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
-  },
-  "https://www.amazon.jobs/en/jobs/10604346/software-development-engineer-ii-drift-defender": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
   },
   "https://www.amazon.jobs/en/jobs/10604591/software-development-engineer-network-core": {
    "alive": true,
@@ -19613,10 +19417,6 @@
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
   },
-  "https://www.amazon.jobs/en/jobs/10609930/software-development-engineer-amazon-quick": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
-  },
   "https://www.amazon.jobs/en/jobs/10609944/software-development-engineer-ii-advertising-mads": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
@@ -19677,10 +19477,6 @@
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
   },
-  "https://www.amazon.jobs/en/jobs/10611161/software-development-engineer-shiptech-transportation-technology-services": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
-  },
   "https://www.amazon.jobs/en/jobs/10611290/software-development-engineer-playback-insights-optimization": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
@@ -19688,10 +19484,6 @@
   "https://www.amazon.jobs/en/jobs/10611446/software-development-engineer-region-reliability-engineering": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
-  },
-  "https://www.amazon.jobs/en/jobs/10611483/software-development-engineer-device-software-vega-os": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
   },
   "https://www.amazon.jobs/en/jobs/10611485/software-development-engineer-device-software-vega-os": {
    "alive": true,
@@ -19708,10 +19500,6 @@
   "https://www.amazon.jobs/en/jobs/10611673/software-development-engineer-ii-aws-sagemaker": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
-  },
-  "https://www.amazon.jobs/en/jobs/10612037/software-development-engineer-aws-vulnerability-management-avm": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
   },
   "https://www.amazon.jobs/en/jobs/10612182/software-development-engineer-ii-selling-partner-growth": {
    "alive": true,
@@ -19945,10 +19733,6 @@
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
   },
-  "https://www.amazon.jobs/en/jobs/10618142/software-development-engineer-amazon-software-builder-experience-asbx-agentspaces": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
-  },
   "https://www.amazon.jobs/en/jobs/10618296/software-development-engineer-ii-amazon-security-data-engineering": {
    "alive": true,
    "at": "2026-12-17T21:11:08Z"
@@ -20141,10 +19925,6 @@
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
   },
-  "https://www.amazon.jobs/en/jobs/10621607/software-development-engineer-ii-intelligent-cloud-hosting-icon": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
-  },
   "https://www.amazon.jobs/en/jobs/10621608/software-development-engineer-ii-intelligent-cloud-hosting-icon?utm_source=zapply": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
@@ -20179,7 +19959,7 @@
   },
   "https://www.amazon.jobs/en/jobs/10622292/software-development-engineer-aws-config": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://www.amazon.jobs/en/jobs/10622313/software-development-engineer-aws-vulnerability-management-avm": {
    "alive": true,
@@ -20316,10 +20096,6 @@
   "https://www.amazon.jobs/en/jobs/10625105/software-development-engineer-aws-context": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
-  },
-  "https://www.amazon.jobs/en/jobs/10625294/software-development-engineer-audio-advertising": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
   },
   "https://www.amazon.jobs/en/jobs/10625824/software-development-engineer-ii-data-nexus": {
    "alive": true,
@@ -20483,7 +20259,7 @@
   },
   "https://www.amazon.jobs/en/jobs/10628700/software-development-engineer-aws-demand-planning": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://www.amazon.jobs/en/jobs/10628705/software-development-engineer-ii-last-mile-utx": {
    "alive": true,
@@ -20615,7 +20391,7 @@
   },
   "https://www.amazon.jobs/en/jobs/10630424/software-development-engineer-ii-ebs-snapshots": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://www.amazon.jobs/en/jobs/10630465/software-development-engineer-kiro": {
    "alive": true,
@@ -20623,23 +20399,23 @@
   },
   "https://www.amazon.jobs/en/jobs/10630479/software-development-engineer": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://www.amazon.jobs/en/jobs/10630497/software-development-engineer-amazon-leo-e-commerce": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://www.amazon.jobs/en/jobs/10630498/software-development-engineer-amazon-leo-e-commerce": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://www.amazon.jobs/en/jobs/10630588/software-development-engineer-iii-firetv": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://www.amazon.jobs/en/jobs/10630633/software-development-engineer-alexa-connections-sync-communications": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://www.amazon.jobs/en/jobs/10630886/software-development-engineer-network-operations": {
    "alive": true,
@@ -20667,15 +20443,15 @@
   },
   "https://www.amazon.jobs/en/jobs/10631451/software-development-engineer-alexa-personal-agent": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://www.amazon.jobs/en/jobs/10631452/software-development-engineer-alexa-personal-agents": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://www.amazon.jobs/en/jobs/10631460/software-development-engineer-alexa-personal-agents": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://www.amazon.jobs/en/jobs/10631516/software-development-engineer-amazon-quick": {
    "alive": true,
@@ -20683,11 +20459,11 @@
   },
   "https://www.amazon.jobs/en/jobs/10631549/software-development-engineer-amazon-leo": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://www.amazon.jobs/en/jobs/10631590/software-development-engineer-ads-ai-core-infra": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://www.amazon.jobs/en/jobs/10631604/software-development-engineer": {
    "alive": true,
@@ -20699,15 +20475,15 @@
   },
   "https://www.amazon.jobs/en/jobs/10631849/software-development-engineer-penrose-networks": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://www.amazon.jobs/en/jobs/10631985/software-development-engineer-ii-embedded-networking-amazon-leo": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://www.amazon.jobs/en/jobs/10632022/software-development-engineer-ii-amazon-security": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://www.amazon.jobs/en/jobs/10632116/software-development-engineer-agentic-ai-velocity-labs": {
    "alive": true,
@@ -20716,6 +20492,10 @@
   "https://www.amazon.jobs/en/jobs/10632127/software-development-engineer-adc2s": {
    "alive": true,
    "at": "2026-12-17T21:11:08Z"
+  },
+  "https://www.amazon.jobs/en/jobs/10632128/data-engineer-i-veritas-security-tools-foundation?utm_source=zapply": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://www.amazon.jobs/en/jobs/10632433/software-development-engineer-iii-price-perception-and-evaluation": {
    "alive": true,
@@ -20752,6 +20532,18 @@
   "https://www.amazon.jobs/en/jobs/10632646/software-development-engineer-ii-workplace-productivity": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
+  },
+  "https://www.amazon.jobs/en/jobs/10632736/software-development-engineer-amazon-cloud-management-foundations": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
+  },
+  "https://www.amazon.jobs/en/jobs/10632742/software-development-engineer-leo-telemetry-platform": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
+  },
+  "https://www.amazon.jobs/en/jobs/10632743/software-development-engineer-leo-telemetry-platform": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://www.amazon.jobs/en/jobs/3147697/software-development-engineer-aws-agentic-ai": {
    "alive": true,
@@ -21527,7 +21319,7 @@
   },
   "https://www.capgemini.com/jobs/437411-fr_FR_SAPBTP/": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://www.capgemini.com/jobs/440839-nl_NL_SAPBTP/": {
    "alive": true,
@@ -21643,7 +21435,7 @@
   },
   "https://www.capgemini.com/jobs/469402-en_GB_SAPBTP/": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://www.capgemini.com/jobs/470767-en_US_SAPBTP/": {
    "alive": true,
@@ -21907,7 +21699,7 @@
   },
   "https://www.capgemini.com/jobs/526572-en_GB_SAPBTP/": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://www.capgemini.com/jobs/527138-en_GB_SAPBTP/": {
    "alive": true,
@@ -21991,7 +21783,7 @@
   },
   "https://www.capgemini.com/jobs/535576-fr_FR_SAPBTP/": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://www.capgemini.com/jobs/536282-en_US_SAPBTP/": {
    "alive": true,
@@ -22055,7 +21847,7 @@
   },
   "https://www.capgemini.com/jobs/540281-en_GB_SAPBTP/": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://www.capgemini.com/jobs/540700-en_US_SAPBTP/": {
    "alive": true,
@@ -22531,7 +22323,7 @@
   },
   "https://www.capgemini.com/jobs/579742-en_US_SAPBTP/": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://www.capgemini.com/jobs/579743-en_US_SAPBTP/": {
    "alive": true,
@@ -22895,7 +22687,7 @@
   },
   "https://www.capgemini.com/jobs/596991-en_GB_SAPBTP/": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://www.capgemini.com/jobs/597092-en_GB_SAPBTP/": {
    "alive": true,
@@ -23243,11 +23035,11 @@
   },
   "https://www.capgemini.com/jobs/611362-en_US_SAPBTP/": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://www.capgemini.com/jobs/611363-en_US_SAPBTP/": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://www.capgemini.com/jobs/611367-en_US_SAPBTP/": {
    "alive": true,
@@ -23291,7 +23083,7 @@
   },
   "https://www.capgemini.com/jobs/613043-en_GB_SAPBTP/": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://www.capgemini.com/jobs/613047-en_GB_SAPBTP/": {
    "alive": true,
@@ -23355,7 +23147,7 @@
   },
   "https://www.capgemini.com/jobs/614278-en_US_SAPBTP/": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://www.capgemini.com/jobs/614879-es_ES_SAPBTP/": {
    "alive": true,
@@ -23463,11 +23255,11 @@
   },
   "https://www.capgemini.com/jobs/618485-fr_FR_SAPBTP/": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://www.capgemini.com/jobs/618609-fr_FR_SAPBTP/": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://www.citadel.com/careers/details/sector-data-scientist-2027-intern-us/": {
    "alive": true,
@@ -23679,7 +23471,7 @@
   },
   "https://www.coinbase.com/careers/positions/8314303?gh_jid=8314303": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://www.coinbase.com/careers/positions/8325213?gh_jid=8325213": {
    "alive": true,
@@ -23745,6 +23537,10 @@
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
   },
+  "https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869&utm_source=zapply": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
+  },
   "https://www.coinbase.com/careers/positions/8431792?gh_jid=8431792": {
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
@@ -23795,7 +23591,7 @@
   },
   "https://www.coupang.jobs/en/jobs/?gh_jid=7923645": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://www.coupang.jobs/en/jobs/?gh_jid=7925105": {
    "alive": true,
@@ -24061,6 +23857,10 @@
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
   },
+  "https://www.coupang.jobs/en/jobs/?gh_jid=8500026": {
+   "alive": true,
+   "at": "2026-12-18T06:33:04Z"
+  },
   "https://www.developerweek.com": {
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
@@ -24131,7 +23931,7 @@
   },
   "https://www.indeed.com/viewjob?jk=4a50c7554a6c28bd": {
    "alive": true,
-   "at": "2026-12-17T16:31:25Z"
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://www.indeed.com/viewjob?jk=5372b16592396627": {
    "alive": true,
@@ -24233,10 +24033,6 @@
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
   },
-  "https://www.linkedin.com/jobs/view/4414175997": {
-   "alive": true,
-   "at": "2026-12-17T16:31:25Z"
-  },
   "https://www.linkedin.com/jobs/view/4450376410": {
    "alive": true,
    "at": "2026-12-17T21:11:08Z"
@@ -24244,14 +24040,6 @@
   "https://www.linkedin.com/jobs/view/4461530764": {
    "alive": true,
    "at": "2026-12-17T21:11:08Z"
-  },
-  "https://www.linkedin.com/jobs/view/4472552295": {
-   "alive": true,
-   "at": "2026-12-17T16:31:25Z"
-  },
-  "https://www.linkedin.com/jobs/view/4475832754": {
-   "alive": true,
-   "at": "2026-12-17T16:31:25Z"
   },
   "https://www.metacareers.com/jobs/1482835147112669": {
    "alive": true,
@@ -24416,10 +24204,6 @@
   "https://www.mongodb.com/careers/job/?gh_jid=8249278": {
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
-  },
-  "https://www.mongodb.com/careers/job/?gh_jid=8258279": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
   },
   "https://www.mongodb.com/careers/job/?gh_jid=8267099": {
    "alive": true,
@@ -24597,6 +24381,10 @@
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
   },
+  "https://www.mongodb.com/careers/job/?gh_jid=8486016": {
+   "alive": true,
+   "at": "2026-12-18T06:33:04Z"
+  },
   "https://www.mwcbarcelona.com/": {
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
@@ -24695,7 +24483,7 @@
   },
   "https://www.okta.com/company/careers/job-listing/?gh_jid=8022950": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://www.okta.com/company/careers/job-listing/?gh_jid=8039085": {
    "alive": true,
@@ -25223,7 +25011,7 @@
   },
   "https://www.okta.com/company/careers/job-listing/?gh_jid=8487643": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://www.okta.com/company/careers/job-listing/?gh_jid=8487716": {
    "alive": true,
@@ -25233,557 +25021,13 @@
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
   },
-  "https://www.okta.com/company/careers/opportunity/7233187?gh_jid=7233187": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/7233212?gh_jid=7233212": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/7247309?gh_jid=7247309": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/7418982?gh_jid=7418982": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/7471202?gh_jid=7471202": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/7529446?gh_jid=7529446": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/7560775?gh_jid=7560775": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/7575679?gh_jid=7575679": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/7593555?gh_jid=7593555": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/7599312?gh_jid=7599312": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/7696955?gh_jid=7696955": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/7741663?gh_jid=7741663": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/7744555?gh_jid=7744555": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/7765038?gh_jid=7765038": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/7781674?gh_jid=7781674": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/7831189?gh_jid=7831189": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/7849955?gh_jid=7849955": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/7882676?gh_jid=7882676": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/7892783?gh_jid=7892783": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/7963271?gh_jid=7963271": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8007078?gh_jid=8007078": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8007091?gh_jid=8007091": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8039085?gh_jid=8039085": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8041857?gh_jid=8041857": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8069707?gh_jid=8069707": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8071442?gh_jid=8071442": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8071448?gh_jid=8071448": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8071508?gh_jid=8071508": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8073062?gh_jid=8073062": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8073066?gh_jid=8073066": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8081016?gh_jid=8081016": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8081732?gh_jid=8081732": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8097489?gh_jid=8097489": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8102369?gh_jid=8102369": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8112913?gh_jid=8112913": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8113501?gh_jid=8113501": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8127234?gh_jid=8127234": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8130056?gh_jid=8130056": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8139694?gh_jid=8139694": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8143141?gh_jid=8143141": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8147075?gh_jid=8147075": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8154916?gh_jid=8154916": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8160475?gh_jid=8160475": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8161278?gh_jid=8161278": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8184826?gh_jid=8184826": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8186804?gh_jid=8186804": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8203481?gh_jid=8203481": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8203628?gh_jid=8203628": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8208369?gh_jid=8208369": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8210784?gh_jid=8210784": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8210915?gh_jid=8210915": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8212358?gh_jid=8212358": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8223817?gh_jid=8223817": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8229910?gh_jid=8229910": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8236496?gh_jid=8236496": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8236504?gh_jid=8236504": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8236508?gh_jid=8236508": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8236530?gh_jid=8236530": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8237676?gh_jid=8237676": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8237681?gh_jid=8237681": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8237695?gh_jid=8237695": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8239244?gh_jid=8239244": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8240685?gh_jid=8240685": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8242227?gh_jid=8242227": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8242386?gh_jid=8242386": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8242443?gh_jid=8242443": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8242975?gh_jid=8242975": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8242984?gh_jid=8242984": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8243128?gh_jid=8243128": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8243158?gh_jid=8243158": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8243981?gh_jid=8243981": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8243989?gh_jid=8243989": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8243997?gh_jid=8243997": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8255907?gh_jid=8255907": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8260950?gh_jid=8260950": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8262963?gh_jid=8262963": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8264443?gh_jid=8264443": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8266577?gh_jid=8266577": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8268917?gh_jid=8268917": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8281941?gh_jid=8281941": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8287671?gh_jid=8287671": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8301847?gh_jid=8301847": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8314936?gh_jid=8314936": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8317731?gh_jid=8317731": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8329646?gh_jid=8329646": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8332521?gh_jid=8332521": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8333990?gh_jid=8333990": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8345577?gh_jid=8345577": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8345801?gh_jid=8345801": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8353207?gh_jid=8353207": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8356592?gh_jid=8356592": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8358096?gh_jid=8358096": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8358102?gh_jid=8358102": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8358353?gh_jid=8358353": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8359831?gh_jid=8359831": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8359838?gh_jid=8359838": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8359853?gh_jid=8359853": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8359861?gh_jid=8359861": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8359871?gh_jid=8359871": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8359921?gh_jid=8359921": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8359929?gh_jid=8359929": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8359953?gh_jid=8359953": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8373834?gh_jid=8373834": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8382952?gh_jid=8382952": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8384001?gh_jid=8384001": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8384022?gh_jid=8384022": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8384032?gh_jid=8384032": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8385692?gh_jid=8385692": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8385706?gh_jid=8385706": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8385710?gh_jid=8385710": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8395735?gh_jid=8395735": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8396146?gh_jid=8396146": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8396674?gh_jid=8396674": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8396676?gh_jid=8396676": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8396710?gh_jid=8396710": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8396722?gh_jid=8396722": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8396726?gh_jid=8396726": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8396761?gh_jid=8396761": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8398497?gh_jid=8398497": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8401257?gh_jid=8401257": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8403862?gh_jid=8403862": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8404551?gh_jid=8404551": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8404658?gh_jid=8404658": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8415766?gh_jid=8415766": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8432323?gh_jid=8432323": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8432329?gh_jid=8432329": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8440095?gh_jid=8440095": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8440097?gh_jid=8440097": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8440234?gh_jid=8440234": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8441027?gh_jid=8441027": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8447941?gh_jid=8447941": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8450541?gh_jid=8450541": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8450545?gh_jid=8450545": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8458121?gh_jid=8458121": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8464073?gh_jid=8464073": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
-  "https://www.okta.com/company/careers/opportunity/8464418?gh_jid=8464418": {
-   "alive": true,
-   "at": "2026-12-11T03:24:06Z"
-  },
   "https://www.opensource-experience.com/en/": {
    "alive": true,
    "at": "2026-12-11T20:49:55Z"
   },
   "https://www.pinterestcareers.com/jobs/?gh_jid=5132899": {
    "alive": true,
-   "at": "2026-12-17T16:31:58Z"
+   "at": "2026-12-18T06:33:04Z"
   },
   "https://www.pinterestcareers.com/jobs/?gh_jid=5572858": {
    "alive": true,
@@ -25861,6 +25105,10 @@
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
   },
+  "https://www.pinterestcareers.com/jobs/?gh_jid=8138090&utm_source=zapply": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
+  },
   "https://www.pinterestcareers.com/jobs/?gh_jid=8139439": {
    "alive": true,
    "at": "2026-12-18T00:35:04Z"
@@ -25868,6 +25116,10 @@
   "https://www.pinterestcareers.com/jobs/?gh_jid=8140140": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
+  },
+  "https://www.pinterestcareers.com/jobs/?gh_jid=8140140&utm_source=zapply": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://www.pinterestcareers.com/jobs/?gh_jid=8162539": {
    "alive": true,
@@ -25969,9 +25221,17 @@
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
   },
+  "https://www.tesla.com/careers/search/job/292512?utm_source=Simplify&ref=Simplify": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
+  },
   "https://www.tesla.com/careers/search/job/293013?utm_source=Simplify&ref=Simplify": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
+  },
+  "https://www.tesla.com/careers/search/job/293227?utm_source=Simplify&ref=Simplify": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://www.tesla.com/careers/search/job/293239?utm_source=Simplify&ref=Simplify": {
    "alive": true,
@@ -25980,6 +25240,10 @@
   "https://www.tesla.com/careers/search/job/293242?utm_source=Simplify&ref=Simplify": {
    "alive": true,
    "at": "2026-12-18T00:34:04Z"
+  },
+  "https://www.tesla.com/careers/search/job/293401?utm_source=Simplify&ref=Simplify": {
+   "alive": true,
+   "at": "2026-12-18T06:32:42Z"
   },
   "https://www.testautomationdays.com": {
    "alive": true,
@@ -26008,10 +25272,6 @@
   "https://zapply.jobs/l/d/amazon-3bf6731a-c458-4019-9705-b786a6cc8748?s=gh-canada-internships-2027": {
    "alive": true,
    "at": "2026-12-13T17:35:11Z"
-  },
-  "https://zapply.jobs/l/d/amazon-54407dcd-9bb2-41f8-86cc-6bfae520ad85?s=gh-canada-jobs-2027": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
   },
   "https://zapply.jobs/l/d/amazon-69339374-aade-4d6f-aa6c-a6cbe6ae8547?s=gh-new-grad-data-science-jobs-2027": {
    "alive": true,
@@ -26120,14 +25380,6 @@
   "https://zapply.jobs/l/d/google-112518690523488966?s=gh-canada-jobs-2027": {
    "alive": true,
    "at": "2026-12-13T17:35:11Z"
-  },
-  "https://zapply.jobs/l/d/google-134577198026629830?s=gh-new-grad-data-science-jobs-2027": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
-  },
-  "https://zapply.jobs/l/d/google-89965613241246406?s=gh-new-grad-data-science-jobs-2027": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
   },
   "https://zapply.jobs/l/d/greenhouse-asana-8443370?s=gh-canada-internships-2027": {
    "alive": true,
@@ -26337,10 +25589,6 @@
    "alive": true,
    "at": "2026-12-13T17:35:11Z"
   },
-  "https://zapply.jobs/l/d/greenhouse-stripe-8328662?s=gh-new-grad-data-science-jobs-2027": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
-  },
   "https://zapply.jobs/l/d/greenhouse-stripe-8328664?s=gh-canada-internships-2027": {
    "alive": true,
    "at": "2026-12-13T17:35:11Z"
@@ -26348,10 +25596,6 @@
   "https://zapply.jobs/l/d/greenhouse-stripe-8328664?s=gh-canada-jobs-2027": {
    "alive": true,
    "at": "2026-12-13T17:35:11Z"
-  },
-  "https://zapply.jobs/l/d/greenhouse-stripe-8333074?s=gh-new-grad-data-science-jobs-2027": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
   },
   "https://zapply.jobs/l/d/greenhouse-stripe-8333122?s=gh-canada-internships-2027": {
    "alive": true,
@@ -26400,10 +25644,6 @@
   "https://zapply.jobs/l/d/microsoft-200070001?s=gh-new-grad-software-engineering-jobs-2027": {
    "alive": true,
    "at": "2026-12-14T07:49:51Z"
-  },
-  "https://zapply.jobs/l/d/netflix-790319819644?s=gh-internships-2027": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
   },
   "https://zapply.jobs/l/d/netflix-790319819644?s=gh-new-grad-data-science-jobs-2027": {
    "alive": true,
@@ -26541,21 +25781,9 @@
    "alive": true,
    "at": "2026-12-16T01:08:04Z"
   },
-  "https://zapply.jobs/l/d/workday-cisco-cisco-careers-2033704?s=gh-new-grad-jobs-2027": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
-  },
-  "https://zapply.jobs/l/d/workday-cisco-cisco-careers-2033704?s=gh-new-grad-software-engineering-jobs-2027": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
-  },
   "https://zapply.jobs/l/d/workday-cisco-cisco-careers-2033710?s=gh-internships-2027": {
    "alive": true,
    "at": "2026-12-17T09:45:14Z"
-  },
-  "https://zapply.jobs/l/d/workday-cisco-cisco-careers-2033710?s=gh-new-grad-jobs-2027": {
-   "alive": true,
-   "at": "2026-12-11T03:23:24Z"
   },
   "https://zapply.jobs/l/d/workday-cisco-cisco-careers-2033710?s=gh-new-grad-software-engineering-jobs-2027": {
    "alive": true,
