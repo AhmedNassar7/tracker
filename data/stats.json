@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-19T18:23:12Z",
-  "total": 2046,
+  "generated_at": "2026-12-19T22:05:24Z",
+  "total": 2040,
   "by_level": {
-    "internship": 423,
+    "internship": 418,
     "new_grad": 75,
     "unknown": 757,
     "mid_level": 758,
-    "entry_level": 13,
+    "entry_level": 12,
     "junior": 20
   },
   "by_country": {
-    "United States": 975,
+    "United States": 970,
     "Unknown": 164,
-    "Canada": 131,
+    "Canada": 130,
     "Switzerland": 4,
     "France": 101,
     "United Kingdom": 43,
@@ -53,8 +53,8 @@
     "Japan": 2
   },
   "by_source": {
-    "zapplyjobs_datascience": 18,
-    "derec4_newgrad": 206,
+    "zapplyjobs_datascience": 20,
+    "derec4_newgrad": 200,
     "simplify_internships": 41,
     "negarprh_canada_internships": 15,
     "zapplyjobs_canada_internships": 11,
@@ -69,7 +69,7 @@
     "ambicuity": 63,
     "speedyapply_ai": 39,
     "speedyapply_swe": 33,
-    "netflix": 3,
+    "netflix": 1,
     "arbeitsagentur": 1
   }
 }
