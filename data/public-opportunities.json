@@ -1,7 +1,82 @@
 {
-  "generated_at": "2026-12-19T14:08:49Z",
-  "total": 3276,
+  "generated_at": "2026-12-19T18:23:30Z",
+  "total": 3338,
   "jobs": [
+    {
+      "id": "d147fe8273152757",
+      "kind": "job",
+      "company": "NVIDIA",
+      "title": "Director, Networking AI and HPC Clusters Infrastructure",
+      "location": "Israel, Yokneam",
+      "level": "mid_level",
+      "region": "mena",
+      "role_type": "infrastructure",
+      "date": "0d",
+      "posted_at": "",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Director--AI-and-HPC-Cluster_JR2027384",
+      "source": "workday:nvidia",
+      "source_url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    {
+      "id": "778a44ab12fa7f6a",
+      "kind": "job",
+      "company": "NVIDIA",
+      "title": "Senior Software Developer",
+      "location": "<details><summary><strong>2 locations</strong></summary>Germany, Remote<br>Netherlands, Remote</details>",
+      "level": "mid_level",
+      "region": "remote",
+      "role_type": "software_engineer",
+      "date": "0d",
+      "posted_at": "",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Remote/Senior-Software-Developer_JR2022425",
+      "source": "workday:nvidia",
+      "source_url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    {
+      "id": "c81ca38fd0358f14",
+      "kind": "job",
+      "company": "NVIDIA",
+      "title": "Senior System Software Performance Engineer",
+      "location": "Israel, Tel Aviv",
+      "level": "mid_level",
+      "region": "mena",
+      "role_type": "software_engineer",
+      "date": "0d",
+      "posted_at": "",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Senior-System-Software-Performance-Engineer_JR2030312",
+      "source": "workday:nvidia",
+      "source_url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    {
+      "id": "9819f9ffab1cbf34",
+      "kind": "job",
+      "company": "NVIDIA",
+      "title": "Software Architect, Network System Validation",
+      "location": "2 Locations",
+      "level": "mid_level",
+      "region": "unknown",
+      "role_type": "software_engineer",
+      "date": "0d",
+      "posted_at": "",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Software-Architect--Network-System-Validation_JR2023705",
+      "source": "workday:nvidia",
+      "source_url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    {
+      "id": "15948999422e8c42",
+      "kind": "job",
+      "company": "NVIDIA",
+      "title": "Software Technical Lead - BlueField Platform",
+      "location": "2 Locations",
+      "level": "mid_level",
+      "region": "unknown",
+      "role_type": "platform",
+      "date": "0d",
+      "posted_at": "",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/BlueField-Platform-Technical-Lead_JR2029293",
+      "source": "workday:nvidia",
+      "source_url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
     {
       "id": "b1a105d4fb953574",
       "kind": "job",
@@ -53,6 +128,21 @@
         "Azure"
       ],
       "min_years_experience": 4
+    },
+    {
+      "id": "bb57d05acbc95bbe",
+      "kind": "job",
+      "company": "PayPal",
+      "title": "Staff Software Engineer",
+      "location": "Central Singapore, Singapore",
+      "level": "mid_level",
+      "region": "apac",
+      "role_type": "software_engineer",
+      "date": "0d",
+      "posted_at": "",
+      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Central-Singapore-Singapore/Staff-Software-Engineer_R0138949-1",
+      "source": "workday:paypal",
+      "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
     },
     {
       "id": "5e5e7c6bee3f4094",
@@ -2195,6 +2285,21 @@
       "min_years_experience": 5
     },
     {
+      "id": "8337ae7846d2174c",
+      "kind": "job",
+      "company": "Intel",
+      "title": "Software Development Engineer",
+      "location": "Malaysia, Penang",
+      "level": "other",
+      "region": "apac",
+      "role_type": "software_engineer",
+      "date": "1d",
+      "posted_at": "",
+      "url": "https://intel.wd1.myworkdayjobs.com/External/job/Malaysia-Penang/Software-Development-Engineer_JR0290266",
+      "source": "workday:intel",
+      "source_url": "https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
+    },
+    {
       "id": "d7fec8e664fcfb6a",
       "kind": "job",
       "company": "Kraken",
@@ -2240,6 +2345,66 @@
         "Kafka"
       ],
       "min_years_experience": 6
+    },
+    {
+      "id": "24a69e19a9df2f62",
+      "kind": "job",
+      "company": "Mastercard",
+      "title": "Lead Software Engineer",
+      "location": "Pune, India",
+      "level": "mid_level",
+      "region": "apac",
+      "role_type": "software_engineer",
+      "date": "1d",
+      "posted_at": "",
+      "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Software-Engineer_R-293570-1",
+      "source": "workday:mastercard",
+      "source_url": "https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs"
+    },
+    {
+      "id": "2c29a08b8bbe1784",
+      "kind": "job",
+      "company": "Mastercard",
+      "title": "Senior Software Engineer",
+      "location": "Pune, India",
+      "level": "mid_level",
+      "region": "apac",
+      "role_type": "software_engineer",
+      "date": "1d",
+      "posted_at": "",
+      "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Senior-Software-Engineer_R-274374",
+      "source": "workday:mastercard",
+      "source_url": "https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs"
+    },
+    {
+      "id": "e4f52cffcb6edd6c",
+      "kind": "job",
+      "company": "Mastercard",
+      "title": "Senior Software Engineer",
+      "location": "Pune, India",
+      "level": "mid_level",
+      "region": "apac",
+      "role_type": "software_engineer",
+      "date": "1d",
+      "posted_at": "",
+      "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Software-Engineer_R-292040",
+      "source": "workday:mastercard",
+      "source_url": "https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs"
+    },
+    {
+      "id": "7354cca111297e22",
+      "kind": "job",
+      "company": "Mastercard",
+      "title": "Software Engineer I",
+      "location": "O'Fallon, Missouri",
+      "level": "entry_level",
+      "region": "unknown",
+      "role_type": "software_engineer",
+      "date": "1d",
+      "posted_at": "",
+      "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/OFallon-Missouri/Software-Engineer-I_R-296725",
+      "source": "workday:mastercard",
+      "source_url": "https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs"
     },
     {
       "id": "81aa1a73eb6ec2f3",
@@ -2974,6 +3139,66 @@
       "min_years_experience": 10
     },
     {
+      "id": "48736a0f1086abff",
+      "kind": "job",
+      "company": "NVIDIA",
+      "title": "Partner Manager, AI Infrastructure Ecosystem",
+      "location": "US, CA, Santa Clara",
+      "level": "mid_level",
+      "region": "unknown",
+      "role_type": "infrastructure",
+      "date": "1d",
+      "posted_at": "",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Partner-Manager--AI-Infrastructure-Ecosystem_JR2030682",
+      "source": "workday:nvidia",
+      "source_url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    {
+      "id": "8a2761e913715baa",
+      "kind": "job",
+      "company": "NVIDIA",
+      "title": "Senior Software Engineer, Fault Tolerant Quantum Computing",
+      "location": "US, CA, Remote",
+      "level": "mid_level",
+      "region": "remote",
+      "role_type": "software_engineer",
+      "date": "1d",
+      "posted_at": "",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-Software-Engineer--Fault-Tolerant-Quantum-Computing_JR2032022",
+      "source": "workday:nvidia",
+      "source_url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    {
+      "id": "f893363966b390ca",
+      "kind": "job",
+      "company": "NVIDIA",
+      "title": "Senior Software Engineer, NCCL",
+      "location": "US, CA, Santa Clara",
+      "level": "mid_level",
+      "region": "unknown",
+      "role_type": "software_engineer",
+      "date": "1d",
+      "posted_at": "",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Software-Engineer--GPU-Communications-and-Networking_JR1997186",
+      "source": "workday:nvidia",
+      "source_url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    {
+      "id": "4979ed639ff792f8",
+      "kind": "job",
+      "company": "NVIDIA",
+      "title": "System Software Integration and CI Engineer",
+      "location": "<details><summary><strong>4 locations</strong></summary>US, CA, Santa Clara<br>US, OR, Hillsboro<br>US, CA, Remote<br>US, WA, Redmond</details>",
+      "level": "other",
+      "region": "remote",
+      "role_type": "software_engineer",
+      "date": "1d",
+      "posted_at": "",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Integration-and-CI-Engineer_JR2031406",
+      "source": "workday:nvidia",
+      "source_url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    {
       "id": "dcd5e88bfb8dc098",
       "kind": "job",
       "company": "Okta",
@@ -3163,6 +3388,171 @@
         "Java",
         "C++"
       ]
+    },
+    {
+      "id": "496e88d9dce6b2b0",
+      "kind": "job",
+      "company": "PayPal",
+      "title": "Senior Software Engineer",
+      "location": "Bangalore, Karnataka, India",
+      "level": "mid_level",
+      "region": "apac",
+      "role_type": "software_engineer",
+      "date": "1d",
+      "posted_at": "",
+      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Senior-Software-Engineer_R0138510-1",
+      "source": "workday:paypal",
+      "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
+    },
+    {
+      "id": "5ea6b2eef1683e61",
+      "kind": "job",
+      "company": "PayPal",
+      "title": "Software Engineer",
+      "location": "Bangalore, Karnataka, India",
+      "level": "other",
+      "region": "apac",
+      "role_type": "software_engineer",
+      "date": "1d",
+      "posted_at": "",
+      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer_R0139513",
+      "source": "workday:paypal",
+      "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
+    },
+    {
+      "id": "280fa0a12f91abae",
+      "kind": "job",
+      "company": "PayPal",
+      "title": "Sr Backend Engineer - Java",
+      "location": "San Jose, California, United States of America",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "backend",
+      "date": "1d",
+      "posted_at": "",
+      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Sr-Backend-Engineer---Java_R0139692",
+      "source": "workday:paypal",
+      "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
+    },
+    {
+      "id": "b2ad0808c73e165f",
+      "kind": "job",
+      "company": "PayPal",
+      "title": "Sr Backend Engineer - Java",
+      "location": "San Jose, California, United States of America",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "backend",
+      "date": "1d",
+      "posted_at": "",
+      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Sr-Backend-Engineer---Java_R0139691",
+      "source": "workday:paypal",
+      "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
+    },
+    {
+      "id": "f02111cd0257dc93",
+      "kind": "job",
+      "company": "PayPal",
+      "title": "Sr Software Engineer",
+      "location": "Bangalore, Karnataka, India",
+      "level": "mid_level",
+      "region": "apac",
+      "role_type": "software_engineer",
+      "date": "1d",
+      "posted_at": "",
+      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0138645-1",
+      "source": "workday:paypal",
+      "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
+    },
+    {
+      "id": "4491e6917be5533f",
+      "kind": "job",
+      "company": "PayPal",
+      "title": "Sr Software Engineer",
+      "location": "Chennai, Tamil Nadu, India",
+      "level": "mid_level",
+      "region": "apac",
+      "role_type": "software_engineer",
+      "date": "1d",
+      "posted_at": "",
+      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139727-1",
+      "source": "workday:paypal",
+      "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
+    },
+    {
+      "id": "be960529d60e053d",
+      "kind": "job",
+      "company": "PayPal",
+      "title": "Sr Software Engineer",
+      "location": "Chennai, Tamil Nadu, India",
+      "level": "mid_level",
+      "region": "apac",
+      "role_type": "software_engineer",
+      "date": "1d",
+      "posted_at": "",
+      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139725",
+      "source": "workday:paypal",
+      "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
+    },
+    {
+      "id": "ba4eb728b1b0f740",
+      "kind": "job",
+      "company": "PayPal",
+      "title": "Sr Software Engineer",
+      "location": "Chennai, Tamil Nadu, India",
+      "level": "mid_level",
+      "region": "apac",
+      "role_type": "software_engineer",
+      "date": "1d",
+      "posted_at": "",
+      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139384",
+      "source": "workday:paypal",
+      "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
+    },
+    {
+      "id": "5361074168a8b2d9",
+      "kind": "job",
+      "company": "PayPal",
+      "title": "Sr Software Engineer, Back End",
+      "location": "<details><summary><strong>2 locations</strong></summary>Bangalore, Karnataka, India<br>Chennai, Tamil Nadu, India</details>",
+      "level": "mid_level",
+      "region": "apac",
+      "role_type": "backend",
+      "date": "1d",
+      "posted_at": "",
+      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer--Back-End_R0139594-1",
+      "source": "workday:paypal",
+      "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
+    },
+    {
+      "id": "1cf2620c51c6d26b",
+      "kind": "job",
+      "company": "PayPal",
+      "title": "Sr Software Engineer, Python",
+      "location": "Bangalore, Karnataka, India",
+      "level": "mid_level",
+      "region": "apac",
+      "role_type": "software_engineer",
+      "date": "1d",
+      "posted_at": "",
+      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer--Python_R0139087-1",
+      "source": "workday:paypal",
+      "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
+    },
+    {
+      "id": "f5bca9c1cbb9ed45",
+      "kind": "job",
+      "company": "PayPal",
+      "title": "Staff Software Engineer- Backend",
+      "location": "San Jose, California, United States of America",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "backend",
+      "date": "1d",
+      "posted_at": "",
+      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Staff-Software-Engineer--Backend_R0139678",
+      "source": "workday:paypal",
+      "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
     },
     {
       "id": "d39806811e06d244",
@@ -4740,51 +5130,6 @@
       "min_years_experience": 8
     },
     {
-      "id": "9c08c271aafdc00b",
-      "kind": "job",
-      "company": "Workday",
-      "title": "Senior or Principal, Software Development Engineer",
-      "location": "USA, CO, Boulder",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "1d",
-      "posted_at": "",
-      "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CO-Boulder/Principal--Software-Development-Engineer_JR-0111943",
-      "source": "workday:workday",
-      "source_url": "https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs"
-    },
-    {
-      "id": "8995cfb7f22ae648",
-      "kind": "job",
-      "company": "Workday",
-      "title": "Senior/Principal Software Engineer - C1.ai",
-      "location": "3 Locations",
-      "level": "mid_level",
-      "region": "unknown",
-      "role_type": "software_engineer",
-      "date": "1d",
-      "posted_at": "",
-      "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-San-Francisco-C1/Senior-Software-Development-Engineer---C1ai_JR-0112671",
-      "source": "workday:workday",
-      "source_url": "https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs"
-    },
-    {
-      "id": "18883a92e2a90d01",
-      "kind": "job",
-      "company": "Workday",
-      "title": "Software Development Engineer",
-      "location": "USA, CO, Boulder",
-      "level": "other",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "1d",
-      "posted_at": "",
-      "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CO-Boulder/Software-Development-Engineer_JR-0111958",
-      "source": "workday:workday",
-      "source_url": "https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs"
-    },
-    {
       "id": "39d4e6b87528ba4b",
       "kind": "job",
       "company": "Airbnb",
@@ -6256,6 +6601,36 @@
       ]
     },
     {
+      "id": "bf6e592cc3e512bd",
+      "kind": "job",
+      "company": "Intel",
+      "title": "Senior Infrastructure and DevOps Engineer",
+      "location": "US, Arizona, Phoenix",
+      "level": "mid_level",
+      "region": "unknown",
+      "role_type": "infrastructure",
+      "date": "2d",
+      "posted_at": "",
+      "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Senior-Infrastructure-and-DevOps-Engineer_JR0288994",
+      "source": "workday:intel",
+      "source_url": "https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
+    },
+    {
+      "id": "5030dd20c2ef328b",
+      "kind": "job",
+      "company": "Mastercard",
+      "title": "Principal Software Engineer",
+      "location": "O'Fallon, Missouri",
+      "level": "mid_level",
+      "region": "unknown",
+      "role_type": "software_engineer",
+      "date": "2d",
+      "posted_at": "",
+      "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/OFallon-Missouri/Principal-Software-Engineer_R-289170",
+      "source": "workday:mastercard",
+      "source_url": "https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs"
+    },
+    {
       "id": "80c15a7732300bfd",
       "kind": "job",
       "company": "MongoDB",
@@ -6920,6 +7295,81 @@
         "Kubernetes"
       ],
       "min_years_experience": 3
+    },
+    {
+      "id": "05c87f99d24c5529",
+      "kind": "job",
+      "company": "PayPal",
+      "title": "Senior Software Engineer - Python",
+      "location": "2 Locations",
+      "level": "mid_level",
+      "region": "unknown",
+      "role_type": "software_engineer",
+      "date": "2d",
+      "posted_at": "",
+      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Senior-Software-Engineer---Python_R0137549",
+      "source": "workday:paypal",
+      "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
+    },
+    {
+      "id": "a8a51b128dbaea5b",
+      "kind": "job",
+      "company": "PayPal",
+      "title": "Senior Software Engineer, Python Backend",
+      "location": "3 Locations",
+      "level": "mid_level",
+      "region": "unknown",
+      "role_type": "backend",
+      "date": "2d",
+      "posted_at": "",
+      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/New-York-City-New-York-United-States-of-America/Senior-Software-Engineer--Python-Backend_R0139615",
+      "source": "workday:paypal",
+      "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
+    },
+    {
+      "id": "add59a39647558b4",
+      "kind": "job",
+      "company": "PayPal",
+      "title": "Software Engineer, Fullstack",
+      "location": "Chennai, Tamil Nadu, India",
+      "level": "other",
+      "region": "apac",
+      "role_type": "full_stack",
+      "date": "2d",
+      "posted_at": "",
+      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Software-Engineer--Fullstack_R0139730-1",
+      "source": "workday:paypal",
+      "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
+    },
+    {
+      "id": "dcdb51871fef751f",
+      "kind": "job",
+      "company": "PayPal",
+      "title": "Software Engineer, iOS",
+      "location": "2 Locations",
+      "level": "other",
+      "region": "unknown",
+      "role_type": "mobile",
+      "date": "2d",
+      "posted_at": "",
+      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer--iOS_R0139495",
+      "source": "workday:paypal",
+      "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
+    },
+    {
+      "id": "a2ad587397c26e80",
+      "kind": "job",
+      "company": "PayPal",
+      "title": "Sr Software Engineer",
+      "location": "Bangalore, Karnataka, India",
+      "level": "mid_level",
+      "region": "apac",
+      "role_type": "software_engineer",
+      "date": "2d",
+      "posted_at": "",
+      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0139397-1",
+      "source": "workday:paypal",
+      "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
     },
     {
       "id": "4cdd1084c8f4528a",
@@ -9646,21 +10096,6 @@
       "source_url": "https://api.smartrecruiters.com/v1/companies/Wise/postings?limit=100"
     },
     {
-      "id": "1da872f5695e0658",
-      "kind": "job",
-      "company": "Workday",
-      "title": "Senior Product Marketing Manager, Platform GTM",
-      "location": "2 Locations",
-      "level": "mid_level",
-      "region": "unknown",
-      "role_type": "platform",
-      "date": "2d",
-      "posted_at": "",
-      "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CO-Boulder/Senior-Product-Marketing-Manager--Platform-GTM_JR-0109782",
-      "source": "workday:workday",
-      "source_url": "https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs"
-    },
-    {
       "id": "72ac8d3c4ca806ad",
       "kind": "job",
       "company": "Airbnb",
@@ -11746,6 +12181,21 @@
       }
     },
     {
+      "id": "eb0dbe2b2eac9723",
+      "kind": "job",
+      "company": "Mastercard",
+      "title": "Lead Software Engineer (Java)",
+      "location": "New York City, New York",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "3d",
+      "posted_at": "",
+      "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/New-York-City-New-York/Lead-Software-Engineer_R-294264",
+      "source": "workday:mastercard",
+      "source_url": "https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs"
+    },
+    {
       "id": "cf0cb37950365909",
       "kind": "job",
       "company": "Mercor",
@@ -11900,6 +12350,66 @@
       "languages_required": [
         "Polish"
       ]
+    },
+    {
+      "id": "d6bcf2719307c776",
+      "kind": "job",
+      "company": "PayPal",
+      "title": "Senior Software Engineer - Python",
+      "location": "Bangalore, Karnataka, India",
+      "level": "mid_level",
+      "region": "apac",
+      "role_type": "software_engineer",
+      "date": "3d",
+      "posted_at": "",
+      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Senior-Software-Engineer---Python_R0139076-1",
+      "source": "workday:paypal",
+      "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
+    },
+    {
+      "id": "47f8b3a25a665488",
+      "kind": "job",
+      "company": "PayPal",
+      "title": "Senior Staff Engineer, Mobile (iOS, Android, Backend)",
+      "location": "2 Locations",
+      "level": "mid_level",
+      "region": "unknown",
+      "role_type": "backend",
+      "date": "3d",
+      "posted_at": "",
+      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Senior-Staff-Engineer--Mobile--iOS--Android--Backend-_R0139287",
+      "source": "workday:paypal",
+      "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
+    },
+    {
+      "id": "fda860814090cef9",
+      "kind": "job",
+      "company": "PayPal",
+      "title": "Sr Software Engineer",
+      "location": "San Jose, California, United States of America",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "3d",
+      "posted_at": "",
+      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Sr-Software-Engineer_R0139464",
+      "source": "workday:paypal",
+      "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
+    },
+    {
+      "id": "87fcd851ec260374",
+      "kind": "job",
+      "company": "PayPal",
+      "title": "Staff Software Engineer - Frontend (React.js, Node.js)",
+      "location": "Bangalore, Karnataka, India",
+      "level": "mid_level",
+      "region": "apac",
+      "role_type": "frontend",
+      "date": "3d",
+      "posted_at": "",
+      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Staff-Software-Engineer---Frontend--Reactjs--Nodejs-_R0139317",
+      "source": "workday:paypal",
+      "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
     },
     {
       "id": "6062046d7c4dd3e7",
@@ -12566,6 +13076,21 @@
         "currency": "USD",
         "period": "year"
       }
+    },
+    {
+      "id": "e6819d922caade02",
+      "kind": "job",
+      "company": "Cisco",
+      "title": "Software Engineer - Webex Web Clients",
+      "location": "Bratislava, Slovakia",
+      "level": "other",
+      "region": "europe",
+      "role_type": "software_engineer",
+      "date": "4d",
+      "posted_at": "",
+      "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bratislava-Slovakia/Software-Engineer---Webex-Web-Clients_2034560",
+      "source": "workday:cisco",
+      "source_url": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
     },
     {
       "id": "04667a005a2afcdd",
@@ -19606,6 +20131,21 @@
       "degree_required": false
     },
     {
+      "id": "52a31d56157e735d",
+      "kind": "job",
+      "company": "Mastercard",
+      "title": "Software Engineer Intern, Summer 2027 - Vancouver, Canada",
+      "location": "Vancouver, Canada",
+      "level": "internship",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "5d",
+      "posted_at": "",
+      "url": "https://mastercard.wd1.myworkdayjobs.com/Campus/job/Vancouver-Canada/Software-Engineer-Intern--Summer-2027---Vancouver--Canada_R-287620",
+      "source": "workday:mastercard",
+      "source_url": "https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/Campus/jobs"
+    },
+    {
       "id": "98935599874b407c",
       "kind": "job",
       "company": "MongoDB",
@@ -20917,7 +21457,7 @@
       }
     },
     {
-      "id": "76f726c8066b0d98",
+      "id": "08c7c81a0f5786b3",
       "kind": "job",
       "company": "Roblox",
       "title": "Senior Software Engineer, App Performance",
@@ -20927,7 +21467,7 @@
       "role_type": "software_engineer",
       "date": "5d",
       "posted_at": "2026-12-14",
-      "url": "https://careers.roblox.com/jobs/8259970?gh_jid=8259970",
+      "url": "https://careers.roblox.com/jobs/8259968?gh_jid=8259968",
       "source": "greenhouse:roblox",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/roblox/jobs?content=true",
       "tech_tags": [
@@ -20969,7 +21509,7 @@
       }
     },
     {
-      "id": "08c7c81a0f5786b3",
+      "id": "76f726c8066b0d98",
       "kind": "job",
       "company": "Roblox",
       "title": "Senior Software Engineer, App Performance",
@@ -20979,7 +21519,7 @@
       "role_type": "software_engineer",
       "date": "5d",
       "posted_at": "2026-12-14",
-      "url": "https://careers.roblox.com/jobs/8259968?gh_jid=8259968",
+      "url": "https://careers.roblox.com/jobs/8259970?gh_jid=8259970",
       "source": "greenhouse:roblox",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/roblox/jobs?content=true",
       "tech_tags": [
@@ -32484,6 +33024,66 @@
       }
     },
     {
+      "id": "c94f67c9c07f774c",
+      "kind": "job",
+      "company": "Cisco",
+      "title": "Senior Software Engineer - AI Platform",
+      "location": "North Sydney, Australia",
+      "level": "mid_level",
+      "region": "apac",
+      "role_type": "platform",
+      "date": "8d",
+      "posted_at": "",
+      "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/North-Sydney-Australia/Senior-Software-Engineer---AI-Platform_2031605-1",
+      "source": "workday:cisco",
+      "source_url": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
+    },
+    {
+      "id": "e4cae22756a38631",
+      "kind": "job",
+      "company": "Cisco",
+      "title": "Software Engineer - AI Platform",
+      "location": "North Sydney, Australia",
+      "level": "other",
+      "region": "apac",
+      "role_type": "platform",
+      "date": "8d",
+      "posted_at": "",
+      "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/North-Sydney-Australia/Software-Engineer---AI-Platform_2031604-1",
+      "source": "workday:cisco",
+      "source_url": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
+    },
+    {
+      "id": "fd8c21c826962cde",
+      "kind": "job",
+      "company": "Cisco",
+      "title": "Software Engineer - Webex Native Client",
+      "location": "Bratislava, Slovakia",
+      "level": "other",
+      "region": "europe",
+      "role_type": "software_engineer",
+      "date": "8d",
+      "posted_at": "",
+      "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bratislava-Slovakia/Software-Engineer---Webex-Native-Client_2032220-1",
+      "source": "workday:cisco",
+      "source_url": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
+    },
+    {
+      "id": "0f20f9ee1b8d6f7d",
+      "kind": "job",
+      "company": "Cisco",
+      "title": "Software Engineering Technical Leader",
+      "location": "Miami, Florida, US",
+      "level": "other",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "8d",
+      "posted_at": "",
+      "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Miami-Florida-US/Software-Engineering-Technical-Leader_2021705",
+      "source": "workday:cisco",
+      "source_url": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
+    },
+    {
       "id": "2fce1d2e2a1a2b4f",
       "kind": "job",
       "company": "Cloudflare",
@@ -32732,6 +33332,21 @@
         "currency": "GBP",
         "period": "year"
       }
+    },
+    {
+      "id": "81b73f72c8db7858",
+      "kind": "job",
+      "company": "Mastercard",
+      "title": "Software Engineer Intern, Summer 2027 - Toronto, Canada",
+      "location": "Toronto, Canada",
+      "level": "internship",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "8d",
+      "posted_at": "",
+      "url": "https://mastercard.wd1.myworkdayjobs.com/Campus/job/Toronto-Canada/Software-Engineer-Intern--Summer-2027---Toronto--Canada_R-287619",
+      "source": "workday:mastercard",
+      "source_url": "https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/Campus/jobs"
     },
     {
       "id": "f7f8fbb09f5aec96",
@@ -38549,6 +39164,66 @@
       }
     },
     {
+      "id": "b3265efed7a3ce31",
+      "kind": "job",
+      "company": "Cisco",
+      "title": "Senior Software Engineer",
+      "location": "<details><summary><strong>2 locations</strong></summary>Krakow, Poland<br>Warsaw, Poland</details>",
+      "level": "mid_level",
+      "region": "europe",
+      "role_type": "software_engineer",
+      "date": "9d",
+      "posted_at": "",
+      "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Krakow-Poland/Senior-Software-Engineer_2025806",
+      "source": "workday:cisco",
+      "source_url": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
+    },
+    {
+      "id": "1696b2b88ca7f245",
+      "kind": "job",
+      "company": "Cisco",
+      "title": "Senior Software Engineer - Mobile",
+      "location": "Bratislava, Slovakia",
+      "level": "mid_level",
+      "region": "europe",
+      "role_type": "mobile",
+      "date": "9d",
+      "posted_at": "",
+      "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bratislava-Slovakia/Senior-Software-Engineer---Mobile_2032077",
+      "source": "workday:cisco",
+      "source_url": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
+    },
+    {
+      "id": "72b6b94cba7ce52d",
+      "kind": "job",
+      "company": "Cisco",
+      "title": "Software Engineer",
+      "location": "<details><summary><strong>2 locations</strong></summary>Krakow, Poland<br>Warsaw, Poland</details>",
+      "level": "other",
+      "region": "europe",
+      "role_type": "software_engineer",
+      "date": "9d",
+      "posted_at": "",
+      "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Krakow-Poland/Software-Engineer_2025796-1",
+      "source": "workday:cisco",
+      "source_url": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
+    },
+    {
+      "id": "ad232e2c77f5b5eb",
+      "kind": "job",
+      "company": "Cisco",
+      "title": "Software Engineer - Mobile",
+      "location": "Bratislava, Slovakia",
+      "level": "other",
+      "region": "europe",
+      "role_type": "mobile",
+      "date": "9d",
+      "posted_at": "",
+      "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bratislava-Slovakia/Software-Engineer---Mobile_2032074",
+      "source": "workday:cisco",
+      "source_url": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
+    },
+    {
       "id": "cf7533bb9684729b",
       "kind": "job",
       "company": "ClickHouse",
@@ -39202,6 +39877,21 @@
         "currency": "USD",
         "period": "year"
       }
+    },
+    {
+      "id": "5c5c6ed762f30093",
+      "kind": "job",
+      "company": "Cisco",
+      "title": "Full-stack Software Engineer",
+      "location": "Lysaker, Norway",
+      "level": "other",
+      "region": "europe",
+      "role_type": "full_stack",
+      "date": "10d",
+      "posted_at": "",
+      "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Lysaker-Norway/Full-stack-Software-Engineer_2033102",
+      "source": "workday:cisco",
+      "source_url": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
     },
     {
       "id": "dcd024e5a8ad85b1",
@@ -40105,6 +40795,66 @@
       "languages_required": [
         "German"
       ]
+    },
+    {
+      "id": "7fa4e8883b66032c",
+      "kind": "job",
+      "company": "Cisco",
+      "title": "Embedded Software Engineer Wireless",
+      "location": "Lysaker, Norway",
+      "level": "other",
+      "region": "europe",
+      "role_type": "software_engineer",
+      "date": "11d",
+      "posted_at": "",
+      "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Lysaker-Norway/Embedded-Software-Engineer-Wireless_2031653",
+      "source": "workday:cisco",
+      "source_url": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
+    },
+    {
+      "id": "a8aaf0fa2dbed2a5",
+      "kind": "job",
+      "company": "Cisco",
+      "title": "Leader - Software Engineering",
+      "location": "Galway, Ireland",
+      "level": "other",
+      "region": "europe",
+      "role_type": "software_engineer",
+      "date": "11d",
+      "posted_at": "",
+      "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Galway-Ireland/Leader---Software-Engineering_2032160-1",
+      "source": "workday:cisco",
+      "source_url": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
+    },
+    {
+      "id": "7ff7d245f31688e6",
+      "kind": "job",
+      "company": "Cisco",
+      "title": "Senior Software Engineer",
+      "location": "Milpitas, California, US",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "11d",
+      "posted_at": "",
+      "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Milpitas-California-US/Senior-Software-Engineer_2021200-1",
+      "source": "workday:cisco",
+      "source_url": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
+    },
+    {
+      "id": "a100875ecb6f528a",
+      "kind": "job",
+      "company": "Cisco",
+      "title": "Software Engineer (OpenStack)",
+      "location": "Galway, Ireland",
+      "level": "other",
+      "region": "europe",
+      "role_type": "software_engineer",
+      "date": "11d",
+      "posted_at": "",
+      "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Galway-Ireland/Software-Engineer--OpenStack-_2026244",
+      "source": "workday:cisco",
+      "source_url": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
     },
     {
       "id": "780ea7d799258a64",
@@ -43814,6 +44564,21 @@
       "source_url": "https://api.smartrecruiters.com/v1/companies/Wise/postings?limit=100"
     },
     {
+      "id": "a2666989d8f0d0d2",
+      "kind": "job",
+      "company": "Cisco",
+      "title": "Software Engineer (Webex Backend Services)",
+      "location": "Bratislava, Slovakia",
+      "level": "other",
+      "region": "europe",
+      "role_type": "backend",
+      "date": "12d",
+      "posted_at": "",
+      "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bratislava-Slovakia/Software-Engineer--Webex-Backend-Services-_2032645",
+      "source": "workday:cisco",
+      "source_url": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
+    },
+    {
       "id": "a725d202cb6645d8",
       "kind": "job",
       "company": "Coupang",
@@ -44354,6 +45119,21 @@
       "source": "ashby:mercor",
       "source_url": "https://api.ashbyhq.com/posting-api/job-board/mercor",
       "relocation": true
+    },
+    {
+      "id": "8650d618f3c95a0f",
+      "kind": "job",
+      "company": "Cisco",
+      "title": "Lead Backend Engineer, AI Defense (Hybrid)",
+      "location": "Milpitas, California, US",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "backend",
+      "date": "15d",
+      "posted_at": "",
+      "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Milpitas-California-US/Lead-Backend-Engineer--AI-Defense--Hybrid-_2032802",
+      "source": "workday:cisco",
+      "source_url": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
     },
     {
       "id": "a0ab2c8c20646d08",
@@ -48947,6 +49727,21 @@
       ]
     },
     {
+      "id": "86bfba6fb272e06a",
+      "kind": "job",
+      "company": "Cisco",
+      "title": "Software Engineering Technical Leader - Embedded Systems",
+      "location": "Milpitas, California, US",
+      "level": "other",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "18d",
+      "posted_at": "",
+      "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Milpitas-California-US/Software-Engineering-Technical-Leader---Embedded-Systems_2027138",
+      "source": "workday:cisco",
+      "source_url": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
+    },
+    {
       "id": "bfb98fdec9cb01cc",
       "kind": "job",
       "company": "ClickHouse",
@@ -49367,6 +50162,36 @@
       ]
     },
     {
+      "id": "61b45ab9bbfbb762",
+      "kind": "job",
+      "company": "Cisco",
+      "title": "Lead Backend Engineer, Studio (Hybrid)",
+      "location": "Milpitas, California, US",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "backend",
+      "date": "19d",
+      "posted_at": "",
+      "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Milpitas-California-US/Lead-Backend-Engineer---Studio--Hybrid-_2029193-1",
+      "source": "workday:cisco",
+      "source_url": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
+    },
+    {
+      "id": "8375fec118cc2754",
+      "kind": "job",
+      "company": "Cisco",
+      "title": "Senior Software Engineer in Test – Linux-based Devices",
+      "location": "Lysaker, Norway",
+      "level": "mid_level",
+      "region": "europe",
+      "role_type": "software_engineer",
+      "date": "19d",
+      "posted_at": "",
+      "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Lysaker-Norway/Senior-Software-Engineer-in-Test---Linux-based-Devices_2028369",
+      "source": "workday:cisco",
+      "source_url": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
+    },
+    {
       "id": "3ce49cb323a130f1",
       "kind": "job",
       "company": "ClickHouse",
@@ -49496,6 +50321,21 @@
         "Kubernetes",
         "Terraform"
       ]
+    },
+    {
+      "id": "e324cb2d756337d7",
+      "kind": "job",
+      "company": "Adobe",
+      "title": "Software Development Engineer 3",
+      "location": "Noida",
+      "level": "other",
+      "region": "apac",
+      "role_type": "software_engineer",
+      "date": "22d",
+      "posted_at": "",
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Software-Development-Engineer-3_R173673",
+      "source": "workday:adobe",
+      "source_url": "https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
     },
     {
       "id": "03dc8d4e97858562",
@@ -49699,6 +50539,21 @@
       ],
       "degree_required": false,
       "min_years_experience": 8
+    },
+    {
+      "id": "b6e44994f5cbe263",
+      "kind": "job",
+      "company": "Cisco",
+      "title": "Senior Software Engineer (Shared Components Library)",
+      "location": "Galway, Ireland",
+      "level": "mid_level",
+      "region": "europe",
+      "role_type": "software_engineer",
+      "date": "24d",
+      "posted_at": "",
+      "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Galway-Ireland/Senior-Software-Engineer--Shared-Components-Library-_2031883",
+      "source": "workday:cisco",
+      "source_url": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
     },
     {
       "id": "2651720cbdd714ef",
@@ -50252,6 +51107,36 @@
         "PostgreSQL",
         "Redis"
       ]
+    },
+    {
+      "id": "d2240fbc4d72f2df",
+      "kind": "job",
+      "company": "Cisco",
+      "title": "Software Engineer",
+      "location": "Milpitas, California, US",
+      "level": "other",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "26d",
+      "posted_at": "",
+      "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Milpitas-California-US/Software-Engineer_2028719",
+      "source": "workday:cisco",
+      "source_url": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
+    },
+    {
+      "id": "a43bd7ff620d1ec8",
+      "kind": "job",
+      "company": "Cisco",
+      "title": "Software Engineer (SRE + AI)",
+      "location": "Galway, Ireland",
+      "level": "other",
+      "region": "europe",
+      "role_type": "infrastructure",
+      "date": "26d",
+      "posted_at": "",
+      "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Galway-Ireland/Software-Engineer--SRE---AI-_2031885",
+      "source": "workday:cisco",
+      "source_url": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
     },
     {
       "id": "7cc29fe430ca4baa",
@@ -51151,6 +52036,51 @@
         "Terraform",
         "AWS"
       ]
+    },
+    {
+      "id": "5f525ed690daaabd",
+      "kind": "job",
+      "company": "Adobe",
+      "title": "Senior Software Development Engineer",
+      "location": "San Francisco",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "30d",
+      "posted_at": "",
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/Senior-Software-Development-Engineer_R171470",
+      "source": "workday:adobe",
+      "source_url": "https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
+    },
+    {
+      "id": "dcc77ffcde8b35ae",
+      "kind": "job",
+      "company": "Adobe",
+      "title": "Software Development Engineer 4",
+      "location": "San Jose",
+      "level": "other",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "30d",
+      "posted_at": "",
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Software-Development-Engineer-4_R171262",
+      "source": "workday:adobe",
+      "source_url": "https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
+    },
+    {
+      "id": "3df60a120e9b52fd",
+      "kind": "job",
+      "company": "Cisco",
+      "title": "Senior Software Engineer C++ (Application Development)",
+      "location": "Galway, Ireland",
+      "level": "mid_level",
+      "region": "europe",
+      "role_type": "software_engineer",
+      "date": "30d",
+      "posted_at": "",
+      "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Galway-Ireland/Senior-Software-Engineer---Application-Development_2028922-1",
+      "source": "workday:cisco",
+      "source_url": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
     },
     {
       "id": "0e200cfe81630567",
@@ -69692,18 +70622,6 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "1db299686722156d",
-      "kind": "hackathon",
-      "company": "Devfolio",
-      "title": "Chain Forge",
-      "location": "Online",
-      "date": "last day",
-      "posted_at": "2026-12-19",
-      "url": "https://chain-forge.devfolio.co",
-      "source": "devfolio",
-      "source_url": "https://devfolio.co/hackathons"
-    },
-    {
       "id": "e081cc42cd2195b5",
       "kind": "hackathon",
       "company": "St Peters Engineering College",
@@ -69733,7 +70651,7 @@
       "company": "Roslyn Code Club",
       "title": "Roslyn Code Club",
       "location": "Roslyn High School",
-      "date": "about 8 hours left",
+      "date": "about 4 hours left",
       "posted_at": "2026-12-19",
       "url": "https://roslyn-code-club.devpost.com/",
       "source": "devpost",
@@ -69745,7 +70663,7 @@
       "company": "GlobalInnovationLeague",
       "title": "STEM For Tomorrow",
       "location": "Online",
-      "date": "about 18 hours left",
+      "date": "about 14 hours left",
       "posted_at": "2026-12-19",
       "url": "https://stem-for-tomorrow.devpost.com/",
       "source": "devpost",
@@ -69757,7 +70675,7 @@
       "company": "Perceive",
       "title": "Global Perceive Drawing Challenge",
       "location": "Online",
-      "date": "about 18 hours left",
+      "date": "about 14 hours left",
       "posted_at": "2026-12-19",
       "url": "https://perceive-drawing-challenge.devpost.com/",
       "source": "devpost",
@@ -69769,7 +70687,7 @@
       "company": "Ovo Talent",
       "title": "OVO Hack 48",
       "location": "Online",
-      "date": "about 22 hours left",
+      "date": "about 18 hours left",
       "posted_at": "2026-12-19",
       "url": "https://ovo-hack-48.devpost.com/",
       "source": "devpost",
@@ -70004,6 +70922,18 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
+      "id": "f5cd1460620e9f8e",
+      "kind": "hackathon",
+      "company": "LoveHack",
+      "title": "FRONTIER//26",
+      "location": "Online",
+      "date": "5 days left",
+      "posted_at": "2026-12-19",
+      "url": "https://frontier26.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
       "id": "2eec4a71985b7cd8",
       "kind": "hackathon",
       "company": "Tech Council - Jain Univeristy",
@@ -70024,18 +70954,6 @@
       "date": "6 days left",
       "posted_at": "2026-12-19",
       "url": "https://slayy-hacks.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
-      "id": "f5cd1460620e9f8e",
-      "kind": "hackathon",
-      "company": "LoveHack",
-      "title": "FRONTIER//26",
-      "location": "Online",
-      "date": "6 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://frontier26.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
     },
@@ -70062,6 +70980,18 @@
       "url": "https://chiangmai.devfolio.co",
       "source": "devfolio",
       "source_url": "https://devfolio.co/hackathons"
+    },
+    {
+      "id": "478f46fd65cd7f9c",
+      "kind": "hackathon",
+      "company": "GlobalInnovationLeague",
+      "title": "BioDiscovery: Exploring the Science of Life",
+      "location": "Online",
+      "date": "7 days left",
+      "posted_at": "2026-12-19",
+      "url": "https://biodiscovery.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
     },
     {
       "id": "ebe5f7d7af4acaaa",
@@ -70096,6 +71026,18 @@
       "date": "7 days left",
       "posted_at": "2026-12-19",
       "url": "https://genomex.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "7988dafb2992c169",
+      "kind": "hackathon",
+      "company": "GlobalInnovationLeague",
+      "title": "NeuroQuest - Exploring the Science of the Mind",
+      "location": "Online",
+      "date": "7 days left",
+      "posted_at": "2026-12-19",
+      "url": "https://neuro-quest.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
     },
@@ -70136,6 +71078,18 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
+      "id": "55f1a9eb6c9b55b9",
+      "kind": "hackathon",
+      "company": "Unstop Igniters Club SRM AP",
+      "title": "Coding in Christmas",
+      "location": "Online",
+      "date": "7 days left",
+      "posted_at": "2026-12-19",
+      "url": "https://unstop.com/hackathons/coding-in-christmas-unstop-igniters-club-srm-ap-1868053",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
       "id": "ef01e370ff766ac8",
       "kind": "hackathon",
       "company": "Baloon",
@@ -70156,30 +71110,6 @@
       "date": "8 days left",
       "posted_at": "2026-12-19",
       "url": "https://ai-for-humanity.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
-      "id": "478f46fd65cd7f9c",
-      "kind": "hackathon",
-      "company": "GlobalInnovationLeague",
-      "title": "BioDiscovery: Exploring the Science of Life",
-      "location": "Online",
-      "date": "8 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://biodiscovery.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
-      "id": "7988dafb2992c169",
-      "kind": "hackathon",
-      "company": "GlobalInnovationLeague",
-      "title": "NeuroQuest - Exploring the Science of the Mind",
-      "location": "Online",
-      "date": "8 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://neuro-quest.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
     },
@@ -70232,18 +71162,6 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "55f1a9eb6c9b55b9",
-      "kind": "hackathon",
-      "company": "Unstop Igniters Club SRM AP",
-      "title": "Coding in Christmas",
-      "location": "Online",
-      "date": "8 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://unstop.com/hackathons/coding-in-christmas-unstop-igniters-club-srm-ap-1868053",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
       "id": "f425ecc9a59389b3",
       "kind": "hackathon",
       "company": "Centre of Excellence on Biologically inspired Robots and Drones (CoE-BIRD), IIT Delhi",
@@ -70280,6 +71198,18 @@
       "source_url": "https://www.hackerearth.com/challenges/"
     },
     {
+      "id": "68345b1b7ee3bdd2",
+      "kind": "hackathon",
+      "company": "LeapOn",
+      "title": "ConstructEd 2026",
+      "location": "Online",
+      "date": "9 days left",
+      "posted_at": "2026-12-19",
+      "url": "https://constructed-2026.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
       "id": "16b250545cb2e8e5",
       "kind": "hackathon",
       "company": "NeuroAI Initiative",
@@ -70288,18 +71218,6 @@
       "date": "9 days left",
       "posted_at": "2026-12-19",
       "url": "https://neuroai-hackathon.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
-      "id": "68345b1b7ee3bdd2",
-      "kind": "hackathon",
-      "company": "LeapOn",
-      "title": "ConstructEd 2026",
-      "location": "Online",
-      "date": "10 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://constructed-2026.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
     },
@@ -70364,6 +71282,18 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
+      "id": "12b41f3bfea4ce19",
+      "kind": "hackathon",
+      "company": "COLORSTACKatFIU",
+      "title": "305 CodeFest Edition December 2026 — 305Hackathons.vercel.app",
+      "location": "Online",
+      "date": "12 days left",
+      "posted_at": "2026-12-19",
+      "url": "https://305codefestdec2026.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
       "id": "e6269f77b80bcb07",
       "kind": "hackathon",
       "company": "elite coders",
@@ -70400,6 +71330,18 @@
       "source_url": "https://www.hackerearth.com/challenges/"
     },
     {
+      "id": "f85abaef514b006f",
+      "kind": "hackathon",
+      "company": "Jaypee Institute of Information Technology (JIIT), Noida",
+      "title": "Inner Circle Hack '26",
+      "location": "Online",
+      "date": "12 days left",
+      "posted_at": "2026-12-19",
+      "url": "https://unstop.com/hackathons/inner-circle-hack-26-jaypee-institute-of-information-technology-jiit-noida-1871073",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
       "id": "629eba940a54f8f6",
       "kind": "hackathon",
       "company": "St. Peter's Engineering College (SPEC), Hyderabad, Telangana",
@@ -70422,30 +71364,6 @@
       "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
-    },
-    {
-      "id": "12b41f3bfea4ce19",
-      "kind": "hackathon",
-      "company": "COLORSTACKatFIU",
-      "title": "305 CodeFest Edition December 2026 — 305Hackathons.vercel.app",
-      "location": "Online",
-      "date": "13 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://305codefestdec2026.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
-      "id": "f85abaef514b006f",
-      "kind": "hackathon",
-      "company": "Jaypee Institute of Information Technology (JIIT), Noida",
-      "title": "Inner Circle Hack '26",
-      "location": "Online",
-      "date": "13 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://unstop.com/hackathons/inner-circle-hack-26-jaypee-institute-of-information-technology-jiit-noida-1871073",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
     },
     {
       "id": "d0f9cff09163c7ef",
@@ -70556,6 +71474,18 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
+      "id": "99c4d5a41f21386d",
+      "kind": "hackathon",
+      "company": "CodeTheCure",
+      "title": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology",
+      "location": "Online",
+      "date": "17 days left",
+      "posted_at": "2026-12-19",
+      "url": "https://codethecure-winter-hackathon.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
       "id": "c6c60904a8e04cf7",
       "kind": "hackathon",
       "company": "Indian Institute of Technology (IIT), Madras",
@@ -70568,16 +71498,16 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "99c4d5a41f21386d",
+      "id": "e778dc04c481730e",
       "kind": "hackathon",
-      "company": "CodeTheCure",
-      "title": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology",
+      "company": "Produck",
+      "title": "Quackathon - 24-Hour Coding Agent Hackathon by Produck",
       "location": "Online",
-      "date": "18 days left",
+      "date": "17 days left",
       "posted_at": "2026-12-19",
-      "url": "https://codethecure-winter-hackathon.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
+      "url": "https://unstop.com/hackathons/quackathon-24-hour-coding-agent-hackathon-by-produck-produck-1864011",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
     },
     {
       "id": "9b2cbcafbfd959c3",
@@ -70592,14 +71522,26 @@
       "source_url": "https://devfolio.co/hackathons"
     },
     {
-      "id": "e778dc04c481730e",
+      "id": "2a32dc6c7b27f81c",
       "kind": "hackathon",
-      "company": "Produck",
-      "title": "Quackathon - 24-Hour Coding Agent Hackathon by Produck",
-      "location": "Online",
+      "company": "Manav Rachna University (MRU), Faridabad",
+      "title": "HACKMoR 2027",
+      "location": "Hybrid",
       "date": "18 days left",
       "posted_at": "2026-12-19",
-      "url": "https://unstop.com/hackathons/quackathon-24-hour-coding-agent-hackathon-by-produck-produck-1864011",
+      "url": "https://unstop.com/hackathons/hackmor-2027-manav-rachna-university-faridabad-1851375",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "81c97d34d024143a",
+      "kind": "hackathon",
+      "company": "Indian Institute of Information Technology (IIIT), Allahabad",
+      "title": "Code Guerra 2026",
+      "location": "Online",
+      "date": "19 days left",
+      "posted_at": "2026-12-19",
+      "url": "https://unstop.com/hackathons/code-guerra-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1863695",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -70616,18 +71558,6 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "81c97d34d024143a",
-      "kind": "hackathon",
-      "company": "Indian Institute of Information Technology (IIIT), Allahabad",
-      "title": "Code Guerra 2026",
-      "location": "Online",
-      "date": "20 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://unstop.com/hackathons/code-guerra-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1863695",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
       "id": "04b679aff20124b3",
       "kind": "hackathon",
       "company": "Indian Institute of Technology (IIT), Hyderabad",
@@ -70636,6 +71566,18 @@
       "date": "20 days left",
       "posted_at": "2026-12-19",
       "url": "https://unstop.com/hackathons/blockchain-hackathon-elan-nvision-2027-iit-hyderabad-1845922",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "34a46431c0518e0f",
+      "kind": "hackathon",
+      "company": "Vishwakarma Institute Of Information Technology (VIIT), Pune, Maharashtra",
+      "title": "Coderrr Hackathon 001 — ₹30,000 Cash Prize Pool",
+      "location": "Online",
+      "date": "20 days left",
+      "posted_at": "2026-12-19",
+      "url": "https://unstop.com/hackathons/coderrr-hackathon-001-rs30000-cash-prize-pool-vishwakarma-institute-of-information-technology-viit-pune-mahar-1874821",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -70650,6 +71592,18 @@
       "url": "https://unstop.com/hackathons/innovators-hub-hackathon-2k27-code-crate-1868991",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "8c5364e6223b9741",
+      "kind": "hackathon",
+      "company": "Devfolio",
+      "title": "Flat Hack",
+      "location": "Noida, India",
+      "date": "21 days left",
+      "posted_at": "2026-12-19",
+      "url": "https://flat-hack.devfolio.co",
+      "source": "devfolio",
+      "source_url": "https://devfolio.co/hackathons"
     },
     {
       "id": "2411064160ee4677",
@@ -70676,6 +71630,18 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
+      "id": "184d44c8a692127b",
+      "kind": "hackathon",
+      "company": "Pepper Build",
+      "title": "SPICE 01",
+      "location": "Online",
+      "date": "21 days left",
+      "posted_at": "2026-12-19",
+      "url": "https://unstop.com/hackathons/spice-01-spice-01-pepper-build-1856934",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
       "id": "fffcc9bbbf76d456",
       "kind": "hackathon",
       "company": "Atal Bihari Vajpayee-Indian Institute of Information Technology and Management",
@@ -70688,28 +71654,16 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "8c5364e6223b9741",
+      "id": "e3250a558e37205e",
       "kind": "hackathon",
-      "company": "Devfolio",
-      "title": "Flat Hack",
-      "location": "Noida, India",
-      "date": "22 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://flat-hack.devfolio.co",
-      "source": "devfolio",
-      "source_url": "https://devfolio.co/hackathons"
-    },
-    {
-      "id": "184d44c8a692127b",
-      "kind": "hackathon",
-      "company": "Pepper Build",
-      "title": "SPICE 01",
+      "company": "Open Health AI Collective",
+      "title": "AI in Finance: Investing & Financial Decisions",
       "location": "Online",
       "date": "22 days left",
       "posted_at": "2026-12-19",
-      "url": "https://unstop.com/hackathons/spice-01-spice-01-pepper-build-1856934",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
+      "url": "https://ai-in-finance-investing.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
     },
     {
       "id": "27bd5d526972f9b6",
@@ -70748,18 +71702,6 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "e3250a558e37205e",
-      "kind": "hackathon",
-      "company": "Open Health AI Collective",
-      "title": "AI in Finance: Investing & Financial Decisions",
-      "location": "Online",
-      "date": "23 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://ai-in-finance-investing.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
       "id": "604bb89770db1107",
       "kind": "hackathon",
       "company": "Cloud9",
@@ -70772,6 +71714,30 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
+      "id": "d14265b7fb60bafa",
+      "kind": "hackathon",
+      "company": "Birla Institute of Technology (BIT), Mesra, Patna Campus",
+      "title": "Competitive Programming",
+      "location": "Hybrid",
+      "date": "26 days left",
+      "posted_at": "2026-12-19",
+      "url": "https://unstop.com/hackathons/competitive-programming-technika-birla-institute-of-technology-bit-mesra-patna-campus-1868499",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "f6c8f3780db344dd",
+      "kind": "hackathon",
+      "company": "National Institute of Technology (NIT), Durgapur",
+      "title": "Showdownn",
+      "location": "Offline",
+      "date": "26 days left",
+      "posted_at": "2026-12-19",
+      "url": "https://unstop.com/hackathons/showdownn-mukti-nit-durgapur-1865347",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
       "id": "76585d3dc3653b3d",
       "kind": "hackathon",
       "company": "Student Organization",
@@ -70782,18 +71748,6 @@
       "url": "https://syntax-summit.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
-    },
-    {
-      "id": "d14265b7fb60bafa",
-      "kind": "hackathon",
-      "company": "Birla Institute of Technology (BIT), Mesra, Patna Campus",
-      "title": "Competitive Programming",
-      "location": "Hybrid",
-      "date": "27 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://unstop.com/hackathons/competitive-programming-technika-birla-institute-of-technology-bit-mesra-patna-campus-1868499",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
     },
     {
       "id": "1796d74e92b38fcc",
@@ -70849,7 +71803,7 @@
       "company": "HackerEarth",
       "title": "ContextCon: Remember Everything",
       "location": "Online",
-      "date": "29 days left",
+      "date": "28 days left",
       "posted_at": "2026-12-19",
       "url": "https://www.hackerearth.com/challenges/hackathon/contextcon-remember-everything/",
       "source": "hackerearth",
@@ -70861,7 +71815,7 @@
       "company": "Madhav Institute of Technology and Science (MITS), Gwalior",
       "title": "ACM CodeNite 2027",
       "location": "Hybrid",
-      "date": "29 days left",
+      "date": "28 days left",
       "posted_at": "2026-12-19",
       "url": "https://unstop.com/hackathons/acm-codenite-2027-madhav-institute-of-technology-and-science-mits-gwalior-1859645",
       "source": "unstop",
@@ -70900,6 +71854,18 @@
       "date": "about 1 month left",
       "posted_at": "2026-12-19",
       "url": "https://hackout-branchout.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "bcf6e0e4c4c1780d",
+      "kind": "hackathon",
+      "company": "Cosmo Hacks",
+      "title": "Cosmo Hacks 2026",
+      "location": "Online",
+      "date": "about 1 month left",
+      "posted_at": "2026-12-19",
+      "url": "https://cosmohacks.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
     },
@@ -71000,6 +71966,18 @@
       "source_url": "https://devfolio.co/hackathons"
     },
     {
+      "id": "96ae28da35a1ad05",
+      "kind": "hackathon",
+      "company": "Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi",
+      "title": "CodeStorm",
+      "location": "Online",
+      "date": "31 days left",
+      "posted_at": "2026-12-19",
+      "url": "https://unstop.com/hackathons/codestorm-igdtuw-delhi-1844684",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
       "id": "7ce76403af5f4aed",
       "kind": "hackathon",
       "company": "JustCode",
@@ -71020,18 +71998,6 @@
       "date": "31 days left",
       "posted_at": "2026-12-19",
       "url": "https://unstop.com/hackathons/hackwarts-the-wizarding-hackathon-tech-fusion-club-1871933",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "96ae28da35a1ad05",
-      "kind": "hackathon",
-      "company": "Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi",
-      "title": "CodeStorm",
-      "location": "Online",
-      "date": "32 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://unstop.com/hackathons/codestorm-igdtuw-delhi-1844684",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -71060,18 +72026,6 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "f6c8f3780db344dd",
-      "kind": "hackathon",
-      "company": "National Institute of Technology (NIT), Durgapur",
-      "title": "Showdownn",
-      "location": "Offline",
-      "date": "33 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://unstop.com/hackathons/showdownn-mukti-nit-durgapur-1865347",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
       "id": "53ea240205159172",
       "kind": "hackathon",
       "company": "Christ College of Engineering, Irinjalakuda",
@@ -71096,6 +72050,18 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
+      "id": "71ea644cc46e66ca",
+      "kind": "hackathon",
+      "company": "INNOVATION & DIY CLUB (MITS - DU, Gwalior)",
+      "title": "INCURSION 1.0 - One Reality. Infinite Possibilities.",
+      "location": "Hybrid",
+      "date": "34 days left",
+      "posted_at": "2026-12-19",
+      "url": "https://unstop.com/hackathons/incursion-10-one-reality-infinite-possibilities-innovation-diy-club-mits-du-gwalior-1851287",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
       "id": "39d262118d4e5d6c",
       "kind": "hackathon",
       "company": "JustCode",
@@ -71104,6 +72070,18 @@
       "date": "34 days left",
       "posted_at": "2026-12-19",
       "url": "https://unstop.com/hackathons/hackfortomorrow-hackathon-justcode-1869009",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "47fbf5e90a9fddef",
+      "kind": "hackathon",
+      "company": "Devengers",
+      "title": "Hack Devengers 3.0",
+      "location": "Online",
+      "date": "35 days left",
+      "posted_at": "2026-12-19",
+      "url": "https://unstop.com/hackathons/hack-devengers-30-devengers-1857389",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -71154,30 +72132,6 @@
       "url": "https://hack-with-gdg-s4.devfolio.co",
       "source": "devfolio",
       "source_url": "https://devfolio.co/hackathons"
-    },
-    {
-      "id": "71ea644cc46e66ca",
-      "kind": "hackathon",
-      "company": "INNOVATION & DIY CLUB (MITS - DU, Gwalior)",
-      "title": "INCURSION 1.0 - One Reality. Infinite Possibilities.",
-      "location": "Hybrid",
-      "date": "35 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://unstop.com/hackathons/incursion-10-one-reality-infinite-possibilities-innovation-diy-club-mits-du-gwalior-1851287",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "47fbf5e90a9fddef",
-      "kind": "hackathon",
-      "company": "Devengers",
-      "title": "Hack Devengers 3.0",
-      "location": "Online",
-      "date": "36 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://unstop.com/hackathons/hack-devengers-30-devengers-1857389",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
     },
     {
       "id": "2ce66be52ad28d2e",
@@ -71264,6 +72218,18 @@
       "source_url": "https://devfolio.co/hackathons"
     },
     {
+      "id": "86609eca0f5e7863",
+      "kind": "hackathon",
+      "company": "Devfolio",
+      "title": "Hackpulse : The heist",
+      "location": "Jaipur, India",
+      "date": "41 days left",
+      "posted_at": "2026-12-19",
+      "url": "https://hackpulse-the-heist.devfolio.co",
+      "source": "devfolio",
+      "source_url": "https://devfolio.co/hackathons"
+    },
+    {
       "id": "8fc6a055eee7c960",
       "kind": "hackathon",
       "company": "Devfolio",
@@ -71296,18 +72262,6 @@
       "date": "42 days left",
       "posted_at": "2026-12-19",
       "url": "https://astrathon.devfolio.co",
-      "source": "devfolio",
-      "source_url": "https://devfolio.co/hackathons"
-    },
-    {
-      "id": "86609eca0f5e7863",
-      "kind": "hackathon",
-      "company": "Devfolio",
-      "title": "Hackpulse : The heist",
-      "location": "Jaipur, India",
-      "date": "42 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://hackpulse-the-heist.devfolio.co",
       "source": "devfolio",
       "source_url": "https://devfolio.co/hackathons"
     },
@@ -71384,6 +72338,18 @@
       "source_url": "https://devfolio.co/hackathons"
     },
     {
+      "id": "3b4c3539d8bab054",
+      "kind": "hackathon",
+      "company": "Devfolio",
+      "title": "Hacksprint 3.0",
+      "location": "Various",
+      "date": "48 days left",
+      "posted_at": "2026-12-19",
+      "url": "https://hacksprint-3.devfolio.co",
+      "source": "devfolio",
+      "source_url": "https://devfolio.co/hackathons"
+    },
+    {
       "id": "f9064a68d07e43cf",
       "kind": "hackathon",
       "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
@@ -71404,30 +72370,6 @@
       "date": "48 days left",
       "posted_at": "2026-12-19",
       "url": "https://unstop.com/hackathons/craft-n-code-bihar-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit--1831393",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "e4bcfb7f3bf4592c",
-      "kind": "hackathon",
-      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
-      "title": "Craft N Code (Delhi)",
-      "location": "Online",
-      "date": "48 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://unstop.com/hackathons/craft-n-code-delhi-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit--1746233",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "608d8c4840365587",
-      "kind": "hackathon",
-      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
-      "title": "Craft N Code (Haryana)",
-      "location": "Online",
-      "date": "48 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://unstop.com/hackathons/craft-n-code-haryana-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iii-1746142",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -71516,18 +72458,6 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "3b4c3539d8bab054",
-      "kind": "hackathon",
-      "company": "Devfolio",
-      "title": "Hacksprint 3.0",
-      "location": "Various",
-      "date": "49 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://hacksprint-3.devfolio.co",
-      "source": "devfolio",
-      "source_url": "https://devfolio.co/hackathons"
-    },
-    {
       "id": "dface47c81ecb069",
       "kind": "hackathon",
       "company": "Devfolio",
@@ -71605,7 +72535,7 @@
       "company": "Bharat Academix",
       "title": "Hacknova - National Level Innovation and Technology Hackathon",
       "location": "Online",
-      "date": "55 days left",
+      "date": "54 days left",
       "posted_at": "2026-12-19",
       "url": "https://unstop.com/hackathons/hacknova-national-level-innovation-and-technology-hackathon-bharat-academix-1863062",
       "source": "unstop",
@@ -71636,6 +72566,18 @@
       "source_url": "https://devfolio.co/hackathons"
     },
     {
+      "id": "93c4842fd52d2338",
+      "kind": "hackathon",
+      "company": "Code-A-Nova",
+      "title": "Project Zero 2027 | International 36-Hour Online Hackathon",
+      "location": "Online",
+      "date": "57 days left",
+      "posted_at": "2026-12-19",
+      "url": "https://unstop.com/hackathons/project-zero-2027-international-36-hour-online-hackathon-code-a-nova-1870719",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
       "id": "cdb4180a90389db7",
       "kind": "hackathon",
       "company": "HackerEarth",
@@ -71646,18 +72588,6 @@
       "url": "https://www.hackerearth.com/challenges/hackathon/forge-2027-2/",
       "source": "hackerearth",
       "source_url": "https://www.hackerearth.com/challenges/"
-    },
-    {
-      "id": "93c4842fd52d2338",
-      "kind": "hackathon",
-      "company": "Code-A-Nova",
-      "title": "Project Zero 2027 | International 36-Hour Online Hackathon",
-      "location": "Online",
-      "date": "58 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://unstop.com/hackathons/project-zero-2027-international-36-hour-online-hackathon-code-a-nova-1870719",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
     },
     {
       "id": "f2a8f566ae0cca39",
@@ -71713,7 +72643,7 @@
       "company": "Sardar Vallabhbhai National Institute of Technology (SVNIT), Surat",
       "title": "DotSlash 10.0 – Beyond the Binary",
       "location": "Offline",
-      "date": "64 days left",
+      "date": "63 days left",
       "posted_at": "2026-12-19",
       "url": "https://unstop.com/hackathons/dotslash-100-beyond-the-binary-svnit-surat-1872338",
       "source": "unstop",
@@ -71821,7 +72751,7 @@
       "company": "Next Bharat Ventures",
       "title": "Build Your Bharat",
       "location": "Online",
-      "date": "95 days left",
+      "date": "94 days left",
       "posted_at": "2026-12-19",
       "url": "https://unstop.com/hackathons/build-your-bharat-hackathon-next-bharat-ventures-1853486",
       "source": "unstop",
