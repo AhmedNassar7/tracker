@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-19T14:07:36Z",
-  "total": 2045,
+  "generated_at": "2026-12-19T18:23:12Z",
+  "total": 2046,
   "by_level": {
-    "internship": 422,
-    "new_grad": 74,
-    "unknown": 758,
+    "internship": 423,
+    "new_grad": 75,
+    "unknown": 757,
     "mid_level": 758,
     "entry_level": 13,
     "junior": 20
   },
   "by_country": {
-    "United States": 974,
+    "United States": 975,
     "Unknown": 164,
     "Canada": 131,
     "Switzerland": 4,
@@ -53,22 +53,22 @@
     "Japan": 2
   },
   "by_source": {
-    "zapplyjobs_datascience": 20,
-    "derec4_newgrad": 200,
+    "zapplyjobs_datascience": 18,
+    "derec4_newgrad": 206,
     "simplify_internships": 41,
     "negarprh_canada_internships": 15,
     "zapplyjobs_canada_internships": 11,
     "zapplyjobs_all_newgrad": 8,
-    "simplify_newgrad": 41,
+    "simplify_newgrad": 42,
     "amazon": 855,
-    "apple": 118,
+    "apple": 117,
     "lorenzolacorte_eu": 15,
     "zapplyjobs_canada": 14,
     "capgemini": 557,
-    "zapplyjobs_newgrad": 9,
-    "speedyapply_ai": 39,
+    "zapplyjobs_newgrad": 8,
     "ambicuity": 63,
-    "speedyapply_swe": 35,
+    "speedyapply_ai": 39,
+    "speedyapply_swe": 33,
     "netflix": 3,
     "arbeitsagentur": 1
   }
