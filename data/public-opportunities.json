@@ -1,172 +1,7 @@
 {
-  "generated_at": "2026-12-19T02:08:17Z",
-  "total": 3294,
+  "generated_at": "2026-12-19T07:52:50Z",
+  "total": 3272,
   "jobs": [
-    {
-      "id": "496e88d9dce6b2b0",
-      "kind": "job",
-      "company": "PayPal",
-      "title": "Senior Software Engineer",
-      "location": "Bangalore, Karnataka, India",
-      "level": "mid_level",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "0d",
-      "posted_at": "",
-      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Senior-Software-Engineer_R0138510-1",
-      "source": "workday:paypal",
-      "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
-    },
-    {
-      "id": "5ea6b2eef1683e61",
-      "kind": "job",
-      "company": "PayPal",
-      "title": "Software Engineer",
-      "location": "Bangalore, Karnataka, India",
-      "level": "other",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "0d",
-      "posted_at": "",
-      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer_R0139513",
-      "source": "workday:paypal",
-      "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
-    },
-    {
-      "id": "280fa0a12f91abae",
-      "kind": "job",
-      "company": "PayPal",
-      "title": "Sr Backend Engineer - Java",
-      "location": "San Jose, California, United States of America",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "backend",
-      "date": "0d",
-      "posted_at": "",
-      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Sr-Backend-Engineer---Java_R0139692",
-      "source": "workday:paypal",
-      "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
-    },
-    {
-      "id": "b2ad0808c73e165f",
-      "kind": "job",
-      "company": "PayPal",
-      "title": "Sr Backend Engineer - Java",
-      "location": "San Jose, California, United States of America",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "backend",
-      "date": "0d",
-      "posted_at": "",
-      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Sr-Backend-Engineer---Java_R0139691",
-      "source": "workday:paypal",
-      "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
-    },
-    {
-      "id": "f02111cd0257dc93",
-      "kind": "job",
-      "company": "PayPal",
-      "title": "Sr Software Engineer",
-      "location": "Bangalore, Karnataka, India",
-      "level": "mid_level",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "0d",
-      "posted_at": "",
-      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0138645-1",
-      "source": "workday:paypal",
-      "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
-    },
-    {
-      "id": "4491e6917be5533f",
-      "kind": "job",
-      "company": "PayPal",
-      "title": "Sr Software Engineer",
-      "location": "Chennai, Tamil Nadu, India",
-      "level": "mid_level",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "0d",
-      "posted_at": "",
-      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139727-1",
-      "source": "workday:paypal",
-      "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
-    },
-    {
-      "id": "be960529d60e053d",
-      "kind": "job",
-      "company": "PayPal",
-      "title": "Sr Software Engineer",
-      "location": "Chennai, Tamil Nadu, India",
-      "level": "mid_level",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "0d",
-      "posted_at": "",
-      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139725",
-      "source": "workday:paypal",
-      "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
-    },
-    {
-      "id": "ba4eb728b1b0f740",
-      "kind": "job",
-      "company": "PayPal",
-      "title": "Sr Software Engineer",
-      "location": "Chennai, Tamil Nadu, India",
-      "level": "mid_level",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "0d",
-      "posted_at": "",
-      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139384",
-      "source": "workday:paypal",
-      "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
-    },
-    {
-      "id": "5361074168a8b2d9",
-      "kind": "job",
-      "company": "PayPal",
-      "title": "Sr Software Engineer, Back End",
-      "location": "2 Locations",
-      "level": "mid_level",
-      "region": "unknown",
-      "role_type": "backend",
-      "date": "0d",
-      "posted_at": "",
-      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer--Back-End_R0139594-1",
-      "source": "workday:paypal",
-      "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
-    },
-    {
-      "id": "1cf2620c51c6d26b",
-      "kind": "job",
-      "company": "PayPal",
-      "title": "Sr Software Engineer, Python",
-      "location": "Bangalore, Karnataka, India",
-      "level": "mid_level",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "0d",
-      "posted_at": "",
-      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer--Python_R0139087-1",
-      "source": "workday:paypal",
-      "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
-    },
-    {
-      "id": "f5bca9c1cbb9ed45",
-      "kind": "job",
-      "company": "PayPal",
-      "title": "Staff Software Engineer- Backend",
-      "location": "San Jose, California, United States of America",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "backend",
-      "date": "0d",
-      "posted_at": "",
-      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Staff-Software-Engineer--Backend_R0139678",
-      "source": "workday:paypal",
-      "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
-    },
     {
       "id": "2ec432a863c26c87",
       "kind": "job",
@@ -316,81 +151,6 @@
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Software-Engineering-LMTS_JR373239",
       "source": "workday:salesforce",
       "source_url": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
-    },
-    {
-      "id": "8d5f97f706bf5965",
-      "kind": "job",
-      "company": "Samsung",
-      "title": "Head of Mobile Retail",
-      "location": "6555 Excellence Way, Plano, TX, USA",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "mobile",
-      "date": "0d",
-      "posted_at": "",
-      "url": "https://sec.wd3.myworkdayjobs.com/samsung_careers/job/6555-Excellence-Way-Plano-TX-USA/Head-of-Mobile-Retail-Operations_R122743",
-      "source": "workday:sec",
-      "source_url": "https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/samsung_careers/jobs"
-    },
-    {
-      "id": "43a6dd1472786bad",
-      "kind": "job",
-      "company": "Samsung",
-      "title": "Head of Partnership - Mobile",
-      "location": "645 Clyde Avenue, Mountain View, CA, USA",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "mobile",
-      "date": "0d",
-      "posted_at": "",
-      "url": "https://sec.wd3.myworkdayjobs.com/samsung_careers/job/645-Clyde-Avenue-Mountain-View-CA-USA/Head-of-Partnership---Mobile_R120065",
-      "source": "workday:sec",
-      "source_url": "https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/samsung_careers/jobs"
-    },
-    {
-      "id": "9c08c271aafdc00b",
-      "kind": "job",
-      "company": "Workday",
-      "title": "Senior or Principal, Software Development Engineer",
-      "location": "USA, CO, Boulder",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "0d",
-      "posted_at": "",
-      "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CO-Boulder/Principal--Software-Development-Engineer_JR-0111943",
-      "source": "workday:workday",
-      "source_url": "https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs"
-    },
-    {
-      "id": "8995cfb7f22ae648",
-      "kind": "job",
-      "company": "Workday",
-      "title": "Senior/Principal Software Engineer - C1.ai",
-      "location": "3 Locations",
-      "level": "mid_level",
-      "region": "unknown",
-      "role_type": "software_engineer",
-      "date": "0d",
-      "posted_at": "",
-      "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-San-Francisco-C1/Senior-Software-Development-Engineer---C1ai_JR-0112671",
-      "source": "workday:workday",
-      "source_url": "https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs"
-    },
-    {
-      "id": "18883a92e2a90d01",
-      "kind": "job",
-      "company": "Workday",
-      "title": "Software Development Engineer",
-      "location": "USA, CO, Boulder",
-      "level": "other",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "0d",
-      "posted_at": "",
-      "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CO-Boulder/Software-Development-Engineer_JR-0111958",
-      "source": "workday:workday",
-      "source_url": "https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs"
     },
     {
       "id": "5e5e7c6bee3f4094",
@@ -9039,17 +8799,17 @@
       "min_years_experience": 2
     },
     {
-      "id": "9006f50e6b1b845d",
+      "id": "827d145fa668a051",
       "kind": "job",
       "company": "SpaceX",
       "title": "Mobile Android Engineer",
-      "location": "New York City, NY",
+      "location": "Palo Alto, CA",
       "level": "other",
       "region": "north_america",
       "role_type": "mobile",
       "date": "2d",
       "posted_at": "2026-12-17",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8955937002?gh_jid=8955937002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946348002?gh_jid=8946348002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -9063,17 +8823,17 @@
       }
     },
     {
-      "id": "827d145fa668a051",
+      "id": "9006f50e6b1b845d",
       "kind": "job",
       "company": "SpaceX",
       "title": "Mobile Android Engineer",
-      "location": "Palo Alto, CA",
+      "location": "New York City, NY",
       "level": "other",
       "region": "north_america",
       "role_type": "mobile",
       "date": "2d",
       "posted_at": "2026-12-17",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8946348002?gh_jid=8946348002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8955937002?gh_jid=8955937002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -9335,17 +9095,17 @@
       }
     },
     {
-      "id": "b0457cb714737aaa",
+      "id": "20f0fda44372a9ff",
       "kind": "job",
       "company": "SpaceX",
       "title": "Sr. Mobile Android Engineer",
-      "location": "Palo Alto, CA",
+      "location": "New York City, NY",
       "level": "mid_level",
       "region": "north_america",
       "role_type": "mobile",
       "date": "2d",
       "posted_at": "2026-12-17",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8946352002?gh_jid=8946352002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8956011002?gh_jid=8956011002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -9360,17 +9120,17 @@
       }
     },
     {
-      "id": "20f0fda44372a9ff",
+      "id": "b0457cb714737aaa",
       "kind": "job",
       "company": "SpaceX",
       "title": "Sr. Mobile Android Engineer",
-      "location": "New York City, NY",
+      "location": "Palo Alto, CA",
       "level": "mid_level",
       "region": "north_america",
       "role_type": "mobile",
       "date": "2d",
       "posted_at": "2026-12-17",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8956011002?gh_jid=8956011002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946352002?gh_jid=8946352002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -10381,21 +10141,6 @@
         "currency": "USD",
         "period": "year"
       }
-    },
-    {
-      "id": "e6819d922caade02",
-      "kind": "job",
-      "company": "Cisco",
-      "title": "Software Engineer - Webex Web Clients",
-      "location": "Bratislava, Slovakia",
-      "level": "other",
-      "region": "europe",
-      "role_type": "software_engineer",
-      "date": "3d",
-      "posted_at": "",
-      "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bratislava-Slovakia/Software-Engineer---Webex-Web-Clients_2034560",
-      "source": "workday:cisco",
-      "source_url": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
     },
     {
       "id": "5b46f6b51cbe4d82",
@@ -12211,38 +11956,6 @@
       }
     },
     {
-      "id": "2a665ba32ab16f00",
-      "kind": "job",
-      "company": "Roblox",
-      "title": "Senior Software Engineer, Data Platform Orchestration",
-      "location": "San Mateo, CA, United States",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "platform",
-      "date": "3d",
-      "posted_at": "2026-12-16",
-      "url": "https://careers.roblox.com/jobs/8445237?gh_jid=8445237",
-      "source": "greenhouse:roblox",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/roblox/jobs?content=true",
-      "tech_tags": [
-        "Python",
-        "Java",
-        "Go",
-        "Kubernetes",
-        "Terraform",
-        "AWS"
-      ],
-      "visa_sponsorship": true,
-      "degree_required": false,
-      "min_years_experience": 2,
-      "salary": {
-        "min": 200690,
-        "max": 248160,
-        "currency": "USD",
-        "period": "year"
-      }
-    },
-    {
       "id": "bdd167be98dfece4",
       "kind": "job",
       "company": "Roblox",
@@ -13922,21 +13635,6 @@
       ],
       "relocation": true,
       "min_years_experience": 7
-    },
-    {
-      "id": "52a31d56157e735d",
-      "kind": "job",
-      "company": "Mastercard",
-      "title": "Software Engineer Intern, Summer 2027 - Vancouver, Canada",
-      "location": "Vancouver, Canada",
-      "level": "internship",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "4d",
-      "posted_at": "",
-      "url": "https://mastercard.wd1.myworkdayjobs.com/Campus/job/Vancouver-Canada/Software-Engineer-Intern--Summer-2027---Vancouver--Canada_R-287620",
-      "source": "workday:mastercard",
-      "source_url": "https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/Campus/jobs"
     },
     {
       "id": "c3f9439fd4feec24",
@@ -16983,21 +16681,6 @@
       "min_years_experience": 2
     },
     {
-      "id": "072017a2899ae9ef",
-      "kind": "job",
-      "company": "SpaceX",
-      "title": "Technician, Mobile Construction",
-      "location": "Starbase, TX",
-      "level": "other",
-      "region": "unknown",
-      "role_type": "mobile",
-      "date": "4d",
-      "posted_at": "2026-12-15",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8987251002?gh_jid=8987251002",
-      "source": "greenhouse:spacex",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true"
-    },
-    {
       "id": "a5bf71f2b382e42c",
       "kind": "job",
       "company": "SpaceX",
@@ -17009,6 +16692,21 @@
       "date": "4d",
       "posted_at": "2026-12-15",
       "url": "https://boards.greenhouse.io/spacex/jobs/8987247002?gh_jid=8987247002",
+      "source": "greenhouse:spacex",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true"
+    },
+    {
+      "id": "072017a2899ae9ef",
+      "kind": "job",
+      "company": "SpaceX",
+      "title": "Technician, Mobile Construction",
+      "location": "Starbase, TX",
+      "level": "other",
+      "region": "unknown",
+      "role_type": "mobile",
+      "date": "4d",
+      "posted_at": "2026-12-15",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8987251002?gh_jid=8987251002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true"
     },
@@ -21197,32 +20895,6 @@
       }
     },
     {
-      "id": "76f726c8066b0d98",
-      "kind": "job",
-      "company": "Roblox",
-      "title": "Senior Software Engineer, App Performance",
-      "location": "San Mateo, CA, United States",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "5d",
-      "posted_at": "2026-12-14",
-      "url": "https://careers.roblox.com/jobs/8259970?gh_jid=8259970",
-      "source": "greenhouse:roblox",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/roblox/jobs?content=true",
-      "tech_tags": [
-        "C++"
-      ],
-      "visa_sponsorship": true,
-      "min_years_experience": 3,
-      "salary": {
-        "min": 200690,
-        "max": 248160,
-        "currency": "USD",
-        "period": "year"
-      }
-    },
-    {
       "id": "b345eb2f503305be",
       "kind": "job",
       "company": "Roblox",
@@ -21260,6 +20932,32 @@
       "date": "5d",
       "posted_at": "2026-12-14",
       "url": "https://careers.roblox.com/jobs/8259968?gh_jid=8259968",
+      "source": "greenhouse:roblox",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/roblox/jobs?content=true",
+      "tech_tags": [
+        "C++"
+      ],
+      "visa_sponsorship": true,
+      "min_years_experience": 3,
+      "salary": {
+        "min": 200690,
+        "max": 248160,
+        "currency": "USD",
+        "period": "year"
+      }
+    },
+    {
+      "id": "76f726c8066b0d98",
+      "kind": "job",
+      "company": "Roblox",
+      "title": "Senior Software Engineer, App Performance",
+      "location": "San Mateo, CA, United States",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "5d",
+      "posted_at": "2026-12-14",
+      "url": "https://careers.roblox.com/jobs/8259970?gh_jid=8259970",
       "source": "greenhouse:roblox",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/roblox/jobs?content=true",
       "tech_tags": [
@@ -21458,34 +21156,6 @@
         "C#",
         "TensorFlow",
         "PyTorch"
-      ],
-      "visa_sponsorship": true,
-      "salary": {
-        "min": 200690,
-        "max": 248160,
-        "currency": "USD",
-        "period": "year"
-      }
-    },
-    {
-      "id": "899dcc783d0bf6b2",
-      "kind": "job",
-      "company": "Roblox",
-      "title": "Senior Software Engineer, Core Services",
-      "location": "San Mateo, CA, United States",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "5d",
-      "posted_at": "2026-12-14",
-      "url": "https://careers.roblox.com/jobs/8438941?gh_jid=8438941",
-      "source": "greenhouse:roblox",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/roblox/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "Go",
-        "Rust",
-        "C#"
       ],
       "visa_sponsorship": true,
       "salary": {
@@ -21965,49 +21635,19 @@
       }
     },
     {
-      "id": "fd8c21c826962cde",
+      "id": "1d91128a0254bcde",
       "kind": "job",
-      "company": "Cisco",
-      "title": "Software Engineer - Webex Native Client",
-      "location": "Bratislava, Slovakia",
+      "company": "Accenture",
+      "title": "AI Native Software Engineer – Data & AI",
+      "location": "",
       "level": "other",
-      "region": "europe",
+      "region": "unknown",
       "role_type": "software_engineer",
       "date": "7d",
       "posted_at": "",
-      "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bratislava-Slovakia/Software-Engineer---Webex-Native-Client_2032220-1",
-      "source": "workday:cisco",
-      "source_url": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
-    },
-    {
-      "id": "0f20f9ee1b8d6f7d",
-      "kind": "job",
-      "company": "Cisco",
-      "title": "Software Engineering Technical Leader",
-      "location": "Miami, Florida, US",
-      "level": "other",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "7d",
-      "posted_at": "",
-      "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Miami-Florida-US/Software-Engineering-Technical-Leader_2021705",
-      "source": "workday:cisco",
-      "source_url": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
-    },
-    {
-      "id": "81b73f72c8db7858",
-      "kind": "job",
-      "company": "Mastercard",
-      "title": "Software Engineer Intern, Summer 2027 - Toronto, Canada",
-      "location": "Toronto, Canada",
-      "level": "internship",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "7d",
-      "posted_at": "",
-      "url": "https://mastercard.wd1.myworkdayjobs.com/Campus/job/Toronto-Canada/Software-Engineer-Intern--Summer-2027---Toronto--Canada_R-287619",
-      "source": "workday:mastercard",
-      "source_url": "https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/Campus/jobs"
+      "url": "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Kronberg/XMLNAME--Junior--AI-Native-Software-Engineer---all-genders-_R00359893-1",
+      "source": "workday:accenture",
+      "source_url": "https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/accenturecareers/jobs"
     },
     {
       "id": "2cf542b8dbb01292",
@@ -22144,74 +21784,6 @@
       "min_years_experience": 1
     },
     {
-      "id": "3363db4a4a3a09b2",
-      "kind": "job",
-      "company": "SpaceX",
-      "title": "Application Software Engineer",
-      "location": "Starbase, TX",
-      "level": "other",
-      "region": "unknown",
-      "role_type": "software_engineer",
-      "date": "7d",
-      "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8611118002?gh_jid=8611118002",
-      "source": "greenhouse:spacex",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
-      "tech_tags": [
-        "React",
-        "Angular",
-        "JavaScript",
-        "Python",
-        "Java",
-        "Go",
-        "C#",
-        ".NET",
-        "Scala",
-        "Kubernetes",
-        "Docker",
-        "Terraform",
-        "PostgreSQL",
-        "Kafka",
-        "SQL"
-      ],
-      "degree_required": false,
-      "min_years_experience": 1
-    },
-    {
-      "id": "6c09767c1fa1bd1e",
-      "kind": "job",
-      "company": "SpaceX",
-      "title": "Application Software Engineer",
-      "location": "Hawthorne, CA",
-      "level": "other",
-      "region": "unknown",
-      "role_type": "software_engineer",
-      "date": "7d",
-      "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8675909002?gh_jid=8675909002",
-      "source": "greenhouse:spacex",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
-      "tech_tags": [
-        "React",
-        "Angular",
-        "JavaScript",
-        "Python",
-        "Java",
-        "Go",
-        "C#",
-        ".NET",
-        "Scala",
-        "Kubernetes",
-        "Docker",
-        "Terraform",
-        "PostgreSQL",
-        "Kafka",
-        "SQL"
-      ],
-      "degree_required": false,
-      "min_years_experience": 1
-    },
-    {
       "id": "031c599dbe53cb78",
       "kind": "job",
       "company": "SpaceX",
@@ -22280,17 +21852,51 @@
       "min_years_experience": 1
     },
     {
-      "id": "10d63452fe4ff616",
+      "id": "3363db4a4a3a09b2",
       "kind": "job",
       "company": "SpaceX",
       "title": "Application Software Engineer",
-      "location": "Memphis, TN",
+      "location": "Starbase, TX",
       "level": "other",
       "region": "unknown",
       "role_type": "software_engineer",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8611191002?gh_jid=8611191002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8611118002?gh_jid=8611118002",
+      "source": "greenhouse:spacex",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
+      "tech_tags": [
+        "React",
+        "Angular",
+        "JavaScript",
+        "Python",
+        "Java",
+        "Go",
+        "C#",
+        ".NET",
+        "Scala",
+        "Kubernetes",
+        "Docker",
+        "Terraform",
+        "PostgreSQL",
+        "Kafka",
+        "SQL"
+      ],
+      "degree_required": false,
+      "min_years_experience": 1
+    },
+    {
+      "id": "6c09767c1fa1bd1e",
+      "kind": "job",
+      "company": "SpaceX",
+      "title": "Application Software Engineer",
+      "location": "Hawthorne, CA",
+      "level": "other",
+      "region": "unknown",
+      "role_type": "software_engineer",
+      "date": "7d",
+      "posted_at": "2026-12-12",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8675909002?gh_jid=8675909002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -22325,6 +21931,40 @@
       "date": "7d",
       "posted_at": "2026-12-12",
       "url": "https://boards.greenhouse.io/spacex/jobs/8696154002?gh_jid=8696154002",
+      "source": "greenhouse:spacex",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
+      "tech_tags": [
+        "React",
+        "Angular",
+        "JavaScript",
+        "Python",
+        "Java",
+        "Go",
+        "C#",
+        ".NET",
+        "Scala",
+        "Kubernetes",
+        "Docker",
+        "Terraform",
+        "PostgreSQL",
+        "Kafka",
+        "SQL"
+      ],
+      "degree_required": false,
+      "min_years_experience": 1
+    },
+    {
+      "id": "10d63452fe4ff616",
+      "kind": "job",
+      "company": "SpaceX",
+      "title": "Application Software Engineer",
+      "location": "Memphis, TN",
+      "level": "other",
+      "region": "unknown",
+      "role_type": "software_engineer",
+      "date": "7d",
+      "posted_at": "2026-12-12",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8611191002?gh_jid=8611191002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -22563,26 +22203,6 @@
       ]
     },
     {
-      "id": "04cce021b5179e70",
-      "kind": "job",
-      "company": "SpaceX",
-      "title": "Buyer (Compute Infrastructure)",
-      "location": "Bastrop, TX",
-      "level": "other",
-      "region": "unknown",
-      "role_type": "infrastructure",
-      "date": "7d",
-      "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8971794002?gh_jid=8971794002",
-      "source": "greenhouse:spacex",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
-      "tech_tags": [
-        "SQL"
-      ],
-      "degree_required": false,
-      "min_years_experience": 1
-    },
-    {
       "id": "ea6da1e834ccc4d2",
       "kind": "job",
       "company": "SpaceX",
@@ -22603,17 +22223,17 @@
       "min_years_experience": 1
     },
     {
-      "id": "c9d5a2553d855ee8",
+      "id": "04cce021b5179e70",
       "kind": "job",
       "company": "SpaceX",
-      "title": "Buyer (Network Infrastructure)",
-      "location": "Austin, TX",
+      "title": "Buyer (Compute Infrastructure)",
+      "location": "Bastrop, TX",
       "level": "other",
-      "region": "north_america",
+      "region": "unknown",
       "role_type": "infrastructure",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8971796002?gh_jid=8971796002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8971794002?gh_jid=8971794002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -22634,6 +22254,26 @@
       "date": "7d",
       "posted_at": "2026-12-12",
       "url": "https://boards.greenhouse.io/spacex/jobs/8971793002?gh_jid=8971793002",
+      "source": "greenhouse:spacex",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
+      "tech_tags": [
+        "SQL"
+      ],
+      "degree_required": false,
+      "min_years_experience": 1
+    },
+    {
+      "id": "c9d5a2553d855ee8",
+      "kind": "job",
+      "company": "SpaceX",
+      "title": "Buyer (Network Infrastructure)",
+      "location": "Austin, TX",
+      "level": "other",
+      "region": "north_america",
+      "role_type": "infrastructure",
+      "date": "7d",
+      "posted_at": "2026-12-12",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8971796002?gh_jid=8971796002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -22707,22 +22347,6 @@
       "min_years_experience": 2
     },
     {
-      "id": "4a64111917e6b758",
-      "kind": "job",
-      "company": "SpaceX",
-      "title": "Communications Manager, Starlink Mobile",
-      "location": "Hawthorne, CA",
-      "level": "mid_level",
-      "region": "unknown",
-      "role_type": "mobile",
-      "date": "7d",
-      "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8971903002?gh_jid=8971903002",
-      "source": "greenhouse:spacex",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
-      "min_years_experience": 2
-    },
-    {
       "id": "8dce187439bed400",
       "kind": "job",
       "company": "SpaceX",
@@ -22734,6 +22358,22 @@
       "date": "7d",
       "posted_at": "2026-12-12",
       "url": "https://boards.greenhouse.io/spacex/jobs/8972427002?gh_jid=8972427002",
+      "source": "greenhouse:spacex",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
+      "min_years_experience": 2
+    },
+    {
+      "id": "4a64111917e6b758",
+      "kind": "job",
+      "company": "SpaceX",
+      "title": "Communications Manager, Starlink Mobile",
+      "location": "Hawthorne, CA",
+      "level": "mid_level",
+      "region": "unknown",
+      "role_type": "mobile",
+      "date": "7d",
+      "posted_at": "2026-12-12",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8971903002?gh_jid=8971903002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "min_years_experience": 2
@@ -22999,26 +22639,6 @@
       "min_years_experience": 2
     },
     {
-      "id": "6026aaeb1d2a8fe1",
-      "kind": "job",
-      "company": "SpaceX",
-      "title": "Embedded Software Engineer, Laser Mesh Routing (Starlink)",
-      "location": "Redmond, WA",
-      "level": "other",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "7d",
-      "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8849599002?gh_jid=8849599002",
-      "source": "greenhouse:spacex",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
-      "tech_tags": [
-        "C++"
-      ],
-      "degree_required": false,
-      "min_years_experience": 2
-    },
-    {
       "id": "68b91020e57fa7f7",
       "kind": "job",
       "company": "SpaceX",
@@ -23030,6 +22650,26 @@
       "date": "7d",
       "posted_at": "2026-12-12",
       "url": "https://boards.greenhouse.io/spacex/jobs/8852117002?gh_jid=8852117002",
+      "source": "greenhouse:spacex",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
+      "tech_tags": [
+        "C++"
+      ],
+      "degree_required": false,
+      "min_years_experience": 2
+    },
+    {
+      "id": "6026aaeb1d2a8fe1",
+      "kind": "job",
+      "company": "SpaceX",
+      "title": "Embedded Software Engineer, Laser Mesh Routing (Starlink)",
+      "location": "Redmond, WA",
+      "level": "other",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "7d",
+      "posted_at": "2026-12-12",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8849599002?gh_jid=8849599002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -23190,40 +22830,6 @@
       "min_years_experience": 4
     },
     {
-      "id": "5c27db5530d81a1c",
-      "kind": "job",
-      "company": "SpaceX",
-      "title": "Full Stack Engineer (Application Software)",
-      "location": "Palo Alto, CA",
-      "level": "other",
-      "region": "north_america",
-      "role_type": "full_stack",
-      "date": "7d",
-      "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8675232002?gh_jid=8675232002",
-      "source": "greenhouse:spacex",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
-      "tech_tags": [
-        "React",
-        "Angular",
-        "JavaScript",
-        "Python",
-        "Java",
-        "Go",
-        "C#",
-        ".NET",
-        "Scala",
-        "Kubernetes",
-        "Docker",
-        "Terraform",
-        "PostgreSQL",
-        "Kafka",
-        "SQL"
-      ],
-      "degree_required": false,
-      "min_years_experience": 1
-    },
-    {
       "id": "6740df68b512bbd7",
       "kind": "job",
       "company": "SpaceX",
@@ -23235,40 +22841,6 @@
       "date": "7d",
       "posted_at": "2026-12-12",
       "url": "https://boards.greenhouse.io/spacex/jobs/8710146002?gh_jid=8710146002",
-      "source": "greenhouse:spacex",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
-      "tech_tags": [
-        "React",
-        "Angular",
-        "JavaScript",
-        "Python",
-        "Java",
-        "Go",
-        "C#",
-        ".NET",
-        "Scala",
-        "Kubernetes",
-        "Docker",
-        "Terraform",
-        "PostgreSQL",
-        "Kafka",
-        "SQL"
-      ],
-      "degree_required": false,
-      "min_years_experience": 1
-    },
-    {
-      "id": "79e27507b64b5ea4",
-      "kind": "job",
-      "company": "SpaceX",
-      "title": "Full Stack Engineer (Application Software)",
-      "location": "Redmond, WA",
-      "level": "other",
-      "region": "north_america",
-      "role_type": "full_stack",
-      "date": "7d",
-      "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8701392002?gh_jid=8701392002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -23326,6 +22898,74 @@
       "min_years_experience": 1
     },
     {
+      "id": "5c27db5530d81a1c",
+      "kind": "job",
+      "company": "SpaceX",
+      "title": "Full Stack Engineer (Application Software)",
+      "location": "Palo Alto, CA",
+      "level": "other",
+      "region": "north_america",
+      "role_type": "full_stack",
+      "date": "7d",
+      "posted_at": "2026-12-12",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8675232002?gh_jid=8675232002",
+      "source": "greenhouse:spacex",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
+      "tech_tags": [
+        "React",
+        "Angular",
+        "JavaScript",
+        "Python",
+        "Java",
+        "Go",
+        "C#",
+        ".NET",
+        "Scala",
+        "Kubernetes",
+        "Docker",
+        "Terraform",
+        "PostgreSQL",
+        "Kafka",
+        "SQL"
+      ],
+      "degree_required": false,
+      "min_years_experience": 1
+    },
+    {
+      "id": "79e27507b64b5ea4",
+      "kind": "job",
+      "company": "SpaceX",
+      "title": "Full Stack Engineer (Application Software)",
+      "location": "Redmond, WA",
+      "level": "other",
+      "region": "north_america",
+      "role_type": "full_stack",
+      "date": "7d",
+      "posted_at": "2026-12-12",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8701392002?gh_jid=8701392002",
+      "source": "greenhouse:spacex",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
+      "tech_tags": [
+        "React",
+        "Angular",
+        "JavaScript",
+        "Python",
+        "Java",
+        "Go",
+        "C#",
+        ".NET",
+        "Scala",
+        "Kubernetes",
+        "Docker",
+        "Terraform",
+        "PostgreSQL",
+        "Kafka",
+        "SQL"
+      ],
+      "degree_required": false,
+      "min_years_experience": 1
+    },
+    {
       "id": "affa998995103e79",
       "kind": "job",
       "company": "SpaceX",
@@ -23360,17 +23000,17 @@
       "min_years_experience": 1
     },
     {
-      "id": "51b38a2314d008e3",
+      "id": "9612a53a91df1cb9",
       "kind": "job",
       "company": "SpaceX",
       "title": "Full Stack Software Engineer",
-      "location": "Hawthorne, CA",
+      "location": "Starbase, TX",
       "level": "other",
       "region": "unknown",
       "role_type": "full_stack",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8784864002?gh_jid=8784864002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8837547002?gh_jid=8837547002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -23394,17 +23034,17 @@
       "min_years_experience": 1
     },
     {
-      "id": "9612a53a91df1cb9",
+      "id": "51b38a2314d008e3",
       "kind": "job",
       "company": "SpaceX",
       "title": "Full Stack Software Engineer",
-      "location": "Starbase, TX",
+      "location": "Hawthorne, CA",
       "level": "other",
       "region": "unknown",
       "role_type": "full_stack",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8837547002?gh_jid=8837547002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8784864002?gh_jid=8784864002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -23834,17 +23474,17 @@
       "min_years_experience": 1
     },
     {
-      "id": "b54c8d2eecde91dc",
+      "id": "88eb572da872e5d8",
       "kind": "job",
       "company": "SpaceX",
       "title": "Full Stack Software Engineer, Internal Systems",
-      "location": "Memphis, TN",
+      "location": "Cape Canaveral, FL",
       "level": "other",
       "region": "unknown",
       "role_type": "full_stack",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8686286002?gh_jid=8686286002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8741940002?gh_jid=8741940002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -23868,17 +23508,17 @@
       "min_years_experience": 1
     },
     {
-      "id": "88eb572da872e5d8",
+      "id": "b54c8d2eecde91dc",
       "kind": "job",
       "company": "SpaceX",
       "title": "Full Stack Software Engineer, Internal Systems",
-      "location": "Cape Canaveral, FL",
+      "location": "Memphis, TN",
       "level": "other",
       "region": "unknown",
       "role_type": "full_stack",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8741940002?gh_jid=8741940002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8686286002?gh_jid=8686286002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -24146,26 +23786,6 @@
       "min_years_experience": 4
     },
     {
-      "id": "196cf8ed0ae03d25",
-      "kind": "job",
-      "company": "SpaceX",
-      "title": "Global Supply Manager (Network Infrastructure)",
-      "location": "Bastrop, TX",
-      "level": "mid_level",
-      "region": "unknown",
-      "role_type": "infrastructure",
-      "date": "7d",
-      "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8949120002?gh_jid=8949120002",
-      "source": "greenhouse:spacex",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
-      "tech_tags": [
-        "SQL"
-      ],
-      "degree_required": false,
-      "min_years_experience": 4
-    },
-    {
       "id": "c80820f40dce29c9",
       "kind": "job",
       "company": "SpaceX",
@@ -24177,6 +23797,26 @@
       "date": "7d",
       "posted_at": "2026-12-12",
       "url": "https://boards.greenhouse.io/spacex/jobs/8949128002?gh_jid=8949128002",
+      "source": "greenhouse:spacex",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
+      "tech_tags": [
+        "SQL"
+      ],
+      "degree_required": false,
+      "min_years_experience": 4
+    },
+    {
+      "id": "196cf8ed0ae03d25",
+      "kind": "job",
+      "company": "SpaceX",
+      "title": "Global Supply Manager (Network Infrastructure)",
+      "location": "Bastrop, TX",
+      "level": "mid_level",
+      "region": "unknown",
+      "role_type": "infrastructure",
+      "date": "7d",
+      "posted_at": "2026-12-12",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8949120002?gh_jid=8949120002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -24389,31 +24029,6 @@
       "min_years_experience": 2
     },
     {
-      "id": "68e371e9c8f1af20",
-      "kind": "job",
-      "company": "SpaceX",
-      "title": "Infrastructure Engineer (Starlink)",
-      "location": "Redmond, WA",
-      "level": "other",
-      "region": "north_america",
-      "role_type": "infrastructure",
-      "date": "7d",
-      "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8966181002?gh_jid=8966181002",
-      "source": "greenhouse:spacex",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
-      "tech_tags": [
-        "Python",
-        "Java",
-        "C#",
-        "Scala",
-        "Kubernetes",
-        "Terraform"
-      ],
-      "degree_required": false,
-      "min_years_experience": 1
-    },
-    {
       "id": "c09c0cdd31391bc1",
       "kind": "job",
       "company": "SpaceX",
@@ -24450,6 +24065,31 @@
       "date": "7d",
       "posted_at": "2026-12-12",
       "url": "https://boards.greenhouse.io/spacex/jobs/8966177002?gh_jid=8966177002",
+      "source": "greenhouse:spacex",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
+      "tech_tags": [
+        "Python",
+        "Java",
+        "C#",
+        "Scala",
+        "Kubernetes",
+        "Terraform"
+      ],
+      "degree_required": false,
+      "min_years_experience": 1
+    },
+    {
+      "id": "68e371e9c8f1af20",
+      "kind": "job",
+      "company": "SpaceX",
+      "title": "Infrastructure Engineer (Starlink)",
+      "location": "Redmond, WA",
+      "level": "other",
+      "region": "north_america",
+      "role_type": "infrastructure",
+      "date": "7d",
+      "posted_at": "2026-12-12",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8966181002?gh_jid=8966181002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -24502,6 +24142,23 @@
       "min_years_experience": 5
     },
     {
+      "id": "2f6f7229a2c81c7b",
+      "kind": "job",
+      "company": "SpaceX",
+      "title": "IT Network Infrastructure Engineer, Outside Plant",
+      "location": "College Station, TX",
+      "level": "other",
+      "region": "unknown",
+      "role_type": "infrastructure",
+      "date": "7d",
+      "posted_at": "2026-12-12",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8932628002?gh_jid=8932628002",
+      "source": "greenhouse:spacex",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
+      "degree_required": false,
+      "min_years_experience": 2
+    },
+    {
       "id": "82ba88c8497dccb1",
       "kind": "job",
       "company": "SpaceX",
@@ -24519,21 +24176,20 @@
       "min_years_experience": 2
     },
     {
-      "id": "2f6f7229a2c81c7b",
+      "id": "1b0b7c7f8a74dabc",
       "kind": "job",
       "company": "SpaceX",
-      "title": "IT Network Infrastructure Engineer, Outside Plant",
-      "location": "College Station, TX",
+      "title": "IT Network Infrastructure Specialist",
+      "location": "Cape Canaveral, FL",
       "level": "other",
       "region": "unknown",
       "role_type": "infrastructure",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8932628002?gh_jid=8932628002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8948810002?gh_jid=8948810002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
-      "degree_required": false,
-      "min_years_experience": 2
+      "min_years_experience": 3
     },
     {
       "id": "1e8ed3a13913879b",
@@ -24552,20 +24208,20 @@
       "min_years_experience": 3
     },
     {
-      "id": "1b0b7c7f8a74dabc",
+      "id": "4baf8dd30fece42f",
       "kind": "job",
       "company": "SpaceX",
-      "title": "IT Network Infrastructure Specialist",
-      "location": "Cape Canaveral, FL",
+      "title": "IT Network Infrastructure Technician",
+      "location": "Redmond, WA",
       "level": "other",
-      "region": "unknown",
+      "region": "north_america",
       "role_type": "infrastructure",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8948810002?gh_jid=8948810002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8827863002?gh_jid=8827863002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
-      "min_years_experience": 3
+      "min_years_experience": 2
     },
     {
       "id": "d9a56eebb145ac51",
@@ -24595,22 +24251,6 @@
       "date": "7d",
       "posted_at": "2026-12-12",
       "url": "https://boards.greenhouse.io/spacex/jobs/8959118002?gh_jid=8959118002",
-      "source": "greenhouse:spacex",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
-      "min_years_experience": 2
-    },
-    {
-      "id": "4baf8dd30fece42f",
-      "kind": "job",
-      "company": "SpaceX",
-      "title": "IT Network Infrastructure Technician",
-      "location": "Redmond, WA",
-      "level": "other",
-      "region": "north_america",
-      "role_type": "infrastructure",
-      "date": "7d",
-      "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8827863002?gh_jid=8827863002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "min_years_experience": 2
@@ -24716,7 +24356,7 @@
       "min_years_experience": 5
     },
     {
-      "id": "87b90432d958da94",
+      "id": "b1a53a9eec807e2e",
       "kind": "job",
       "company": "SpaceX",
       "title": "Lead Software Engineer (Full Stack) - Build Reliability",
@@ -24726,7 +24366,7 @@
       "role_type": "full_stack",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8555708002?gh_jid=8555708002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8955900002?gh_jid=8955900002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -24744,7 +24384,7 @@
       "min_years_experience": 7
     },
     {
-      "id": "b1a53a9eec807e2e",
+      "id": "87b90432d958da94",
       "kind": "job",
       "company": "SpaceX",
       "title": "Lead Software Engineer (Full Stack) - Build Reliability",
@@ -24754,7 +24394,7 @@
       "role_type": "full_stack",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8955900002?gh_jid=8955900002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8555708002?gh_jid=8555708002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -25004,6 +24644,23 @@
       "min_years_experience": 1
     },
     {
+      "id": "b528614659014776",
+      "kind": "job",
+      "company": "SpaceX",
+      "title": "Network Engineer, AI Infrastructure (Starshield)",
+      "location": "Hawthorne, CA",
+      "level": "other",
+      "region": "unknown",
+      "role_type": "infrastructure",
+      "date": "7d",
+      "posted_at": "2026-12-12",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8808150002?gh_jid=8808150002",
+      "source": "greenhouse:spacex",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
+      "degree_required": false,
+      "min_years_experience": 1
+    },
+    {
       "id": "38c91e7ce610a480",
       "kind": "job",
       "company": "SpaceX",
@@ -25032,23 +24689,6 @@
       "date": "7d",
       "posted_at": "2026-12-12",
       "url": "https://boards.greenhouse.io/spacex/jobs/8808184002?gh_jid=8808184002",
-      "source": "greenhouse:spacex",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
-      "degree_required": false,
-      "min_years_experience": 1
-    },
-    {
-      "id": "b528614659014776",
-      "kind": "job",
-      "company": "SpaceX",
-      "title": "Network Engineer, AI Infrastructure (Starshield)",
-      "location": "Hawthorne, CA",
-      "level": "other",
-      "region": "unknown",
-      "role_type": "infrastructure",
-      "date": "7d",
-      "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8808150002?gh_jid=8808150002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "degree_required": false,
@@ -25454,27 +25094,6 @@
       "min_years_experience": 10
     },
     {
-      "id": "43bfa86ce892517d",
-      "kind": "job",
-      "company": "SpaceX",
-      "title": "Principal Software Engineer, CDN (Starlink)",
-      "location": "Hawthorne, CA",
-      "level": "mid_level",
-      "region": "unknown",
-      "role_type": "software_engineer",
-      "date": "7d",
-      "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8940270002?gh_jid=8940270002",
-      "source": "greenhouse:spacex",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
-      "tech_tags": [
-        "Rust",
-        "C++"
-      ],
-      "degree_required": false,
-      "min_years_experience": 10
-    },
-    {
       "id": "1643f49878d26392",
       "kind": "job",
       "company": "SpaceX",
@@ -25486,6 +25105,27 @@
       "date": "7d",
       "posted_at": "2026-12-12",
       "url": "https://boards.greenhouse.io/spacex/jobs/8940257002?gh_jid=8940257002",
+      "source": "greenhouse:spacex",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
+      "tech_tags": [
+        "Rust",
+        "C++"
+      ],
+      "degree_required": false,
+      "min_years_experience": 10
+    },
+    {
+      "id": "43bfa86ce892517d",
+      "kind": "job",
+      "company": "SpaceX",
+      "title": "Principal Software Engineer, CDN (Starlink)",
+      "location": "Hawthorne, CA",
+      "level": "mid_level",
+      "region": "unknown",
+      "role_type": "software_engineer",
+      "date": "7d",
+      "posted_at": "2026-12-12",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8940270002?gh_jid=8940270002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -25723,27 +25363,6 @@
       "min_years_experience": 1
     },
     {
-      "id": "1acb4243b8ccb982",
-      "kind": "job",
-      "company": "SpaceX",
-      "title": "Satellite Policy Manager (Starlink Mobile)",
-      "location": "Redmond, WA",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "mobile",
-      "date": "7d",
-      "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8691166002?gh_jid=8691166002",
-      "source": "greenhouse:spacex",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
-      "min_years_experience": 3,
-      "languages_required": [
-        "French",
-        "Portuguese",
-        "Spanish"
-      ]
-    },
-    {
       "id": "41371ed4dbb9755a",
       "kind": "job",
       "company": "SpaceX",
@@ -25755,6 +25374,27 @@
       "date": "7d",
       "posted_at": "2026-12-12",
       "url": "https://boards.greenhouse.io/spacex/jobs/8691128002?gh_jid=8691128002",
+      "source": "greenhouse:spacex",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
+      "min_years_experience": 3,
+      "languages_required": [
+        "French",
+        "Portuguese",
+        "Spanish"
+      ]
+    },
+    {
+      "id": "1acb4243b8ccb982",
+      "kind": "job",
+      "company": "SpaceX",
+      "title": "Satellite Policy Manager (Starlink Mobile)",
+      "location": "Redmond, WA",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "mobile",
+      "date": "7d",
+      "posted_at": "2026-12-12",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8691166002?gh_jid=8691166002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "min_years_experience": 3,
@@ -25978,17 +25618,17 @@
       "min_years_experience": 1
     },
     {
-      "id": "77b39b42611634b2",
+      "id": "da9235b7a51c03c8",
       "kind": "job",
       "company": "SpaceX",
       "title": "Site Reliability Engineer (Starlink)",
-      "location": "Palo Alto, CA",
+      "location": "Redmond, WA",
       "level": "other",
       "region": "north_america",
       "role_type": "infrastructure",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8932368002?gh_jid=8932368002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8932369002?gh_jid=8932369002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -26003,17 +25643,17 @@
       "min_years_experience": 1
     },
     {
-      "id": "da9235b7a51c03c8",
+      "id": "77b39b42611634b2",
       "kind": "job",
       "company": "SpaceX",
       "title": "Site Reliability Engineer (Starlink)",
-      "location": "Redmond, WA",
+      "location": "Palo Alto, CA",
       "level": "other",
       "region": "north_america",
       "role_type": "infrastructure",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8932369002?gh_jid=8932369002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8932368002?gh_jid=8932368002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -26072,17 +25712,17 @@
       "min_years_experience": 1
     },
     {
-      "id": "8d246669d62c7a2d",
+      "id": "d6a3bc929154b3ea",
       "kind": "job",
       "company": "SpaceX",
       "title": "Site Reliability Engineer, AI Infrastructure (Starshield)",
-      "location": "Redmond, WA",
+      "location": "Hawthorne, CA",
       "level": "other",
-      "region": "north_america",
+      "region": "unknown",
       "role_type": "infrastructure",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8807795002?gh_jid=8807795002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8807493002?gh_jid=8807493002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -26118,17 +25758,17 @@
       "min_years_experience": 1
     },
     {
-      "id": "d6a3bc929154b3ea",
+      "id": "8d246669d62c7a2d",
       "kind": "job",
       "company": "SpaceX",
       "title": "Site Reliability Engineer, AI Infrastructure (Starshield)",
-      "location": "Hawthorne, CA",
+      "location": "Redmond, WA",
       "level": "other",
-      "region": "unknown",
+      "region": "north_america",
       "role_type": "infrastructure",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8807493002?gh_jid=8807493002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8807795002?gh_jid=8807795002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -26254,31 +25894,6 @@
       "min_years_experience": 1
     },
     {
-      "id": "d20ee3c6e5769d87",
-      "kind": "job",
-      "company": "SpaceX",
-      "title": "Site Reliability Engineer, Observability (Starlink)",
-      "location": "Hawthorne, CA",
-      "level": "other",
-      "region": "unknown",
-      "role_type": "infrastructure",
-      "date": "7d",
-      "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8959018002?gh_jid=8959018002",
-      "source": "greenhouse:spacex",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
-      "tech_tags": [
-        "Python",
-        "Go",
-        "C++",
-        "Kubernetes",
-        "Docker",
-        "Terraform"
-      ],
-      "degree_required": false,
-      "min_years_experience": 1
-    },
-    {
       "id": "81c775ce82d5aed4",
       "kind": "job",
       "company": "SpaceX",
@@ -26354,6 +25969,31 @@
       "min_years_experience": 1
     },
     {
+      "id": "d20ee3c6e5769d87",
+      "kind": "job",
+      "company": "SpaceX",
+      "title": "Site Reliability Engineer, Observability (Starlink)",
+      "location": "Hawthorne, CA",
+      "level": "other",
+      "region": "unknown",
+      "role_type": "infrastructure",
+      "date": "7d",
+      "posted_at": "2026-12-12",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8959018002?gh_jid=8959018002",
+      "source": "greenhouse:spacex",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
+      "tech_tags": [
+        "Python",
+        "Go",
+        "C++",
+        "Kubernetes",
+        "Docker",
+        "Terraform"
+      ],
+      "degree_required": false,
+      "min_years_experience": 1
+    },
+    {
       "id": "9c1338bddec024f1",
       "kind": "job",
       "company": "SpaceX",
@@ -26395,6 +26035,26 @@
       ]
     },
     {
+      "id": "58ef9297279800b9",
+      "kind": "job",
+      "company": "SpaceX",
+      "title": "Software Engineer",
+      "location": "McGregor, TX",
+      "level": "other",
+      "region": "unknown",
+      "role_type": "software_engineer",
+      "date": "7d",
+      "posted_at": "2026-12-12",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8563110002?gh_jid=8563110002",
+      "source": "greenhouse:spacex",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
+      "tech_tags": [
+        "Python",
+        "C++"
+      ],
+      "min_years_experience": 1
+    },
+    {
       "id": "efb60e5b002ff08a",
       "kind": "job",
       "company": "SpaceX",
@@ -26426,26 +26086,6 @@
         "SQL"
       ],
       "degree_required": false,
-      "min_years_experience": 1
-    },
-    {
-      "id": "58ef9297279800b9",
-      "kind": "job",
-      "company": "SpaceX",
-      "title": "Software Engineer",
-      "location": "McGregor, TX",
-      "level": "other",
-      "region": "unknown",
-      "role_type": "software_engineer",
-      "date": "7d",
-      "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8563110002?gh_jid=8563110002",
-      "source": "greenhouse:spacex",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
-      "tech_tags": [
-        "Python",
-        "C++"
-      ],
       "min_years_experience": 1
     },
     {
@@ -26835,17 +26475,17 @@
       "min_years_experience": 2
     },
     {
-      "id": "a92c8bec8319bf1c",
+      "id": "720e4f66f8333c60",
       "kind": "job",
       "company": "SpaceX",
       "title": "Software Engineer (Starship)",
-      "location": "Hawthorne, CA",
+      "location": "Bastrop, TX",
       "level": "other",
       "region": "unknown",
       "role_type": "software_engineer",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8937029002?gh_jid=8937029002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8949363002?gh_jid=8949363002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -26858,17 +26498,17 @@
       "min_years_experience": 1
     },
     {
-      "id": "720e4f66f8333c60",
+      "id": "a92c8bec8319bf1c",
       "kind": "job",
       "company": "SpaceX",
       "title": "Software Engineer (Starship)",
-      "location": "Bastrop, TX",
+      "location": "Hawthorne, CA",
       "level": "other",
       "region": "unknown",
       "role_type": "software_engineer",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8949363002?gh_jid=8949363002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8937029002?gh_jid=8937029002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -26985,17 +26625,17 @@
       }
     },
     {
-      "id": "2692db58523c2a84",
+      "id": "18fe24531577e1cb",
       "kind": "job",
       "company": "SpaceX",
       "title": "Software Engineer, AI Infrastructure (Starshield)",
-      "location": "Redmond, WA",
+      "location": "Washington, DC",
       "level": "other",
       "region": "north_america",
       "role_type": "infrastructure",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8861902002?gh_jid=8861902002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8861901002?gh_jid=8861901002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -27031,17 +26671,17 @@
       "min_years_experience": 1
     },
     {
-      "id": "78d124c2cbe67835",
+      "id": "2692db58523c2a84",
       "kind": "job",
       "company": "SpaceX",
       "title": "Software Engineer, AI Infrastructure (Starshield)",
-      "location": "Hawthorne, CA",
+      "location": "Redmond, WA",
       "level": "other",
-      "region": "unknown",
+      "region": "north_america",
       "role_type": "infrastructure",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8861900002?gh_jid=8861900002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8861902002?gh_jid=8861902002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -27054,17 +26694,17 @@
       "min_years_experience": 1
     },
     {
-      "id": "18fe24531577e1cb",
+      "id": "78d124c2cbe67835",
       "kind": "job",
       "company": "SpaceX",
       "title": "Software Engineer, AI Infrastructure (Starshield)",
-      "location": "Washington, DC",
+      "location": "Hawthorne, CA",
       "level": "other",
-      "region": "north_america",
+      "region": "unknown",
       "role_type": "infrastructure",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8861901002?gh_jid=8861901002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8861900002?gh_jid=8861900002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -27210,26 +26850,6 @@
       "min_years_experience": 1
     },
     {
-      "id": "d8f9c795394cd6b1",
-      "kind": "job",
-      "company": "SpaceX",
-      "title": "Software Engineer, Beam Planning (Starlink)",
-      "location": "Palo Alto, CA",
-      "level": "other",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "7d",
-      "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8962750002?gh_jid=8962750002",
-      "source": "greenhouse:spacex",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
-      "tech_tags": [
-        "C++"
-      ],
-      "degree_required": false,
-      "min_years_experience": 2
-    },
-    {
       "id": "55aa9d83171a84ec",
       "kind": "job",
       "company": "SpaceX",
@@ -27241,6 +26861,26 @@
       "date": "7d",
       "posted_at": "2026-12-12",
       "url": "https://boards.greenhouse.io/spacex/jobs/8962728002?gh_jid=8962728002",
+      "source": "greenhouse:spacex",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
+      "tech_tags": [
+        "C++"
+      ],
+      "degree_required": false,
+      "min_years_experience": 2
+    },
+    {
+      "id": "d8f9c795394cd6b1",
+      "kind": "job",
+      "company": "SpaceX",
+      "title": "Software Engineer, Beam Planning (Starlink)",
+      "location": "Palo Alto, CA",
+      "level": "other",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "7d",
+      "posted_at": "2026-12-12",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8962750002?gh_jid=8962750002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -27308,26 +26948,6 @@
       "min_years_experience": 1
     },
     {
-      "id": "b7fcf8be3c5f888b",
-      "kind": "job",
-      "company": "SpaceX",
-      "title": "Software Engineer, C++ (Starlink)",
-      "location": "Redmond, WA",
-      "level": "other",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "7d",
-      "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8938572002?gh_jid=8938572002",
-      "source": "greenhouse:spacex",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
-      "tech_tags": [
-        "C++"
-      ],
-      "degree_required": false,
-      "min_years_experience": 2
-    },
-    {
       "id": "07753ac5a1fd63d4",
       "kind": "job",
       "company": "SpaceX",
@@ -27339,6 +26959,26 @@
       "date": "7d",
       "posted_at": "2026-12-12",
       "url": "https://boards.greenhouse.io/spacex/jobs/8938571002?gh_jid=8938571002",
+      "source": "greenhouse:spacex",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
+      "tech_tags": [
+        "C++"
+      ],
+      "degree_required": false,
+      "min_years_experience": 2
+    },
+    {
+      "id": "b7fcf8be3c5f888b",
+      "kind": "job",
+      "company": "SpaceX",
+      "title": "Software Engineer, C++ (Starlink)",
+      "location": "Redmond, WA",
+      "level": "other",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "7d",
+      "posted_at": "2026-12-12",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8938572002?gh_jid=8938572002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -27392,17 +27032,17 @@
       ]
     },
     {
-      "id": "916d234ace4c8090",
+      "id": "afdce5adf7c5daee",
       "kind": "job",
       "company": "SpaceX",
       "title": "Software Engineer, CDN (Starlink)",
-      "location": "Palo Alto, CA",
+      "location": "Hawthorne, CA",
       "level": "other",
-      "region": "north_america",
+      "region": "unknown",
       "role_type": "software_engineer",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8656579002?gh_jid=8656579002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8756159002?gh_jid=8756159002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -27434,17 +27074,17 @@
       "min_years_experience": 2
     },
     {
-      "id": "afdce5adf7c5daee",
+      "id": "916d234ace4c8090",
       "kind": "job",
       "company": "SpaceX",
       "title": "Software Engineer, CDN (Starlink)",
-      "location": "Hawthorne, CA",
+      "location": "Palo Alto, CA",
       "level": "other",
-      "region": "unknown",
+      "region": "north_america",
       "role_type": "software_engineer",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8756159002?gh_jid=8756159002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8656579002?gh_jid=8656579002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -27762,46 +27402,6 @@
       "min_years_experience": 2
     },
     {
-      "id": "684346d59bcf2e71",
-      "kind": "job",
-      "company": "SpaceX",
-      "title": "Software Engineer, Flight Software (Starship)",
-      "location": "Cape Canaveral, FL",
-      "level": "other",
-      "region": "unknown",
-      "role_type": "software_engineer",
-      "date": "7d",
-      "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8963079002?gh_jid=8963079002",
-      "source": "greenhouse:spacex",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
-      "tech_tags": [
-        "Rust",
-        "C++"
-      ],
-      "degree_required": false
-    },
-    {
-      "id": "9cb6513634d6d55e",
-      "kind": "job",
-      "company": "SpaceX",
-      "title": "Software Engineer, Flight Software (Starship)",
-      "location": "Starbase, TX",
-      "level": "other",
-      "region": "unknown",
-      "role_type": "software_engineer",
-      "date": "7d",
-      "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8562284002?gh_jid=8562284002",
-      "source": "greenhouse:spacex",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
-      "tech_tags": [
-        "Rust",
-        "C++"
-      ],
-      "degree_required": false
-    },
-    {
       "id": "857c55f120382eea",
       "kind": "job",
       "company": "SpaceX",
@@ -27842,6 +27442,26 @@
       "degree_required": false
     },
     {
+      "id": "684346d59bcf2e71",
+      "kind": "job",
+      "company": "SpaceX",
+      "title": "Software Engineer, Flight Software (Starship)",
+      "location": "Cape Canaveral, FL",
+      "level": "other",
+      "region": "unknown",
+      "role_type": "software_engineer",
+      "date": "7d",
+      "posted_at": "2026-12-12",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8963079002?gh_jid=8963079002",
+      "source": "greenhouse:spacex",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
+      "tech_tags": [
+        "Rust",
+        "C++"
+      ],
+      "degree_required": false
+    },
+    {
       "id": "3b606dd8d07348ed",
       "kind": "job",
       "company": "SpaceX",
@@ -27853,6 +27473,26 @@
       "date": "7d",
       "posted_at": "2026-12-12",
       "url": "https://boards.greenhouse.io/spacex/jobs/8802854002?gh_jid=8802854002",
+      "source": "greenhouse:spacex",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
+      "tech_tags": [
+        "Rust",
+        "C++"
+      ],
+      "degree_required": false
+    },
+    {
+      "id": "9cb6513634d6d55e",
+      "kind": "job",
+      "company": "SpaceX",
+      "title": "Software Engineer, Flight Software (Starship)",
+      "location": "Starbase, TX",
+      "level": "other",
+      "region": "unknown",
+      "role_type": "software_engineer",
+      "date": "7d",
+      "posted_at": "2026-12-12",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8562284002?gh_jid=8562284002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -28260,26 +27900,6 @@
       "min_years_experience": 2
     },
     {
-      "id": "f8d44c2263ff2e22",
-      "kind": "job",
-      "company": "SpaceX",
-      "title": "Software Engineer, Linux Kernel (Starlink)",
-      "location": "Redmond, WA",
-      "level": "other",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "7d",
-      "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8852114002?gh_jid=8852114002",
-      "source": "greenhouse:spacex",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
-      "tech_tags": [
-        "C++"
-      ],
-      "degree_required": false,
-      "min_years_experience": 2
-    },
-    {
       "id": "57fb5d15457994ed",
       "kind": "job",
       "company": "SpaceX",
@@ -28291,6 +27911,26 @@
       "date": "7d",
       "posted_at": "2026-12-12",
       "url": "https://boards.greenhouse.io/spacex/jobs/8852119002?gh_jid=8852119002",
+      "source": "greenhouse:spacex",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
+      "tech_tags": [
+        "C++"
+      ],
+      "degree_required": false,
+      "min_years_experience": 2
+    },
+    {
+      "id": "f8d44c2263ff2e22",
+      "kind": "job",
+      "company": "SpaceX",
+      "title": "Software Engineer, Linux Kernel (Starlink)",
+      "location": "Redmond, WA",
+      "level": "other",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "7d",
+      "posted_at": "2026-12-12",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8852114002?gh_jid=8852114002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -28433,17 +28073,17 @@
       }
     },
     {
-      "id": "78d84002694d333b",
+      "id": "5aff9182baa1a66c",
       "kind": "job",
       "company": "SpaceX",
       "title": "Software Engineer, Network (C++)",
-      "location": "Palo Alto, CA",
+      "location": "Seattle, WA",
       "level": "other",
       "region": "north_america",
       "role_type": "software_engineer",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8946079002?gh_jid=8946079002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8955825002?gh_jid=8955825002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -28458,17 +28098,17 @@
       }
     },
     {
-      "id": "5aff9182baa1a66c",
+      "id": "78d84002694d333b",
       "kind": "job",
       "company": "SpaceX",
       "title": "Software Engineer, Network (C++)",
-      "location": "Seattle, WA",
+      "location": "Palo Alto, CA",
       "level": "other",
       "region": "north_america",
       "role_type": "software_engineer",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8955825002?gh_jid=8955825002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946079002?gh_jid=8946079002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -28882,28 +28522,6 @@
       "min_years_experience": 1
     },
     {
-      "id": "3d08823b5e9a59e2",
-      "kind": "job",
-      "company": "SpaceX",
-      "title": "Software Engineer, Telemetry - Top Secret Clearance (Starlink)",
-      "location": "Hawthorne, CA",
-      "level": "other",
-      "region": "unknown",
-      "role_type": "software_engineer",
-      "date": "7d",
-      "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8656274002?gh_jid=8656274002",
-      "source": "greenhouse:spacex",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "C#",
-        "Kubernetes"
-      ],
-      "degree_required": false,
-      "min_years_experience": 1
-    },
-    {
       "id": "a44f29e37653ea88",
       "kind": "job",
       "company": "SpaceX",
@@ -28915,6 +28533,28 @@
       "date": "7d",
       "posted_at": "2026-12-12",
       "url": "https://boards.greenhouse.io/spacex/jobs/8918317002?gh_jid=8918317002",
+      "source": "greenhouse:spacex",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "C#",
+        "Kubernetes"
+      ],
+      "degree_required": false,
+      "min_years_experience": 1
+    },
+    {
+      "id": "3d08823b5e9a59e2",
+      "kind": "job",
+      "company": "SpaceX",
+      "title": "Software Engineer, Telemetry - Top Secret Clearance (Starlink)",
+      "location": "Hawthorne, CA",
+      "level": "other",
+      "region": "unknown",
+      "role_type": "software_engineer",
+      "date": "7d",
+      "posted_at": "2026-12-12",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8656274002?gh_jid=8656274002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -29004,17 +28644,17 @@
       ]
     },
     {
-      "id": "cb8bdfffe61c8055",
+      "id": "e778a3cf9e3a2288",
       "kind": "job",
       "company": "SpaceX",
       "title": "Software Engineer, Training/Inference (C++)",
-      "location": "Palo Alto, CA",
+      "location": "Seattle, WA",
       "level": "other",
       "region": "north_america",
       "role_type": "software_engineer",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8946228002?gh_jid=8946228002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8955832002?gh_jid=8955832002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -29030,17 +28670,17 @@
       }
     },
     {
-      "id": "e778a3cf9e3a2288",
+      "id": "cb8bdfffe61c8055",
       "kind": "job",
       "company": "SpaceX",
       "title": "Software Engineer, Training/Inference (C++)",
-      "location": "Seattle, WA",
+      "location": "Palo Alto, CA",
       "level": "other",
       "region": "north_america",
       "role_type": "software_engineer",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8955832002?gh_jid=8955832002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946228002?gh_jid=8946228002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -29104,17 +28744,17 @@
       }
     },
     {
-      "id": "27440c8454c71796",
+      "id": "afeb0f395dab38c9",
       "kind": "job",
       "company": "SpaceX",
       "title": "Software Infrastructure Engineer (Starlink)",
-      "location": "Redmond, WA",
+      "location": "Palo Alto, CA",
       "level": "other",
       "region": "north_america",
       "role_type": "infrastructure",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8573279002?gh_jid=8573279002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8584920002?gh_jid=8584920002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -29128,17 +28768,17 @@
       "min_years_experience": 1
     },
     {
-      "id": "afeb0f395dab38c9",
+      "id": "27440c8454c71796",
       "kind": "job",
       "company": "SpaceX",
       "title": "Software Infrastructure Engineer (Starlink)",
-      "location": "Palo Alto, CA",
+      "location": "Redmond, WA",
       "level": "other",
       "region": "north_america",
       "role_type": "infrastructure",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8584920002?gh_jid=8584920002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8573279002?gh_jid=8573279002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -29172,25 +28812,6 @@
       "min_years_experience": 2
     },
     {
-      "id": "6956132bd1e2e9d6",
-      "kind": "job",
-      "company": "SpaceX",
-      "title": "Sourcing Manager (Compute Infrastructure)",
-      "location": "Austin, TX",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "infrastructure",
-      "date": "7d",
-      "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8949186002?gh_jid=8949186002",
-      "source": "greenhouse:spacex",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
-      "tech_tags": [
-        "SQL"
-      ],
-      "min_years_experience": 3
-    },
-    {
       "id": "6d3025795c021f09",
       "kind": "job",
       "company": "SpaceX",
@@ -29202,6 +28823,25 @@
       "date": "7d",
       "posted_at": "2026-12-12",
       "url": "https://boards.greenhouse.io/spacex/jobs/8949190002?gh_jid=8949190002",
+      "source": "greenhouse:spacex",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
+      "tech_tags": [
+        "SQL"
+      ],
+      "min_years_experience": 3
+    },
+    {
+      "id": "6956132bd1e2e9d6",
+      "kind": "job",
+      "company": "SpaceX",
+      "title": "Sourcing Manager (Compute Infrastructure)",
+      "location": "Austin, TX",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "infrastructure",
+      "date": "7d",
+      "posted_at": "2026-12-12",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8949186002?gh_jid=8949186002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -29284,26 +28924,6 @@
       "min_years_experience": 3
     },
     {
-      "id": "a5bcadd6650fe4d4",
-      "kind": "job",
-      "company": "SpaceX",
-      "title": "Sourcing Specialist (Compute Infrastructure)",
-      "location": "Austin, TX",
-      "level": "other",
-      "region": "north_america",
-      "role_type": "infrastructure",
-      "date": "7d",
-      "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8952158002?gh_jid=8952158002",
-      "source": "greenhouse:spacex",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
-      "tech_tags": [
-        "SQL"
-      ],
-      "degree_required": false,
-      "min_years_experience": 1
-    },
-    {
       "id": "d975227974c95616",
       "kind": "job",
       "company": "SpaceX",
@@ -29315,6 +28935,26 @@
       "date": "7d",
       "posted_at": "2026-12-12",
       "url": "https://boards.greenhouse.io/spacex/jobs/8949110002?gh_jid=8949110002",
+      "source": "greenhouse:spacex",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
+      "tech_tags": [
+        "SQL"
+      ],
+      "degree_required": false,
+      "min_years_experience": 1
+    },
+    {
+      "id": "a5bcadd6650fe4d4",
+      "kind": "job",
+      "company": "SpaceX",
+      "title": "Sourcing Specialist (Compute Infrastructure)",
+      "location": "Austin, TX",
+      "level": "other",
+      "region": "north_america",
+      "role_type": "infrastructure",
+      "date": "7d",
+      "posted_at": "2026-12-12",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8952158002?gh_jid=8952158002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -29441,17 +29081,17 @@
       "min_years_experience": 2
     },
     {
-      "id": "0877ec3c09730683",
+      "id": "17e2160628584830",
       "kind": "job",
       "company": "SpaceX",
       "title": "Sr. Application Software Engineer",
-      "location": "Hawthorne, CA",
+      "location": "Starbase, TX",
       "level": "mid_level",
       "region": "unknown",
       "role_type": "software_engineer",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8594168002?gh_jid=8594168002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8611181002?gh_jid=8611181002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -29475,17 +29115,17 @@
       "min_years_experience": 1
     },
     {
-      "id": "17e2160628584830",
+      "id": "0877ec3c09730683",
       "kind": "job",
       "company": "SpaceX",
       "title": "Sr. Application Software Engineer",
-      "location": "Starbase, TX",
+      "location": "Hawthorne, CA",
       "level": "mid_level",
       "region": "unknown",
       "role_type": "software_engineer",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8611181002?gh_jid=8611181002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8594168002?gh_jid=8594168002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -29631,22 +29271,6 @@
       "min_years_experience": 3
     },
     {
-      "id": "e722b375121a1829",
-      "kind": "job",
-      "company": "SpaceX",
-      "title": "Sr. Counsel, Datacenter Development & Infrastructure",
-      "location": "Starbase, TX",
-      "level": "mid_level",
-      "region": "unknown",
-      "role_type": "infrastructure",
-      "date": "7d",
-      "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8975368002?gh_jid=8975368002",
-      "source": "greenhouse:spacex",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
-      "min_years_experience": 7
-    },
-    {
       "id": "f953c6324b62a7d1",
       "kind": "job",
       "company": "SpaceX",
@@ -29695,6 +29319,22 @@
       "min_years_experience": 7
     },
     {
+      "id": "e722b375121a1829",
+      "kind": "job",
+      "company": "SpaceX",
+      "title": "Sr. Counsel, Datacenter Development & Infrastructure",
+      "location": "Starbase, TX",
+      "level": "mid_level",
+      "region": "unknown",
+      "role_type": "infrastructure",
+      "date": "7d",
+      "posted_at": "2026-12-12",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8975368002?gh_jid=8975368002",
+      "source": "greenhouse:spacex",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
+      "min_years_experience": 7
+    },
+    {
       "id": "fa2a4b3e4a9bc6e0",
       "kind": "job",
       "company": "SpaceX",
@@ -29734,17 +29374,17 @@
       "min_years_experience": 5
     },
     {
-      "id": "a142c924e751afe7",
+      "id": "724040fabcdb9988",
       "kind": "job",
       "company": "SpaceX",
       "title": "Sr. Full Stack Engineer (Application Software)",
-      "location": "Hawthorne, CA",
+      "location": "Starbase, TX",
       "level": "mid_level",
       "region": "unknown",
       "role_type": "full_stack",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8594457002?gh_jid=8594457002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8650986002?gh_jid=8650986002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -29768,17 +29408,17 @@
       "min_years_experience": 1
     },
     {
-      "id": "724040fabcdb9988",
+      "id": "a142c924e751afe7",
       "kind": "job",
       "company": "SpaceX",
       "title": "Sr. Full Stack Engineer (Application Software)",
-      "location": "Starbase, TX",
+      "location": "Hawthorne, CA",
       "level": "mid_level",
       "region": "unknown",
       "role_type": "full_stack",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8650986002?gh_jid=8650986002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8594457002?gh_jid=8594457002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -30304,17 +29944,17 @@
       "min_years_experience": 2
     },
     {
-      "id": "07325a86857097f2",
+      "id": "7db4dccbf8ff9059",
       "kind": "job",
       "company": "SpaceX",
       "title": "Sr. Infrastructure Engineer (Starlink)",
-      "location": "Redmond, WA",
+      "location": "Hawthorne, CA",
       "level": "mid_level",
-      "region": "north_america",
+      "region": "unknown",
       "role_type": "infrastructure",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8966191002?gh_jid=8966191002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8966186002?gh_jid=8966186002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -30354,17 +29994,17 @@
       "min_years_experience": 5
     },
     {
-      "id": "7db4dccbf8ff9059",
+      "id": "07325a86857097f2",
       "kind": "job",
       "company": "SpaceX",
       "title": "Sr. Infrastructure Engineer (Starlink)",
-      "location": "Hawthorne, CA",
+      "location": "Redmond, WA",
       "level": "mid_level",
-      "region": "unknown",
+      "region": "north_america",
       "role_type": "infrastructure",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8966186002?gh_jid=8966186002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8966191002?gh_jid=8966191002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -30457,40 +30097,6 @@
       "min_years_experience": 5
     },
     {
-      "id": "c5ccd13411d0c0a4",
-      "kind": "job",
-      "company": "SpaceX",
-      "title": "Sr. Network Engineer, AI Infrastructure (Starshield)",
-      "location": "Redmond, WA",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "infrastructure",
-      "date": "7d",
-      "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8808194002?gh_jid=8808194002",
-      "source": "greenhouse:spacex",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
-      "degree_required": false,
-      "min_years_experience": 5
-    },
-    {
-      "id": "b064e27921cb8f67",
-      "kind": "job",
-      "company": "SpaceX",
-      "title": "Sr. Network Engineer, AI Infrastructure (Starshield)",
-      "location": "Washington, DC",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "infrastructure",
-      "date": "7d",
-      "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8808192002?gh_jid=8808192002",
-      "source": "greenhouse:spacex",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
-      "degree_required": false,
-      "min_years_experience": 5
-    },
-    {
       "id": "901670cd938fa08f",
       "kind": "job",
       "company": "SpaceX",
@@ -30519,6 +30125,40 @@
       "date": "7d",
       "posted_at": "2026-12-12",
       "url": "https://boards.greenhouse.io/spacex/jobs/8829677002?gh_jid=8829677002",
+      "source": "greenhouse:spacex",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
+      "degree_required": false,
+      "min_years_experience": 5
+    },
+    {
+      "id": "c5ccd13411d0c0a4",
+      "kind": "job",
+      "company": "SpaceX",
+      "title": "Sr. Network Engineer, AI Infrastructure (Starshield)",
+      "location": "Redmond, WA",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "infrastructure",
+      "date": "7d",
+      "posted_at": "2026-12-12",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8808194002?gh_jid=8808194002",
+      "source": "greenhouse:spacex",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
+      "degree_required": false,
+      "min_years_experience": 5
+    },
+    {
+      "id": "b064e27921cb8f67",
+      "kind": "job",
+      "company": "SpaceX",
+      "title": "Sr. Network Engineer, AI Infrastructure (Starshield)",
+      "location": "Washington, DC",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "infrastructure",
+      "date": "7d",
+      "posted_at": "2026-12-12",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8808192002?gh_jid=8808192002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "degree_required": false,
@@ -30780,17 +30420,17 @@
       "min_years_experience": 5
     },
     {
-      "id": "25976c0d6b8b0484",
+      "id": "04227580136711b9",
       "kind": "job",
       "company": "SpaceX",
       "title": "Sr. Site Reliability Engineer (Starlink)",
-      "location": "Redmond, WA",
+      "location": "Palo Alto, CA",
       "level": "mid_level",
       "region": "north_america",
       "role_type": "infrastructure",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8654200002?gh_jid=8654200002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8654199002?gh_jid=8654199002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -30805,17 +30445,17 @@
       "min_years_experience": 5
     },
     {
-      "id": "04227580136711b9",
+      "id": "25976c0d6b8b0484",
       "kind": "job",
       "company": "SpaceX",
       "title": "Sr. Site Reliability Engineer (Starlink)",
-      "location": "Palo Alto, CA",
+      "location": "Redmond, WA",
       "level": "mid_level",
       "region": "north_america",
       "role_type": "infrastructure",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8654199002?gh_jid=8654199002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8654200002?gh_jid=8654200002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -30852,28 +30492,6 @@
       "min_years_experience": 5
     },
     {
-      "id": "16a2a7ed2d936401",
-      "kind": "job",
-      "company": "SpaceX",
-      "title": "Sr. Site Reliability Engineer (Starshield)",
-      "location": "Hawthorne, CA",
-      "level": "mid_level",
-      "region": "unknown",
-      "role_type": "infrastructure",
-      "date": "7d",
-      "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8597497002?gh_jid=8597497002",
-      "source": "greenhouse:spacex",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
-      "tech_tags": [
-        "Python",
-        "Kubernetes",
-        "Terraform"
-      ],
-      "degree_required": false,
-      "min_years_experience": 5
-    },
-    {
       "id": "01ddbb7819c3af28",
       "kind": "job",
       "company": "SpaceX",
@@ -30896,26 +30514,23 @@
       "min_years_experience": 5
     },
     {
-      "id": "bdede97ac59dceba",
+      "id": "16a2a7ed2d936401",
       "kind": "job",
       "company": "SpaceX",
-      "title": "Sr. Site Reliability Engineer - Top Secret Clearance (Starlink)",
-      "location": "Redmond, WA",
+      "title": "Sr. Site Reliability Engineer (Starshield)",
+      "location": "Hawthorne, CA",
       "level": "mid_level",
-      "region": "north_america",
+      "region": "unknown",
       "role_type": "infrastructure",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8701706002?gh_jid=8701706002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8597497002?gh_jid=8597497002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
         "Python",
-        "Java",
-        "C#",
-        "Scala",
         "Kubernetes",
-        "Kafka"
+        "Terraform"
       ],
       "degree_required": false,
       "min_years_experience": 5
@@ -30932,6 +30547,31 @@
       "date": "7d",
       "posted_at": "2026-12-12",
       "url": "https://boards.greenhouse.io/spacex/jobs/8640515002?gh_jid=8640515002",
+      "source": "greenhouse:spacex",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
+      "tech_tags": [
+        "Python",
+        "Java",
+        "C#",
+        "Scala",
+        "Kubernetes",
+        "Kafka"
+      ],
+      "degree_required": false,
+      "min_years_experience": 5
+    },
+    {
+      "id": "bdede97ac59dceba",
+      "kind": "job",
+      "company": "SpaceX",
+      "title": "Sr. Site Reliability Engineer - Top Secret Clearance (Starlink)",
+      "location": "Redmond, WA",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "infrastructure",
+      "date": "7d",
+      "posted_at": "2026-12-12",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8701706002?gh_jid=8701706002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -30969,17 +30609,17 @@
       "min_years_experience": 5
     },
     {
-      "id": "f19e044b4662ed15",
+      "id": "34e4ac194ce9f7e9",
       "kind": "job",
       "company": "SpaceX",
       "title": "Sr. Site Reliability Engineer, AI Infrastructure (Starshield)",
-      "location": "Hawthorne, CA",
+      "location": "Palo Alto, CA",
       "level": "mid_level",
-      "region": "unknown",
+      "region": "north_america",
       "role_type": "infrastructure",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8807816002?gh_jid=8807816002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8829684002?gh_jid=8829684002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -30992,17 +30632,17 @@
       "min_years_experience": 5
     },
     {
-      "id": "34e4ac194ce9f7e9",
+      "id": "f19e044b4662ed15",
       "kind": "job",
       "company": "SpaceX",
       "title": "Sr. Site Reliability Engineer, AI Infrastructure (Starshield)",
-      "location": "Palo Alto, CA",
+      "location": "Hawthorne, CA",
       "level": "mid_level",
-      "region": "north_america",
+      "region": "unknown",
       "role_type": "infrastructure",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8829684002?gh_jid=8829684002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8807816002?gh_jid=8807816002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -31111,17 +30751,17 @@
       "min_years_experience": 5
     },
     {
-      "id": "bf9baede130c2e0e",
+      "id": "584758071176b69c",
       "kind": "job",
       "company": "SpaceX",
       "title": "Sr. Site Reliability Engineer, Observability (Starlink)",
-      "location": "Hawthorne, CA",
+      "location": "Palo Alto, CA",
       "level": "mid_level",
-      "region": "unknown",
+      "region": "north_america",
       "role_type": "infrastructure",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8959057002?gh_jid=8959057002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8959058002?gh_jid=8959058002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -31136,17 +30776,17 @@
       "min_years_experience": 5
     },
     {
-      "id": "584758071176b69c",
+      "id": "bf9baede130c2e0e",
       "kind": "job",
       "company": "SpaceX",
       "title": "Sr. Site Reliability Engineer, Observability (Starlink)",
-      "location": "Palo Alto, CA",
+      "location": "Hawthorne, CA",
       "level": "mid_level",
-      "region": "north_america",
+      "region": "unknown",
       "role_type": "infrastructure",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8959058002?gh_jid=8959058002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8959057002?gh_jid=8959057002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -31210,17 +30850,17 @@
       "min_years_experience": 3
     },
     {
-      "id": "3d31812b3f036849",
+      "id": "9625a1dfddfe9048",
       "kind": "job",
       "company": "SpaceX",
       "title": "Sr. Software Engineer",
-      "location": "Bastrop, TX",
+      "location": "Hawthorne, CA",
       "level": "mid_level",
       "region": "unknown",
       "role_type": "software_engineer",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8928979002?gh_jid=8928979002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8726252002?gh_jid=8726252002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -31244,17 +30884,17 @@
       "min_years_experience": 1
     },
     {
-      "id": "9625a1dfddfe9048",
+      "id": "3d31812b3f036849",
       "kind": "job",
       "company": "SpaceX",
       "title": "Sr. Software Engineer",
-      "location": "Hawthorne, CA",
+      "location": "Bastrop, TX",
       "level": "mid_level",
       "region": "unknown",
       "role_type": "software_engineer",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8726252002?gh_jid=8726252002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8928979002?gh_jid=8928979002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -31382,26 +31022,6 @@
       "min_years_experience": 4
     },
     {
-      "id": "0a9d6068ba2c17e4",
-      "kind": "job",
-      "company": "SpaceX",
-      "title": "Sr. Software Engineer (Starlink Mobile)",
-      "location": "Palo Alto, CA",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "mobile",
-      "date": "7d",
-      "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8935801002?gh_jid=8935801002",
-      "source": "greenhouse:spacex",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
-      "tech_tags": [
-        "C++"
-      ],
-      "degree_required": false,
-      "min_years_experience": 5
-    },
-    {
       "id": "553d88a98983d633",
       "kind": "job",
       "company": "SpaceX",
@@ -31413,6 +31033,26 @@
       "date": "7d",
       "posted_at": "2026-12-12",
       "url": "https://boards.greenhouse.io/spacex/jobs/8935776002?gh_jid=8935776002",
+      "source": "greenhouse:spacex",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
+      "tech_tags": [
+        "C++"
+      ],
+      "degree_required": false,
+      "min_years_experience": 5
+    },
+    {
+      "id": "0a9d6068ba2c17e4",
+      "kind": "job",
+      "company": "SpaceX",
+      "title": "Sr. Software Engineer (Starlink Mobile)",
+      "location": "Palo Alto, CA",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "mobile",
+      "date": "7d",
+      "posted_at": "2026-12-12",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8935801002?gh_jid=8935801002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -31513,40 +31153,17 @@
       }
     },
     {
-      "id": "5d1771222bc0494d",
+      "id": "c30760ac6d394021",
       "kind": "job",
       "company": "SpaceX",
       "title": "Sr. Software Engineer, AI Infrastructure (Starshield)",
-      "location": "Palo Alto, CA",
+      "location": "Redmond, WA",
       "level": "mid_level",
       "region": "north_america",
       "role_type": "infrastructure",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8861768002?gh_jid=8861768002",
-      "source": "greenhouse:spacex",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
-      "tech_tags": [
-        "Python",
-        "C++",
-        "Kubernetes",
-        "Terraform"
-      ],
-      "degree_required": false,
-      "min_years_experience": 5
-    },
-    {
-      "id": "f94597b713c1e942",
-      "kind": "job",
-      "company": "SpaceX",
-      "title": "Sr. Software Engineer, AI Infrastructure (Starshield)",
-      "location": "Washington, DC",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "infrastructure",
-      "date": "7d",
-      "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8861767002?gh_jid=8861767002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8861751002?gh_jid=8861751002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -31582,17 +31199,40 @@
       "min_years_experience": 5
     },
     {
-      "id": "c30760ac6d394021",
+      "id": "5d1771222bc0494d",
       "kind": "job",
       "company": "SpaceX",
       "title": "Sr. Software Engineer, AI Infrastructure (Starshield)",
-      "location": "Redmond, WA",
+      "location": "Palo Alto, CA",
       "level": "mid_level",
       "region": "north_america",
       "role_type": "infrastructure",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8861751002?gh_jid=8861751002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8861768002?gh_jid=8861768002",
+      "source": "greenhouse:spacex",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
+      "tech_tags": [
+        "Python",
+        "C++",
+        "Kubernetes",
+        "Terraform"
+      ],
+      "degree_required": false,
+      "min_years_experience": 5
+    },
+    {
+      "id": "f94597b713c1e942",
+      "kind": "job",
+      "company": "SpaceX",
+      "title": "Sr. Software Engineer, AI Infrastructure (Starshield)",
+      "location": "Washington, DC",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "infrastructure",
+      "date": "7d",
+      "posted_at": "2026-12-12",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8861767002?gh_jid=8861767002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -31684,27 +31324,6 @@
       "min_years_experience": 2
     },
     {
-      "id": "2d0819028817f730",
-      "kind": "job",
-      "company": "SpaceX",
-      "title": "Sr. Software Engineer, CDN (Starlink)",
-      "location": "Hawthorne, CA",
-      "level": "mid_level",
-      "region": "unknown",
-      "role_type": "software_engineer",
-      "date": "7d",
-      "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8940248002?gh_jid=8940248002",
-      "source": "greenhouse:spacex",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
-      "tech_tags": [
-        "Rust",
-        "C++"
-      ],
-      "degree_required": false,
-      "min_years_experience": 5
-    },
-    {
       "id": "b041e57436adad69",
       "kind": "job",
       "company": "SpaceX",
@@ -31737,6 +31356,27 @@
       "date": "7d",
       "posted_at": "2026-12-12",
       "url": "https://boards.greenhouse.io/spacex/jobs/8940244002?gh_jid=8940244002",
+      "source": "greenhouse:spacex",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
+      "tech_tags": [
+        "Rust",
+        "C++"
+      ],
+      "degree_required": false,
+      "min_years_experience": 5
+    },
+    {
+      "id": "2d0819028817f730",
+      "kind": "job",
+      "company": "SpaceX",
+      "title": "Sr. Software Engineer, CDN (Starlink)",
+      "location": "Hawthorne, CA",
+      "level": "mid_level",
+      "region": "unknown",
+      "role_type": "software_engineer",
+      "date": "7d",
+      "posted_at": "2026-12-12",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8940248002?gh_jid=8940248002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -32243,28 +31883,6 @@
       "min_years_experience": 2
     },
     {
-      "id": "f1b2700fd1ec4846",
-      "kind": "job",
-      "company": "SpaceX",
-      "title": "Sr. Software Engineer, Telemetry (Starlink)",
-      "location": "Redmond, WA",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "7d",
-      "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8656520002?gh_jid=8656520002",
-      "source": "greenhouse:spacex",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "C#",
-        "Kubernetes"
-      ],
-      "degree_required": false,
-      "min_years_experience": 5
-    },
-    {
       "id": "213a0a27068b4c73",
       "kind": "job",
       "company": "SpaceX",
@@ -32287,30 +31905,26 @@
       "min_years_experience": 5
     },
     {
-      "id": "1410bb17806952e5",
+      "id": "f1b2700fd1ec4846",
       "kind": "job",
       "company": "SpaceX",
-      "title": "Sr. Software Engineer, Training/Inference (C++)",
-      "location": "Palo Alto, CA",
+      "title": "Sr. Software Engineer, Telemetry (Starlink)",
+      "location": "Redmond, WA",
       "level": "mid_level",
       "region": "north_america",
       "role_type": "software_engineer",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8946233002?gh_jid=8946233002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8656520002?gh_jid=8656520002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
-        "Rust",
-        "C++"
+        "Java",
+        "C#",
+        "Kubernetes"
       ],
-      "min_years_experience": 5,
-      "salary": {
-        "min": 220000,
-        "max": 357000,
-        "currency": "USD",
-        "period": "year"
-      }
+      "degree_required": false,
+      "min_years_experience": 5
     },
     {
       "id": "a95b1f7b0bf73ac7",
@@ -32339,17 +31953,43 @@
       }
     },
     {
-      "id": "75734f5adf497405",
+      "id": "1410bb17806952e5",
       "kind": "job",
       "company": "SpaceX",
-      "title": "Sr. Software Engineer, X Money",
-      "location": "New York City, NY",
+      "title": "Sr. Software Engineer, Training/Inference (C++)",
+      "location": "Palo Alto, CA",
       "level": "mid_level",
       "region": "north_america",
       "role_type": "software_engineer",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8946358002?gh_jid=8946358002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946233002?gh_jid=8946233002",
+      "source": "greenhouse:spacex",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
+      "tech_tags": [
+        "Rust",
+        "C++"
+      ],
+      "min_years_experience": 5,
+      "salary": {
+        "min": 220000,
+        "max": 357000,
+        "currency": "USD",
+        "period": "year"
+      }
+    },
+    {
+      "id": "62008f9bca2000bd",
+      "kind": "job",
+      "company": "SpaceX",
+      "title": "Sr. Software Engineer, X Money",
+      "location": "Palo Alto, CA",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "7d",
+      "posted_at": "2026-12-12",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8957074002?gh_jid=8957074002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -32367,17 +32007,17 @@
       }
     },
     {
-      "id": "62008f9bca2000bd",
+      "id": "75734f5adf497405",
       "kind": "job",
       "company": "SpaceX",
       "title": "Sr. Software Engineer, X Money",
-      "location": "Palo Alto, CA",
+      "location": "New York City, NY",
       "level": "mid_level",
       "region": "north_america",
       "role_type": "software_engineer",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8957074002?gh_jid=8957074002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946358002?gh_jid=8946358002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -32480,26 +32120,6 @@
       "min_years_experience": 3
     },
     {
-      "id": "f10f9f30a951740c",
-      "kind": "job",
-      "company": "SpaceX",
-      "title": "Sr. Wireless Firmware Engineer (Starlink Mobile)",
-      "location": "Redmond, WA",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "mobile",
-      "date": "7d",
-      "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8965864002?gh_jid=8965864002",
-      "source": "greenhouse:spacex",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
-      "tech_tags": [
-        "Python",
-        "C++"
-      ],
-      "min_years_experience": 5
-    },
-    {
       "id": "84ba2d0a3d4ad1c3",
       "kind": "job",
       "company": "SpaceX",
@@ -32520,23 +32140,24 @@
       "min_years_experience": 5
     },
     {
-      "id": "83c7aeea815193c3",
+      "id": "f10f9f30a951740c",
       "kind": "job",
       "company": "SpaceX",
-      "title": "Sr. Wireless Software Engineer (Starlink)",
+      "title": "Sr. Wireless Firmware Engineer (Starlink Mobile)",
       "location": "Redmond, WA",
       "level": "mid_level",
       "region": "north_america",
-      "role_type": "software_engineer",
+      "role_type": "mobile",
       "date": "7d",
       "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8966317002?gh_jid=8966317002",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8965864002?gh_jid=8965864002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
+        "Python",
         "C++"
       ],
-      "degree_required": false
+      "min_years_experience": 5
     },
     {
       "id": "b9c53668749ce2b7",
@@ -32550,6 +32171,25 @@
       "date": "7d",
       "posted_at": "2026-12-12",
       "url": "https://boards.greenhouse.io/spacex/jobs/8966213002?gh_jid=8966213002",
+      "source": "greenhouse:spacex",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
+      "tech_tags": [
+        "C++"
+      ],
+      "degree_required": false
+    },
+    {
+      "id": "83c7aeea815193c3",
+      "kind": "job",
+      "company": "SpaceX",
+      "title": "Sr. Wireless Software Engineer (Starlink)",
+      "location": "Redmond, WA",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "7d",
+      "posted_at": "2026-12-12",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8966317002?gh_jid=8966317002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -32742,25 +32382,6 @@
       "min_years_experience": 1
     },
     {
-      "id": "be549363d003987e",
-      "kind": "job",
-      "company": "SpaceX",
-      "title": "Wireless Software Engineer (Starlink)",
-      "location": "Palo Alto, CA",
-      "level": "other",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "7d",
-      "posted_at": "2026-12-12",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8962922002?gh_jid=8962922002",
-      "source": "greenhouse:spacex",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
-      "tech_tags": [
-        "C++"
-      ],
-      "degree_required": false
-    },
-    {
       "id": "3d6dbc1d4306dfb1",
       "kind": "job",
       "company": "SpaceX",
@@ -32772,6 +32393,25 @@
       "date": "7d",
       "posted_at": "2026-12-12",
       "url": "https://boards.greenhouse.io/spacex/jobs/8966313002?gh_jid=8966313002",
+      "source": "greenhouse:spacex",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
+      "tech_tags": [
+        "C++"
+      ],
+      "degree_required": false
+    },
+    {
+      "id": "be549363d003987e",
+      "kind": "job",
+      "company": "SpaceX",
+      "title": "Wireless Software Engineer (Starlink)",
+      "location": "Palo Alto, CA",
+      "level": "other",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "7d",
+      "posted_at": "2026-12-12",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8962922002?gh_jid=8962922002",
       "source": "greenhouse:spacex",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs?content=true",
       "tech_tags": [
@@ -32835,21 +32475,6 @@
         "currency": "USD",
         "period": "year"
       }
-    },
-    {
-      "id": "b3265efed7a3ce31",
-      "kind": "job",
-      "company": "Cisco",
-      "title": "Senior Software Engineer",
-      "location": "<details><summary><strong>2 locations</strong></summary>Krakow, Poland<br>Warsaw, Poland</details>",
-      "level": "mid_level",
-      "region": "europe",
-      "role_type": "software_engineer",
-      "date": "8d",
-      "posted_at": "",
-      "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Krakow-Poland/Senior-Software-Engineer_2025806",
-      "source": "workday:cisco",
-      "source_url": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
     },
     {
       "id": "2fce1d2e2a1a2b4f",
@@ -36826,34 +36451,6 @@
       }
     },
     {
-      "id": "ba9eb0ceec3c599a",
-      "kind": "job",
-      "company": "Anthropic",
-      "title": "Software Engineer, Business Technology",
-      "location": "New York City, NY | Seattle, WA; San Francisco, CA | New York City, NY",
-      "level": "other",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "9d",
-      "posted_at": "2026-12-10",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5400153008",
-      "source": "greenhouse:anthropic",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs?content=true",
-      "tech_tags": [
-        "React",
-        "TypeScript",
-        "Python"
-      ],
-      "visa_sponsorship": true,
-      "min_years_experience": 6,
-      "salary": {
-        "min": 320000,
-        "max": 405000,
-        "currency": "USD",
-        "period": "year"
-      }
-    },
-    {
       "id": "7ff91fd18924a5fc",
       "kind": "job",
       "company": "Anthropic",
@@ -36878,6 +36475,34 @@
         "min": 255000,
         "max": 325000,
         "currency": "GBP",
+        "period": "year"
+      }
+    },
+    {
+      "id": "ba9eb0ceec3c599a",
+      "kind": "job",
+      "company": "Anthropic",
+      "title": "Software Engineer, Business Technology",
+      "location": "New York City, NY | Seattle, WA; San Francisco, CA | New York City, NY",
+      "level": "other",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "9d",
+      "posted_at": "2026-12-10",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5400153008",
+      "source": "greenhouse:anthropic",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs?content=true",
+      "tech_tags": [
+        "React",
+        "TypeScript",
+        "Python"
+      ],
+      "visa_sponsorship": true,
+      "min_years_experience": 6,
+      "salary": {
+        "min": 320000,
+        "max": 405000,
+        "currency": "USD",
         "period": "year"
       }
     },
@@ -44742,6 +44367,23 @@
       }
     },
     {
+      "id": "fb7d891747e8ac4e",
+      "kind": "job",
+      "company": "Cloudflare",
+      "title": "Events Manager, Developer Platform",
+      "location": "Hybrid",
+      "level": "mid_level",
+      "region": "unknown",
+      "role_type": "platform",
+      "date": "15d",
+      "posted_at": "2026-12-04",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8411710?gh_jid=8411710",
+      "source": "greenhouse:cloudflare",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs?content=true",
+      "visa_sponsorship": false,
+      "min_years_experience": 6
+    },
+    {
       "id": "a9a2ef5c999d543b",
       "kind": "job",
       "company": "Cloudflare",
@@ -44763,23 +44405,6 @@
         "currency": "USD",
         "period": "year"
       }
-    },
-    {
-      "id": "fb7d891747e8ac4e",
-      "kind": "job",
-      "company": "Cloudflare",
-      "title": "Events Manager, Developer Platform",
-      "location": "Hybrid",
-      "level": "mid_level",
-      "region": "unknown",
-      "role_type": "platform",
-      "date": "15d",
-      "posted_at": "2026-12-04",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8411710?gh_jid=8411710",
-      "source": "greenhouse:cloudflare",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs?content=true",
-      "visa_sponsorship": false,
-      "min_years_experience": 6
     },
     {
       "id": "0fc2c009f4fa300c",
@@ -45979,28 +45604,6 @@
       "visa_sponsorship": false
     },
     {
-      "id": "6fc151d91a1a6756",
-      "kind": "job",
-      "company": "Cloudflare",
-      "title": "Strategic Account Director, Developer Platform",
-      "location": "Hybrid",
-      "level": "mid_level",
-      "region": "unknown",
-      "role_type": "platform",
-      "date": "15d",
-      "posted_at": "2026-12-04",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8376042?gh_jid=8376042",
-      "source": "greenhouse:cloudflare",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs?content=true",
-      "tech_tags": [
-        "AWS",
-        "GCP",
-        "MongoDB",
-        "SQL"
-      ],
-      "visa_sponsorship": false
-    },
-    {
       "id": "ec77408d84e97d6b",
       "kind": "job",
       "company": "Cloudflare",
@@ -46027,6 +45630,28 @@
         "currency": "USD",
         "period": "year"
       }
+    },
+    {
+      "id": "6fc151d91a1a6756",
+      "kind": "job",
+      "company": "Cloudflare",
+      "title": "Strategic Account Director, Developer Platform",
+      "location": "Hybrid",
+      "level": "mid_level",
+      "region": "unknown",
+      "role_type": "platform",
+      "date": "15d",
+      "posted_at": "2026-12-04",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8376042?gh_jid=8376042",
+      "source": "greenhouse:cloudflare",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs?content=true",
+      "tech_tags": [
+        "AWS",
+        "GCP",
+        "MongoDB",
+        "SQL"
+      ],
+      "visa_sponsorship": false
     },
     {
       "id": "2e2c54b045fa0aa7",
@@ -46264,6 +45889,27 @@
       }
     },
     {
+      "id": "4c3fca2b744fa4a7",
+      "kind": "job",
+      "company": "Databricks",
+      "title": "Senior Software Engineer - Backend",
+      "location": "Belgrade, Serbia",
+      "level": "mid_level",
+      "region": "europe",
+      "role_type": "backend",
+      "date": "15d",
+      "posted_at": "2026-12-04",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8012803002",
+      "source": "greenhouse:databricks",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "C++",
+        "Scala"
+      ],
+      "degree_required": false
+    },
+    {
       "id": "e1262f4b1afb16ec",
       "kind": "job",
       "company": "Databricks",
@@ -46290,25 +45936,23 @@
       "degree_required": false
     },
     {
-      "id": "4c3fca2b744fa4a7",
+      "id": "e7d2a03de44f6faa",
       "kind": "job",
       "company": "Databricks",
-      "title": "Senior Software Engineer - Backend",
+      "title": "Senior Software Engineer - Database Engine Internals",
       "location": "Belgrade, Serbia",
       "level": "mid_level",
       "region": "europe",
-      "role_type": "backend",
+      "role_type": "software_engineer",
       "date": "15d",
       "posted_at": "2026-12-04",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8012803002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8012809002",
       "source": "greenhouse:databricks",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
       "tech_tags": [
-        "Java",
-        "C++",
-        "Scala"
+        "Spark"
       ],
-      "degree_required": false
+      "min_years_experience": 5
     },
     {
       "id": "81794e09fa2922e5",
@@ -46356,25 +46000,6 @@
         "currency": "USD",
         "period": "year"
       }
-    },
-    {
-      "id": "e7d2a03de44f6faa",
-      "kind": "job",
-      "company": "Databricks",
-      "title": "Senior Software Engineer - Database Engine Internals",
-      "location": "Belgrade, Serbia",
-      "level": "mid_level",
-      "region": "europe",
-      "role_type": "software_engineer",
-      "date": "15d",
-      "posted_at": "2026-12-04",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8012809002",
-      "source": "greenhouse:databricks",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
-      "tech_tags": [
-        "Spark"
-      ],
-      "min_years_experience": 5
     },
     {
       "id": "de8da72858c799ef",
@@ -46514,28 +46139,6 @@
       "degree_required": false
     },
     {
-      "id": "893d8bdfdabf2b1c",
-      "kind": "job",
-      "company": "Databricks",
-      "title": "Senior Staff Software Engineer - Delta",
-      "location": "London, United Kingdom",
-      "level": "mid_level",
-      "region": "europe",
-      "role_type": "software_engineer",
-      "date": "15d",
-      "posted_at": "2026-12-04",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8303020002",
-      "source": "greenhouse:databricks",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "Go",
-        "C++",
-        "Scala"
-      ],
-      "degree_required": false
-    },
-    {
       "id": "11ccc4a3fa96e3bd",
       "kind": "job",
       "company": "Databricks",
@@ -46547,50 +46150,6 @@
       "date": "15d",
       "posted_at": "2026-12-04",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8303014002",
-      "source": "greenhouse:databricks",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "Go",
-        "C++",
-        "Scala"
-      ],
-      "degree_required": false
-    },
-    {
-      "id": "bcddd175f2cfb885",
-      "kind": "job",
-      "company": "Databricks",
-      "title": "Senior Staff Software Engineer - Delta",
-      "location": "Amsterdam, Netherlands",
-      "level": "mid_level",
-      "region": "europe",
-      "role_type": "software_engineer",
-      "date": "15d",
-      "posted_at": "2026-12-04",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8303015002",
-      "source": "greenhouse:databricks",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "Go",
-        "C++",
-        "Scala"
-      ],
-      "degree_required": false
-    },
-    {
-      "id": "96334280637b268a",
-      "kind": "job",
-      "company": "Databricks",
-      "title": "Senior Staff Software Engineer - Delta",
-      "location": "Zürich, Switzerland",
-      "level": "mid_level",
-      "region": "europe",
-      "role_type": "software_engineer",
-      "date": "15d",
-      "posted_at": "2026-12-04",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8303017002",
       "source": "greenhouse:databricks",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
       "tech_tags": [
@@ -46624,6 +46183,72 @@
       "degree_required": false
     },
     {
+      "id": "893d8bdfdabf2b1c",
+      "kind": "job",
+      "company": "Databricks",
+      "title": "Senior Staff Software Engineer - Delta",
+      "location": "London, United Kingdom",
+      "level": "mid_level",
+      "region": "europe",
+      "role_type": "software_engineer",
+      "date": "15d",
+      "posted_at": "2026-12-04",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8303020002",
+      "source": "greenhouse:databricks",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "Go",
+        "C++",
+        "Scala"
+      ],
+      "degree_required": false
+    },
+    {
+      "id": "96334280637b268a",
+      "kind": "job",
+      "company": "Databricks",
+      "title": "Senior Staff Software Engineer - Delta",
+      "location": "Zürich, Switzerland",
+      "level": "mid_level",
+      "region": "europe",
+      "role_type": "software_engineer",
+      "date": "15d",
+      "posted_at": "2026-12-04",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8303017002",
+      "source": "greenhouse:databricks",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "Go",
+        "C++",
+        "Scala"
+      ],
+      "degree_required": false
+    },
+    {
+      "id": "bcddd175f2cfb885",
+      "kind": "job",
+      "company": "Databricks",
+      "title": "Senior Staff Software Engineer - Delta",
+      "location": "Amsterdam, Netherlands",
+      "level": "mid_level",
+      "region": "europe",
+      "role_type": "software_engineer",
+      "date": "15d",
+      "posted_at": "2026-12-04",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8303015002",
+      "source": "greenhouse:databricks",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "Go",
+        "C++",
+        "Scala"
+      ],
+      "degree_required": false
+    },
+    {
       "id": "f8094fee0baecd3e",
       "kind": "job",
       "company": "Databricks",
@@ -46641,31 +46266,6 @@
       "salary": {
         "min": 235000,
         "max": 295000,
-        "currency": "USD",
-        "period": "year"
-      }
-    },
-    {
-      "id": "90e32f90d2b5d9e0",
-      "kind": "job",
-      "company": "Databricks",
-      "title": "Senior Staff Software Engineer - IAM",
-      "location": "Mountain View, California",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "15d",
-      "posted_at": "2026-12-04",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7274563002",
-      "source": "greenhouse:databricks",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
-      "tech_tags": [
-        "Kubernetes"
-      ],
-      "min_years_experience": 9,
-      "salary": {
-        "min": 232000,
-        "max": 313000,
         "currency": "USD",
         "period": "year"
       }
@@ -46691,6 +46291,31 @@
       "salary": {
         "min": 220400,
         "max": 297400,
+        "currency": "USD",
+        "period": "year"
+      }
+    },
+    {
+      "id": "90e32f90d2b5d9e0",
+      "kind": "job",
+      "company": "Databricks",
+      "title": "Senior Staff Software Engineer - IAM",
+      "location": "Mountain View, California",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "15d",
+      "posted_at": "2026-12-04",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7274563002",
+      "source": "greenhouse:databricks",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
+      "tech_tags": [
+        "Kubernetes"
+      ],
+      "min_years_experience": 9,
+      "salary": {
+        "min": 232000,
+        "max": 313000,
         "currency": "USD",
         "period": "year"
       }
@@ -46762,28 +46387,6 @@
       "degree_required": false
     },
     {
-      "id": "08c6994d46264745",
-      "kind": "job",
-      "company": "Databricks",
-      "title": "Software Engineer - Backend",
-      "location": "Belgrade, Serbia",
-      "level": "other",
-      "region": "europe",
-      "role_type": "backend",
-      "date": "15d",
-      "posted_at": "2026-12-04",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8012650002",
-      "source": "greenhouse:databricks",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "Go",
-        "C++",
-        "Scala"
-      ],
-      "degree_required": false
-    },
-    {
       "id": "5e9d6b027d5b47fc",
       "kind": "job",
       "company": "Databricks",
@@ -46803,6 +46406,28 @@
         "Rust",
         "Scala",
         "SQL"
+      ],
+      "degree_required": false
+    },
+    {
+      "id": "08c6994d46264745",
+      "kind": "job",
+      "company": "Databricks",
+      "title": "Software Engineer - Backend",
+      "location": "Belgrade, Serbia",
+      "level": "other",
+      "region": "europe",
+      "role_type": "backend",
+      "date": "15d",
+      "posted_at": "2026-12-04",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8012650002",
+      "source": "greenhouse:databricks",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "Go",
+        "C++",
+        "Scala"
       ],
       "degree_required": false
     },
@@ -49167,39 +48792,6 @@
       "salary": {
         "min": 164000,
         "max": 229000,
-        "currency": "USD",
-        "period": "year"
-      }
-    },
-    {
-      "id": "2b60044c12c6fd38",
-      "kind": "job",
-      "company": "Reddit",
-      "title": "Software Engineer, Content Platform",
-      "location": "Remote - United States",
-      "level": "other",
-      "region": "remote",
-      "role_type": "platform",
-      "date": "17d",
-      "posted_at": "2026-12-02",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8139781",
-      "source": "greenhouse:reddit",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/reddit/jobs?content=true",
-      "tech_tags": [
-        "Python",
-        "Java",
-        "Go",
-        "C++",
-        "gRPC",
-        "Kubernetes",
-        "AWS",
-        "GCP",
-        "PostgreSQL",
-        "Redis"
-      ],
-      "salary": {
-        "min": 164200,
-        "max": 229900,
         "currency": "USD",
         "period": "year"
       }
@@ -51733,36 +51325,6 @@
       "url": "https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Software-Development-Engineering-Intern---2027---Austin--San-Jose--Seattle_R-110311",
       "source": "workday:expedia",
       "source_url": "https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/private/jobs"
-    },
-    {
-      "id": "e790697abce4dd5c",
-      "kind": "job",
-      "company": "Intel",
-      "title": "Senior CPU Front End Methodology Engineer",
-      "location": "3 Locations",
-      "level": "mid_level",
-      "region": "unknown",
-      "role_type": "frontend",
-      "date": "30d",
-      "posted_at": "",
-      "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Texas-Austin/Senior-CPU-Front-End-Methodology-Engineer_JR0286460-1",
-      "source": "workday:intel",
-      "source_url": "https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
-    },
-    {
-      "id": "f93cf725e3aa0e2b",
-      "kind": "job",
-      "company": "Intel",
-      "title": "Software Application Development Engineer",
-      "location": "US, Arizona, Phoenix",
-      "level": "other",
-      "region": "unknown",
-      "role_type": "software_engineer",
-      "date": "30d",
-      "posted_at": "",
-      "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Software-Application-Development-Engineer-Grade_JR0283627",
-      "source": "workday:intel",
-      "source_url": "https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
     },
     {
       "id": "9d0a1938942f6b04",
@@ -70054,6 +69616,18 @@
   ],
   "hackathons": [
     {
+      "id": "d8833f443cc41272",
+      "kind": "hackathon",
+      "company": "ACM Student Chapter, XIM University",
+      "title": "ShipFast",
+      "location": "Online",
+      "date": "last day",
+      "posted_at": "2026-12-19",
+      "url": "https://unstop.com/hackathons/shipfast-acm-student-chapter-xim-university-1861107",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
       "id": "5b117535e8f8886d",
       "kind": "hackathon",
       "company": "Collzap",
@@ -70090,40 +69664,40 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "9ed64ce77a107f81",
+      "id": "717eadf9aa809323",
       "kind": "hackathon",
-      "company": "GlobalInnovationLeague",
-      "title": "STEM For Tomorrow",
+      "company": "superkreatives",
+      "title": "SuperKreatives Buildathon",
       "location": "Online",
-      "date": "about 6 hours left",
+      "date": "last day",
       "posted_at": "2026-12-19",
-      "url": "https://stem-for-tomorrow.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
-      "id": "d1075fb4c440103c",
-      "kind": "hackathon",
-      "company": "ryze",
-      "title": "Ryze Hacks 2026",
-      "location": "Online",
-      "date": "about 6 hours left",
-      "posted_at": "2026-12-19",
-      "url": "https://ryzehacks.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
-      "id": "d8833f443cc41272",
-      "kind": "hackathon",
-      "company": "ACM Student Chapter, XIM University",
-      "title": "ShipFast",
-      "location": "Online",
-      "date": "1 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://unstop.com/hackathons/shipfast-acm-student-chapter-xim-university-1861107",
+      "url": "https://unstop.com/hackathons/superkreatives-buildathon-superkreatives-1867890",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "d760e011a67f0bb6",
+      "kind": "hackathon",
+      "company": "AccessEDnpo",
+      "title": "AccessED Hacks",
+      "location": "Online",
+      "date": "1 day left",
+      "posted_at": "2026-12-19",
+      "url": "https://accessed-hacks.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "9b2bfc0d82932fb8",
+      "kind": "hackathon",
+      "company": "AWS Student Builder Group – Makerere",
+      "title": "Christmas Build Cafe – Kiro Build Challenge",
+      "location": "COCIS Block A Level 4 Conference Room",
+      "date": "1 day left",
+      "posted_at": "2026-12-19",
+      "url": "https://christmas-build-cafe-kiro.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
     },
     {
       "id": "d791a2f9f9b40bc1",
@@ -70136,6 +69710,42 @@
       "url": "https://unstop.com/hackathons/cosmothon-junior-cosmino-1867646",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "ad52530dc1ec8956",
+      "kind": "hackathon",
+      "company": "Creators AI",
+      "title": "Creators AI Winter Challenge",
+      "location": "Online",
+      "date": "1 day left",
+      "posted_at": "2026-12-19",
+      "url": "https://creators-ai-winter-challenge.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "f4f9e5cad28774db",
+      "kind": "hackathon",
+      "company": "Hackspire AI",
+      "title": "Dev Winter of Creativity",
+      "location": "Online",
+      "date": "1 day left",
+      "posted_at": "2026-12-19",
+      "url": "https://devwoc.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "73bed33bccaea603",
+      "kind": "hackathon",
+      "company": "Hackstead",
+      "title": "Hackstead: Winterfest",
+      "location": "Online",
+      "date": "1 day left",
+      "posted_at": "2026-12-19",
+      "url": "https://hackstead.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
     },
     {
       "id": "c875adece21803b9",
@@ -70174,28 +69784,16 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
-      "id": "717eadf9aa809323",
+      "id": "71c9273f9ef2cc58",
       "kind": "hackathon",
-      "company": "superkreatives",
-      "title": "SuperKreatives Buildathon",
-      "location": "Online",
-      "date": "1 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://unstop.com/hackathons/superkreatives-buildathon-superkreatives-1867890",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "d760e011a67f0bb6",
-      "kind": "hackathon",
-      "company": "AccessEDnpo",
-      "title": "AccessED Hacks",
+      "company": "Aditya University",
+      "title": "MCA - Coding Assessment",
       "location": "Online",
       "date": "2 days left",
       "posted_at": "2026-12-19",
-      "url": "https://accessed-hacks.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
+      "url": "https://unstop.com/hackathons/mca-coding-assessment-aditya-university-1872132",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
     },
     {
       "id": "80893ecc57ce416d",
@@ -70206,18 +69804,6 @@
       "date": "2 days left",
       "posted_at": "2026-12-19",
       "url": "https://arbiter-hacks-v1.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
-      "id": "73bed33bccaea603",
-      "kind": "hackathon",
-      "company": "Hackstead",
-      "title": "Hackstead: Winterfest",
-      "location": "Online",
-      "date": "2 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://hackstead.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
     },
@@ -70234,24 +69820,12 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "71c9273f9ef2cc58",
-      "kind": "hackathon",
-      "company": "Aditya University",
-      "title": "MCA - Coding Assessment",
-      "location": "Online",
-      "date": "3 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://unstop.com/hackathons/mca-coding-assessment-aditya-university-1872132",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
       "id": "76997d346d4e79d1",
       "kind": "hackathon",
       "company": "University of Florida",
       "title": "UF in Brazil AI Hackathon",
       "location": "Online",
-      "date": "3 days left",
+      "date": "2 days left",
       "posted_at": "2026-12-19",
       "url": "https://uf-in-brazil-ai-hackathon.devpost.com/",
       "source": "devpost",
@@ -70278,6 +69852,18 @@
       "date": "4 days left",
       "posted_at": "2026-12-19",
       "url": "https://unstop.com/hackathons/robotrix-ieee-hackathon-nitk-surathkal-1861419",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "737b46023bdef0a3",
+      "kind": "hackathon",
+      "company": "Sipna College of Engineering and Technology (SCET), Amravati",
+      "title": "Vibe-A-Thon 2026 | The 18-Hour AI Build-a-Thon",
+      "location": "Hybrid",
+      "date": "4 days left",
+      "posted_at": "2026-12-19",
+      "url": "https://unstop.com/hackathons/vibe-a-thon-2026-the-18-hour-ai-build-a-thon-sipna-college-of-engineering-and-technology-scet-amravati-1862660",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -70326,18 +69912,6 @@
       "date": "5 days left",
       "posted_at": "2026-12-19",
       "url": "https://unstop.com/hackathons/pulse-quest-elan-nvision-2027-iit-hyderabad-1845929",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "737b46023bdef0a3",
-      "kind": "hackathon",
-      "company": "Sipna College of Engineering and Technology (SCET), Amravati",
-      "title": "Vibe-A-Thon 2026 | The 18-Hour AI Build-a-Thon",
-      "location": "Hybrid",
-      "date": "5 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://unstop.com/hackathons/vibe-a-thon-2026-the-18-hour-ai-build-a-thon-sipna-college-of-engineering-and-technology-scet-amravati-1862660",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -70618,18 +70192,6 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
-      "id": "617d7789e8a52989",
-      "kind": "hackathon",
-      "company": "AI Charge labs",
-      "title": "First Orbit — Build using Kepler",
-      "location": "Online",
-      "date": "10 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://unstop.com/hackathons/first-orbit-build-using-kepler-ai-charge-labs-1856637",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
       "id": "80af3094a0f9ccf8",
       "kind": "hackathon",
       "company": "GlobalInnovationLeague",
@@ -70726,6 +70288,18 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
+      "id": "97c3d98d2047b088",
+      "kind": "hackathon",
+      "company": "Zyrelyx",
+      "title": "Zyrelyx Global AI Hackathon",
+      "location": "Online",
+      "date": "12 days left",
+      "posted_at": "2026-12-19",
+      "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
       "id": "3a61dba49b6e8be5",
       "kind": "hackathon",
       "company": "AI SKILLS LAB KIET",
@@ -70798,14 +70372,14 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "97c3d98d2047b088",
+      "id": "ace15e808cec90aa",
       "kind": "hackathon",
-      "company": "Zyrelyx",
-      "title": "Zyrelyx Global AI Hackathon",
+      "company": "Binnovative",
+      "title": "InnovArt 2027: Art and Technology Hack Day",
       "location": "Online",
-      "date": "13 days left",
+      "date": "14 days left",
       "posted_at": "2026-12-19",
-      "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
+      "url": "https://innovart2027.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
     },
@@ -70822,16 +70396,16 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "9bd989f7fc6ea2b4",
+      "id": "bafea36a215be592",
       "kind": "hackathon",
-      "company": "Delhi Technological University (DTU), New Delhi",
-      "title": "JoyStix Winter Game Jam",
-      "location": "Online",
+      "company": "Devfolio",
+      "title": "Hack For Tomorrow 2026",
+      "location": "Ernakulam, India",
       "date": "14 days left",
       "posted_at": "2026-12-19",
-      "url": "https://unstop.com/hackathons/joystix-winter-game-jam-dtu-new-delhi-1870928",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
+      "url": "https://hft2026.devfolio.co",
+      "source": "devfolio",
+      "source_url": "https://devfolio.co/hackathons"
     },
     {
       "id": "0393b124db089725",
@@ -70870,30 +70444,6 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "ace15e808cec90aa",
-      "kind": "hackathon",
-      "company": "Binnovative",
-      "title": "InnovArt 2027: Art and Technology Hack Day",
-      "location": "Online",
-      "date": "15 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://innovart2027.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
-      "id": "bafea36a215be592",
-      "kind": "hackathon",
-      "company": "Devfolio",
-      "title": "Hack For Tomorrow 2026",
-      "location": "Ernakulam, India",
-      "date": "15 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://hft2026.devfolio.co",
-      "source": "devfolio",
-      "source_url": "https://devfolio.co/hackathons"
-    },
-    {
       "id": "0326747d862f49e8",
       "kind": "hackathon",
       "company": "EkamApps",
@@ -70902,6 +70452,18 @@
       "date": "16 days left",
       "posted_at": "2026-12-19",
       "url": "https://unstop.com/hackathons/ekam-ai-build-sprint-chatbot-accuracy-challenge-ekamapps-1870094",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "8cbe9e8715d1eb68",
+      "kind": "hackathon",
+      "company": "Delhi Technological University (DTU), New Delhi",
+      "title": "JoyStix DTU Winter 2026 Game Jam",
+      "location": "Online",
+      "date": "17 days left",
+      "posted_at": "2026-12-19",
+      "url": "https://unstop.com/hackathons/joystix-winter-game-jam-dtu-new-delhi-1870928",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -70916,6 +70478,18 @@
       "url": "https://unstop.com/hackathons/shaastra-fedex-hackathon-2027-iit-madras-1866058",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "99c4d5a41f21386d",
+      "kind": "hackathon",
+      "company": "CodeTheCure",
+      "title": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology",
+      "location": "Online",
+      "date": "18 days left",
+      "posted_at": "2026-12-19",
+      "url": "https://codethecure-winter-hackathon.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
     },
     {
       "id": "e778dc04c481730e",
@@ -71062,6 +70636,18 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
+      "id": "cb4c2cdb9455d8b0",
+      "kind": "hackathon",
+      "company": "Cognizant",
+      "title": "Open Agentic Web Challenge",
+      "location": "Online",
+      "date": "23 days left",
+      "posted_at": "2026-12-19",
+      "url": "https://cognizant-agenticweb.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
       "id": "7d8733070a975d2f",
       "kind": "hackathon",
       "company": "Indian Institute of Information Technology (IIIT), Allahabad",
@@ -71086,40 +70672,16 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
-      "id": "cb4c2cdb9455d8b0",
-      "kind": "hackathon",
-      "company": "Cognizant",
-      "title": "Open Agentic Web Challenge",
-      "location": "Online",
-      "date": "24 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://cognizant-agenticweb.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
       "id": "604bb89770db1107",
       "kind": "hackathon",
       "company": "Cloud9",
       "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
       "location": "Online",
-      "date": "25 days left",
+      "date": "24 days left",
       "posted_at": "2026-12-19",
       "url": "https://cloud9.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
-    },
-    {
-      "id": "cd03aaa7e48f1e6a",
-      "kind": "hackathon",
-      "company": "Keshav Mahavidyalaya (KMV), University of Delhi (DU), Delhi",
-      "title": "Singularity",
-      "location": "Hybrid",
-      "date": "25 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://unstop.com/hackathons/singularity-keshav-mahavidyalaya-kmv-university-of-delhi-du-delhi-1786997",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
     },
     {
       "id": "d14265b7fb60bafa",
@@ -71158,6 +70720,18 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
+      "id": "5ba27db1a0a2a586",
+      "kind": "hackathon",
+      "company": "Devfolio",
+      "title": "PeakHacks 2027",
+      "location": "Hamirpur, India",
+      "date": "28 days left",
+      "posted_at": "2026-12-19",
+      "url": "https://peakhacks-2027.devfolio.co",
+      "source": "devfolio",
+      "source_url": "https://devfolio.co/hackathons"
+    },
+    {
       "id": "1796d74e92b38fcc",
       "kind": "hackathon",
       "company": "Devfolio",
@@ -71178,18 +70752,6 @@
       "date": "29 days left",
       "posted_at": "2026-12-19",
       "url": "https://goa-buildathon.devfolio.co",
-      "source": "devfolio",
-      "source_url": "https://devfolio.co/hackathons"
-    },
-    {
-      "id": "5ba27db1a0a2a586",
-      "kind": "hackathon",
-      "company": "Devfolio",
-      "title": "PeakHacks 2027",
-      "location": "Hamirpur, India",
-      "date": "29 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://peakhacks-2027.devfolio.co",
       "source": "devfolio",
       "source_url": "https://devfolio.co/hackathons"
     },
@@ -71266,6 +70828,18 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
+      "id": "81d82b35d25eacc3",
+      "kind": "hackathon",
+      "company": "Swiftscale Software",
+      "title": "GIT.COMMIT.PUSH HACKATHON",
+      "location": "Offline",
+      "date": "30 days left",
+      "posted_at": "2026-12-19",
+      "url": "https://unstop.com/hackathons/gitcommitpush-hackathon-swiftscale-software-llp-1865987",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
       "id": "b72624387e961264",
       "kind": "hackathon",
       "company": "Syntax Hacks Team",
@@ -71338,14 +70912,26 @@
       "source_url": "https://devfolio.co/hackathons"
     },
     {
-      "id": "81d82b35d25eacc3",
+      "id": "7ce76403af5f4aed",
       "kind": "hackathon",
-      "company": "Swiftscale Software",
-      "title": "GIT.COMMIT.PUSH HACKATHON",
+      "company": "JustCode",
+      "title": "CodeDreamer Hackathon",
+      "location": "Online",
+      "date": "31 days left",
+      "posted_at": "2026-12-19",
+      "url": "https://unstop.com/hackathons/codedreamer-hackathon-justcode-1872189",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "1dca6cddd9cc7b62",
+      "kind": "hackathon",
+      "company": "Tech Fusion Club",
+      "title": "HACKWARTS – The Wizarding Hackathon",
       "location": "Offline",
       "date": "31 days left",
       "posted_at": "2026-12-19",
-      "url": "https://unstop.com/hackathons/gitcommitpush-hackathon-swiftscale-software-llp-1865987",
+      "url": "https://unstop.com/hackathons/hackwarts-the-wizarding-hackathon-tech-fusion-club-1871933",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -71374,30 +70960,6 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "7ce76403af5f4aed",
-      "kind": "hackathon",
-      "company": "JustCode",
-      "title": "CodeDreamer Hackathon",
-      "location": "Online",
-      "date": "32 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://unstop.com/hackathons/codedreamer-hackathon-justcode-1872189",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "1dca6cddd9cc7b62",
-      "kind": "hackathon",
-      "company": "Tech Fusion Club",
-      "title": "HACKWARTS – The Wizarding Hackathon",
-      "location": "Offline",
-      "date": "32 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://unstop.com/hackathons/hackwarts-the-wizarding-hackathon-tech-fusion-club-1871933",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
       "id": "a3370d018766c5a0",
       "kind": "hackathon",
       "company": "Indian Institute of Technology (IIT), Hyderabad",
@@ -71422,6 +70984,18 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
+      "id": "39d262118d4e5d6c",
+      "kind": "hackathon",
+      "company": "JustCode",
+      "title": "HackForTomorrow Hackathon",
+      "location": "Online",
+      "date": "34 days left",
+      "posted_at": "2026-12-19",
+      "url": "https://unstop.com/hackathons/hackfortomorrow-hackathon-justcode-1869009",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
       "id": "53ea240205159172",
       "kind": "hackathon",
       "company": "Christ College of Engineering, Irinjalakuda",
@@ -71432,6 +71006,18 @@
       "url": "https://unstop.com/hackathons/hacknsky-2027-christ-college-of-engineering-irinjalakuda-1863289",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "a0f0df6af384d7a0",
+      "kind": "hackathon",
+      "company": "Devfolio",
+      "title": "HACK 6.0",
+      "location": "Hamirpur, India",
+      "date": "35 days left",
+      "posted_at": "2026-12-19",
+      "url": "https://hack-1736.devfolio.co",
+      "source": "devfolio",
+      "source_url": "https://devfolio.co/hackathons"
     },
     {
       "id": "4041fe9f08aba863",
@@ -71482,18 +71068,6 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "39d262118d4e5d6c",
-      "kind": "hackathon",
-      "company": "JustCode",
-      "title": "HackForTomorrow Hackathon",
-      "location": "Online",
-      "date": "35 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://unstop.com/hackathons/hackfortomorrow-hackathon-justcode-1869009",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
       "id": "47fbf5e90a9fddef",
       "kind": "hackathon",
       "company": "Devengers",
@@ -71514,18 +71088,6 @@
       "date": "36 days left",
       "posted_at": "2026-12-19",
       "url": "https://devnexus-3.devfolio.co",
-      "source": "devfolio",
-      "source_url": "https://devfolio.co/hackathons"
-    },
-    {
-      "id": "a0f0df6af384d7a0",
-      "kind": "hackathon",
-      "company": "Devfolio",
-      "title": "HACK 6.0",
-      "location": "Hamirpur, India",
-      "date": "36 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://hack-1736.devfolio.co",
       "source": "devfolio",
       "source_url": "https://devfolio.co/hackathons"
     },
@@ -71559,9 +71121,21 @@
       "company": "BuildX",
       "title": "BuildWithPrompts Hackathon",
       "location": "Online",
-      "date": "39 days left",
+      "date": "38 days left",
       "posted_at": "2026-12-19",
       "url": "https://unstop.com/hackathons/buildwithprompts-hackathon-buildx-1870113",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "f30f5d57e5ca5ef3",
+      "kind": "hackathon",
+      "company": "WeCodeCoders",
+      "title": "HackBeyondBorders Hackathon",
+      "location": "Online",
+      "date": "39 days left",
+      "posted_at": "2026-12-19",
+      "url": "https://unstop.com/hackathons/hackbeyondborders-hackathon-wecodecoders-1868247",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -71578,16 +71152,16 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "f30f5d57e5ca5ef3",
+      "id": "42e4412d89f2d995",
       "kind": "hackathon",
-      "company": "WeCodeCoders",
-      "title": "HackBeyondBorders Hackathon",
-      "location": "Online",
-      "date": "40 days left",
+      "company": "Devfolio",
+      "title": "HackCelerate'27",
+      "location": "Chennai, India",
+      "date": "41 days left",
       "posted_at": "2026-12-19",
-      "url": "https://unstop.com/hackathons/hackbeyondborders-hackathon-wecodecoders-1868247",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
+      "url": "https://hackcelerate27.devfolio.co",
+      "source": "devfolio",
+      "source_url": "https://devfolio.co/hackathons"
     },
     {
       "id": "2448b189643701f6",
@@ -71602,14 +71176,26 @@
       "source_url": "https://devfolio.co/hackathons"
     },
     {
-      "id": "42e4412d89f2d995",
+      "id": "8fc6a055eee7c960",
       "kind": "hackathon",
       "company": "Devfolio",
-      "title": "HackCelerate'27",
-      "location": "Chennai, India",
+      "title": "Innerve 11.0",
+      "location": "Pune, India",
+      "date": "41 days left",
+      "posted_at": "2026-12-19",
+      "url": "https://innerve-11.devfolio.co",
+      "source": "devfolio",
+      "source_url": "https://devfolio.co/hackathons"
+    },
+    {
+      "id": "cdcdd59b500b681b",
+      "kind": "hackathon",
+      "company": "Devfolio",
+      "title": "Astrathon",
+      "location": "Hamirpur, India",
       "date": "42 days left",
       "posted_at": "2026-12-19",
-      "url": "https://hackcelerate27.devfolio.co",
+      "url": "https://astrathon.devfolio.co",
       "source": "devfolio",
       "source_url": "https://devfolio.co/hackathons"
     },
@@ -71626,16 +71212,28 @@
       "source_url": "https://devfolio.co/hackathons"
     },
     {
-      "id": "8fc6a055eee7c960",
+      "id": "9db5413e02aee418",
       "kind": "hackathon",
       "company": "Devfolio",
-      "title": "Innerve 11.0",
-      "location": "Pune, India",
+      "title": "Makeathon 9.0",
+      "location": "Patiala, India",
       "date": "42 days left",
       "posted_at": "2026-12-19",
-      "url": "https://innerve-11.devfolio.co",
+      "url": "https://makeathon-9.devfolio.co",
       "source": "devfolio",
       "source_url": "https://devfolio.co/hackathons"
+    },
+    {
+      "id": "5e937fe89856bd09",
+      "kind": "hackathon",
+      "company": "Indian Institute of Technology Roorkee",
+      "title": "BUILD&BREAK || E-Summit '27",
+      "location": "Hybrid",
+      "date": "42 days left",
+      "posted_at": "2026-12-19",
+      "url": "https://unstop.com/hackathons/buildbreak-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1866770",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
     },
     {
       "id": "5adf0dd5dd97ee6b",
@@ -71650,30 +71248,6 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "cdcdd59b500b681b",
-      "kind": "hackathon",
-      "company": "Devfolio",
-      "title": "Astrathon",
-      "location": "Hamirpur, India",
-      "date": "43 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://astrathon.devfolio.co",
-      "source": "devfolio",
-      "source_url": "https://devfolio.co/hackathons"
-    },
-    {
-      "id": "9db5413e02aee418",
-      "kind": "hackathon",
-      "company": "Devfolio",
-      "title": "Makeathon 9.0",
-      "location": "Patiala, India",
-      "date": "43 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://makeathon-9.devfolio.co",
-      "source": "devfolio",
-      "source_url": "https://devfolio.co/hackathons"
-    },
-    {
       "id": "608f819db0bbd078",
       "kind": "hackathon",
       "company": "Devfolio",
@@ -71684,18 +71258,6 @@
       "url": "https://texus27.devfolio.co",
       "source": "devfolio",
       "source_url": "https://devfolio.co/hackathons"
-    },
-    {
-      "id": "5e937fe89856bd09",
-      "kind": "hackathon",
-      "company": "Indian Institute of Technology Roorkee",
-      "title": "BUILD&BREAK || E-Summit '27",
-      "location": "Hybrid",
-      "date": "43 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://unstop.com/hackathons/buildbreak-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1866770",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
     },
     {
       "id": "a5285b84cca37e7f",
@@ -71715,7 +71277,7 @@
       "company": "Devfolio",
       "title": "haxfinity",
       "location": "Myladi, India",
-      "date": "48 days left",
+      "date": "47 days left",
       "posted_at": "2026-12-19",
       "url": "https://haxfinity.devfolio.co",
       "source": "devfolio",
@@ -71746,6 +71308,18 @@
       "source_url": "https://devfolio.co/hackathons"
     },
     {
+      "id": "dface47c81ecb069",
+      "kind": "hackathon",
+      "company": "Devfolio",
+      "title": "HackTU 8.0",
+      "location": "Patiala, India",
+      "date": "49 days left",
+      "posted_at": "2026-12-19",
+      "url": "https://hacktu-8.devfolio.co",
+      "source": "devfolio",
+      "source_url": "https://devfolio.co/hackathons"
+    },
+    {
       "id": "f9064a68d07e43cf",
       "kind": "hackathon",
       "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
@@ -71766,6 +71340,18 @@
       "date": "49 days left",
       "posted_at": "2026-12-19",
       "url": "https://unstop.com/hackathons/craft-n-code-bihar-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit--1831393",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "e4bcfb7f3bf4592c",
+      "kind": "hackathon",
+      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
+      "title": "Craft N Code (Delhi)",
+      "location": "Online",
+      "date": "49 days left",
+      "posted_at": "2026-12-19",
+      "url": "https://unstop.com/hackathons/craft-n-code-delhi-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit--1746233",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -71830,6 +71416,18 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
+      "id": "a893befbb20934fd",
+      "kind": "hackathon",
+      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
+      "title": "Craft N Code (Tamil Nadu)",
+      "location": "Online",
+      "date": "49 days left",
+      "posted_at": "2026-12-19",
+      "url": "https://unstop.com/hackathons/craft-n-code-tamil-nadu-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology--1746234",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
       "id": "072041f211cf6bcd",
       "kind": "hackathon",
       "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
@@ -71864,18 +71462,6 @@
       "url": "https://unstop.com/hackathons/craft-n-code-iit-m-bs-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-ii-1868505",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "dface47c81ecb069",
-      "kind": "hackathon",
-      "company": "Devfolio",
-      "title": "HackTU 8.0",
-      "location": "Patiala, India",
-      "date": "50 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://hacktu-8.devfolio.co",
-      "source": "devfolio",
-      "source_url": "https://devfolio.co/hackathons"
     },
     {
       "id": "a373d4a514418fe7",
@@ -72039,7 +71625,7 @@
       "company": "Devfolio",
       "title": "HACK2027",
       "location": "Chennai, India",
-      "date": "62 days left",
+      "date": "61 days left",
       "posted_at": "2026-12-19",
       "url": "https://hack2027.devfolio.co",
       "source": "devfolio",
@@ -72058,6 +71644,30 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
+      "id": "c7edb0f9b962c5f8",
+      "kind": "hackathon",
+      "company": "Devfolio",
+      "title": "doubleSlash 5.0",
+      "location": "Bidhannagar, India",
+      "date": "70 days left",
+      "posted_at": "2026-12-19",
+      "url": "https://doubleslash5.devfolio.co",
+      "source": "devfolio",
+      "source_url": "https://devfolio.co/hackathons"
+    },
+    {
+      "id": "09d503650f90f5c3",
+      "kind": "hackathon",
+      "company": "Hack On-Line",
+      "title": "Hack On-Line",
+      "location": "Online",
+      "date": "70 days left",
+      "posted_at": "2026-12-19",
+      "url": "https://unstop.com/hackathons/hack-on-line-hack-on-line-1859718",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
       "id": "5259e2e9b0f7cd58",
       "kind": "hackathon",
       "company": "K.R. Mangalam University",
@@ -72070,40 +71680,28 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "c7edb0f9b962c5f8",
-      "kind": "hackathon",
-      "company": "Devfolio",
-      "title": "doubleSlash 5.0",
-      "location": "Bidhannagar, India",
-      "date": "71 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://doubleslash5.devfolio.co",
-      "source": "devfolio",
-      "source_url": "https://devfolio.co/hackathons"
-    },
-    {
-      "id": "09d503650f90f5c3",
-      "kind": "hackathon",
-      "company": "Hack On-Line",
-      "title": "Hack On-Line",
-      "location": "Online",
-      "date": "71 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://unstop.com/hackathons/hack-on-line-hack-on-line-1859718",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
       "id": "6fa408ef890c7935",
       "kind": "hackathon",
       "company": "Mukesh Patel School of Technology Management & Engineering",
       "title": "CYBER CYPHER 6.0",
       "location": "Online",
-      "date": "71 days left",
+      "date": "70 days left",
       "posted_at": "2026-12-19",
       "url": "https://unstop.com/hackathons/cyber-cypher-60-taqneeq-190-mukesh-patel-school-of-technology-management-engineering-1860418",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "e4c2b87dc2680e5b",
+      "kind": "hackathon",
+      "company": "Devfolio",
+      "title": "Electrothon 9.0",
+      "location": "Hamirpur, India",
+      "date": "77 days left",
+      "posted_at": "2026-12-19",
+      "url": "https://electrothon-9.devfolio.co",
+      "source": "devfolio",
+      "source_url": "https://devfolio.co/hackathons"
     },
     {
       "id": "7e3aa421ef710631",
@@ -72114,18 +71712,6 @@
       "date": "78 days left",
       "posted_at": "2026-12-19",
       "url": "https://diversion2k27.devfolio.co",
-      "source": "devfolio",
-      "source_url": "https://devfolio.co/hackathons"
-    },
-    {
-      "id": "e4c2b87dc2680e5b",
-      "kind": "hackathon",
-      "company": "Devfolio",
-      "title": "Electrothon 9.0",
-      "location": "Hamirpur, India",
-      "date": "78 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://electrothon-9.devfolio.co",
       "source": "devfolio",
       "source_url": "https://devfolio.co/hackathons"
     },
@@ -72166,6 +71752,18 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
+      "id": "a3d7852d80e2344e",
+      "kind": "hackathon",
+      "company": "Devfolio",
+      "title": "Hacktonix '27",
+      "location": "Rajpur Sonarpur, India",
+      "date": "98 days left",
+      "posted_at": "2026-12-19",
+      "url": "https://hacktonix-27.devfolio.co",
+      "source": "devfolio",
+      "source_url": "https://devfolio.co/hackathons"
+    },
+    {
       "id": "480a3f027a92eda4",
       "kind": "hackathon",
       "company": "Devfolio",
@@ -72174,18 +71772,6 @@
       "date": "99 days left",
       "posted_at": "2026-12-19",
       "url": "https://educathon.devfolio.co",
-      "source": "devfolio",
-      "source_url": "https://devfolio.co/hackathons"
-    },
-    {
-      "id": "a3d7852d80e2344e",
-      "kind": "hackathon",
-      "company": "Devfolio",
-      "title": "Hacktonix '27",
-      "location": "Rajpur Sonarpur, India",
-      "date": "99 days left",
-      "posted_at": "2026-12-19",
-      "url": "https://hacktonix-27.devfolio.co",
       "source": "devfolio",
       "source_url": "https://devfolio.co/hackathons"
     },
@@ -72207,7 +71793,7 @@
       "company": "eleccio",
       "title": "Open Terminal Season 1",
       "location": "Offline",
-      "date": "102 days left",
+      "date": "101 days left",
       "posted_at": "2026-12-19",
       "url": "https://unstop.com/hackathons/open-terminal-season-1-eleccio-1867333",
       "source": "unstop",
@@ -72284,6 +71870,30 @@
       "url": "https://unstop.com/hackathons/enigma-ctf-elan-nvision-2027-iit-hyderabad-1845849",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "9ed64ce77a107f81",
+      "kind": "hackathon",
+      "company": "GlobalInnovationLeague",
+      "title": "STEM For Tomorrow",
+      "location": "Online",
+      "date": "7 minutes left",
+      "posted_at": "2026-12-19",
+      "url": "https://stem-for-tomorrow.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "d1075fb4c440103c",
+      "kind": "hackathon",
+      "company": "ryze",
+      "title": "Ryze Hacks 2026",
+      "location": "Online",
+      "date": "7 minutes left",
+      "posted_at": "2026-12-19",
+      "url": "https://ryzehacks.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
     }
   ],
   "events": [
