@@ -1,7 +1,82 @@
 {
-  "generated_at": "2026-12-20T00:55:27Z",
+  "generated_at": "2026-12-20T06:17:30Z",
   "total": 3291,
   "jobs": [
+    {
+      "id": "d147fe8273152757",
+      "kind": "job",
+      "company": "NVIDIA",
+      "title": "Director, Networking AI and HPC Clusters Infrastructure",
+      "location": "Israel, Yokneam",
+      "level": "mid_level",
+      "region": "mena",
+      "role_type": "infrastructure",
+      "date": "0d",
+      "posted_at": "",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Director--AI-and-HPC-Cluster_JR2027384",
+      "source": "workday:nvidia",
+      "source_url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    {
+      "id": "778a44ab12fa7f6a",
+      "kind": "job",
+      "company": "NVIDIA",
+      "title": "Senior Software Developer",
+      "location": "<details><summary><strong>2 locations</strong></summary>Germany, Remote<br>Netherlands, Remote</details>",
+      "level": "mid_level",
+      "region": "remote",
+      "role_type": "software_engineer",
+      "date": "0d",
+      "posted_at": "",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Remote/Senior-Software-Developer_JR2022425",
+      "source": "workday:nvidia",
+      "source_url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    {
+      "id": "c81ca38fd0358f14",
+      "kind": "job",
+      "company": "NVIDIA",
+      "title": "Senior System Software Performance Engineer",
+      "location": "Israel, Tel Aviv",
+      "level": "mid_level",
+      "region": "mena",
+      "role_type": "software_engineer",
+      "date": "0d",
+      "posted_at": "",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Senior-System-Software-Performance-Engineer_JR2030312",
+      "source": "workday:nvidia",
+      "source_url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    {
+      "id": "9819f9ffab1cbf34",
+      "kind": "job",
+      "company": "NVIDIA",
+      "title": "Software Architect, Network System Validation",
+      "location": "2 Locations",
+      "level": "mid_level",
+      "region": "unknown",
+      "role_type": "software_engineer",
+      "date": "0d",
+      "posted_at": "",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Software-Architect--Network-System-Validation_JR2023705",
+      "source": "workday:nvidia",
+      "source_url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    {
+      "id": "15948999422e8c42",
+      "kind": "job",
+      "company": "NVIDIA",
+      "title": "Software Technical Lead - BlueField Platform",
+      "location": "2 Locations",
+      "level": "mid_level",
+      "region": "unknown",
+      "role_type": "platform",
+      "date": "0d",
+      "posted_at": "",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/BlueField-Platform-Technical-Lead_JR2029293",
+      "source": "workday:nvidia",
+      "source_url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
     {
       "id": "bb57d05acbc95bbe",
       "kind": "job",
@@ -62,34 +137,64 @@
       "min_years_experience": 5
     },
     {
-      "id": "2c29a08b8bbe1784",
+      "id": "48736a0f1086abff",
       "kind": "job",
-      "company": "Mastercard",
-      "title": "Senior Software Engineer",
-      "location": "Pune, India",
+      "company": "NVIDIA",
+      "title": "Partner Manager, AI Infrastructure Ecosystem",
+      "location": "US, CA, Santa Clara",
       "level": "mid_level",
-      "region": "apac",
+      "region": "unknown",
+      "role_type": "infrastructure",
+      "date": "1d",
+      "posted_at": "",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Partner-Manager--AI-Infrastructure-Ecosystem_JR2030682",
+      "source": "workday:nvidia",
+      "source_url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    {
+      "id": "8a2761e913715baa",
+      "kind": "job",
+      "company": "NVIDIA",
+      "title": "Senior Software Engineer, Fault Tolerant Quantum Computing",
+      "location": "US, CA, Remote",
+      "level": "mid_level",
+      "region": "remote",
       "role_type": "software_engineer",
       "date": "1d",
       "posted_at": "",
-      "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Senior-Software-Engineer_R-274374",
-      "source": "workday:mastercard",
-      "source_url": "https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs"
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-Software-Engineer--Fault-Tolerant-Quantum-Computing_JR2032022",
+      "source": "workday:nvidia",
+      "source_url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
     {
-      "id": "7354cca111297e22",
+      "id": "f893363966b390ca",
       "kind": "job",
-      "company": "Mastercard",
-      "title": "Software Engineer I",
-      "location": "O'Fallon, Missouri",
-      "level": "entry_level",
+      "company": "NVIDIA",
+      "title": "Senior Software Engineer, NCCL",
+      "location": "US, CA, Santa Clara",
+      "level": "mid_level",
       "region": "unknown",
       "role_type": "software_engineer",
       "date": "1d",
       "posted_at": "",
-      "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/OFallon-Missouri/Software-Engineer-I_R-296725",
-      "source": "workday:mastercard",
-      "source_url": "https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs"
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Software-Engineer--GPU-Communications-and-Networking_JR1997186",
+      "source": "workday:nvidia",
+      "source_url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    {
+      "id": "4979ed639ff792f8",
+      "kind": "job",
+      "company": "NVIDIA",
+      "title": "System Software Integration and CI Engineer",
+      "location": "4 Locations",
+      "level": "other",
+      "region": "unknown",
+      "role_type": "software_engineer",
+      "date": "1d",
+      "posted_at": "",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Integration-and-CI-Engineer_JR2031406",
+      "source": "workday:nvidia",
+      "source_url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
     {
       "id": "b1a105d4fb953574",
@@ -442,36 +547,6 @@
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Software-Engineering-LMTS_JR373239",
       "source": "workday:salesforce",
       "source_url": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
-    },
-    {
-      "id": "8d5f97f706bf5965",
-      "kind": "job",
-      "company": "Samsung",
-      "title": "Head of Mobile Retail",
-      "location": "6555 Excellence Way, Plano, TX, USA",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "mobile",
-      "date": "1d",
-      "posted_at": "",
-      "url": "https://sec.wd3.myworkdayjobs.com/samsung_careers/job/6555-Excellence-Way-Plano-TX-USA/Head-of-Mobile-Retail-Operations_R122743",
-      "source": "workday:sec",
-      "source_url": "https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/samsung_careers/jobs"
-    },
-    {
-      "id": "43a6dd1472786bad",
-      "kind": "job",
-      "company": "Samsung",
-      "title": "Head of Partnership - Mobile",
-      "location": "645 Clyde Avenue, Mountain View, CA, USA",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "mobile",
-      "date": "1d",
-      "posted_at": "",
-      "url": "https://sec.wd3.myworkdayjobs.com/samsung_careers/job/645-Clyde-Avenue-Mountain-View-CA-USA/Head-of-Partnership---Mobile_R120065",
-      "source": "workday:sec",
-      "source_url": "https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/samsung_careers/jobs"
     },
     {
       "id": "bedaafc848dce7a2",
@@ -3766,17 +3841,17 @@
       }
     },
     {
-      "id": "16b1f2187e7745aa",
+      "id": "2f1a23f3431d2d27",
       "kind": "job",
       "company": "Elastic",
       "title": "Backend Software Engineer - Response Ops (Application Experience)",
-      "location": "Spain",
+      "location": "Portugal",
       "level": "other",
       "region": "europe",
       "role_type": "backend",
       "date": "2d",
       "posted_at": "2026-12-18",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8493942&gh_jid=8493942",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8501880&gh_jid=8501880",
       "source": "greenhouse:elastic",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
       "tech_tags": [
@@ -3810,17 +3885,17 @@
       ]
     },
     {
-      "id": "2f1a23f3431d2d27",
+      "id": "16b1f2187e7745aa",
       "kind": "job",
       "company": "Elastic",
       "title": "Backend Software Engineer - Response Ops (Application Experience)",
-      "location": "Portugal",
+      "location": "Spain",
       "level": "other",
       "region": "europe",
       "role_type": "backend",
       "date": "2d",
       "posted_at": "2026-12-18",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8501880&gh_jid=8501880",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8493942&gh_jid=8493942",
       "source": "greenhouse:elastic",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
       "tech_tags": [
@@ -11864,17 +11939,17 @@
       ]
     },
     {
-      "id": "0498d94372439d17",
+      "id": "526b5c8558dc9176",
       "kind": "job",
       "company": "Elastic",
       "title": "Software Engineer II - AI Observability",
-      "location": "Portugal",
+      "location": "Greece",
       "level": "mid_level",
       "region": "europe",
       "role_type": "software_engineer",
       "date": "4d",
       "posted_at": "2026-12-16",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8446124&gh_jid=8446124",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8446123&gh_jid=8446123",
       "source": "greenhouse:elastic",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
       "tech_tags": [
@@ -11906,17 +11981,17 @@
       ]
     },
     {
-      "id": "526b5c8558dc9176",
+      "id": "0498d94372439d17",
       "kind": "job",
       "company": "Elastic",
       "title": "Software Engineer II - AI Observability",
-      "location": "Greece",
+      "location": "Portugal",
       "level": "mid_level",
       "region": "europe",
       "role_type": "software_engineer",
       "date": "4d",
       "posted_at": "2026-12-16",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8446123&gh_jid=8446123",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8446124&gh_jid=8446124",
       "source": "greenhouse:elastic",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
       "tech_tags": [
@@ -13687,25 +13762,6 @@
       }
     },
     {
-      "id": "b997ca6aaf3eccb0",
-      "kind": "job",
-      "company": "Elastic",
-      "title": "Principal Software Engineer - Search Infra - Elasticsearch",
-      "location": "Greece; Hungary; Ireland; Norway; Poland; Portugal; Romania; Spain; Switzerland; United Kingdom",
-      "level": "mid_level",
-      "region": "europe",
-      "role_type": "infrastructure",
-      "date": "5d",
-      "posted_at": "2026-12-15",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8487295&gh_jid=8487295",
-      "source": "greenhouse:elastic",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "Elasticsearch"
-      ]
-    },
-    {
       "id": "f02df9a7d8bf0093",
       "kind": "job",
       "company": "Elastic",
@@ -13729,6 +13785,25 @@
         "currency": "USD",
         "period": "year"
       }
+    },
+    {
+      "id": "b997ca6aaf3eccb0",
+      "kind": "job",
+      "company": "Elastic",
+      "title": "Principal Software Engineer - Search Infra - Elasticsearch",
+      "location": "Greece; Hungary; Ireland; Norway; Poland; Portugal; Romania; Spain; Switzerland; United Kingdom",
+      "level": "mid_level",
+      "region": "europe",
+      "role_type": "infrastructure",
+      "date": "5d",
+      "posted_at": "2026-12-15",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8487295&gh_jid=8487295",
+      "source": "greenhouse:elastic",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "Elasticsearch"
+      ]
     },
     {
       "id": "53cd884e9c4e5b86",
@@ -21897,36 +21972,6 @@
         "currency": "USD",
         "period": "year"
       }
-    },
-    {
-      "id": "1d91128a0254bcde",
-      "kind": "job",
-      "company": "Accenture",
-      "title": "AI Native Software Engineer – Data & AI",
-      "location": "",
-      "level": "other",
-      "region": "unknown",
-      "role_type": "software_engineer",
-      "date": "8d",
-      "posted_at": "",
-      "url": "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Kronberg/XMLNAME--Junior--AI-Native-Software-Engineer---all-genders-_R00359893-1",
-      "source": "workday:accenture",
-      "source_url": "https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/accenturecareers/jobs"
-    },
-    {
-      "id": "5a6ee2b898f5972b",
-      "kind": "job",
-      "company": "Accenture",
-      "title": "Senior AI Software Engineer (all genders)",
-      "location": "",
-      "level": "mid_level",
-      "region": "unknown",
-      "role_type": "software_engineer",
-      "date": "8d",
-      "posted_at": "",
-      "url": "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Kronberg-Campus-Kronberg-1/AI-Native-Engineer--Senior-_R00345865",
-      "source": "workday:accenture",
-      "source_url": "https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/accenturecareers/jobs"
     },
     {
       "id": "81b73f72c8db7858",
@@ -38885,32 +38930,6 @@
       }
     },
     {
-      "id": "103124d524fddc6e",
-      "kind": "job",
-      "company": "Elastic",
-      "title": "Senior Software Engineer (Java, Gradle, CI/CD) - Elasticsearch",
-      "location": "United States",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "10d",
-      "posted_at": "2026-12-10",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8227060&gh_jid=8227060",
-      "source": "greenhouse:elastic",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "Kubernetes",
-        "Elasticsearch"
-      ],
-      "salary": {
-        "min": 133100,
-        "max": 210600,
-        "currency": "USD",
-        "period": "year"
-      }
-    },
-    {
       "id": "fc91855a091894fe",
       "kind": "job",
       "company": "Elastic",
@@ -38932,6 +38951,32 @@
       "salary": {
         "min": 128300,
         "max": 203000,
+        "currency": "USD",
+        "period": "year"
+      }
+    },
+    {
+      "id": "103124d524fddc6e",
+      "kind": "job",
+      "company": "Elastic",
+      "title": "Senior Software Engineer (Java, Gradle, CI/CD) - Elasticsearch",
+      "location": "United States",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "10d",
+      "posted_at": "2026-12-10",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8227060&gh_jid=8227060",
+      "source": "greenhouse:elastic",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "Kubernetes",
+        "Elasticsearch"
+      ],
+      "salary": {
+        "min": 133100,
+        "max": 210600,
         "currency": "USD",
         "period": "year"
       }
@@ -40593,74 +40638,17 @@
       }
     },
     {
-      "id": "3074b28afa248609",
+      "id": "dd21853f3ab946a0",
       "kind": "job",
       "company": "Elastic",
       "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
-      "location": "Switzerland",
+      "location": "Poland",
       "level": "mid_level",
       "region": "europe",
       "role_type": "software_engineer",
       "date": "12d",
       "posted_at": "2026-12-08",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8352578&gh_jid=8352578",
-      "source": "greenhouse:elastic",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "Elasticsearch"
-      ]
-    },
-    {
-      "id": "d9293feda01903e3",
-      "kind": "job",
-      "company": "Elastic",
-      "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
-      "location": "Portugal",
-      "level": "mid_level",
-      "region": "europe",
-      "role_type": "software_engineer",
-      "date": "12d",
-      "posted_at": "2026-12-08",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8378139&gh_jid=8378139",
-      "source": "greenhouse:elastic",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "Elasticsearch"
-      ]
-    },
-    {
-      "id": "5157082fc8ffd958",
-      "kind": "job",
-      "company": "Elastic",
-      "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
-      "location": "Romania",
-      "level": "mid_level",
-      "region": "europe",
-      "role_type": "software_engineer",
-      "date": "12d",
-      "posted_at": "2026-12-08",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8378140&gh_jid=8378140",
-      "source": "greenhouse:elastic",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "Elasticsearch"
-      ]
-    },
-    {
-      "id": "af5a1c6f34db9e85",
-      "kind": "job",
-      "company": "Elastic",
-      "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
-      "location": "Norway",
-      "level": "mid_level",
-      "region": "europe",
-      "role_type": "software_engineer",
-      "date": "12d",
-      "posted_at": "2026-12-08",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8378138&gh_jid=8378138",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8352585&gh_jid=8352585",
       "source": "greenhouse:elastic",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
       "tech_tags": [
@@ -40688,17 +40676,17 @@
       ]
     },
     {
-      "id": "29aafa9e4578ac7a",
+      "id": "5157082fc8ffd958",
       "kind": "job",
       "company": "Elastic",
       "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
-      "location": "Ireland",
+      "location": "Romania",
       "level": "mid_level",
       "region": "europe",
       "role_type": "software_engineer",
       "date": "12d",
       "posted_at": "2026-12-08",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8378135&gh_jid=8378135",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8378140&gh_jid=8378140",
       "source": "greenhouse:elastic",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
       "tech_tags": [
@@ -40707,17 +40695,17 @@
       ]
     },
     {
-      "id": "dd21853f3ab946a0",
+      "id": "d9293feda01903e3",
       "kind": "job",
       "company": "Elastic",
       "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
-      "location": "Poland",
+      "location": "Portugal",
       "level": "mid_level",
       "region": "europe",
       "role_type": "software_engineer",
       "date": "12d",
       "posted_at": "2026-12-08",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8352585&gh_jid=8352585",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8378139&gh_jid=8378139",
       "source": "greenhouse:elastic",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
       "tech_tags": [
@@ -40737,6 +40725,63 @@
       "date": "12d",
       "posted_at": "2026-12-08",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8352581&gh_jid=8352581",
+      "source": "greenhouse:elastic",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "Elasticsearch"
+      ]
+    },
+    {
+      "id": "af5a1c6f34db9e85",
+      "kind": "job",
+      "company": "Elastic",
+      "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
+      "location": "Norway",
+      "level": "mid_level",
+      "region": "europe",
+      "role_type": "software_engineer",
+      "date": "12d",
+      "posted_at": "2026-12-08",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8378138&gh_jid=8378138",
+      "source": "greenhouse:elastic",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "Elasticsearch"
+      ]
+    },
+    {
+      "id": "29aafa9e4578ac7a",
+      "kind": "job",
+      "company": "Elastic",
+      "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
+      "location": "Ireland",
+      "level": "mid_level",
+      "region": "europe",
+      "role_type": "software_engineer",
+      "date": "12d",
+      "posted_at": "2026-12-08",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8378135&gh_jid=8378135",
+      "source": "greenhouse:elastic",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "Elasticsearch"
+      ]
+    },
+    {
+      "id": "db18d1b1593e15b4",
+      "kind": "job",
+      "company": "Elastic",
+      "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
+      "location": "Greece",
+      "level": "mid_level",
+      "region": "europe",
+      "role_type": "software_engineer",
+      "date": "12d",
+      "posted_at": "2026-12-08",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8378132&gh_jid=8378132",
       "source": "greenhouse:elastic",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
       "tech_tags": [
@@ -40770,17 +40815,17 @@
       }
     },
     {
-      "id": "db18d1b1593e15b4",
+      "id": "3074b28afa248609",
       "kind": "job",
       "company": "Elastic",
       "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
-      "location": "Greece",
+      "location": "Switzerland",
       "level": "mid_level",
       "region": "europe",
       "role_type": "software_engineer",
       "date": "12d",
       "posted_at": "2026-12-08",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8378132&gh_jid=8378132",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8352578&gh_jid=8352578",
       "source": "greenhouse:elastic",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
       "tech_tags": [
@@ -40944,59 +40989,17 @@
       }
     },
     {
-      "id": "c90703a94ae41df6",
+      "id": "0b48f6b3e0875576",
       "kind": "job",
       "company": "Elastic",
       "title": "Principal Software Engineer - Vector Search - Elasticsearch",
-      "location": "Switzerland",
+      "location": "Ireland",
       "level": "mid_level",
       "region": "europe",
       "role_type": "software_engineer",
       "date": "12d",
       "posted_at": "2026-12-08",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8407525&gh_jid=8407525",
-      "source": "greenhouse:elastic",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "PostgreSQL",
-        "MongoDB",
-        "Elasticsearch"
-      ]
-    },
-    {
-      "id": "832bcc1366a65470",
-      "kind": "job",
-      "company": "Elastic",
-      "title": "Principal Software Engineer - Vector Search - Elasticsearch",
-      "location": "Portugal",
-      "level": "mid_level",
-      "region": "europe",
-      "role_type": "software_engineer",
-      "date": "12d",
-      "posted_at": "2026-12-08",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8407520&gh_jid=8407520",
-      "source": "greenhouse:elastic",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "PostgreSQL",
-        "MongoDB",
-        "Elasticsearch"
-      ]
-    },
-    {
-      "id": "0d661aedada668ca",
-      "kind": "job",
-      "company": "Elastic",
-      "title": "Principal Software Engineer - Vector Search - Elasticsearch",
-      "location": "Poland",
-      "level": "mid_level",
-      "region": "europe",
-      "role_type": "software_engineer",
-      "date": "12d",
-      "posted_at": "2026-12-08",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8407519&gh_jid=8407519",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8407513&gh_jid=8407513",
       "source": "greenhouse:elastic",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
       "tech_tags": [
@@ -41028,17 +41031,17 @@
       ]
     },
     {
-      "id": "0b48f6b3e0875576",
+      "id": "d9d27c7ab7d31099",
       "kind": "job",
       "company": "Elastic",
       "title": "Principal Software Engineer - Vector Search - Elasticsearch",
-      "location": "Ireland",
+      "location": "United Kingdom",
       "level": "mid_level",
       "region": "europe",
       "role_type": "software_engineer",
       "date": "12d",
       "posted_at": "2026-12-08",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8407513&gh_jid=8407513",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8407526&gh_jid=8407526",
       "source": "greenhouse:elastic",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
       "tech_tags": [
@@ -41049,17 +41052,17 @@
       ]
     },
     {
-      "id": "ace5be7136d22261",
+      "id": "0d661aedada668ca",
       "kind": "job",
       "company": "Elastic",
       "title": "Principal Software Engineer - Vector Search - Elasticsearch",
-      "location": "Hungary",
+      "location": "Poland",
       "level": "mid_level",
       "region": "europe",
       "role_type": "software_engineer",
       "date": "12d",
       "posted_at": "2026-12-08",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8407512&gh_jid=8407512",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8407519&gh_jid=8407519",
       "source": "greenhouse:elastic",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
       "tech_tags": [
@@ -41070,17 +41073,59 @@
       ]
     },
     {
-      "id": "33040a0395847480",
+      "id": "c90703a94ae41df6",
       "kind": "job",
       "company": "Elastic",
       "title": "Principal Software Engineer - Vector Search - Elasticsearch",
-      "location": "Greece",
+      "location": "Switzerland",
       "level": "mid_level",
       "region": "europe",
       "role_type": "software_engineer",
       "date": "12d",
       "posted_at": "2026-12-08",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8407511&gh_jid=8407511",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8407525&gh_jid=8407525",
+      "source": "greenhouse:elastic",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "PostgreSQL",
+        "MongoDB",
+        "Elasticsearch"
+      ]
+    },
+    {
+      "id": "4c53be833eeb985f",
+      "kind": "job",
+      "company": "Elastic",
+      "title": "Principal Software Engineer - Vector Search - Elasticsearch",
+      "location": "Spain",
+      "level": "mid_level",
+      "region": "europe",
+      "role_type": "software_engineer",
+      "date": "12d",
+      "posted_at": "2026-12-08",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8407522&gh_jid=8407522",
+      "source": "greenhouse:elastic",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "PostgreSQL",
+        "MongoDB",
+        "Elasticsearch"
+      ]
+    },
+    {
+      "id": "37571a9a6bcf7847",
+      "kind": "job",
+      "company": "Elastic",
+      "title": "Principal Software Engineer - Vector Search - Elasticsearch",
+      "location": "Romania",
+      "level": "mid_level",
+      "region": "europe",
+      "role_type": "software_engineer",
+      "date": "12d",
+      "posted_at": "2026-12-08",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8407521&gh_jid=8407521",
       "source": "greenhouse:elastic",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
       "tech_tags": [
@@ -41118,17 +41163,17 @@
       }
     },
     {
-      "id": "37571a9a6bcf7847",
+      "id": "33040a0395847480",
       "kind": "job",
       "company": "Elastic",
       "title": "Principal Software Engineer - Vector Search - Elasticsearch",
-      "location": "Romania",
+      "location": "Greece",
       "level": "mid_level",
       "region": "europe",
       "role_type": "software_engineer",
       "date": "12d",
       "posted_at": "2026-12-08",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8407521&gh_jid=8407521",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8407511&gh_jid=8407511",
       "source": "greenhouse:elastic",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
       "tech_tags": [
@@ -41139,17 +41184,17 @@
       ]
     },
     {
-      "id": "4c53be833eeb985f",
+      "id": "ace5be7136d22261",
       "kind": "job",
       "company": "Elastic",
       "title": "Principal Software Engineer - Vector Search - Elasticsearch",
-      "location": "Spain",
+      "location": "Hungary",
       "level": "mid_level",
       "region": "europe",
       "role_type": "software_engineer",
       "date": "12d",
       "posted_at": "2026-12-08",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8407522&gh_jid=8407522",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8407512&gh_jid=8407512",
       "source": "greenhouse:elastic",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
       "tech_tags": [
@@ -41160,17 +41205,17 @@
       ]
     },
     {
-      "id": "d9d27c7ab7d31099",
+      "id": "832bcc1366a65470",
       "kind": "job",
       "company": "Elastic",
       "title": "Principal Software Engineer - Vector Search - Elasticsearch",
-      "location": "United Kingdom",
+      "location": "Portugal",
       "level": "mid_level",
       "region": "europe",
       "role_type": "software_engineer",
       "date": "12d",
       "posted_at": "2026-12-08",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8407526&gh_jid=8407526",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8407520&gh_jid=8407520",
       "source": "greenhouse:elastic",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
       "tech_tags": [
@@ -41206,27 +41251,6 @@
       }
     },
     {
-      "id": "acb55d52c3e7a043",
-      "kind": "job",
-      "company": "Elastic",
-      "title": "Senior Full Stack Engineer - Observability",
-      "location": "Spain",
-      "level": "mid_level",
-      "region": "europe",
-      "role_type": "full_stack",
-      "date": "12d",
-      "posted_at": "2026-12-08",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8245848&gh_jid=8245848",
-      "source": "greenhouse:elastic",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
-      "tech_tags": [
-        "Node.js",
-        "TypeScript",
-        "Go",
-        "Elasticsearch"
-      ]
-    },
-    {
       "id": "ec8af3d110577367",
       "kind": "job",
       "company": "Elastic",
@@ -41238,6 +41262,27 @@
       "date": "12d",
       "posted_at": "2026-12-08",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8446448&gh_jid=8446448",
+      "source": "greenhouse:elastic",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
+      "tech_tags": [
+        "Node.js",
+        "TypeScript",
+        "Go",
+        "Elasticsearch"
+      ]
+    },
+    {
+      "id": "acb55d52c3e7a043",
+      "kind": "job",
+      "company": "Elastic",
+      "title": "Senior Full Stack Engineer - Observability",
+      "location": "Spain",
+      "level": "mid_level",
+      "region": "europe",
+      "role_type": "full_stack",
+      "date": "12d",
+      "posted_at": "2026-12-08",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8245848&gh_jid=8245848",
       "source": "greenhouse:elastic",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
       "tech_tags": [
@@ -41327,82 +41372,6 @@
       }
     },
     {
-      "id": "db460acc0f512122",
-      "kind": "job",
-      "company": "Elastic",
-      "title": "Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch",
-      "location": "Norway",
-      "level": "mid_level",
-      "region": "europe",
-      "role_type": "software_engineer",
-      "date": "12d",
-      "posted_at": "2026-12-08",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8378080&gh_jid=8378080",
-      "source": "greenhouse:elastic",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "Elasticsearch"
-      ]
-    },
-    {
-      "id": "c7bd3c7f7861bf7b",
-      "kind": "job",
-      "company": "Elastic",
-      "title": "Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch",
-      "location": "Romania",
-      "level": "mid_level",
-      "region": "europe",
-      "role_type": "software_engineer",
-      "date": "12d",
-      "posted_at": "2026-12-08",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8378082&gh_jid=8378082",
-      "source": "greenhouse:elastic",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "Elasticsearch"
-      ]
-    },
-    {
-      "id": "9f8dfda03e607423",
-      "kind": "job",
-      "company": "Elastic",
-      "title": "Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch",
-      "location": "United Kingdom",
-      "level": "mid_level",
-      "region": "europe",
-      "role_type": "software_engineer",
-      "date": "12d",
-      "posted_at": "2026-12-08",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8378126&gh_jid=8378126",
-      "source": "greenhouse:elastic",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "Elasticsearch"
-      ]
-    },
-    {
-      "id": "dca6b232ca3ca2c2",
-      "kind": "job",
-      "company": "Elastic",
-      "title": "Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch",
-      "location": "Ireland",
-      "level": "mid_level",
-      "region": "europe",
-      "role_type": "software_engineer",
-      "date": "12d",
-      "posted_at": "2026-12-08",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8378079&gh_jid=8378079",
-      "source": "greenhouse:elastic",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "Elasticsearch"
-      ]
-    },
-    {
       "id": "e3d5a4487b461fb6",
       "kind": "job",
       "company": "Elastic",
@@ -41447,6 +41416,44 @@
       }
     },
     {
+      "id": "c7bd3c7f7861bf7b",
+      "kind": "job",
+      "company": "Elastic",
+      "title": "Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch",
+      "location": "Romania",
+      "level": "mid_level",
+      "region": "europe",
+      "role_type": "software_engineer",
+      "date": "12d",
+      "posted_at": "2026-12-08",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8378082&gh_jid=8378082",
+      "source": "greenhouse:elastic",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "Elasticsearch"
+      ]
+    },
+    {
+      "id": "9f8dfda03e607423",
+      "kind": "job",
+      "company": "Elastic",
+      "title": "Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch",
+      "location": "United Kingdom",
+      "level": "mid_level",
+      "region": "europe",
+      "role_type": "software_engineer",
+      "date": "12d",
+      "posted_at": "2026-12-08",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8378126&gh_jid=8378126",
+      "source": "greenhouse:elastic",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "Elasticsearch"
+      ]
+    },
+    {
       "id": "78673529fe9041a3",
       "kind": "job",
       "company": "Elastic",
@@ -41466,25 +41473,6 @@
       ]
     },
     {
-      "id": "fda6e81421410d25",
-      "kind": "job",
-      "company": "Elastic",
-      "title": "Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch",
-      "location": "Greece",
-      "level": "mid_level",
-      "region": "europe",
-      "role_type": "software_engineer",
-      "date": "12d",
-      "posted_at": "2026-12-08",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8378076&gh_jid=8378076",
-      "source": "greenhouse:elastic",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "Elasticsearch"
-      ]
-    },
-    {
       "id": "4da2f8de6321fa94",
       "kind": "job",
       "company": "Elastic",
@@ -41496,6 +41484,63 @@
       "date": "12d",
       "posted_at": "2026-12-08",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8378081&gh_jid=8378081",
+      "source": "greenhouse:elastic",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "Elasticsearch"
+      ]
+    },
+    {
+      "id": "db460acc0f512122",
+      "kind": "job",
+      "company": "Elastic",
+      "title": "Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch",
+      "location": "Norway",
+      "level": "mid_level",
+      "region": "europe",
+      "role_type": "software_engineer",
+      "date": "12d",
+      "posted_at": "2026-12-08",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8378080&gh_jid=8378080",
+      "source": "greenhouse:elastic",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "Elasticsearch"
+      ]
+    },
+    {
+      "id": "dca6b232ca3ca2c2",
+      "kind": "job",
+      "company": "Elastic",
+      "title": "Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch",
+      "location": "Ireland",
+      "level": "mid_level",
+      "region": "europe",
+      "role_type": "software_engineer",
+      "date": "12d",
+      "posted_at": "2026-12-08",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8378079&gh_jid=8378079",
+      "source": "greenhouse:elastic",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "Elasticsearch"
+      ]
+    },
+    {
+      "id": "fda6e81421410d25",
+      "kind": "job",
+      "company": "Elastic",
+      "title": "Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch",
+      "location": "Greece",
+      "level": "mid_level",
+      "region": "europe",
+      "role_type": "software_engineer",
+      "date": "12d",
+      "posted_at": "2026-12-08",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8378076&gh_jid=8378076",
       "source": "greenhouse:elastic",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
       "tech_tags": [
@@ -41665,52 +41710,6 @@
       }
     },
     {
-      "id": "8c7d21b5b2b166e1",
-      "kind": "job",
-      "company": "Elastic",
-      "title": "Senior Software Engineer - Serverless - Platform Control Plane",
-      "location": "Greece",
-      "level": "mid_level",
-      "region": "europe",
-      "role_type": "platform",
-      "date": "12d",
-      "posted_at": "2026-12-08",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8423011&gh_jid=8423011",
-      "source": "greenhouse:elastic",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
-      "tech_tags": [
-        "Go",
-        "Kubernetes",
-        "AWS",
-        "GCP",
-        "Azure",
-        "Elasticsearch"
-      ]
-    },
-    {
-      "id": "2c6f4d3ebf1f74da",
-      "kind": "job",
-      "company": "Elastic",
-      "title": "Senior Software Engineer - Serverless - Platform Control Plane",
-      "location": "United Kingdom",
-      "level": "mid_level",
-      "region": "europe",
-      "role_type": "platform",
-      "date": "12d",
-      "posted_at": "2026-12-08",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8274558&gh_jid=8274558",
-      "source": "greenhouse:elastic",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
-      "tech_tags": [
-        "Go",
-        "Kubernetes",
-        "AWS",
-        "GCP",
-        "Azure",
-        "Elasticsearch"
-      ]
-    },
-    {
       "id": "21e9b6fdda054947",
       "kind": "job",
       "company": "Elastic",
@@ -41780,6 +41779,52 @@
       ]
     },
     {
+      "id": "8c7d21b5b2b166e1",
+      "kind": "job",
+      "company": "Elastic",
+      "title": "Senior Software Engineer - Serverless - Platform Control Plane",
+      "location": "Greece",
+      "level": "mid_level",
+      "region": "europe",
+      "role_type": "platform",
+      "date": "12d",
+      "posted_at": "2026-12-08",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8423011&gh_jid=8423011",
+      "source": "greenhouse:elastic",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
+      "tech_tags": [
+        "Go",
+        "Kubernetes",
+        "AWS",
+        "GCP",
+        "Azure",
+        "Elasticsearch"
+      ]
+    },
+    {
+      "id": "2c6f4d3ebf1f74da",
+      "kind": "job",
+      "company": "Elastic",
+      "title": "Senior Software Engineer - Serverless - Platform Control Plane",
+      "location": "United Kingdom",
+      "level": "mid_level",
+      "region": "europe",
+      "role_type": "platform",
+      "date": "12d",
+      "posted_at": "2026-12-08",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8274558&gh_jid=8274558",
+      "source": "greenhouse:elastic",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
+      "tech_tags": [
+        "Go",
+        "Kubernetes",
+        "AWS",
+        "GCP",
+        "Azure",
+        "Elasticsearch"
+      ]
+    },
+    {
       "id": "4e26a55d2eebddef",
       "kind": "job",
       "company": "Elastic",
@@ -41799,33 +41844,6 @@
         "MongoDB",
         "Elasticsearch"
       ]
-    },
-    {
-      "id": "278d27d6e0d23d16",
-      "kind": "job",
-      "company": "Elastic",
-      "title": "Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch",
-      "location": "United States",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "12d",
-      "posted_at": "2026-12-08",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8066491&gh_jid=8066491",
-      "source": "greenhouse:elastic",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "PostgreSQL",
-        "MongoDB",
-        "Elasticsearch"
-      ],
-      "salary": {
-        "min": 133100,
-        "max": 210600,
-        "currency": "USD",
-        "period": "year"
-      }
     },
     {
       "id": "d1d86872b1956c50",
@@ -41975,6 +41993,33 @@
       ]
     },
     {
+      "id": "278d27d6e0d23d16",
+      "kind": "job",
+      "company": "Elastic",
+      "title": "Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch",
+      "location": "United States",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "12d",
+      "posted_at": "2026-12-08",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8066491&gh_jid=8066491",
+      "source": "greenhouse:elastic",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "PostgreSQL",
+        "MongoDB",
+        "Elasticsearch"
+      ],
+      "salary": {
+        "min": 133100,
+        "max": 210600,
+        "currency": "USD",
+        "period": "year"
+      }
+    },
+    {
       "id": "64e89e778f1e4b6a",
       "kind": "job",
       "company": "Elastic",
@@ -42001,75 +42046,6 @@
       ]
     },
     {
-      "id": "9aedef82b330758e",
-      "kind": "job",
-      "company": "Elastic",
-      "title": "Senior Software Engineer - Vector Search - Elasticsearch",
-      "location": "United States",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "12d",
-      "posted_at": "2026-12-08",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8406163&gh_jid=8406163",
-      "source": "greenhouse:elastic",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "PostgreSQL",
-        "MongoDB",
-        "Elasticsearch"
-      ],
-      "salary": {
-        "min": 133100,
-        "max": 210600,
-        "currency": "USD",
-        "period": "year"
-      }
-    },
-    {
-      "id": "2361ae9747df2b45",
-      "kind": "job",
-      "company": "Elastic",
-      "title": "Senior Software Engineer - Vector Search - Elasticsearch",
-      "location": "United Kingdom",
-      "level": "mid_level",
-      "region": "europe",
-      "role_type": "software_engineer",
-      "date": "12d",
-      "posted_at": "2026-12-08",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8406174&gh_jid=8406174",
-      "source": "greenhouse:elastic",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "PostgreSQL",
-        "MongoDB",
-        "Elasticsearch"
-      ]
-    },
-    {
-      "id": "5a8f691b16e72791",
-      "kind": "job",
-      "company": "Elastic",
-      "title": "Senior Software Engineer - Vector Search - Elasticsearch",
-      "location": "Switzerland",
-      "level": "mid_level",
-      "region": "europe",
-      "role_type": "software_engineer",
-      "date": "12d",
-      "posted_at": "2026-12-08",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8406173&gh_jid=8406173",
-      "source": "greenhouse:elastic",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "PostgreSQL",
-        "MongoDB",
-        "Elasticsearch"
-      ]
-    },
-    {
       "id": "00534c2e515ff841",
       "kind": "job",
       "company": "Elastic",
@@ -42081,111 +42057,6 @@
       "date": "12d",
       "posted_at": "2026-12-08",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8406171&gh_jid=8406171",
-      "source": "greenhouse:elastic",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "PostgreSQL",
-        "MongoDB",
-        "Elasticsearch"
-      ]
-    },
-    {
-      "id": "a74a87c268d8cb2d",
-      "kind": "job",
-      "company": "Elastic",
-      "title": "Senior Software Engineer - Vector Search - Elasticsearch",
-      "location": "Hungary",
-      "level": "mid_level",
-      "region": "europe",
-      "role_type": "software_engineer",
-      "date": "12d",
-      "posted_at": "2026-12-08",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8406165&gh_jid=8406165",
-      "source": "greenhouse:elastic",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "PostgreSQL",
-        "MongoDB",
-        "Elasticsearch"
-      ]
-    },
-    {
-      "id": "494f4d39a100fad7",
-      "kind": "job",
-      "company": "Elastic",
-      "title": "Senior Software Engineer - Vector Search - Elasticsearch",
-      "location": "Greece",
-      "level": "mid_level",
-      "region": "europe",
-      "role_type": "software_engineer",
-      "date": "12d",
-      "posted_at": "2026-12-08",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8406164&gh_jid=8406164",
-      "source": "greenhouse:elastic",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "PostgreSQL",
-        "MongoDB",
-        "Elasticsearch"
-      ]
-    },
-    {
-      "id": "6508cefcb881179f",
-      "kind": "job",
-      "company": "Elastic",
-      "title": "Senior Software Engineer - Vector Search - Elasticsearch",
-      "location": "Portugal",
-      "level": "mid_level",
-      "region": "europe",
-      "role_type": "software_engineer",
-      "date": "12d",
-      "posted_at": "2026-12-08",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8406169&gh_jid=8406169",
-      "source": "greenhouse:elastic",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "PostgreSQL",
-        "MongoDB",
-        "Elasticsearch"
-      ]
-    },
-    {
-      "id": "8b2ce3d715372082",
-      "kind": "job",
-      "company": "Elastic",
-      "title": "Senior Software Engineer - Vector Search - Elasticsearch",
-      "location": "Poland",
-      "level": "mid_level",
-      "region": "europe",
-      "role_type": "software_engineer",
-      "date": "12d",
-      "posted_at": "2026-12-08",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8406168&gh_jid=8406168",
-      "source": "greenhouse:elastic",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "PostgreSQL",
-        "MongoDB",
-        "Elasticsearch"
-      ]
-    },
-    {
-      "id": "ac9c7b9eeff6dfcc",
-      "kind": "job",
-      "company": "Elastic",
-      "title": "Senior Software Engineer - Vector Search - Elasticsearch",
-      "location": "Norway",
-      "level": "mid_level",
-      "region": "europe",
-      "role_type": "software_engineer",
-      "date": "12d",
-      "posted_at": "2026-12-08",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8406167&gh_jid=8406167",
       "source": "greenhouse:elastic",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
       "tech_tags": [
@@ -42217,6 +42088,69 @@
       ]
     },
     {
+      "id": "8b2ce3d715372082",
+      "kind": "job",
+      "company": "Elastic",
+      "title": "Senior Software Engineer - Vector Search - Elasticsearch",
+      "location": "Poland",
+      "level": "mid_level",
+      "region": "europe",
+      "role_type": "software_engineer",
+      "date": "12d",
+      "posted_at": "2026-12-08",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8406168&gh_jid=8406168",
+      "source": "greenhouse:elastic",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "PostgreSQL",
+        "MongoDB",
+        "Elasticsearch"
+      ]
+    },
+    {
+      "id": "a74a87c268d8cb2d",
+      "kind": "job",
+      "company": "Elastic",
+      "title": "Senior Software Engineer - Vector Search - Elasticsearch",
+      "location": "Hungary",
+      "level": "mid_level",
+      "region": "europe",
+      "role_type": "software_engineer",
+      "date": "12d",
+      "posted_at": "2026-12-08",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8406165&gh_jid=8406165",
+      "source": "greenhouse:elastic",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "PostgreSQL",
+        "MongoDB",
+        "Elasticsearch"
+      ]
+    },
+    {
+      "id": "2361ae9747df2b45",
+      "kind": "job",
+      "company": "Elastic",
+      "title": "Senior Software Engineer - Vector Search - Elasticsearch",
+      "location": "United Kingdom",
+      "level": "mid_level",
+      "region": "europe",
+      "role_type": "software_engineer",
+      "date": "12d",
+      "posted_at": "2026-12-08",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8406174&gh_jid=8406174",
+      "source": "greenhouse:elastic",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "PostgreSQL",
+        "MongoDB",
+        "Elasticsearch"
+      ]
+    },
+    {
       "id": "46cef39c13be9485",
       "kind": "job",
       "company": "Elastic",
@@ -42238,48 +42172,115 @@
       ]
     },
     {
-      "id": "a70545586d805f31",
+      "id": "6508cefcb881179f",
       "kind": "job",
       "company": "Elastic",
-      "title": "Site Reliability Engineer - Platform Reliability",
-      "location": "Greece",
-      "level": "other",
+      "title": "Senior Software Engineer - Vector Search - Elasticsearch",
+      "location": "Portugal",
+      "level": "mid_level",
       "region": "europe",
-      "role_type": "platform",
+      "role_type": "software_engineer",
       "date": "12d",
       "posted_at": "2026-12-08",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8232033&gh_jid=8232033",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8406169&gh_jid=8406169",
       "source": "greenhouse:elastic",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
       "tech_tags": [
-        "Python",
-        "Go",
-        "Kubernetes",
-        "Terraform",
+        "Java",
+        "PostgreSQL",
+        "MongoDB",
         "Elasticsearch"
       ]
     },
     {
-      "id": "719913d3da7033ae",
+      "id": "ac9c7b9eeff6dfcc",
       "kind": "job",
       "company": "Elastic",
-      "title": "Site Reliability Engineer - Platform Reliability",
-      "location": "Ireland",
-      "level": "other",
+      "title": "Senior Software Engineer - Vector Search - Elasticsearch",
+      "location": "Norway",
+      "level": "mid_level",
       "region": "europe",
-      "role_type": "platform",
+      "role_type": "software_engineer",
       "date": "12d",
       "posted_at": "2026-12-08",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8232037&gh_jid=8232037",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8406167&gh_jid=8406167",
       "source": "greenhouse:elastic",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
       "tech_tags": [
-        "Python",
-        "Go",
-        "Kubernetes",
-        "Terraform",
+        "Java",
+        "PostgreSQL",
+        "MongoDB",
         "Elasticsearch"
       ]
+    },
+    {
+      "id": "5a8f691b16e72791",
+      "kind": "job",
+      "company": "Elastic",
+      "title": "Senior Software Engineer - Vector Search - Elasticsearch",
+      "location": "Switzerland",
+      "level": "mid_level",
+      "region": "europe",
+      "role_type": "software_engineer",
+      "date": "12d",
+      "posted_at": "2026-12-08",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8406173&gh_jid=8406173",
+      "source": "greenhouse:elastic",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "PostgreSQL",
+        "MongoDB",
+        "Elasticsearch"
+      ]
+    },
+    {
+      "id": "494f4d39a100fad7",
+      "kind": "job",
+      "company": "Elastic",
+      "title": "Senior Software Engineer - Vector Search - Elasticsearch",
+      "location": "Greece",
+      "level": "mid_level",
+      "region": "europe",
+      "role_type": "software_engineer",
+      "date": "12d",
+      "posted_at": "2026-12-08",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8406164&gh_jid=8406164",
+      "source": "greenhouse:elastic",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "PostgreSQL",
+        "MongoDB",
+        "Elasticsearch"
+      ]
+    },
+    {
+      "id": "9aedef82b330758e",
+      "kind": "job",
+      "company": "Elastic",
+      "title": "Senior Software Engineer - Vector Search - Elasticsearch",
+      "location": "United States",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "12d",
+      "posted_at": "2026-12-08",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8406163&gh_jid=8406163",
+      "source": "greenhouse:elastic",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "PostgreSQL",
+        "MongoDB",
+        "Elasticsearch"
+      ],
+      "salary": {
+        "min": 133100,
+        "max": 210600,
+        "currency": "USD",
+        "period": "year"
+      }
     },
     {
       "id": "4b69638dbf6e3b0f",
@@ -42293,28 +42294,6 @@
       "date": "12d",
       "posted_at": "2026-12-08",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8176967&gh_jid=8176967",
-      "source": "greenhouse:elastic",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
-      "tech_tags": [
-        "Python",
-        "Go",
-        "Kubernetes",
-        "Terraform",
-        "Elasticsearch"
-      ]
-    },
-    {
-      "id": "418008aff10512c0",
-      "kind": "job",
-      "company": "Elastic",
-      "title": "Site Reliability Engineer - Platform Reliability",
-      "location": "Portugal",
-      "level": "other",
-      "region": "europe",
-      "role_type": "platform",
-      "date": "12d",
-      "posted_at": "2026-12-08",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8232032&gh_jid=8232032",
       "source": "greenhouse:elastic",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
       "tech_tags": [
@@ -42370,6 +42349,72 @@
       ]
     },
     {
+      "id": "719913d3da7033ae",
+      "kind": "job",
+      "company": "Elastic",
+      "title": "Site Reliability Engineer - Platform Reliability",
+      "location": "Ireland",
+      "level": "other",
+      "region": "europe",
+      "role_type": "platform",
+      "date": "12d",
+      "posted_at": "2026-12-08",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8232037&gh_jid=8232037",
+      "source": "greenhouse:elastic",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
+      "tech_tags": [
+        "Python",
+        "Go",
+        "Kubernetes",
+        "Terraform",
+        "Elasticsearch"
+      ]
+    },
+    {
+      "id": "a70545586d805f31",
+      "kind": "job",
+      "company": "Elastic",
+      "title": "Site Reliability Engineer - Platform Reliability",
+      "location": "Greece",
+      "level": "other",
+      "region": "europe",
+      "role_type": "platform",
+      "date": "12d",
+      "posted_at": "2026-12-08",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8232033&gh_jid=8232033",
+      "source": "greenhouse:elastic",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
+      "tech_tags": [
+        "Python",
+        "Go",
+        "Kubernetes",
+        "Terraform",
+        "Elasticsearch"
+      ]
+    },
+    {
+      "id": "418008aff10512c0",
+      "kind": "job",
+      "company": "Elastic",
+      "title": "Site Reliability Engineer - Platform Reliability",
+      "location": "Portugal",
+      "level": "other",
+      "region": "europe",
+      "role_type": "platform",
+      "date": "12d",
+      "posted_at": "2026-12-08",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8232032&gh_jid=8232032",
+      "source": "greenhouse:elastic",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
+      "tech_tags": [
+        "Python",
+        "Go",
+        "Kubernetes",
+        "Terraform",
+        "Elasticsearch"
+      ]
+    },
+    {
       "id": "f1762ccbd1f1f372",
       "kind": "job",
       "company": "Elastic",
@@ -42393,17 +42438,17 @@
       ]
     },
     {
-      "id": "0b54ebf2b3f78d01",
+      "id": "1b39ae4549e3b8c4",
       "kind": "job",
       "company": "Elastic",
       "title": "Software Engineer II (Go) - Observability - Integrations",
-      "location": "Greece",
+      "location": "Portugal",
       "level": "mid_level",
       "region": "europe",
       "role_type": "software_engineer",
       "date": "12d",
       "posted_at": "2026-12-08",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8446115&gh_jid=8446115",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8446116&gh_jid=8446116",
       "source": "greenhouse:elastic",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
       "tech_tags": [
@@ -42416,17 +42461,17 @@
       ]
     },
     {
-      "id": "1b39ae4549e3b8c4",
+      "id": "0b54ebf2b3f78d01",
       "kind": "job",
       "company": "Elastic",
       "title": "Software Engineer II (Go) - Observability - Integrations",
-      "location": "Portugal",
+      "location": "Greece",
       "level": "mid_level",
       "region": "europe",
       "role_type": "software_engineer",
       "date": "12d",
       "posted_at": "2026-12-08",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8446116&gh_jid=8446116",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8446115&gh_jid=8446115",
       "source": "greenhouse:elastic",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
       "tech_tags": [
@@ -44645,23 +44690,6 @@
       }
     },
     {
-      "id": "fb7d891747e8ac4e",
-      "kind": "job",
-      "company": "Cloudflare",
-      "title": "Events Manager, Developer Platform",
-      "location": "Hybrid",
-      "level": "mid_level",
-      "region": "unknown",
-      "role_type": "platform",
-      "date": "16d",
-      "posted_at": "2026-12-04",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8411710?gh_jid=8411710",
-      "source": "greenhouse:cloudflare",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs?content=true",
-      "visa_sponsorship": false,
-      "min_years_experience": 6
-    },
-    {
       "id": "a9a2ef5c999d543b",
       "kind": "job",
       "company": "Cloudflare",
@@ -44683,6 +44711,23 @@
         "currency": "USD",
         "period": "year"
       }
+    },
+    {
+      "id": "fb7d891747e8ac4e",
+      "kind": "job",
+      "company": "Cloudflare",
+      "title": "Events Manager, Developer Platform",
+      "location": "Hybrid",
+      "level": "mid_level",
+      "region": "unknown",
+      "role_type": "platform",
+      "date": "16d",
+      "posted_at": "2026-12-04",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8411710?gh_jid=8411710",
+      "source": "greenhouse:cloudflare",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs?content=true",
+      "visa_sponsorship": false,
+      "min_years_experience": 6
     },
     {
       "id": "0fc2c009f4fa300c",
@@ -51486,36 +51531,6 @@
       "url": "https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Software-Development-Engineering-Intern---2027---Austin--San-Jose--Seattle_R-110311",
       "source": "workday:expedia",
       "source_url": "https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/private/jobs"
-    },
-    {
-      "id": "e790697abce4dd5c",
-      "kind": "job",
-      "company": "Intel",
-      "title": "Senior CPU Front End Methodology Engineer",
-      "location": "3 Locations",
-      "level": "mid_level",
-      "region": "unknown",
-      "role_type": "frontend",
-      "date": "30d",
-      "posted_at": "",
-      "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Texas-Austin/Senior-CPU-Front-End-Methodology-Engineer_JR0286460-1",
-      "source": "workday:intel",
-      "source_url": "https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
-    },
-    {
-      "id": "f93cf725e3aa0e2b",
-      "kind": "job",
-      "company": "Intel",
-      "title": "Software Application Development Engineer",
-      "location": "US, Arizona, Phoenix",
-      "level": "other",
-      "region": "unknown",
-      "role_type": "software_engineer",
-      "date": "30d",
-      "posted_at": "",
-      "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Software-Application-Development-Engineer-Grade_JR0283627",
-      "source": "workday:intel",
-      "source_url": "https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
     },
     {
       "id": "622a0885fff47275",
@@ -69893,18 +69908,6 @@
   ],
   "hackathons": [
     {
-      "id": "d8833f443cc41272",
-      "kind": "hackathon",
-      "company": "ACM Student Chapter, XIM University",
-      "title": "ShipFast",
-      "location": "Online",
-      "date": "last day",
-      "posted_at": "2026-12-20",
-      "url": "https://unstop.com/hackathons/shipfast-acm-student-chapter-xim-university-1861107",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
       "id": "d791a2f9f9b40bc1",
       "kind": "hackathon",
       "company": "Cosmino",
@@ -69929,24 +69932,12 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "717eadf9aa809323",
-      "kind": "hackathon",
-      "company": "superkreatives",
-      "title": "SuperKreatives Buildathon",
-      "location": "Online",
-      "date": "last day",
-      "posted_at": "2026-12-20",
-      "url": "https://unstop.com/hackathons/superkreatives-buildathon-superkreatives-1867890",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
       "id": "9ed64ce77a107f81",
       "kind": "hackathon",
       "company": "GlobalInnovationLeague",
       "title": "STEM For Tomorrow",
       "location": "Online",
-      "date": "about 7 hours left",
+      "date": "about 2 hours left",
       "posted_at": "2026-12-20",
       "url": "https://stem-for-tomorrow.devpost.com/",
       "source": "devpost",
@@ -69958,21 +69949,9 @@
       "company": "Ovo Talent",
       "title": "OVO Hack 48",
       "location": "Online",
-      "date": "about 11 hours left",
+      "date": "about 6 hours left",
       "posted_at": "2026-12-20",
       "url": "https://ovo-hack-48.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
-      "id": "684549ede841a47a",
-      "kind": "hackathon",
-      "company": "Perceive",
-      "title": "Global Perceive Drawing Challenge",
-      "location": "Online",
-      "date": "about 13 hours left",
-      "posted_at": "2026-12-20",
-      "url": "https://perceive-drawing-challenge.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
     },
@@ -69982,33 +69961,21 @@
       "company": "STEM2Connect",
       "title": "STEM2Connect AI Hackathon",
       "location": "Online",
-      "date": "about 17 hours left",
+      "date": "about 12 hours left",
       "posted_at": "2026-12-20",
       "url": "https://stem2connect-online-hackathon.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
     },
     {
-      "id": "73bed33bccaea603",
+      "id": "9b2bfc0d82932fb8",
       "kind": "hackathon",
-      "company": "Hackstead",
-      "title": "Hackstead: Winterfest",
-      "location": "Online",
-      "date": "about 21 hours left",
+      "company": "AWS Student Builder Group – Makerere",
+      "title": "Christmas Build Cafe – Kiro Build Challenge",
+      "location": "COCIS Block A Level 4 Conference Room",
+      "date": "about 15 hours left",
       "posted_at": "2026-12-20",
-      "url": "https://hackstead.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
-      "id": "ad52530dc1ec8956",
-      "kind": "hackathon",
-      "company": "Creators AI",
-      "title": "Creators AI Winter Challenge",
-      "location": "Online",
-      "date": "about 22 hours left",
-      "posted_at": "2026-12-20",
-      "url": "https://creators-ai-winter-challenge.devpost.com/",
+      "url": "https://christmas-build-cafe-kiro.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
     },
@@ -70018,7 +69985,7 @@
       "company": "AccessEDnpo",
       "title": "AccessED Hacks",
       "location": "Online",
-      "date": "about 23 hours left",
+      "date": "about 16 hours left",
       "posted_at": "2026-12-20",
       "url": "https://accessed-hacks.devpost.com/",
       "source": "devpost",
@@ -70030,9 +69997,33 @@
       "company": "Hackspire AI",
       "title": "Dev Winter of Creativity",
       "location": "Online",
-      "date": "about 23 hours left",
+      "date": "about 16 hours left",
       "posted_at": "2026-12-20",
       "url": "https://devwoc.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "73bed33bccaea603",
+      "kind": "hackathon",
+      "company": "Hackstead",
+      "title": "Hackstead: Winterfest",
+      "location": "Online",
+      "date": "about 16 hours left",
+      "posted_at": "2026-12-20",
+      "url": "https://hackstead.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "ad52530dc1ec8956",
+      "kind": "hackathon",
+      "company": "Creators AI",
+      "title": "Creators AI Winter Challenge",
+      "location": "Online",
+      "date": "about 17 hours left",
+      "posted_at": "2026-12-20",
+      "url": "https://creators-ai-winter-challenge.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
     },
@@ -70042,21 +70033,9 @@
       "company": "Arbiter",
       "title": "Arbiter Hacks V1",
       "location": "Online",
-      "date": "1 day left",
+      "date": "about 23 hours left",
       "posted_at": "2026-12-20",
       "url": "https://arbiter-hacks-v1.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
-      "id": "9b2bfc0d82932fb8",
-      "kind": "hackathon",
-      "company": "AWS Student Builder Group – Makerere",
-      "title": "Christmas Build Cafe – Kiro Build Challenge",
-      "location": "COCIS Block A Level 4 Conference Room",
-      "date": "about 24 hours left",
-      "posted_at": "2026-12-20",
-      "url": "https://christmas-build-cafe-kiro.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
     },
@@ -70107,6 +70086,30 @@
       "url": "https://codegeist2026.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "1d12037156890540",
+      "kind": "hackathon",
+      "company": "National Institute of Technology Karnataka (NITK), Surathkal",
+      "title": "Robotrix - IEEE Hackathon",
+      "location": "Online",
+      "date": "3 days left",
+      "posted_at": "2026-12-20",
+      "url": "https://unstop.com/hackathons/robotrix-ieee-hackathon-nitk-surathkal-1861419",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "737b46023bdef0a3",
+      "kind": "hackathon",
+      "company": "Sipna College of Engineering and Technology (SCET), Amravati",
+      "title": "Vibe-A-Thon 2026 | The 18-Hour AI Build-a-Thon",
+      "location": "Hybrid",
+      "date": "3 days left",
+      "posted_at": "2026-12-20",
+      "url": "https://unstop.com/hackathons/vibe-a-thon-2026-the-18-hour-ai-build-a-thon-sipna-college-of-engineering-and-technology-scet-amravati-1862660",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
     },
     {
       "id": "e4ee5f811291c85b",
@@ -70169,30 +70172,6 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "1d12037156890540",
-      "kind": "hackathon",
-      "company": "National Institute of Technology Karnataka (NITK), Surathkal",
-      "title": "Robotrix - IEEE Hackathon",
-      "location": "Online",
-      "date": "4 days left",
-      "posted_at": "2026-12-20",
-      "url": "https://unstop.com/hackathons/robotrix-ieee-hackathon-nitk-surathkal-1861419",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "737b46023bdef0a3",
-      "kind": "hackathon",
-      "company": "Sipna College of Engineering and Technology (SCET), Amravati",
-      "title": "Vibe-A-Thon 2026 | The 18-Hour AI Build-a-Thon",
-      "location": "Hybrid",
-      "date": "4 days left",
-      "posted_at": "2026-12-20",
-      "url": "https://unstop.com/hackathons/vibe-a-thon-2026-the-18-hour-ai-build-a-thon-sipna-college-of-engineering-and-technology-scet-amravati-1862660",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
       "id": "f5cd1460620e9f8e",
       "kind": "hackathon",
       "company": "LoveHack",
@@ -70239,6 +70218,18 @@
       "url": "https://slayy-hacks.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "3844f52b4de3e742",
+      "kind": "hackathon",
+      "company": "Devfolio",
+      "title": "ETHChiangmai & Longevity Hackathon 2026",
+      "location": "Thailand",
+      "date": "6 days left",
+      "posted_at": "2026-12-20",
+      "url": "https://chiangmai.devfolio.co",
+      "source": "devfolio",
+      "source_url": "https://devfolio.co/hackathons"
     },
     {
       "id": "ebe5f7d7af4acaaa",
@@ -70289,16 +70280,16 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
-      "id": "3844f52b4de3e742",
+      "id": "684549ede841a47a",
       "kind": "hackathon",
-      "company": "Devfolio",
-      "title": "ETHChiangmai & Longevity Hackathon 2026",
-      "location": "Thailand",
-      "date": "7 days left",
+      "company": "Perceive",
+      "title": "Global Perceive Drawing Challenge",
+      "location": "Online",
+      "date": "6 days left",
       "posted_at": "2026-12-20",
-      "url": "https://chiangmai.devfolio.co",
-      "source": "devfolio",
-      "source_url": "https://devfolio.co/hackathons"
+      "url": "https://perceive-drawing-challenge.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
     },
     {
       "id": "dacf08879f215054",
@@ -70553,6 +70544,18 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
+      "id": "97c3d98d2047b088",
+      "kind": "hackathon",
+      "company": "Zyrelyx",
+      "title": "Zyrelyx Global AI Hackathon",
+      "location": "Online",
+      "date": "11 days left",
+      "posted_at": "2026-12-20",
+      "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
       "id": "3a61dba49b6e8be5",
       "kind": "hackathon",
       "company": "AI SKILLS LAB KIET",
@@ -70625,18 +70628,6 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "97c3d98d2047b088",
-      "kind": "hackathon",
-      "company": "Zyrelyx",
-      "title": "Zyrelyx Global AI Hackathon",
-      "location": "Online",
-      "date": "12 days left",
-      "posted_at": "2026-12-20",
-      "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
       "id": "0875c13051cfd9a1",
       "kind": "hackathon",
       "company": "Cadd Centre Sriperumbudur",
@@ -70649,16 +70640,16 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "0393b124db089725",
+      "id": "bafea36a215be592",
       "kind": "hackathon",
-      "company": "DevHarbour",
-      "title": "ASIA Hackathon",
-      "location": "Online",
+      "company": "Devfolio",
+      "title": "Hack For Tomorrow 2026",
+      "location": "Ernakulam, India",
       "date": "13 days left",
       "posted_at": "2026-12-20",
-      "url": "https://unstop.com/hackathons/asia-hackathon-2027-devharbour-1859609",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
+      "url": "https://hft2026.devfolio.co",
+      "source": "devfolio",
+      "source_url": "https://devfolio.co/hackathons"
     },
     {
       "id": "3e932072fba7e070",
@@ -70697,18 +70688,6 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
-      "id": "bafea36a215be592",
-      "kind": "hackathon",
-      "company": "Devfolio",
-      "title": "Hack For Tomorrow 2026",
-      "location": "Ernakulam, India",
-      "date": "14 days left",
-      "posted_at": "2026-12-20",
-      "url": "https://hft2026.devfolio.co",
-      "source": "devfolio",
-      "source_url": "https://devfolio.co/hackathons"
-    },
-    {
       "id": "0326747d862f49e8",
       "kind": "hackathon",
       "company": "EkamApps",
@@ -70729,6 +70708,30 @@
       "date": "16 days left",
       "posted_at": "2026-12-20",
       "url": "https://unstop.com/hackathons/joystix-winter-game-jam-dtu-new-delhi-1870928",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "880c3ecbca42fef6",
+      "kind": "hackathon",
+      "company": "Devpost",
+      "title": "AQX Sports Analytics Data Bowl 5.0",
+      "location": "Online",
+      "date": "16 days left",
+      "posted_at": "2026-12-20",
+      "url": "https://aqxanalyticsfive.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "c6c60904a8e04cf7",
+      "kind": "hackathon",
+      "company": "Indian Institute of Technology (IIT), Madras",
+      "title": "IITM FedEx SMART Center Hackathon",
+      "location": "Hybrid",
+      "date": "16 days left",
+      "posted_at": "2026-12-20",
+      "url": "https://unstop.com/hackathons/shaastra-fedex-hackathon-2027-iit-madras-1866058",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -70853,18 +70856,6 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "34a46431c0518e0f",
-      "kind": "hackathon",
-      "company": "Vishwakarma Institute Of Information Technology (VIIT), Pune, Maharashtra",
-      "title": "Coderrr Hackathon 001 — ₹30,000 Cash Prize Pool",
-      "location": "Online",
-      "date": "20 days left",
-      "posted_at": "2026-12-20",
-      "url": "https://unstop.com/hackathons/coderrr-hackathon-001-rs30000-cash-prize-pool-vishwakarma-institute-of-information-technology-viit-pune-mahar-1874821",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
       "id": "fffcc9bbbf76d456",
       "kind": "hackathon",
       "company": "Atal Bihari Vajpayee-Indian Institute of Information Technology and Management",
@@ -70913,6 +70904,18 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
+      "id": "cb4c2cdb9455d8b0",
+      "kind": "hackathon",
+      "company": "Cognizant",
+      "title": "Open Agentic Web Challenge",
+      "location": "Online",
+      "date": "22 days left",
+      "posted_at": "2026-12-20",
+      "url": "https://cognizant-agenticweb.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
       "id": "7d8733070a975d2f",
       "kind": "hackathon",
       "company": "Indian Institute of Information Technology (IIIT), Allahabad",
@@ -70933,18 +70936,6 @@
       "date": "22 days left",
       "posted_at": "2026-12-20",
       "url": "https://ai-in-finance-investing.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
-      "id": "cb4c2cdb9455d8b0",
-      "kind": "hackathon",
-      "company": "Cognizant",
-      "title": "Open Agentic Web Challenge",
-      "location": "Online",
-      "date": "23 days left",
-      "posted_at": "2026-12-20",
-      "url": "https://cognizant-agenticweb.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
     },
@@ -70985,6 +70976,18 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
+      "id": "892853bbb8014d31",
+      "kind": "hackathon",
+      "company": "nill",
+      "title": "Code for Humanity",
+      "location": "Online",
+      "date": "26 days left",
+      "posted_at": "2026-12-20",
+      "url": "https://code-for-humanity.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
       "id": "76585d3dc3653b3d",
       "kind": "hackathon",
       "company": "Student Organization",
@@ -70995,6 +70998,18 @@
       "url": "https://syntax-summit.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "5ba27db1a0a2a586",
+      "kind": "hackathon",
+      "company": "Devfolio",
+      "title": "PeakHacks 2027",
+      "location": "Hamirpur, India",
+      "date": "27 days left",
+      "posted_at": "2026-12-20",
+      "url": "https://peakhacks-2027.devfolio.co",
+      "source": "devfolio",
+      "source_url": "https://devfolio.co/hackathons"
     },
     {
       "id": "1796d74e92b38fcc",
@@ -71009,18 +71024,6 @@
       "source_url": "https://devfolio.co/hackathons"
     },
     {
-      "id": "892853bbb8014d31",
-      "kind": "hackathon",
-      "company": "nill",
-      "title": "Code for Humanity",
-      "location": "Online",
-      "date": "27 days left",
-      "posted_at": "2026-12-20",
-      "url": "https://code-for-humanity.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
       "id": "87aaa3365df9c9e6",
       "kind": "hackathon",
       "company": "Devfolio",
@@ -71029,18 +71032,6 @@
       "date": "28 days left",
       "posted_at": "2026-12-20",
       "url": "https://goa-buildathon.devfolio.co",
-      "source": "devfolio",
-      "source_url": "https://devfolio.co/hackathons"
-    },
-    {
-      "id": "5ba27db1a0a2a586",
-      "kind": "hackathon",
-      "company": "Devfolio",
-      "title": "PeakHacks 2027",
-      "location": "Hamirpur, India",
-      "date": "28 days left",
-      "posted_at": "2026-12-20",
-      "url": "https://peakhacks-2027.devfolio.co",
       "source": "devfolio",
       "source_url": "https://devfolio.co/hackathons"
     },
@@ -71081,6 +71072,18 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
+      "id": "81d82b35d25eacc3",
+      "kind": "hackathon",
+      "company": "Swiftscale Software",
+      "title": "GIT.COMMIT.PUSH HACKATHON",
+      "location": "Offline",
+      "date": "29 days left",
+      "posted_at": "2026-12-20",
+      "url": "https://unstop.com/hackathons/gitcommitpush-hackathon-swiftscale-software-llp-1865987",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
       "id": "b72624387e961264",
       "kind": "hackathon",
       "company": "Syntax Hacks Team",
@@ -71091,6 +71094,18 @@
       "url": "https://syntax-hacks-2026.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "34a46431c0518e0f",
+      "kind": "hackathon",
+      "company": "Vishwakarma Institute Of Information Technology (VIIT), Pune, Maharashtra",
+      "title": "Coderrr Hackathon 001 — ₹30,000 Cash Prize Pool",
+      "location": "Online",
+      "date": "29 days left",
+      "posted_at": "2026-12-20",
+      "url": "https://unstop.com/hackathons/coderrr-hackathon-001-rs30000-cash-prize-pool-vishwakarma-institute-of-information-technology-viit-pune-mahar-1874821",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
     },
     {
       "id": "3cd08341fa084221",
@@ -71165,14 +71180,14 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
-      "id": "81d82b35d25eacc3",
+      "id": "1dca6cddd9cc7b62",
       "kind": "hackathon",
-      "company": "Swiftscale Software",
-      "title": "GIT.COMMIT.PUSH HACKATHON",
+      "company": "Tech Fusion Club",
+      "title": "HACKWARTS – The Wizarding Hackathon",
       "location": "Offline",
       "date": "30 days left",
       "posted_at": "2026-12-20",
-      "url": "https://unstop.com/hackathons/gitcommitpush-hackathon-swiftscale-software-llp-1865987",
+      "url": "https://unstop.com/hackathons/hackwarts-the-wizarding-hackathon-tech-fusion-club-1871933",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -71245,18 +71260,6 @@
       "date": "31 days left",
       "posted_at": "2026-12-20",
       "url": "https://unstop.com/hackathons/codedreamer-hackathon-justcode-1872189",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "1dca6cddd9cc7b62",
-      "kind": "hackathon",
-      "company": "Tech Fusion Club",
-      "title": "HACKWARTS – The Wizarding Hackathon",
-      "location": "Offline",
-      "date": "31 days left",
-      "posted_at": "2026-12-20",
-      "url": "https://unstop.com/hackathons/hackwarts-the-wizarding-hackathon-tech-fusion-club-1871933",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -71422,9 +71425,21 @@
       "company": "BuildX",
       "title": "BuildWithPrompts Hackathon",
       "location": "Online",
-      "date": "38 days left",
+      "date": "37 days left",
       "posted_at": "2026-12-20",
       "url": "https://unstop.com/hackathons/buildwithprompts-hackathon-buildx-1870113",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "f30f5d57e5ca5ef3",
+      "kind": "hackathon",
+      "company": "WeCodeCoders",
+      "title": "HackBeyondBorders Hackathon",
+      "location": "Online",
+      "date": "38 days left",
+      "posted_at": "2026-12-20",
+      "url": "https://unstop.com/hackathons/hackbeyondborders-hackathon-wecodecoders-1868247",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -71453,16 +71468,16 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "f30f5d57e5ca5ef3",
+      "id": "42e4412d89f2d995",
       "kind": "hackathon",
-      "company": "WeCodeCoders",
-      "title": "HackBeyondBorders Hackathon",
-      "location": "Online",
-      "date": "39 days left",
+      "company": "Devfolio",
+      "title": "HackCelerate'27",
+      "location": "Chennai, India",
+      "date": "40 days left",
       "posted_at": "2026-12-20",
-      "url": "https://unstop.com/hackathons/hackbeyondborders-hackathon-wecodecoders-1868247",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
+      "url": "https://hackcelerate27.devfolio.co",
+      "source": "devfolio",
+      "source_url": "https://devfolio.co/hackathons"
     },
     {
       "id": "2448b189643701f6",
@@ -71477,14 +71492,14 @@
       "source_url": "https://devfolio.co/hackathons"
     },
     {
-      "id": "42e4412d89f2d995",
+      "id": "8fc6a055eee7c960",
       "kind": "hackathon",
       "company": "Devfolio",
-      "title": "HackCelerate'27",
-      "location": "Chennai, India",
-      "date": "41 days left",
+      "title": "Innerve 11.0",
+      "location": "Pune, India",
+      "date": "40 days left",
       "posted_at": "2026-12-20",
-      "url": "https://hackcelerate27.devfolio.co",
+      "url": "https://innerve-11.devfolio.co",
       "source": "devfolio",
       "source_url": "https://devfolio.co/hackathons"
     },
@@ -71501,14 +71516,14 @@
       "source_url": "https://devfolio.co/hackathons"
     },
     {
-      "id": "8fc6a055eee7c960",
+      "id": "9db5413e02aee418",
       "kind": "hackathon",
       "company": "Devfolio",
-      "title": "Innerve 11.0",
-      "location": "Pune, India",
+      "title": "Makeathon 9.0",
+      "location": "Patiala, India",
       "date": "41 days left",
       "posted_at": "2026-12-20",
-      "url": "https://innerve-11.devfolio.co",
+      "url": "https://makeathon-9.devfolio.co",
       "source": "devfolio",
       "source_url": "https://devfolio.co/hackathons"
     },
@@ -71533,18 +71548,6 @@
       "date": "42 days left",
       "posted_at": "2026-12-20",
       "url": "https://astrathon.devfolio.co",
-      "source": "devfolio",
-      "source_url": "https://devfolio.co/hackathons"
-    },
-    {
-      "id": "9db5413e02aee418",
-      "kind": "hackathon",
-      "company": "Devfolio",
-      "title": "Makeathon 9.0",
-      "location": "Patiala, India",
-      "date": "42 days left",
-      "posted_at": "2026-12-20",
-      "url": "https://makeathon-9.devfolio.co",
       "source": "devfolio",
       "source_url": "https://devfolio.co/hackathons"
     },
@@ -71590,7 +71593,7 @@
       "company": "Devfolio",
       "title": "haxfinity",
       "location": "Myladi, India",
-      "date": "47 days left",
+      "date": "46 days left",
       "posted_at": "2026-12-20",
       "url": "https://haxfinity.devfolio.co",
       "source": "devfolio",
@@ -71617,6 +71620,18 @@
       "date": "48 days left",
       "posted_at": "2026-12-20",
       "url": "https://hacksprint-3.devfolio.co",
+      "source": "devfolio",
+      "source_url": "https://devfolio.co/hackathons"
+    },
+    {
+      "id": "dface47c81ecb069",
+      "kind": "hackathon",
+      "company": "Devfolio",
+      "title": "HackTU 8.0",
+      "location": "Patiala, India",
+      "date": "48 days left",
+      "posted_at": "2026-12-20",
+      "url": "https://hacktu-8.devfolio.co",
       "source": "devfolio",
       "source_url": "https://devfolio.co/hackathons"
     },
@@ -71717,6 +71732,18 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
+      "id": "a893befbb20934fd",
+      "kind": "hackathon",
+      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
+      "title": "Craft N Code (Tamil Nadu)",
+      "location": "Online",
+      "date": "48 days left",
+      "posted_at": "2026-12-20",
+      "url": "https://unstop.com/hackathons/craft-n-code-tamil-nadu-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology--1746234",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
       "id": "072041f211cf6bcd",
       "kind": "hackathon",
       "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
@@ -71751,18 +71778,6 @@
       "url": "https://unstop.com/hackathons/craft-n-code-iit-m-bs-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-ii-1868505",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "dface47c81ecb069",
-      "kind": "hackathon",
-      "company": "Devfolio",
-      "title": "HackTU 8.0",
-      "location": "Patiala, India",
-      "date": "49 days left",
-      "posted_at": "2026-12-20",
-      "url": "https://hacktu-8.devfolio.co",
-      "source": "devfolio",
-      "source_url": "https://devfolio.co/hackathons"
     },
     {
       "id": "a373d4a514418fe7",
@@ -71897,6 +71912,18 @@
       "source_url": "https://devfolio.co/hackathons"
     },
     {
+      "id": "d7d881be3edb6b34",
+      "kind": "hackathon",
+      "company": "Devfolio",
+      "title": "HACK2027",
+      "location": "Chennai, India",
+      "date": "60 days left",
+      "posted_at": "2026-12-20",
+      "url": "https://hack2027.devfolio.co",
+      "source": "devfolio",
+      "source_url": "https://devfolio.co/hackathons"
+    },
+    {
       "id": "841015a2a442578a",
       "kind": "hackathon",
       "company": "Innovation Hacks",
@@ -71921,18 +71948,6 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
-      "id": "d7d881be3edb6b34",
-      "kind": "hackathon",
-      "company": "Devfolio",
-      "title": "HACK2027",
-      "location": "Chennai, India",
-      "date": "61 days left",
-      "posted_at": "2026-12-20",
-      "url": "https://hack2027.devfolio.co",
-      "source": "devfolio",
-      "source_url": "https://devfolio.co/hackathons"
-    },
-    {
       "id": "a1ac33d8cbe2b943",
       "kind": "hackathon",
       "company": "Sardar Vallabhbhai National Institute of Technology (SVNIT), Surat",
@@ -71945,6 +71960,18 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
+      "id": "c7edb0f9b962c5f8",
+      "kind": "hackathon",
+      "company": "Devfolio",
+      "title": "doubleSlash 5.0",
+      "location": "Bidhannagar, India",
+      "date": "69 days left",
+      "posted_at": "2026-12-20",
+      "url": "https://doubleslash5.devfolio.co",
+      "source": "devfolio",
+      "source_url": "https://devfolio.co/hackathons"
+    },
+    {
       "id": "5259e2e9b0f7cd58",
       "kind": "hackathon",
       "company": "K.R. Mangalam University",
@@ -71953,30 +71980,6 @@
       "date": "69 days left",
       "posted_at": "2026-12-20",
       "url": "https://unstop.com/hackathons/hack-krmu-60-kr-mangalam-university-1867659",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "c7edb0f9b962c5f8",
-      "kind": "hackathon",
-      "company": "Devfolio",
-      "title": "doubleSlash 5.0",
-      "location": "Bidhannagar, India",
-      "date": "70 days left",
-      "posted_at": "2026-12-20",
-      "url": "https://doubleslash5.devfolio.co",
-      "source": "devfolio",
-      "source_url": "https://devfolio.co/hackathons"
-    },
-    {
-      "id": "09d503650f90f5c3",
-      "kind": "hackathon",
-      "company": "Hack On-Line",
-      "title": "Hack On-Line",
-      "location": "Online",
-      "date": "70 days left",
-      "posted_at": "2026-12-20",
-      "url": "https://unstop.com/hackathons/hack-on-line-hack-on-line-1859718",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -72053,6 +72056,18 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
+      "id": "a3d7852d80e2344e",
+      "kind": "hackathon",
+      "company": "Devfolio",
+      "title": "Hacktonix '27",
+      "location": "Rajpur Sonarpur, India",
+      "date": "97 days left",
+      "posted_at": "2026-12-20",
+      "url": "https://hacktonix-27.devfolio.co",
+      "source": "devfolio",
+      "source_url": "https://devfolio.co/hackathons"
+    },
+    {
       "id": "480a3f027a92eda4",
       "kind": "hackathon",
       "company": "Devfolio",
@@ -72061,18 +72076,6 @@
       "date": "98 days left",
       "posted_at": "2026-12-20",
       "url": "https://educathon.devfolio.co",
-      "source": "devfolio",
-      "source_url": "https://devfolio.co/hackathons"
-    },
-    {
-      "id": "a3d7852d80e2344e",
-      "kind": "hackathon",
-      "company": "Devfolio",
-      "title": "Hacktonix '27",
-      "location": "Rajpur Sonarpur, India",
-      "date": "98 days left",
-      "posted_at": "2026-12-20",
-      "url": "https://hacktonix-27.devfolio.co",
       "source": "devfolio",
       "source_url": "https://devfolio.co/hackathons"
     },
@@ -72094,7 +72097,7 @@
       "company": "eleccio",
       "title": "Open Terminal Season 1",
       "location": "Offline",
-      "date": "101 days left",
+      "date": "100 days left",
       "posted_at": "2026-12-20",
       "url": "https://unstop.com/hackathons/open-terminal-season-1-eleccio-1867333",
       "source": "unstop",
