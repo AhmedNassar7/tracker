@@ -1,14 +1,25 @@
 {
-  "generated_at": "2026-12-19T22:08:44Z",
+  "generated_at": "2026-12-20T00:58:06Z",
   "cards": [
     {
       "id": "internship-trend",
       "title": "This month",
-      "detail": "Internships down 24%",
+      "detail": "Internships down 26%",
       "filter": {
         "kind": "job",
         "levels": [
           "internship"
+        ]
+      }
+    },
+    {
+      "id": "new_grad-trend",
+      "title": "This month",
+      "detail": "New-grad roles up 5%",
+      "filter": {
+        "kind": "job",
+        "levels": [
+          "new_grad"
         ]
       }
     },
