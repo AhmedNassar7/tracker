@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-20T18:20:17Z",
+ "generated_at": "2026-12-20T22:20:25Z",
  "entries": {
   "/DC2?k=c": {
    "alive": true,
-   "at": "2026-12-18T13:51:01Z"
+   "at": "2026-12-20T22:20:25Z"
   },
   "/buildercommunityanz?k=c": {
    "alive": true,
@@ -43,7 +43,7 @@
   },
   "/stationdc?k=c": {
    "alive": true,
-   "at": "2026-12-18T13:51:01Z"
+   "at": "2026-12-20T22:20:25Z"
   },
   "http://block.xyz/careers/jobs/4901418008?gh_jid=4901418008": {
    "alive": true,
@@ -7687,7 +7687,7 @@
   },
   "https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Software-Application-Development-Engineer-Grade_JR0283627": {
    "alive": true,
-   "at": "2026-12-19T14:08:49Z"
+   "at": "2026-12-20T22:20:25Z"
   },
   "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Software-Engineer-Undergraduate-Intern_JR0290009?utm_source=zapply": {
    "alive": true,
@@ -7695,7 +7695,7 @@
   },
   "https://intel.wd1.myworkdayjobs.com/External/job/US-Texas-Austin/Senior-CPU-Front-End-Methodology-Engineer_JR0286460-1": {
    "alive": true,
-   "at": "2026-12-19T14:08:49Z"
+   "at": "2026-12-20T22:20:25Z"
   },
   "https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/Software-Engineer-Undergraduate-Intern_JR0290009": {
    "alive": true,
@@ -14247,15 +14247,15 @@
   },
   "https://jobs.smartrecruiters.com/Wise/744000165756644": {
    "alive": true,
-   "at": "2026-12-20T06:17:30Z"
+   "at": "2026-12-20T22:20:25Z"
   },
   "https://jobs.smartrecruiters.com/Wise/744000165757420": {
    "alive": true,
-   "at": "2026-12-18T13:51:01Z"
+   "at": "2026-12-20T22:20:25Z"
   },
   "https://jobs.smartrecruiters.com/Wise/744000165757674": {
    "alive": true,
-   "at": "2026-12-18T13:51:01Z"
+   "at": "2026-12-20T22:20:25Z"
   },
   "https://jobs.smartrecruiters.com/Wise/744000165758429": {
    "alive": true,
@@ -16371,7 +16371,7 @@
   },
   "https://unstop.com/hackathons/craft-n-code-tamil-nadu-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology--1746234": {
    "alive": true,
-   "at": "2026-12-20T06:17:30Z"
+   "at": "2026-12-20T22:20:25Z"
   },
   "https://unstop.com/hackathons/craft-n-code-telangana-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-i-1746232": {
    "alive": true,
@@ -16885,6 +16885,10 @@
    "alive": true,
    "at": "2026-12-14T07:50:54Z"
   },
+  "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-SW-Engineer---3---5-years-of-exp-in-Java--Spring-Boot--Microservices--Angular---React--GenAI-_REF091845W": {
+   "alive": true,
+   "at": "2026-12-20T22:20:25Z"
+  },
   "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-Software-Engineer--3---6-years-of-experience-in-Oracle-EBS--R12-development-_REF083128W": {
    "alive": true,
    "at": "2026-12-16T12:21:33Z"
@@ -16892,6 +16896,10 @@
   "https://visa.wd5.myworkdayjobs.com/Visa/job/SG---Singapore/SW-Engineer_REF091375W": {
    "alive": true,
    "at": "2026-12-14T07:50:54Z"
+  },
+  "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Sr-Manager--Software-Engineering_REF088807W": {
+   "alive": true,
+   "at": "2026-12-20T22:20:25Z"
   },
   "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Staff-Software-Engineer_REF081500W-1": {
    "alive": true,
