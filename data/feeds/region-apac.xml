@@ -4,7 +4,7 @@
     <title>tracker — Asia-Pacific Jobs</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>Software engineering jobs in Asia-Pacific tracker currently tracks.</description>
-    <lastBuildDate>Sun, 20 Dec 2026 06:20:58 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 13:19:59 GMT</lastBuildDate>
     <item>
       <title>Okta — Senior software engineer</title>
       <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8242449</link>
@@ -230,34 +230,6 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Capgemini — AWS &amp; Azure Multi Cloud Engineer</title>
-      <link>https://www.capgemini.com/jobs/617034-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">8443ad8e7299cf6a</guid>
-      <description>Sydney, Australia · mid_level · 3d</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — AWS &amp; Azure Multi Cloud Engineer</title>
-      <link>https://www.capgemini.com/jobs/617029-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">7bc4b293b9d64bd4</guid>
-      <description>Melbourne, Australia · mid_level · 3d</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Java Fullstack Developer (Java + ReactJS)</title>
-      <link>https://www.capgemini.com/jobs/596991-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">3586a56a95b8b9b3</guid>
-      <description>Chennai (ex Madras), India · mid_level · 3d</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Software Engineer</title>
-      <link>https://www.capgemini.com/jobs/540281-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">d67fc31ea507861c</guid>
-      <description>Pune, India · mid_level · 3d</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Coupang — Senior Staff Back-end Engineer (Core Member Architect)</title>
       <link>https://www.coupang.jobs/en/jobs/?gh_jid=8500026</link>
       <guid isPermaLink="false">3c36acfc0bf1887b</guid>
@@ -458,13 +430,6 @@
       <link>https://jobs.apple.com/en-us/details/200699494/security-engineer-g-a-solutions-engineering</link>
       <guid isPermaLink="false">e26ef77827215a0a</guid>
       <description>Hyderabad, India · unknown · 5d</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Azure.net</title>
-      <link>https://www.capgemini.com/jobs/611405-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">65aab61f29e2b7d6</guid>
-      <description>Navi Mumbai, India · mid_level · 5d</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -700,15 +665,15 @@
     </item>
     <item>
       <title>Amazon — Software Development Engineer, Time &amp; Pay Innovation</title>
-      <link>https://www.amazon.jobs/en/jobs/10627463/software-development-engineer-time-pay-innovation</link>
-      <guid isPermaLink="false">1e6f09ec5a2ec1ef</guid>
+      <link>https://www.amazon.jobs/en/jobs/10627460/software-development-engineer-time-pay-innovation</link>
+      <guid isPermaLink="false">7ad35d85702eb81f</guid>
       <description>Hyderabad, Telangana, IND · unknown · 7d</description>
       <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer, Time &amp; Pay Innovation</title>
-      <link>https://www.amazon.jobs/en/jobs/10627460/software-development-engineer-time-pay-innovation</link>
-      <guid isPermaLink="false">7ad35d85702eb81f</guid>
+      <link>https://www.amazon.jobs/en/jobs/10627463/software-development-engineer-time-pay-innovation</link>
+      <guid isPermaLink="false">1e6f09ec5a2ec1ef</guid>
       <description>Hyderabad, Telangana, IND · unknown · 7d</description>
       <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -718,20 +683,6 @@
       <guid isPermaLink="false">6fea6b34a36aa15f</guid>
       <description>Sydney, Australia · other · 7d</description>
       <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Test Automation Engineer</title>
-      <link>https://www.capgemini.com/jobs/610296-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">3251136886f6efe9</guid>
-      <description>Manila, Philippines · mid_level · 8d</description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Test Automation Engineer</title>
-      <link>https://www.capgemini.com/jobs/609997-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">f49c689c41200fe8</guid>
-      <description>Manila, Philippines · mid_level · 8d</description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer II, Amazon Quick Data</title>
@@ -762,20 +713,6 @@
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Capgemini — .Net Fullstack with Azure OpenAI</title>
-      <link>https://www.capgemini.com/jobs/596115-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">beee0c17b6f208d7</guid>
-      <description>Bangalore, India · mid_level · 9d</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Software Engineer</title>
-      <link>https://www.capgemini.com/jobs/576461-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">df04e3641535a988</guid>
-      <description>Bangalore, India · mid_level · 9d</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Databricks — Staff Software Engineer- Databricks AI</title>
       <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8926498002</link>
       <guid isPermaLink="false">93479ffcb9d53888</guid>
@@ -798,13 +735,6 @@
     </item>
     <item>
       <title>Okta — Principal Software Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=7741663</link>
-      <guid isPermaLink="false">c0bcba00b62c24de</guid>
-      <description>Bengaluru, India · mid_level · 9d</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Principal Software Engineer</title>
       <link>https://www.okta.com/company/careers/job-listing/?gh_jid=7781674</link>
       <guid isPermaLink="false">a52246e4048da495</guid>
       <description>Bengaluru, India · mid_level · 9d</description>
@@ -814,6 +744,13 @@
       <title>Okta — Principal Software Engineer</title>
       <link>https://www.okta.com/company/careers/job-listing/?gh_jid=7849955</link>
       <guid isPermaLink="false">fce0ad5674a6665d</guid>
+      <description>Bengaluru, India · mid_level · 9d</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Principal Software Engineer</title>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=7741663</link>
+      <guid isPermaLink="false">c0bcba00b62c24de</guid>
       <description>Bengaluru, India · mid_level · 9d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -847,22 +784,15 @@
     </item>
     <item>
       <title>Okta — Senior Site Reliability Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8260950</link>
-      <guid isPermaLink="false">4a0934860ca7f4d5</guid>
-      <description>Bengaluru, India · mid_level · 9d</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Senior Site Reliability Engineer</title>
       <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8242984</link>
       <guid isPermaLink="false">00d6acb6546383ea</guid>
       <description>Bengaluru, India · mid_level · 9d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Okta — Senior Software Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8039085</link>
-      <guid isPermaLink="false">e7314a2b5245c4b3</guid>
+      <title>Okta — Senior Site Reliability Engineer</title>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8260950</link>
+      <guid isPermaLink="false">4a0934860ca7f4d5</guid>
       <description>Bengaluru, India · mid_level · 9d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -871,6 +801,13 @@
       <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8432329</link>
       <guid isPermaLink="false">ef17d9fe3302b0cd</guid>
       <description>Bengaluru · mid_level · 9d</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Senior Software Engineer</title>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8039085</link>
+      <guid isPermaLink="false">e7314a2b5245c4b3</guid>
+      <description>Bengaluru, India · mid_level · 9d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -959,15 +896,15 @@
     </item>
     <item>
       <title>Okta — Staff Software Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=7599312</link>
-      <guid isPermaLink="false">7f5d83325b9155be</guid>
-      <description>Bengaluru · mid_level · 9d</description>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8266577</link>
+      <guid isPermaLink="false">b9046213395b6e6d</guid>
+      <description>Bengaluru, India · mid_level · 9d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Okta — Staff Software Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8266577</link>
-      <guid isPermaLink="false">b9046213395b6e6d</guid>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8147075</link>
+      <guid isPermaLink="false">a00fc1475816fb01</guid>
       <description>Bengaluru, India · mid_level · 9d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -980,15 +917,15 @@
     </item>
     <item>
       <title>Okta — Staff Software Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8147075</link>
-      <guid isPermaLink="false">a00fc1475816fb01</guid>
-      <description>Bengaluru, India · mid_level · 9d</description>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8450541</link>
+      <guid isPermaLink="false">dde885dac30dc3af</guid>
+      <description>Bengaluru · mid_level · 9d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Okta — Staff Software Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8450541</link>
-      <guid isPermaLink="false">dde885dac30dc3af</guid>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=7599312</link>
+      <guid isPermaLink="false">7f5d83325b9155be</guid>
       <description>Bengaluru · mid_level · 9d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -1049,27 +986,6 @@
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Capgemini — Full Stack Developer</title>
-      <link>https://www.capgemini.com/jobs/606787-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">ec1087a4bd7e9e30</guid>
-      <description>Pune, India · mid_level · 10d</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Software Engineer</title>
-      <link>https://www.capgemini.com/jobs/598903-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">e20e76830b43cc1c</guid>
-      <description>Pune, India · mid_level · 10d</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Software Engineer(Front End Developer)</title>
-      <link>https://www.capgemini.com/jobs/606788-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">bdd4a185dd32b972</guid>
-      <description>Pune, India · mid_level · 10d</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>MongoDB — Application engineer</title>
       <link>https://www.mongodb.com/careers/job/?gh_jid=8333589</link>
       <guid isPermaLink="false">6f77eeab7ea712c8</guid>
@@ -1102,13 +1018,6 @@
       <link>https://jobs.apple.com/en-us/details/200698668/software-engineer-is-t-ai-data-platforms</link>
       <guid isPermaLink="false">19a7e90a9e7a9c5c</guid>
       <description>Shanghai, China · unknown · 11d</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Test Automation Engineer</title>
-      <link>https://www.capgemini.com/jobs/609994-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">7c6c586458fd0b46</guid>
-      <description>Manila, Philippines · mid_level · 11d</description>
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1178,6 +1087,13 @@
       <title>Amazon — Software Development Engineer II, Prime Benefits</title>
       <link>https://www.amazon.jobs/en/jobs/10615106/software-development-engineer-ii-prime-benefits</link>
       <guid isPermaLink="false">0b4a55aca1d297ad</guid>
+      <description>Bengaluru, Karnataka, IND · mid_level · 12d</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Amazon — Software Development Engineer II, Seller Fulfilment Tech (SFT)</title>
+      <link>https://www.amazon.jobs/en/jobs/10622945/software-development-engineer-ii-seller-fulfilment-tech-sft</link>
+      <guid isPermaLink="false">eea1698507f5ef31</guid>
       <description>Bengaluru, Karnataka, IND · mid_level · 12d</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -1260,27 +1176,6 @@
     </item>
     <item>
       <title>Jane Street — Software Engineer</title>
-      <link>https://www.janestreet.com/join-jane-street/apply/4756741002?gh_jid=4756741002</link>
-      <guid isPermaLink="false">7271293dcb9d6a6c</guid>
-      <description>Hong Kong, Hong Kong · other · 12d</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Jane Street — Software Engineer</title>
-      <link>https://www.janestreet.com/join-jane-street/apply/5791948002?gh_jid=5791948002</link>
-      <guid isPermaLink="false">24a8cfb5be5007f9</guid>
-      <description>Singapore · other · 12d</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Jane Street — Software Engineer</title>
-      <link>https://www.janestreet.com/join-jane-street/apply/8617298002?gh_jid=8617298002</link>
-      <guid isPermaLink="false">114b12b84b6053b5</guid>
-      <description>Hong Kong, Hong Kong · other · 12d</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Jane Street — Software Engineer</title>
       <link>https://www.janestreet.com/join-jane-street/apply/8632392002?gh_jid=8632392002</link>
       <guid isPermaLink="false">ca9336c1abf029de</guid>
       <description>Singapore · other · 12d</description>
@@ -1298,6 +1193,27 @@
       <link>https://www.janestreet.com/join-jane-street/apply/8646746002?gh_jid=8646746002</link>
       <guid isPermaLink="false">b240a874233a5963</guid>
       <description>Singapore · other · 12d</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Jane Street — Software Engineer</title>
+      <link>https://www.janestreet.com/join-jane-street/apply/8617298002?gh_jid=8617298002</link>
+      <guid isPermaLink="false">114b12b84b6053b5</guid>
+      <description>Hong Kong, Hong Kong · other · 12d</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Jane Street — Software Engineer</title>
+      <link>https://www.janestreet.com/join-jane-street/apply/5791948002?gh_jid=5791948002</link>
+      <guid isPermaLink="false">24a8cfb5be5007f9</guid>
+      <description>Singapore · other · 12d</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Jane Street — Software Engineer</title>
+      <link>https://www.janestreet.com/join-jane-street/apply/4756741002?gh_jid=4756741002</link>
+      <guid isPermaLink="false">7271293dcb9d6a6c</guid>
+      <description>Hong Kong, Hong Kong · other · 12d</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1385,20 +1301,6 @@
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Capgemini — Azure+DevOps+Github</title>
-      <link>https://www.capgemini.com/jobs/577336-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">6623bc19f7c716b3</guid>
-      <description>Bangalore, India · mid_level · 13d</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Software Engineer</title>
-      <link>https://www.capgemini.com/jobs/582809-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">c48de57a2e2f49f2</guid>
-      <description>Navi Mumbai, India · mid_level · 13d</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Coupang — [쿠팡] Rocket Mobile 상담 지원 (계약직/재택병행/전환가능)</title>
       <link>https://www.coupang.jobs/en/jobs/?gh_jid=8118772</link>
       <guid isPermaLink="false">a725d202cb6645d8</guid>
@@ -1455,13 +1357,6 @@
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Capgemini — OT Security Engineer</title>
-      <link>https://www.capgemini.com/jobs/533381-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">80b6ceeb3bd834e4</guid>
-      <description>Navi Mumbai, India · mid_level · 16d</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Coupang — Staff Backend Engineer (GST Product Engineering)</title>
       <link>https://www.coupang.jobs/en/jobs/?gh_jid=8445107</link>
       <guid isPermaLink="false">83c72d6cd22bb58f</guid>
@@ -1515,27 +1410,6 @@
       <link>https://www.amazon.jobs/en/jobs/10615108/software-development-engineer-ii-prime-benefits</link>
       <guid isPermaLink="false">fe75302f810210e7</guid>
       <description>Bengaluru, Karnataka, IND · mid_level · 17d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Azure Cloud &amp; Data Platform Engineer</title>
-      <link>https://www.capgemini.com/jobs/609692-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">82a6c2f43d799df0</guid>
-      <description>Singapore, Singapore · mid_level · 17d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Java Backend with Kotlin</title>
-      <link>https://www.capgemini.com/jobs/603314-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">9e8562730633aca6</guid>
-      <description>Bangalore, India · mid_level · 17d</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Software Engineer</title>
-      <link>https://www.capgemini.com/jobs/576451-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">17ecb99d085720fb</guid>
-      <description>Bangalore, India · mid_level · 17d</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1602,34 +1476,6 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Capgemini — .Net Full Stack Developer</title>
-      <link>https://www.capgemini.com/jobs/596879-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">669e5f372df425d0</guid>
-      <description>Mumbai (ex Bombay), India · mid_level · 18d</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Azure SRE with Grafana</title>
-      <link>https://www.capgemini.com/jobs/602785-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">d4e7909167705010</guid>
-      <description>Bangalore, India · mid_level · 18d</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Java full stack with Angular</title>
-      <link>https://www.capgemini.com/jobs/578769-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">7c3424e34e224d79</guid>
-      <description>Chennai (ex Madras), India · mid_level · 18d</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Platform Engineer - C1</title>
-      <link>https://www.capgemini.com/jobs/605225-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">d75172b74b8f31c5</guid>
-      <description>Manila, Philippines · mid_level · 18d</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Oracle — Platform Software Engineer 2</title>
       <link>https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/352278</link>
       <guid isPermaLink="false">3dcec684d4b1fb98</guid>
@@ -1665,41 +1511,6 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Capgemini — AWS Python AI Developer</title>
-      <link>https://www.capgemini.com/jobs/583631-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">81dd00f896d618be</guid>
-      <description>Bangalore, Mumbai (ex Bombay), India · mid_level · 19d</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Java Fullstack Developer (Java + Angular/ ReactJS)</title>
-      <link>https://www.capgemini.com/jobs/592427-en_US_SAPBTP/</link>
-      <guid isPermaLink="false">56c2863a87d837ba</guid>
-      <description>Pune, Bangalore, Chennai (ex Madras), Hyderabad, India · mid_level · 19d</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Java Fullstack Developer with Angular or Reactjs</title>
-      <link>https://www.capgemini.com/jobs/558785-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">100ecedc68c396af</guid>
-      <description>Bangalore, India · mid_level · 19d</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Java Python React AWS Developer</title>
-      <link>https://www.capgemini.com/jobs/586941-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">15c37575c037a057</guid>
-      <description>Bangalore, Navi Mumbai, India · mid_level · 19d</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Java Spring Boot React.js</title>
-      <link>https://www.capgemini.com/jobs/595533-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">a405e563dd4931b8</guid>
-      <description>Bangalore, India · mid_level · 19d</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Amazon — Software Development Engineer - Contractor, RoW SC Tech</title>
       <link>https://www.amazon.jobs/en/jobs/10616535/software-development-engineer-contractor-row-sc-tech</link>
       <guid isPermaLink="false">b626f78034d198a6</guid>
@@ -1714,27 +1525,6 @@
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Capgemini — Cloud Engineer</title>
-      <link>https://www.capgemini.com/jobs/604297-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">c60215a3d37d72f1</guid>
-      <description>Melbourne, Australia · mid_level · 20d</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Cloud Engineer</title>
-      <link>https://www.capgemini.com/jobs/604298-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">53e266ed80308783</guid>
-      <description>Sydney, Australia · mid_level · 20d</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Amazon — Software Development Engineer III, WHS Tech</title>
-      <link>https://www.amazon.jobs/en/jobs/10616176/software-development-engineer-iii-whs-tech</link>
-      <guid isPermaLink="false">1ee8e08049bc4f95</guid>
-      <description>Bengaluru, Karnataka, IND · unknown · 21d</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Amazon — Software Development Engineer II, Prime Video Sports</title>
       <link>https://www.amazon.jobs/en/jobs/10607560/software-development-engineer-ii-prime-video-sports</link>
       <guid isPermaLink="false">69459d2659288812</guid>
@@ -1746,34 +1536,6 @@
       <link>https://www.amazon.jobs/en/jobs/10615646/software-development-engineer-finance-technology</link>
       <guid isPermaLink="false">d7eb9cfdc6e3dd19</guid>
       <description>Hyderabad, Telangana, IND · unknown · 23d</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Android Framework Developer</title>
-      <link>https://www.capgemini.com/jobs/596968-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">90818a8daf8f069f</guid>
-      <description>Bangalore, India · mid_level · 23d</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Cloud Data Engineer -Semantic Modelling &amp; Ontology</title>
-      <link>https://www.capgemini.com/jobs/606173-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">e89ce8357a7c3f68</guid>
-      <description>Bangalore, Mumbai (ex Bombay), Noida, India · mid_level · 23d</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — GCP Data Engineer</title>
-      <link>https://www.capgemini.com/jobs/605582-en_US_SAPBTP/</link>
-      <guid isPermaLink="false">ded294924130e7e2</guid>
-      <description>Bangalore, Chennai (ex Madras), Gurgaon, Hyderabad, Kolkata, Mumbai, Noida, Pune, India · mid_level · 23d</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — MS Fabric Data Engineer</title>
-      <link>https://www.capgemini.com/jobs/606072-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">da235dfdd440914a</guid>
-      <description>Hyderabad, Mumbai (ex Bombay), India · mid_level · 23d</description>
       <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1795,20 +1557,6 @@
       <link>https://www.amazon.jobs/en/jobs/10597580/software-development-engineer-ii-verification-services-fixed</link>
       <guid isPermaLink="false">97d3d82257fca846</guid>
       <description>Bengaluru, Karnataka, IND · unknown · 24d</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — AWS Data Engineer</title>
-      <link>https://www.capgemini.com/jobs/605572-en_US_SAPBTP/</link>
-      <guid isPermaLink="false">751e1dfe9dd99901</guid>
-      <description>Bangalore, Chennai (ex Madras), Gurgaon, Hyderabad, Kolkata, Mumbai, Noida, Pune, India · mid_level · 24d</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Azure Fabric Data Engineer</title>
-      <link>https://www.capgemini.com/jobs/605509-en_US_SAPBTP/</link>
-      <guid isPermaLink="false">3aaffc8e07429b2f</guid>
-      <description>Bangalore, Chennai (ex Madras), Gurgaon, Hyderabad, Kolkata, Mumbai, Noida, Pune, India · mid_level · 24d</description>
       <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1875,13 +1623,6 @@
       <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Capgemini — Test Automation Engineer</title>
-      <link>https://www.capgemini.com/jobs/575598-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">53564fe0ae846fd5</guid>
-      <description>Pune, India · mid_level · 26d</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Amazon — Software Development Engineer , PaySec, StoreSec</title>
       <link>https://www.amazon.jobs/en/jobs/10610382/software-development-engineer-paysec-storesec</link>
       <guid isPermaLink="false">87e8b997ee48853a</guid>
@@ -1893,13 +1634,6 @@
       <link>https://www.amazon.jobs/en/jobs/10610387/software-development-engineer-iii-paysec-storesec</link>
       <guid isPermaLink="false">907d22b9b3fe7433</guid>
       <description>Bengaluru, Karnataka, IND · unknown · 27d</description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Golang developer</title>
-      <link>https://www.capgemini.com/jobs/600764-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">c237f86509772c8a</guid>
-      <description>Kolkata (ex Calcutta), India · mid_level · 27d</description>
       <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2001,146 +1735,6 @@
       <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Capgemini — Application Automation - DevOps Engineer</title>
-      <link>https://www.capgemini.com/jobs/566277-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">8d7a3cd93198d73b</guid>
-      <description>Hyderabad, India · mid_level · 30d</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — AWS &amp; Azure Multi Cloud Engineer</title>
-      <link>https://www.capgemini.com/jobs/588745-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">c003143f7ad201bf</guid>
-      <description>Canberra, Sydney, Melbourne, Australia · mid_level · 30d</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — AWS Devops Engineer</title>
-      <link>https://www.capgemini.com/jobs/492625-en_US_SAPBTP/</link>
-      <guid isPermaLink="false">5967c78886a8ef8c</guid>
-      <description>Bangalore, Pune, Chennai (ex Madras), Hyderabad, India · mid_level · 30d</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Data Scientist</title>
-      <link>https://www.capgemini.com/jobs/514205-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">731f3b765463de11</guid>
-      <description>Pune, India · mid_level · 30d</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — DevOps Engineer</title>
-      <link>https://www.capgemini.com/jobs/473444-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">73fe4b5a3d2a0e38</guid>
-      <description>Singapore, Singapore · mid_level · 30d</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Devops Engineer</title>
-      <link>https://www.capgemini.com/jobs/575298-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">70743e163ede607a</guid>
-      <description>Hyderabad, India · mid_level · 30d</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Full Stack Engineer</title>
-      <link>https://www.capgemini.com/jobs/443817-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">1bc89df4eb421125</guid>
-      <description>Singapore, Singapore · mid_level · 30d</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Full Stack Engineer (Data &amp; AI)</title>
-      <link>https://www.capgemini.com/jobs/574094-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">63469aca7433c8d4</guid>
-      <description>Singapore, Singapore · mid_level · 30d</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Full Stack Engineer (Gen AI Platforms)</title>
-      <link>https://www.capgemini.com/jobs/590455-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">1ecfefd29dcb46a3</guid>
-      <description>Singapore, Singapore · mid_level · 30d</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Full Stack Engineer (Node.js and Vue.js)</title>
-      <link>https://www.capgemini.com/jobs/553461-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">40a6aa4c3cb70b4a</guid>
-      <description>Singapore, Singapore · mid_level · 30d</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Full Stack Engineer (OutSystems)</title>
-      <link>https://www.capgemini.com/jobs/534057-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">581a9c2265fa31a3</guid>
-      <description>Singapore, Singapore · mid_level · 30d</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Playwright Test Automation</title>
-      <link>https://www.capgemini.com/jobs/421169-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">0da266ac7f20bcce</guid>
-      <description>Bangalore, Chennai (ex Madras), Hyderabad, Pune, India · mid_level · 30d</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Site Reliability Engineer</title>
-      <link>https://www.capgemini.com/jobs/493337-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">44066b01e01fad27</guid>
-      <description>Pune, Hyderabad, Bangalore, India · mid_level · 30d</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Software Developer (.NET)</title>
-      <link>https://www.capgemini.com/jobs/476635-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">19694fd4a1bed224</guid>
-      <description>Singapore, Singapore · mid_level · 30d</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Software Engineer</title>
-      <link>https://www.capgemini.com/jobs/555250-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">d74ec63ebf58eb90</guid>
-      <description>Pune, India · mid_level · 30d</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Software Engineer</title>
-      <link>https://www.capgemini.com/jobs/516851-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">7d5232777a13659a</guid>
-      <description>Mumbai (ex Bombay), India · mid_level · 30d</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Software Engineer (Full Stack / DevOps / Cloud Infrastructure)</title>
-      <link>https://www.capgemini.com/jobs/559512-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">091d092170820726</guid>
-      <description>Singapore, Singapore · mid_level · 30d</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Software Engineer (Java)</title>
-      <link>https://www.capgemini.com/jobs/502481-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">9e7288a0c38578e1</guid>
-      <description>Singapore, Singapore · mid_level · 30d</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Software Engineer (React, Node.js)</title>
-      <link>https://www.capgemini.com/jobs/569062-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">123de27c314976ef</guid>
-      <description>Singapore, Singapore · mid_level · 30d</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Test Automation Engineer</title>
-      <link>https://www.capgemini.com/jobs/591848-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">e55da922b81692b0</guid>
-      <description>Bangalore, India · mid_level · 30d</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Coupang — Director of Back-end Engineering (Rocket Pay)</title>
       <link>https://www.coupang.jobs/en/jobs/?gh_jid=8401523</link>
       <guid isPermaLink="false">0e200cfe81630567</guid>
@@ -2166,13 +1760,6 @@
       <link>https://www.amazon.jobs/en/jobs/10606051/software-development-engineer-asa</link>
       <guid isPermaLink="false">b79da05ea124d713</guid>
       <description>Bengaluru, Karnataka, IND · unknown · 32d</description>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Amazon — Software Development Engineer, Last Mile Platform Services, SDE</title>
-      <link>https://www.amazon.jobs/en/jobs/10607822/software-development-engineer-last-mile-platform-services-sde</link>
-      <guid isPermaLink="false">35aefbe1fd01824d</guid>
-      <description>Gurugram, Haryana, IND · unknown · 32d</description>
       <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2239,18 +1826,18 @@
       <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Amazon — Software Development Engineer II, Amazon Music International Tech</title>
+      <link>https://www.amazon.jobs/en/jobs/10603674/software-development-engineer-ii-amazon-music-international-tech</link>
+      <guid isPermaLink="false">14cf788f28c8ec71</guid>
+      <description>Bengaluru, Karnataka, IND · mid_level · 38d</description>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Amazon — Software Development Engineer, Region Services</title>
       <link>https://www.amazon.jobs/en/jobs/10603914/software-development-engineer-region-services</link>
       <guid isPermaLink="false">b83ca2626bf0cf0f</guid>
       <description>Melbourne, Victoria, AUS · unknown · 38d</description>
       <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Azure SRE</title>
-      <link>https://www.capgemini.com/jobs/581759-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">54a61e16a169abf2</guid>
-      <description>Hyderabad, India · mid_level · 39d</description>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Careem — Software Engineer I - Backend | NextGen Engineering</title>
@@ -2274,20 +1861,6 @@
       <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Capgemini — AWS Java Kafka Developer</title>
-      <link>https://www.capgemini.com/jobs/583627-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">50d66a97940e6454</guid>
-      <description>Bangalore, India · mid_level · 41d</description>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Cloud Engineer</title>
-      <link>https://www.capgemini.com/jobs/593606-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">cf0277e82b403fc5</guid>
-      <description>Melbourne, Australia · mid_level · 41d</description>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Coupang — Senior Staff Backend Engineer - Fraud Detection</title>
       <link>https://www.coupang.jobs/en/jobs/?gh_jid=8064140</link>
       <guid isPermaLink="false">a8451f4de76b2d90</guid>
@@ -2300,13 +1873,6 @@
       <guid isPermaLink="false">74de1c3e4112f0b4</guid>
       <description>Bengaluru, Karnataka, IND · mid_level · 44d</description>
       <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Python GenAI Developer</title>
-      <link>https://www.capgemini.com/jobs/357753-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">c8c8f7349bbb175b</guid>
-      <description>Hyderabad, India · mid_level · 45d</description>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Coupang — Senior Android Engineer</title>
@@ -2338,15 +1904,15 @@
     </item>
     <item>
       <title>Amazon — Software Development Engineer II, Alexa Connectivity Devices</title>
-      <link>https://www.amazon.jobs/en/jobs/10596464/software-development-engineer-ii-alexa-connectivity-devices</link>
-      <guid isPermaLink="false">b7bc4500afa0c80e</guid>
+      <link>https://www.amazon.jobs/en/jobs/10596460/software-development-engineer-ii-alexa-connectivity-devices</link>
+      <guid isPermaLink="false">cff385cda9d8ee4c</guid>
       <description>Bengaluru, Karnataka, IND · mid_level · 46d</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer II, Alexa Connectivity Devices</title>
-      <link>https://www.amazon.jobs/en/jobs/10596460/software-development-engineer-ii-alexa-connectivity-devices</link>
-      <guid isPermaLink="false">cff385cda9d8ee4c</guid>
+      <link>https://www.amazon.jobs/en/jobs/10596464/software-development-engineer-ii-alexa-connectivity-devices</link>
+      <guid isPermaLink="false">b7bc4500afa0c80e</guid>
       <description>Bengaluru, Karnataka, IND · mid_level · 46d</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
     </item>
@@ -2362,13 +1928,6 @@
       <link>https://jobs.apple.com/en-us/details/200690042/software-engineer-intern-full-stack-ai-agents-shanghai</link>
       <guid isPermaLink="false">d429e1d26697b03b</guid>
       <description>Shanghai, China · internship · 46d</description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Full Stack Engineer</title>
-      <link>https://www.capgemini.com/jobs/591405-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">4cbc7d320dd4d008</guid>
-      <description>Singapore, Singapore · mid_level · 46d</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2435,6 +1994,13 @@
       <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Amazon — Software Development Engineer II, AFT Sortation, AFT Mansort</title>
+      <link>https://www.amazon.jobs/en/jobs/10592289/software-development-engineer-ii-aft-sortation-aft-mansort</link>
+      <guid isPermaLink="false">7cd5123c80a619bc</guid>
+      <description>Bengaluru, Karnataka, IND · mid_level · 52d</description>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Amazon — Software Development Engineer II, Amazon Business</title>
       <link>https://www.amazon.jobs/en/jobs/10587550/software-development-engineer-ii-amazon-business</link>
       <guid isPermaLink="false">e479ece9fd844d10</guid>
@@ -2443,15 +2009,15 @@
     </item>
     <item>
       <title>Amazon — Software Development Engineer, Alexa Connections</title>
-      <link>https://www.amazon.jobs/en/jobs/10592247/software-development-engineer-alexa-connections</link>
-      <guid isPermaLink="false">907538e5d40af42c</guid>
+      <link>https://www.amazon.jobs/en/jobs/10592055/software-development-engineer-alexa-connections</link>
+      <guid isPermaLink="false">b7dda5f8d74d95f9</guid>
       <description>Chennai, Tamil Nadu, IND · unknown · 52d</description>
       <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer, Alexa Connections</title>
-      <link>https://www.amazon.jobs/en/jobs/10592055/software-development-engineer-alexa-connections</link>
-      <guid isPermaLink="false">b7dda5f8d74d95f9</guid>
+      <link>https://www.amazon.jobs/en/jobs/10592247/software-development-engineer-alexa-connections</link>
+      <guid isPermaLink="false">907538e5d40af42c</guid>
       <description>Chennai, Tamil Nadu, IND · unknown · 52d</description>
       <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
     </item>
@@ -2495,13 +2061,6 @@
       <link>https://jobs.apple.com/en-us/details/200690892/machine-learning-and-ai-safety-research-intern</link>
       <guid isPermaLink="false">cc71b6f361d75c01</guid>
       <description>Beijing, China · internship · 55d</description>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Software Engineer</title>
-      <link>https://www.capgemini.com/jobs/572502-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">96768e97c29aa59e</guid>
-      <description>Hyderabad, India · mid_level · 55d</description>
       <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2568,13 +2127,6 @@
       <pubDate>Fri, 16 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Capgemini — Software Engineer (Java)</title>
-      <link>https://www.capgemini.com/jobs/578351-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">5e41d468a2a878bc</guid>
-      <description>Singapore, Singapore · mid_level · 65d</description>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Amazon — Software Development Engineer I</title>
       <link>https://www.amazon.jobs/en/jobs/10580008/software-development-engineer-i</link>
       <guid isPermaLink="false">c0f4bc35762b592b</guid>
@@ -2589,10 +2141,10 @@
       <pubDate>Thu, 15 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Capgemini — Azure Devops Engineer</title>
-      <link>https://www.capgemini.com/jobs/521338-en_US_SAPBTP/</link>
-      <guid isPermaLink="false">1f8adab2841d5873</guid>
-      <description>Bangalore, Pune, Chennai (ex Madras), Hyderabad, India · mid_level · 66d</description>
+      <title>Amazon — Software Development Engineer II, Amazon FinAuto - Travel &amp; Events</title>
+      <link>https://www.amazon.jobs/en/jobs/10580066/software-development-engineer-ii-amazon-finauto-travel-events</link>
+      <guid isPermaLink="false">8f0d6aecccce037d</guid>
+      <description>Hyderabad, Telangana, IND · mid_level · 66d</description>
       <pubDate>Thu, 15 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2638,11 +2190,11 @@
       <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Capgemini — Software Engineer</title>
-      <link>https://www.capgemini.com/jobs/526572-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">9c30efe9df6cc665</guid>
-      <description>Hyderabad, India · mid_level · 72d</description>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
+      <title>Amazon — Software Development Engineer</title>
+      <link>https://www.amazon.jobs/en/jobs/10571793/software-development-engineer</link>
+      <guid isPermaLink="false">616928bbf9bf2c78</guid>
+      <description>Bengaluru, Karnataka, IND · unknown · 74d</description>
+      <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer</title>
@@ -2659,13 +2211,6 @@
       <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Amazon — Software Development Engineer</title>
-      <link>https://www.amazon.jobs/en/jobs/10571793/software-development-engineer</link>
-      <guid isPermaLink="false">616928bbf9bf2c78</guid>
-      <description>Bengaluru, Karnataka, IND · unknown · 74d</description>
-      <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Amazon — Software Development Engineer, Amazon</title>
       <link>https://www.amazon.jobs/en/jobs/10572015/software-development-engineer-amazon</link>
       <guid isPermaLink="false">a07866e44af8ddb1</guid>
@@ -2678,13 +2223,6 @@
       <guid isPermaLink="false">5d0754e4b2b9ba21</guid>
       <description>Australia · mid_level · 75d</description>
       <pubDate>Tue, 06 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Devops Engineer (GCP)</title>
-      <link>https://www.capgemini.com/jobs/540007-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">e54749af94f172e0</guid>
-      <description>Pune, Chennai (ex Madras), Hyderabad, Bangalore, India · mid_level · 76d</description>
-      <pubDate>Mon, 05 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer, Amazon Flex</title>
@@ -2715,10 +2253,10 @@
       <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Capgemini — Python/GenAI/Data engineer</title>
-      <link>https://www.capgemini.com/jobs/558819-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">c81bfd39f47c428e</guid>
-      <description>Bangalore, India · mid_level · 81d</description>
+      <title>Amazon — Software Development Engineer II, Amazon FinAuto - Travel &amp; Events</title>
+      <link>https://www.amazon.jobs/en/jobs/10565718/software-development-engineer-ii-amazon-finauto-travel-events</link>
+      <guid isPermaLink="false">eb642fc08882be3a</guid>
+      <description>Hyderabad, Telangana, IND · mid_level · 81d</description>
       <pubDate>Wed, 30 Sep 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2748,13 +2286,6 @@
       <guid isPermaLink="false">cca8f0b71af29478</guid>
       <description>Bengaluru, Karnataka, IND · mid_level · 86d</description>
       <pubDate>Fri, 25 Sep 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Data Scientist</title>
-      <link>https://www.capgemini.com/jobs/564624-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">c723ced96ba058b8</guid>
-      <description>Singapore, Singapore · mid_level · 87d</description>
-      <pubDate>Thu, 24 Sep 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer II, Amazon Payment Services</title>
@@ -2806,20 +2337,6 @@
       <pubDate>Fri, 18 Sep 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Capgemini — Test Automation Engineer</title>
-      <link>https://www.capgemini.com/jobs/544764-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">f6a25c972c6070a0</guid>
-      <description>Hyderabad, India · mid_level · 94d</description>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Capgemini — Test Automation Engineer</title>
-      <link>https://www.capgemini.com/jobs/544765-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">6fad07eeee72d258</guid>
-      <description>Hyderabad, India · mid_level · 94d</description>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Amazon — Software Development Engineer II, India HealthCare</title>
       <link>https://www.amazon.jobs/en/jobs/10544324/software-development-engineer-ii-india-healthcare</link>
       <guid isPermaLink="false">b2320647ac95e0ae</guid>
@@ -2869,13 +2386,6 @@
       <pubDate>Fri, 14 Aug 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Capgemini — SDET- Java selenium Automation Testing</title>
-      <link>https://www.capgemini.com/jobs/422009-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">6bfe469c83e1f06f</guid>
-      <description>Bangalore, Chennai (ex Madras), Hyderabad, Pune, India · mid_level · 129d</description>
-      <pubDate>Thu, 13 Aug 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Amazon — Software Development Engineer, Amazon Fulfilment Tech</title>
       <link>https://www.amazon.jobs/en/jobs/10499857/software-development-engineer-amazon-fulfilment-tech</link>
       <guid isPermaLink="false">54fffe0d99f30d36</guid>
@@ -2918,13 +2428,6 @@
       <pubDate>Thu, 06 Aug 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Capgemini — DevOps Engineer</title>
-      <link>https://www.capgemini.com/jobs/530014-en_GB_SAPBTP/</link>
-      <guid isPermaLink="false">7b171965742d9edc</guid>
-      <description>Singapore, Singapore · mid_level · 137d</description>
-      <pubDate>Wed, 05 Aug 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Amazon — Software Development Engineer, FBA</title>
       <link>https://www.amazon.jobs/en/jobs/10486982/software-development-engineer-fba</link>
       <guid isPermaLink="false">2882460ff656c74d</guid>
@@ -2953,52 +2456,136 @@
       <pubDate>Thu, 09 Jul 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>PayPal — Staff Software Engineer</title>
-      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Central-Singapore-Singapore/Staff-Software-Engineer_R0138949-1</link>
-      <guid isPermaLink="false">bb57d05acbc95bbe</guid>
-      <description>Central Singapore, Singapore · mid_level · 0d</description>
+      <title>Hitachi — Senior Software Architect – Detailed Design</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Brisbane-Queensland-Australia/Senior-Software-Architect---Detailed-Design_R0154510</link>
+      <guid isPermaLink="false">5bf35c0f287a9695</guid>
+      <description>Brisbane, Queensland, Australia · mid_level · 0d</description>
     </item>
     <item>
-      <title>PayPal — Senior Software Engineer</title>
-      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Senior-Software-Engineer_R0138510-1</link>
-      <guid isPermaLink="false">496e88d9dce6b2b0</guid>
-      <description>Bangalore, Karnataka, India · mid_level · 1d</description>
-    </item>
-    <item>
-      <title>PayPal — Sr Software Engineer</title>
-      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0138645-1</link>
-      <guid isPermaLink="false">f02111cd0257dc93</guid>
-      <description>Bangalore, Karnataka, India · mid_level · 1d</description>
-    </item>
-    <item>
-      <title>PayPal — Sr Software Engineer</title>
-      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139727-1</link>
-      <guid isPermaLink="false">4491e6917be5533f</guid>
-      <description>Chennai, Tamil Nadu, India · mid_level · 1d</description>
-    </item>
-    <item>
-      <title>PayPal — Sr Software Engineer</title>
-      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139725</link>
-      <guid isPermaLink="false">be960529d60e053d</guid>
-      <description>Chennai, Tamil Nadu, India · mid_level · 1d</description>
-    </item>
-    <item>
-      <title>PayPal — Sr Software Engineer</title>
-      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139384</link>
-      <guid isPermaLink="false">ba4eb728b1b0f740</guid>
-      <description>Chennai, Tamil Nadu, India · mid_level · 1d</description>
-    </item>
-    <item>
-      <title>PayPal — Sr Software Engineer, Python</title>
-      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer--Python_R0139087-1</link>
-      <guid isPermaLink="false">1cf2620c51c6d26b</guid>
-      <description>Bangalore, Karnataka, India · mid_level · 1d</description>
+      <title>Hitachi — Software Engineer</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/STSPhilippines/Software-Engineer_R0135603</link>
+      <guid isPermaLink="false">caa10fa104916bba</guid>
+      <description>(STS)Philippines · other · 2d</description>
     </item>
     <item>
       <title>Salesforce — Product Management Director, AI SRE and Event Intelligence</title>
       <link>https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576</link>
       <guid isPermaLink="false">05a59ca481c3a76f</guid>
-      <description>India - Hyderabad · mid_level · 1d</description>
+      <description>India - Hyderabad · mid_level · 2d</description>
+    </item>
+    <item>
+      <title>Hitachi — Senior Software Developer - Golang</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Pune-Maharashtra-India/Senior-Software-Developer---Golang_R0152057</link>
+      <guid isPermaLink="false">a17f64d624814d87</guid>
+      <description>Pune, Maharashtra, India · mid_level · 4d</description>
+    </item>
+    <item>
+      <title>Valeo — Software Engineer</title>
+      <link>https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Shenzhen/Software-Engineer_REQ2026081408</link>
+      <guid isPermaLink="false">2bd48c29cda0048c</guid>
+      <description>Shenzhen · other · 5d</description>
+    </item>
+    <item>
+      <title>Hitachi — Senior Automation Software Engineer</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/STS-Brisbane---Office/Senior-Automation-Software-Engineer_R0150759</link>
+      <guid isPermaLink="false">68886932b00686dc</guid>
+      <description>(STS) Brisbane - Office · mid_level · 30d</description>
+    </item>
+    <item>
+      <title>Hitachi — Senior Software Developer - Golang</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Pune-Maharashtra-India/Senior-Software-Developer---Golang_R0152148</link>
+      <guid isPermaLink="false">61f2a49d74b75fa2</guid>
+      <description>Pune, Maharashtra, India · mid_level · 30d</description>
+    </item>
+    <item>
+      <title>Hitachi — Senior Software Development Engineer - C++</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Pune-Maharashtra-India/Senior-Software-Development-Engineer---C--_R0152143-1</link>
+      <guid isPermaLink="false">8ab3f8c2b13cde46</guid>
+      <description>Pune, Maharashtra, India · mid_level · 30d</description>
+    </item>
+    <item>
+      <title>Hitachi — Senior Software Engineer</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Kuala-Lumpur-Malaysia/Senior-Software-Engineer_R0012212</link>
+      <guid isPermaLink="false">75469674287ea2ec</guid>
+      <description>Kuala Lumpur, Malaysia · mid_level · 30d</description>
+    </item>
+    <item>
+      <title>Hitachi — Senior/Software Engineer (PC based)</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Singapore-Singapore/Senior-Software-Engineer--PC-based-_R0039113</link>
+      <guid isPermaLink="false">7ea616fc5edd7686</guid>
+      <description>Singapore, Singapore · mid_level · 30d</description>
+    </item>
+    <item>
+      <title>Hitachi — Software Engineer</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Singapore-Central-Singapore-Singapore/Software-Engineer_R1012313-1</link>
+      <guid isPermaLink="false">8653fdc17951c78a</guid>
+      <description>Singapore, Central Singapore, Singapore · other · 30d</description>
+    </item>
+    <item>
+      <title>Hitachi — Software Engineer</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Kuala-Lumpur-Malaysia/Software-Engineer_R0017061</link>
+      <guid isPermaLink="false">ebfaafbdde884b1c</guid>
+      <description>Kuala Lumpur, Malaysia · other · 30d</description>
+    </item>
+    <item>
+      <title>Hitachi — Software Engineer Intern (Cross Project Tools)</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Singapore-Central-Singapore-Singapore/Software-Engineer-Intern--Cross-Project-Tools-_R0151682</link>
+      <guid isPermaLink="false">69cd581a24505e7c</guid>
+      <description>Singapore, Central Singapore, Singapore · internship · 30d</description>
+    </item>
+    <item>
+      <title>Hitachi — Software Engineer Intern (Simulation &amp; Validator Systems)</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Singapore-Central-Singapore-Singapore/Software-Engineer-Intern--Simulation---Validator-Systems-_R0151696</link>
+      <guid isPermaLink="false">7311b6f85e9f34ca</guid>
+      <description>Singapore, Central Singapore, Singapore · internship · 30d</description>
+    </item>
+    <item>
+      <title>Valeo — MBD Software Architect</title>
+      <link>https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/MBD-Software-Architect_REQ2026069620</link>
+      <guid isPermaLink="false">cca905f6c658c077</guid>
+      <description>Chennai · mid_level · 30d</description>
+    </item>
+    <item>
+      <title>Valeo — Software Architect</title>
+      <link>https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/Software-Architect_REQ2025068260</link>
+      <guid isPermaLink="false">b819e4ab5cae3bf3</guid>
+      <description>Chennai · mid_level · 30d</description>
+    </item>
+    <item>
+      <title>Valeo — Software Architect</title>
+      <link>https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/Software-Architect_REQ2025068263</link>
+      <guid isPermaLink="false">065252f7cb3d855d</guid>
+      <description>Chennai · mid_level · 30d</description>
+    </item>
+    <item>
+      <title>Valeo — Software Cloud Engineer</title>
+      <link>https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Wuhan/Software-Cloud-Engineer_REQ2024046074</link>
+      <guid isPermaLink="false">c0f4f0cbf4390c9f</guid>
+      <description>Wuhan +2 more · other · 30d</description>
+    </item>
+    <item>
+      <title>Valeo — Software Engineer</title>
+      <link>https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Shenzhen/Software-Engineer_REQ2026077658</link>
+      <guid isPermaLink="false">b9ee300ec6d361cb</guid>
+      <description>Shenzhen · other · 30d</description>
+    </item>
+    <item>
+      <title>Valeo — VIE Software Engineer</title>
+      <link>https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Tokyo/VIE-Software-Engineer_REQ2025053066</link>
+      <guid isPermaLink="false">b5bf5ec435f47042</guid>
+      <description>Tokyo · other · 30d</description>
+    </item>
+    <item>
+      <title>Valeo — VIE Software Ticket Engineer</title>
+      <link>https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Tokyo/VIE-Software-Ticket-Engineer_REQ2025052139</link>
+      <guid isPermaLink="false">157ecb4070fbe70b</guid>
+      <description>Tokyo · other · 30d</description>
+    </item>
+    <item>
+      <title>Valeo — VIE Telematics Software Integrator Engineer</title>
+      <link>https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Tokyo/VIE-Telematics-Software-Integrator-Engineer_REQ2025066395</link>
+      <guid isPermaLink="false">e9b044e7b9c8c83e</guid>
+      <description>Tokyo · other · 30d</description>
     </item>
     <item>
       <title>Sequoia Applied Technologies — Automation Software Engineer - Python Pytest</title>
