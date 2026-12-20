@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-20T18:19:38Z",
-  "total": 1496,
+  "generated_at": "2026-12-20T22:20:14Z",
+  "total": 1494,
   "by_level": {
-    "internship": 418,
+    "internship": 417,
     "new_grad": 72,
     "mid_level": 231,
     "unknown": 757,
-    "entry_level": 12,
+    "entry_level": 11,
     "junior": 6
   },
   "by_country": {
-    "United States": 913,
+    "United States": 911,
     "Canada": 122,
     "Switzerland": 4,
     "France": 4,
@@ -44,7 +44,7 @@
     "zapplyjobs_all_newgrad": 11,
     "lorenzolacorte_eu": 15,
     "zapplyjobs_canada": 14,
-    "zapplyjobs_newgrad": 10,
+    "zapplyjobs_newgrad": 9,
     "arbeitnow": 1,
     "derec4_newgrad": 207,
     "simplify_internships": 41,
@@ -54,7 +54,6 @@
     "ambicuity": 63,
     "speedyapply_ai": 39,
     "speedyapply_swe": 33,
-    "netflix": 1,
     "arbeitsagentur": 1
   }
 }
