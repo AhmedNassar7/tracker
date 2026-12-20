@@ -1,37 +1,7 @@
 {
-  "generated_at": "2026-12-20T13:16:55Z",
-  "total": 3325,
+  "generated_at": "2026-12-20T18:20:17Z",
+  "total": 3283,
   "jobs": [
-    {
-      "id": "5bf35c0f287a9695",
-      "kind": "job",
-      "company": "Hitachi",
-      "title": "Senior Software Architect – Detailed Design",
-      "location": "Brisbane, Queensland, Australia",
-      "level": "mid_level",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "0d",
-      "posted_at": "",
-      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Brisbane-Queensland-Australia/Senior-Software-Architect---Detailed-Design_R0154510",
-      "source": "workday:hitachi",
-      "source_url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs"
-    },
-    {
-      "id": "e86ab932ac629d90",
-      "kind": "job",
-      "company": "NVIDIA",
-      "title": "Advanced Software Development Engineer",
-      "location": "<details><summary><strong>2 locations</strong></summary>Israel, Yokneam<br>Israel, Tel Aviv</details>",
-      "level": "other",
-      "region": "mena",
-      "role_type": "software_engineer",
-      "date": "0d",
-      "posted_at": "",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Advanced-Software-Development-Engineer_JR2026783",
-      "source": "workday:nvidia",
-      "source_url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
     {
       "id": "10637ebcdaefe376",
       "kind": "job",
@@ -227,81 +197,6 @@
         "Kafka"
       ],
       "min_years_experience": 5
-    },
-    {
-      "id": "d147fe8273152757",
-      "kind": "job",
-      "company": "NVIDIA",
-      "title": "Director, Networking AI and HPC Clusters Infrastructure",
-      "location": "Israel, Yokneam",
-      "level": "mid_level",
-      "region": "mena",
-      "role_type": "infrastructure",
-      "date": "1d",
-      "posted_at": "",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Director--AI-and-HPC-Cluster_JR2027384",
-      "source": "workday:nvidia",
-      "source_url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    {
-      "id": "778a44ab12fa7f6a",
-      "kind": "job",
-      "company": "NVIDIA",
-      "title": "Senior Software Developer",
-      "location": "<details><summary><strong>2 locations</strong></summary>Germany, Remote<br>Netherlands, Remote</details>",
-      "level": "mid_level",
-      "region": "remote",
-      "role_type": "software_engineer",
-      "date": "1d",
-      "posted_at": "",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Remote/Senior-Software-Developer_JR2022425",
-      "source": "workday:nvidia",
-      "source_url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    {
-      "id": "c81ca38fd0358f14",
-      "kind": "job",
-      "company": "NVIDIA",
-      "title": "Senior System Software Performance Engineer",
-      "location": "Israel, Tel Aviv",
-      "level": "mid_level",
-      "region": "mena",
-      "role_type": "software_engineer",
-      "date": "1d",
-      "posted_at": "",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Senior-System-Software-Performance-Engineer_JR2030312",
-      "source": "workday:nvidia",
-      "source_url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    {
-      "id": "9819f9ffab1cbf34",
-      "kind": "job",
-      "company": "NVIDIA",
-      "title": "Software Architect, Network System Validation",
-      "location": "<details><summary><strong>2 locations</strong></summary>Israel, Yokneam<br>Israel, Raanana</details>",
-      "level": "mid_level",
-      "region": "mena",
-      "role_type": "software_engineer",
-      "date": "1d",
-      "posted_at": "",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Software-Architect--Network-System-Validation_JR2023705",
-      "source": "workday:nvidia",
-      "source_url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    {
-      "id": "15948999422e8c42",
-      "kind": "job",
-      "company": "NVIDIA",
-      "title": "Software Technical Lead - BlueField Platform",
-      "location": "<details><summary><strong>2 locations</strong></summary>Israel, Tel Aviv<br>Israel, Yokneam</details>",
-      "level": "mid_level",
-      "region": "mena",
-      "role_type": "platform",
-      "date": "1d",
-      "posted_at": "",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/BlueField-Platform-Technical-Lead_JR2029293",
-      "source": "workday:nvidia",
-      "source_url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
     {
       "id": "b1a105d4fb953574",
@@ -3830,21 +3725,6 @@
       ]
     },
     {
-      "id": "caa10fa104916bba",
-      "kind": "job",
-      "company": "Hitachi",
-      "title": "Software Engineer",
-      "location": "(STS)Philippines",
-      "level": "other",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "2d",
-      "posted_at": "",
-      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/STSPhilippines/Software-Engineer_R0135603",
-      "source": "workday:hitachi",
-      "source_url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs"
-    },
-    {
       "id": "d7fec8e664fcfb6a",
       "kind": "job",
       "company": "Kraken",
@@ -3890,6 +3770,21 @@
         "Kafka"
       ],
       "min_years_experience": 6
+    },
+    {
+      "id": "7354cca111297e22",
+      "kind": "job",
+      "company": "Mastercard",
+      "title": "Software Engineer I",
+      "location": "O'Fallon, Missouri",
+      "level": "entry_level",
+      "region": "unknown",
+      "role_type": "software_engineer",
+      "date": "2d",
+      "posted_at": "",
+      "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/OFallon-Missouri/Software-Engineer-I_R-296725",
+      "source": "workday:mastercard",
+      "source_url": "https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs"
     },
     {
       "id": "81aa1a73eb6ec2f3",
@@ -4622,141 +4517,6 @@
         "MongoDB"
       ],
       "min_years_experience": 10
-    },
-    {
-      "id": "48736a0f1086abff",
-      "kind": "job",
-      "company": "NVIDIA",
-      "title": "Partner Manager, AI Infrastructure Ecosystem",
-      "location": "US, CA, Santa Clara",
-      "level": "mid_level",
-      "region": "unknown",
-      "role_type": "infrastructure",
-      "date": "2d",
-      "posted_at": "",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Partner-Manager--AI-Infrastructure-Ecosystem_JR2030682",
-      "source": "workday:nvidia",
-      "source_url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    {
-      "id": "a821d604f4488e96",
-      "kind": "job",
-      "company": "NVIDIA",
-      "title": "Principal Network Infrastructure Engineer",
-      "location": "5 Locations",
-      "level": "mid_level",
-      "region": "unknown",
-      "role_type": "infrastructure",
-      "date": "2d",
-      "posted_at": "",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Remote/Principal-Network-Infrastructure-Engineer_JR2032007",
-      "source": "workday:nvidia",
-      "source_url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    {
-      "id": "4489ece52452f7bc",
-      "kind": "job",
-      "company": "NVIDIA",
-      "title": "Senior Manager, Developer Technology – Distributed Systems Infrastructure",
-      "location": "US, CA, Santa Clara",
-      "level": "mid_level",
-      "region": "unknown",
-      "role_type": "infrastructure",
-      "date": "2d",
-      "posted_at": "",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Manager--Developer-Technology---Distributed-Systems-Infrastructure_JR2031597",
-      "source": "workday:nvidia",
-      "source_url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    {
-      "id": "5df4ac1292dc8714",
-      "kind": "job",
-      "company": "NVIDIA",
-      "title": "Senior Software Engineer - CUDA and Unified Memory",
-      "location": "2 Locations",
-      "level": "mid_level",
-      "region": "unknown",
-      "role_type": "software_engineer",
-      "date": "2d",
-      "posted_at": "",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Software-Engineer---CUDA-and-Unified-Memory_JR2014177",
-      "source": "workday:nvidia",
-      "source_url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    {
-      "id": "497413bf3ddfbb4a",
-      "kind": "job",
-      "company": "NVIDIA",
-      "title": "Senior Software Engineer Data Processing Performance",
-      "location": "US, NY, New York",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "2d",
-      "posted_at": "",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-NY-New-York/Senior-Software-Engineer-Data-Processing-Performance_JR2031950",
-      "source": "workday:nvidia",
-      "source_url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    {
-      "id": "8a2761e913715baa",
-      "kind": "job",
-      "company": "NVIDIA",
-      "title": "Senior Software Engineer, Fault Tolerant Quantum Computing",
-      "location": "US, CA, Remote",
-      "level": "mid_level",
-      "region": "remote",
-      "role_type": "software_engineer",
-      "date": "2d",
-      "posted_at": "",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-Software-Engineer--Fault-Tolerant-Quantum-Computing_JR2032022",
-      "source": "workday:nvidia",
-      "source_url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    {
-      "id": "f893363966b390ca",
-      "kind": "job",
-      "company": "NVIDIA",
-      "title": "Senior Software Engineer, NCCL",
-      "location": "US, CA, Santa Clara",
-      "level": "mid_level",
-      "region": "unknown",
-      "role_type": "software_engineer",
-      "date": "2d",
-      "posted_at": "",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Software-Engineer--GPU-Communications-and-Networking_JR1997186",
-      "source": "workday:nvidia",
-      "source_url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    {
-      "id": "e48c50a1df7ace21",
-      "kind": "job",
-      "company": "NVIDIA",
-      "title": "Senior Technical Marketing Engineer, Enterprise Platform",
-      "location": "US, CA, Santa Clara",
-      "level": "mid_level",
-      "region": "unknown",
-      "role_type": "platform",
-      "date": "2d",
-      "posted_at": "",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Technical-Marketing-Engineer--Enterprise-Platform_JR2025340",
-      "source": "workday:nvidia",
-      "source_url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    {
-      "id": "4979ed639ff792f8",
-      "kind": "job",
-      "company": "NVIDIA",
-      "title": "System Software Integration and CI Engineer",
-      "location": "<details><summary><strong>4 locations</strong></summary>US, CA, Santa Clara<br>US, OR, Hillsboro<br>US, CA, Remote<br>US, WA, Redmond</details>",
-      "level": "other",
-      "region": "remote",
-      "role_type": "software_engineer",
-      "date": "2d",
-      "posted_at": "",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Integration-and-CI-Engineer_JR2031406",
-      "source": "workday:nvidia",
-      "source_url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
     {
       "id": "dcd5e88bfb8dc098",
@@ -6101,6 +5861,36 @@
       "source_url": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
     },
     {
+      "id": "8d5f97f706bf5965",
+      "kind": "job",
+      "company": "Samsung",
+      "title": "Head of Mobile Retail",
+      "location": "6555 Excellence Way, Plano, TX, USA",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "mobile",
+      "date": "2d",
+      "posted_at": "",
+      "url": "https://sec.wd3.myworkdayjobs.com/samsung_careers/job/6555-Excellence-Way-Plano-TX-USA/Head-of-Mobile-Retail-Operations_R122743",
+      "source": "workday:sec",
+      "source_url": "https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/samsung_careers/jobs"
+    },
+    {
+      "id": "43a6dd1472786bad",
+      "kind": "job",
+      "company": "Samsung",
+      "title": "Head of Partnership - Mobile",
+      "location": "645 Clyde Avenue, Mountain View, CA, USA",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "mobile",
+      "date": "2d",
+      "posted_at": "",
+      "url": "https://sec.wd3.myworkdayjobs.com/samsung_careers/job/645-Clyde-Avenue-Mountain-View-CA-USA/Head-of-Partnership---Mobile_R120065",
+      "source": "workday:sec",
+      "source_url": "https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/samsung_careers/jobs"
+    },
+    {
       "id": "3842055b706a3c13",
       "kind": "job",
       "company": "Scale AI",
@@ -6121,6 +5911,36 @@
         "currency": "USD",
         "period": "year"
       }
+    },
+    {
+      "id": "9c7ef8ced025e4a8",
+      "kind": "job",
+      "company": "Snap",
+      "title": "Software Engineer, Backend, Level 4",
+      "location": "5 Locations",
+      "level": "other",
+      "region": "unknown",
+      "role_type": "backend",
+      "date": "2d",
+      "posted_at": "",
+      "url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer--Backend--Level-4_Q426SWEB2-1",
+      "source": "workday:snapchat",
+      "source_url": "https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/sourced/jobs"
+    },
+    {
+      "id": "f089df8c89d277d6",
+      "kind": "job",
+      "company": "Snap",
+      "title": "Software Engineer, iOS, Level 5",
+      "location": "5 Locations",
+      "level": "other",
+      "region": "unknown",
+      "role_type": "mobile",
+      "date": "2d",
+      "posted_at": "",
+      "url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer--iOS--Level-5_Q426SWEI6",
+      "source": "workday:snapchat",
+      "source_url": "https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/sourced/jobs"
     },
     {
       "id": "54471a922c19836c",
@@ -8385,36 +8205,6 @@
       ]
     },
     {
-      "id": "d274087d1a7c6589",
-      "kind": "job",
-      "company": "Okta",
-      "title": "Staff Software Engineer",
-      "location": "Toronto, ON, Canada",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "3d",
-      "posted_at": "2026-12-17",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8440095",
-      "source": "greenhouse:okta",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
-      "tech_tags": [
-        "Go",
-        "AWS",
-        "GCP",
-        "Azure",
-        "PostgreSQL"
-      ],
-      "degree_required": false,
-      "min_years_experience": 8,
-      "salary": {
-        "min": 164000,
-        "max": 225500,
-        "currency": "USD",
-        "period": "year"
-      }
-    },
-    {
       "id": "141f80227a1160c5",
       "kind": "job",
       "company": "Okta",
@@ -8458,6 +8248,36 @@
         "GCP",
         "Azure"
       ],
+      "min_years_experience": 8,
+      "salary": {
+        "min": 164000,
+        "max": 225500,
+        "currency": "USD",
+        "period": "year"
+      }
+    },
+    {
+      "id": "d274087d1a7c6589",
+      "kind": "job",
+      "company": "Okta",
+      "title": "Staff Software Engineer",
+      "location": "Toronto, ON, Canada",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "3d",
+      "posted_at": "2026-12-17",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8440095",
+      "source": "greenhouse:okta",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
+      "tech_tags": [
+        "Go",
+        "AWS",
+        "GCP",
+        "Azure",
+        "PostgreSQL"
+      ],
+      "degree_required": false,
       "min_years_experience": 8,
       "salary": {
         "min": 164000,
@@ -9055,6 +8875,21 @@
         "currency": "USD",
         "period": "year"
       }
+    },
+    {
+      "id": "cd440b646b52ad80",
+      "kind": "job",
+      "company": "Salesforce",
+      "title": "Commerical Account Executive - Agent Infrastructure",
+      "location": "<details><summary><strong>2 locations</strong></summary>Australia - Sydney<br>Australia - Melbourne</details>",
+      "level": "mid_level",
+      "region": "apac",
+      "role_type": "infrastructure",
+      "date": "3d",
+      "posted_at": "",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Australia---Sydney/Commerical-Account-Executive---Data-Foundations--Mulesoft-Informatica-_JR366387",
+      "source": "workday:salesforce",
+      "source_url": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
     },
     {
       "id": "200dba5d2654dd8c",
@@ -12092,36 +11927,6 @@
       }
     },
     {
-      "id": "09cb517fcb4a6f57",
-      "kind": "job",
-      "company": "Hitachi",
-      "title": "Junior Automation Software Engineer",
-      "location": "Genoa, Ligura, Italy",
-      "level": "junior",
-      "region": "europe",
-      "role_type": "software_engineer",
-      "date": "4d",
-      "posted_at": "",
-      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Genoa-Ligura-Italy/Junior-Automation-Software-Engineer_R0139444",
-      "source": "workday:hitachi",
-      "source_url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs"
-    },
-    {
-      "id": "a17f64d624814d87",
-      "kind": "job",
-      "company": "Hitachi",
-      "title": "Senior Software Developer - Golang",
-      "location": "Pune, Maharashtra, India",
-      "level": "mid_level",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "4d",
-      "posted_at": "",
-      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Pune-Maharashtra-India/Senior-Software-Developer---Golang_R0152057",
-      "source": "workday:hitachi",
-      "source_url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs"
-    },
-    {
       "id": "cf0cb37950365909",
       "kind": "job",
       "company": "Mercor",
@@ -13234,17 +13039,17 @@
       ]
     },
     {
-      "id": "abf2322b6aa2d80a",
+      "id": "a573c0e2bdb6e5d8",
       "kind": "job",
       "company": "Databricks",
       "title": "Senior Manager, Infrastructure Data Science",
-      "location": "Mountain View, California",
+      "location": "San Francisco, California",
       "level": "mid_level",
       "region": "north_america",
       "role_type": "infrastructure",
       "date": "5d",
       "posted_at": "2026-12-15",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7641390002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7734812002",
       "source": "greenhouse:databricks",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
       "tech_tags": [
@@ -13259,17 +13064,17 @@
       }
     },
     {
-      "id": "a573c0e2bdb6e5d8",
+      "id": "abf2322b6aa2d80a",
       "kind": "job",
       "company": "Databricks",
       "title": "Senior Manager, Infrastructure Data Science",
-      "location": "San Francisco, California",
+      "location": "Mountain View, California",
       "level": "mid_level",
       "region": "north_america",
       "role_type": "infrastructure",
       "date": "5d",
       "posted_at": "2026-12-15",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7734812002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7641390002",
       "source": "greenhouse:databricks",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
       "tech_tags": [
@@ -14113,29 +13918,6 @@
       ]
     },
     {
-      "id": "e912b5ff5037c54b",
-      "kind": "job",
-      "company": "Okta",
-      "title": "Senior Site Reliability Engineer",
-      "location": "Dublin, Ireland",
-      "level": "mid_level",
-      "region": "europe",
-      "role_type": "infrastructure",
-      "date": "5d",
-      "posted_at": "2026-12-15",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8184826",
-      "source": "greenhouse:okta",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
-      "tech_tags": [
-        "Kubernetes",
-        "Terraform",
-        "AWS",
-        "GCP",
-        "Azure"
-      ],
-      "min_years_experience": 5
-    },
-    {
       "id": "5793988b6407f2e0",
       "kind": "job",
       "company": "Okta",
@@ -14167,6 +13949,29 @@
         "currency": "USD",
         "period": "year"
       }
+    },
+    {
+      "id": "e912b5ff5037c54b",
+      "kind": "job",
+      "company": "Okta",
+      "title": "Senior Site Reliability Engineer",
+      "location": "Dublin, Ireland",
+      "level": "mid_level",
+      "region": "europe",
+      "role_type": "infrastructure",
+      "date": "5d",
+      "posted_at": "2026-12-15",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8184826",
+      "source": "greenhouse:okta",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
+      "tech_tags": [
+        "Kubernetes",
+        "Terraform",
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "min_years_experience": 5
     },
     {
       "id": "c79a808da9d8c0b9",
@@ -14330,6 +14135,33 @@
       }
     },
     {
+      "id": "39d0ac38aae93e8a",
+      "kind": "job",
+      "company": "Okta",
+      "title": "Staff Site Reliability Engineer",
+      "location": "Bengaluru, India",
+      "level": "mid_level",
+      "region": "apac",
+      "role_type": "infrastructure",
+      "date": "5d",
+      "posted_at": "2026-12-15",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242975",
+      "source": "greenhouse:okta",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
+      "tech_tags": [
+        "Python",
+        "Go",
+        "Kubernetes",
+        "Terraform",
+        "AWS",
+        "GCP",
+        "PostgreSQL",
+        "MySQL",
+        "Redis",
+        "Elasticsearch"
+      ]
+    },
+    {
       "id": "6fd21c3446c374fa",
       "kind": "job",
       "company": "Okta",
@@ -14364,31 +14196,34 @@
       }
     },
     {
-      "id": "39d0ac38aae93e8a",
+      "id": "b77410e7f73170a4",
       "kind": "job",
       "company": "Okta",
-      "title": "Staff Site Reliability Engineer",
-      "location": "Bengaluru, India",
+      "title": "Staff Software Engineer",
+      "location": "Toronto, ON, Canada",
       "level": "mid_level",
-      "region": "apac",
-      "role_type": "infrastructure",
+      "region": "north_america",
+      "role_type": "software_engineer",
       "date": "5d",
       "posted_at": "2026-12-15",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242975",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8385692",
       "source": "greenhouse:okta",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
       "tech_tags": [
-        "Python",
+        "Java",
+        "Kotlin",
         "Go",
-        "Kubernetes",
-        "Terraform",
         "AWS",
         "GCP",
-        "PostgreSQL",
-        "MySQL",
-        "Redis",
-        "Elasticsearch"
-      ]
+        "Azure"
+      ],
+      "min_years_experience": 2,
+      "salary": {
+        "min": 164000,
+        "max": 225500,
+        "currency": "USD",
+        "period": "year"
+      }
     },
     {
       "id": "4f72b19a08650d34",
@@ -14416,36 +14251,6 @@
       "salary": {
         "min": 160000,
         "max": 220000,
-        "currency": "USD",
-        "period": "year"
-      }
-    },
-    {
-      "id": "b77410e7f73170a4",
-      "kind": "job",
-      "company": "Okta",
-      "title": "Staff Software Engineer",
-      "location": "Toronto, ON, Canada",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "5d",
-      "posted_at": "2026-12-15",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8385692",
-      "source": "greenhouse:okta",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "Kotlin",
-        "Go",
-        "AWS",
-        "GCP",
-        "Azure"
-      ],
-      "min_years_experience": 2,
-      "salary": {
-        "min": 164000,
-        "max": 225500,
         "currency": "USD",
         "period": "year"
       }
@@ -16679,6 +16484,21 @@
       ]
     },
     {
+      "id": "c245d69b8fd93e2a",
+      "kind": "job",
+      "company": "Snap",
+      "title": "Staff Software Engineer, iOS, Client Platforms",
+      "location": "4 Locations",
+      "level": "mid_level",
+      "region": "unknown",
+      "role_type": "mobile",
+      "date": "5d",
+      "posted_at": "",
+      "url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Staff-Software-Engineer--iOS--Client-Platforms_R0047792",
+      "source": "workday:snapchat",
+      "source_url": "https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/sourced/jobs"
+    },
+    {
       "id": "3b4fb2bf18b0a180",
       "kind": "job",
       "company": "Snowflake",
@@ -17937,17 +17757,17 @@
       "min_years_experience": 1
     },
     {
-      "id": "4846aa68107b0657",
+      "id": "6f57006dcf0c7928",
       "kind": "job",
       "company": "Stripe",
       "title": "Software Engineer, Intern (Summer)",
-      "location": "Toronto",
+      "location": "San Francisco, Seattle, New York City",
       "level": "internship",
       "region": "north_america",
       "role_type": "software_engineer",
       "date": "5d",
       "posted_at": "2026-12-15",
-      "url": "https://stripe.com/jobs/search?gh_jid=8130805",
+      "url": "https://stripe.com/jobs/search?gh_jid=8128745",
       "source": "greenhouse:stripe",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/stripe/jobs?content=true",
       "tech_tags": [
@@ -17960,17 +17780,17 @@
       "min_years_experience": 1
     },
     {
-      "id": "6f57006dcf0c7928",
+      "id": "4846aa68107b0657",
       "kind": "job",
       "company": "Stripe",
       "title": "Software Engineer, Intern (Summer)",
-      "location": "San Francisco, Seattle, New York City",
+      "location": "Toronto",
       "level": "internship",
       "region": "north_america",
       "role_type": "software_engineer",
       "date": "5d",
       "posted_at": "2026-12-15",
-      "url": "https://stripe.com/jobs/search?gh_jid=8128745",
+      "url": "https://stripe.com/jobs/search?gh_jid=8130805",
       "source": "greenhouse:stripe",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/stripe/jobs?content=true",
       "tech_tags": [
@@ -18041,21 +17861,6 @@
       ]
     },
     {
-      "id": "96c447bc3e584e46",
-      "kind": "job",
-      "company": "Stripe",
-      "title": "Software Engineer, New Grad",
-      "location": "Taiwan",
-      "level": "new_grad",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "5d",
-      "posted_at": "2026-12-15",
-      "url": "https://stripe.com/jobs/search?gh_jid=8202299",
-      "source": "greenhouse:stripe",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/stripe/jobs?content=true"
-    },
-    {
       "id": "b836bebf63487343",
       "kind": "job",
       "company": "Stripe",
@@ -18067,6 +17872,28 @@
       "date": "5d",
       "posted_at": "2026-12-15",
       "url": "https://stripe.com/jobs/search?gh_jid=8130881",
+      "source": "greenhouse:stripe",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/stripe/jobs?content=true",
+      "tech_tags": [
+        "JavaScript",
+        "Java",
+        "Go",
+        "Ruby",
+        "Scala"
+      ]
+    },
+    {
+      "id": "377bfdcb9220a340",
+      "kind": "job",
+      "company": "Stripe",
+      "title": "Software Engineer, New Grad",
+      "location": "Bangalore",
+      "level": "new_grad",
+      "region": "apac",
+      "role_type": "software_engineer",
+      "date": "5d",
+      "posted_at": "2026-12-15",
+      "url": "https://stripe.com/jobs/search?gh_jid=8130876",
       "source": "greenhouse:stripe",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/stripe/jobs?content=true",
       "tech_tags": [
@@ -18122,26 +17949,19 @@
       ]
     },
     {
-      "id": "377bfdcb9220a340",
+      "id": "96c447bc3e584e46",
       "kind": "job",
       "company": "Stripe",
       "title": "Software Engineer, New Grad",
-      "location": "Bangalore",
+      "location": "Taiwan",
       "level": "new_grad",
       "region": "apac",
       "role_type": "software_engineer",
       "date": "5d",
       "posted_at": "2026-12-15",
-      "url": "https://stripe.com/jobs/search?gh_jid=8130876",
+      "url": "https://stripe.com/jobs/search?gh_jid=8202299",
       "source": "greenhouse:stripe",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/stripe/jobs?content=true",
-      "tech_tags": [
-        "JavaScript",
-        "Java",
-        "Go",
-        "Ruby",
-        "Scala"
-      ]
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/stripe/jobs?content=true"
     },
     {
       "id": "3f9f51d5ac7367a1",
@@ -18349,22 +18169,6 @@
       "min_years_experience": 2
     },
     {
-      "id": "e9111882b117eeb0",
-      "kind": "job",
-      "company": "Stripe",
-      "title": "Software Engineer, Vulnerability Management",
-      "location": "US - Remote",
-      "level": "other",
-      "region": "remote",
-      "role_type": "software_engineer",
-      "date": "5d",
-      "posted_at": "2026-12-15",
-      "url": "https://stripe.com/jobs/search?gh_jid=8089353",
-      "source": "greenhouse:stripe",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/stripe/jobs?content=true",
-      "min_years_experience": 2
-    },
-    {
       "id": "0e44e9d8c14b4e0a",
       "kind": "job",
       "company": "Stripe",
@@ -18384,6 +18188,22 @@
         "Go",
         "Ruby"
       ],
+      "min_years_experience": 2
+    },
+    {
+      "id": "e9111882b117eeb0",
+      "kind": "job",
+      "company": "Stripe",
+      "title": "Software Engineer, Vulnerability Management",
+      "location": "US - Remote",
+      "level": "other",
+      "region": "remote",
+      "role_type": "software_engineer",
+      "date": "5d",
+      "posted_at": "2026-12-15",
+      "url": "https://stripe.com/jobs/search?gh_jid=8089353",
+      "source": "greenhouse:stripe",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/stripe/jobs?content=true",
       "min_years_experience": 2
     },
     {
@@ -18678,21 +18498,6 @@
       "source": "greenhouse:stripe",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/stripe/jobs?content=true",
       "min_years_experience": 10
-    },
-    {
-      "id": "2bd48c29cda0048c",
-      "kind": "job",
-      "company": "Valeo",
-      "title": "Software Engineer",
-      "location": "Shenzhen",
-      "level": "other",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "5d",
-      "posted_at": "",
-      "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Shenzhen/Software-Engineer_REQ2026081408",
-      "source": "workday:valeo",
-      "source_url": "https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs"
     },
     {
       "id": "4396896780ab6aac",
@@ -19444,21 +19249,6 @@
       "min_years_experience": 5
     },
     {
-      "id": "2a2c2057c4757a6e",
-      "kind": "job",
-      "company": "Hitachi",
-      "title": "Senior .NET Software Developer",
-      "location": "Lodz, Lodz, Poland",
-      "level": "mid_level",
-      "region": "europe",
-      "role_type": "software_engineer",
-      "date": "6d",
-      "posted_at": "",
-      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Lodz-Lodz-Poland/Senior-NET-Software-Developer-_R0148815",
-      "source": "workday:hitachi",
-      "source_url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs"
-    },
-    {
       "id": "58675fae60184844",
       "kind": "job",
       "company": "Lyft",
@@ -19930,21 +19720,6 @@
         "AWS"
       ],
       "degree_required": false
-    },
-    {
-      "id": "52a31d56157e735d",
-      "kind": "job",
-      "company": "Mastercard",
-      "title": "Software Engineer Intern, Summer 2027 - Vancouver, Canada",
-      "location": "Vancouver, Canada",
-      "level": "internship",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "6d",
-      "posted_at": "",
-      "url": "https://mastercard.wd1.myworkdayjobs.com/Campus/job/Vancouver-Canada/Software-Engineer-Intern--Summer-2027---Vancouver--Canada_R-287620",
-      "source": "workday:mastercard",
-      "source_url": "https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/Campus/jobs"
     },
     {
       "id": "98935599874b407c",
@@ -21738,6 +21513,51 @@
       ]
     },
     {
+      "id": "0c549da9c7306652",
+      "kind": "job",
+      "company": "Snap",
+      "title": "Embedded Software Engineer, Wireless Cellular, Level 5",
+      "location": "San Diego, California",
+      "level": "other",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "6d",
+      "posted_at": "",
+      "url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/San-Diego-California/Embedded-Software-Engineer--Wireless-Cellular--Level-5_R0047765",
+      "source": "workday:snapchat",
+      "source_url": "https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/sourced/jobs"
+    },
+    {
+      "id": "07760133885cb1d0",
+      "kind": "job",
+      "company": "Snap",
+      "title": "Software Engineer Intern, Summer 2027",
+      "location": "4 Locations",
+      "level": "internship",
+      "region": "unknown",
+      "role_type": "software_engineer",
+      "date": "6d",
+      "posted_at": "",
+      "url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI",
+      "source": "workday:snapchat",
+      "source_url": "https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/sourced/jobs"
+    },
+    {
+      "id": "ba7fc4350581cd6c",
+      "kind": "job",
+      "company": "Snap",
+      "title": "Staff Software Engineer, Ads Signals and Measurement",
+      "location": "4 Locations",
+      "level": "mid_level",
+      "region": "unknown",
+      "role_type": "software_engineer",
+      "date": "6d",
+      "posted_at": "",
+      "url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Bellevue-Washington/Staff-Software-Engineer--Ads-Signals-and-Measurement_R0047095",
+      "source": "workday:snapchat",
+      "source_url": "https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/sourced/jobs"
+    },
+    {
       "id": "330b11ad55201c7e",
       "kind": "job",
       "company": "SpaceX",
@@ -21790,21 +21610,6 @@
         "Kotlin"
       ],
       "min_years_experience": 2
-    },
-    {
-      "id": "af7dae3bd05dda37",
-      "kind": "job",
-      "company": "Valeo",
-      "title": "Automotive Software Developer",
-      "location": "Queretaro",
-      "level": "other",
-      "region": "unknown",
-      "role_type": "software_engineer",
-      "date": "6d",
-      "posted_at": "",
-      "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Queretaro/Automotive-Software-Developer_REQ2026084832-1",
-      "source": "workday:valeo",
-      "source_url": "https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs"
     },
     {
       "id": "76c81ff0d6bb7c31",
@@ -33044,21 +32849,6 @@
       }
     },
     {
-      "id": "81b73f72c8db7858",
-      "kind": "job",
-      "company": "Mastercard",
-      "title": "Software Engineer Intern, Summer 2027 - Toronto, Canada",
-      "location": "Toronto, Canada",
-      "level": "internship",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "9d",
-      "posted_at": "",
-      "url": "https://mastercard.wd1.myworkdayjobs.com/Campus/job/Toronto-Canada/Software-Engineer-Intern--Summer-2027---Toronto--Canada_R-287619",
-      "source": "workday:mastercard",
-      "source_url": "https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/Campus/jobs"
-    },
-    {
       "id": "f7f8fbb09f5aec96",
       "kind": "job",
       "company": "Okta",
@@ -33101,32 +32891,6 @@
         "AWS"
       ],
       "min_years_experience": 6
-    },
-    {
-      "id": "a52246e4048da495",
-      "kind": "job",
-      "company": "Okta",
-      "title": "Principal Software Engineer",
-      "location": "Bengaluru, India",
-      "level": "mid_level",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "9d",
-      "posted_at": "2026-12-11",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7781674",
-      "source": "greenhouse:okta",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "Spring",
-        "Kubernetes",
-        "Docker",
-        "Terraform",
-        "AWS",
-        "MySQL",
-        "Redis",
-        "Elasticsearch"
-      ]
     },
     {
       "id": "fce0ad5674a6665d",
@@ -33180,6 +32944,32 @@
         "AWS"
       ],
       "min_years_experience": 6
+    },
+    {
+      "id": "a52246e4048da495",
+      "kind": "job",
+      "company": "Okta",
+      "title": "Principal Software Engineer",
+      "location": "Bengaluru, India",
+      "level": "mid_level",
+      "region": "apac",
+      "role_type": "software_engineer",
+      "date": "9d",
+      "posted_at": "2026-12-11",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7781674",
+      "source": "greenhouse:okta",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "Spring",
+        "Kubernetes",
+        "Docker",
+        "Terraform",
+        "AWS",
+        "MySQL",
+        "Redis",
+        "Elasticsearch"
+      ]
     },
     {
       "id": "689fd777d07eaaf5",
@@ -33364,6 +33154,30 @@
       "min_years_experience": 8
     },
     {
+      "id": "4a0934860ca7f4d5",
+      "kind": "job",
+      "company": "Okta",
+      "title": "Senior Site Reliability Engineer",
+      "location": "Bengaluru, India",
+      "level": "mid_level",
+      "region": "apac",
+      "role_type": "infrastructure",
+      "date": "9d",
+      "posted_at": "2026-12-11",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8260950",
+      "source": "greenhouse:okta",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
+      "tech_tags": [
+        "Python",
+        "Kubernetes",
+        "Terraform",
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "min_years_experience": 5
+    },
+    {
       "id": "00d6acb6546383ea",
       "kind": "job",
       "company": "Okta",
@@ -33389,30 +33203,6 @@
         "Redis",
         "Elasticsearch"
       ]
-    },
-    {
-      "id": "4a0934860ca7f4d5",
-      "kind": "job",
-      "company": "Okta",
-      "title": "Senior Site Reliability Engineer",
-      "location": "Bengaluru, India",
-      "level": "mid_level",
-      "region": "apac",
-      "role_type": "infrastructure",
-      "date": "9d",
-      "posted_at": "2026-12-11",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8260950",
-      "source": "greenhouse:okta",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
-      "tech_tags": [
-        "Python",
-        "Kubernetes",
-        "Terraform",
-        "AWS",
-        "GCP",
-        "Azure"
-      ],
-      "min_years_experience": 5
     },
     {
       "id": "982b32215e608c08",
@@ -33449,6 +33239,36 @@
       }
     },
     {
+      "id": "b909d9f99f59a81d",
+      "kind": "job",
+      "company": "Okta",
+      "title": "Senior Software Development Engineer in Test - Okta Identity Governance",
+      "location": "Toronto, ON, Canada",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "9d",
+      "posted_at": "2026-12-11",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8396726",
+      "source": "greenhouse:okta",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
+      "tech_tags": [
+        "TypeScript",
+        "Python",
+        "Java",
+        "gRPC",
+        "Kubernetes",
+        "Docker",
+        "AWS"
+      ],
+      "salary": {
+        "min": 120000,
+        "max": 165000,
+        "currency": "USD",
+        "period": "year"
+      }
+    },
+    {
       "id": "e4c4661702b21276",
       "kind": "job",
       "company": "Okta",
@@ -33479,31 +33299,89 @@
       }
     },
     {
-      "id": "b909d9f99f59a81d",
+      "id": "1ea222ed28988467",
       "kind": "job",
       "company": "Okta",
-      "title": "Senior Software Development Engineer in Test - Okta Identity Governance",
+      "title": "Senior Software Engineer",
       "location": "Toronto, ON, Canada",
       "level": "mid_level",
       "region": "north_america",
       "role_type": "software_engineer",
       "date": "9d",
       "posted_at": "2026-12-11",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8396726",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359921",
+      "source": "greenhouse:okta",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
+      "min_years_experience": 5,
+      "salary": {
+        "min": 140000,
+        "max": 192000,
+        "currency": "USD",
+        "period": "year"
+      }
+    },
+    {
+      "id": "f288ea3ff6b71459",
+      "kind": "job",
+      "company": "Okta",
+      "title": "Senior Software Engineer",
+      "location": "San Francisco, CA, United States",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "9d",
+      "posted_at": "2026-12-11",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359949",
       "source": "greenhouse:okta",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
       "tech_tags": [
-        "TypeScript",
         "Python",
         "Java",
-        "gRPC",
+        "Go",
+        "Kubernetes",
+        "Docker",
+        "Terraform",
+        "AWS",
+        "GCP",
+        "MySQL",
+        "MongoDB"
+      ],
+      "degree_required": false,
+      "min_years_experience": 2,
+      "salary": {
+        "min": 137000,
+        "max": 234000,
+        "currency": "USD",
+        "period": "year"
+      }
+    },
+    {
+      "id": "4c97449f778d9001",
+      "kind": "job",
+      "company": "Okta",
+      "title": "Senior Software Engineer",
+      "location": "Toronto, ON, Canada",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "9d",
+      "posted_at": "2026-12-11",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359953",
+      "source": "greenhouse:okta",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
+      "tech_tags": [
+        "JavaScript",
+        "Python",
+        "Java",
+        "Go",
         "Kubernetes",
         "Docker",
         "AWS"
       ],
+      "min_years_experience": 3,
       "salary": {
-        "min": 120000,
-        "max": 165000,
+        "min": 140000,
+        "max": 192000,
         "currency": "USD",
         "period": "year"
       }
@@ -33568,39 +33446,25 @@
       }
     },
     {
-      "id": "f288ea3ff6b71459",
+      "id": "e7314a2b5245c4b3",
       "kind": "job",
       "company": "Okta",
       "title": "Senior Software Engineer",
-      "location": "San Francisco, CA, United States",
+      "location": "Bengaluru, India",
       "level": "mid_level",
-      "region": "north_america",
+      "region": "apac",
       "role_type": "software_engineer",
       "date": "9d",
       "posted_at": "2026-12-11",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359949",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8039085",
       "source": "greenhouse:okta",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
       "tech_tags": [
-        "Python",
-        "Java",
-        "Go",
-        "Kubernetes",
-        "Docker",
-        "Terraform",
-        "AWS",
-        "GCP",
-        "MySQL",
-        "MongoDB"
+        "TypeScript",
+        "JavaScript",
+        "Python"
       ],
-      "degree_required": false,
-      "min_years_experience": 2,
-      "salary": {
-        "min": 137000,
-        "max": 234000,
-        "currency": "USD",
-        "period": "year"
-      }
+      "min_years_experience": 4
     },
     {
       "id": "ff58ec60a43e5b0e",
@@ -33630,80 +33494,6 @@
       ],
       "degree_required": false,
       "min_years_experience": 2,
-      "salary": {
-        "min": 140000,
-        "max": 192000,
-        "currency": "USD",
-        "period": "year"
-      }
-    },
-    {
-      "id": "e7314a2b5245c4b3",
-      "kind": "job",
-      "company": "Okta",
-      "title": "Senior Software Engineer",
-      "location": "Bengaluru, India",
-      "level": "mid_level",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "9d",
-      "posted_at": "2026-12-11",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8039085",
-      "source": "greenhouse:okta",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
-      "tech_tags": [
-        "TypeScript",
-        "JavaScript",
-        "Python"
-      ],
-      "min_years_experience": 4
-    },
-    {
-      "id": "1ea222ed28988467",
-      "kind": "job",
-      "company": "Okta",
-      "title": "Senior Software Engineer",
-      "location": "Toronto, ON, Canada",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "9d",
-      "posted_at": "2026-12-11",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359921",
-      "source": "greenhouse:okta",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
-      "min_years_experience": 5,
-      "salary": {
-        "min": 140000,
-        "max": 192000,
-        "currency": "USD",
-        "period": "year"
-      }
-    },
-    {
-      "id": "4c97449f778d9001",
-      "kind": "job",
-      "company": "Okta",
-      "title": "Senior Software Engineer",
-      "location": "Toronto, ON, Canada",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "9d",
-      "posted_at": "2026-12-11",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359953",
-      "source": "greenhouse:okta",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
-      "tech_tags": [
-        "JavaScript",
-        "Python",
-        "Java",
-        "Go",
-        "Kubernetes",
-        "Docker",
-        "AWS"
-      ],
-      "min_years_experience": 3,
       "salary": {
         "min": 140000,
         "max": 192000,
@@ -33933,6 +33723,36 @@
       "min_years_experience": 4
     },
     {
+      "id": "16fa363a8da89fbb",
+      "kind": "job",
+      "company": "Okta",
+      "title": "Senior Software Engineer in Test",
+      "location": "Toronto, ON, Canada",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "9d",
+      "posted_at": "2026-12-11",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359861",
+      "source": "greenhouse:okta",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
+      "tech_tags": [
+        "TypeScript",
+        "Python",
+        "Java",
+        "gRPC",
+        "Kubernetes",
+        "Docker",
+        "AWS"
+      ],
+      "salary": {
+        "min": 120000,
+        "max": 165000,
+        "currency": "USD",
+        "period": "year"
+      }
+    },
+    {
       "id": "d192f16ca8f2bee2",
       "kind": "job",
       "company": "Okta",
@@ -33951,6 +33771,37 @@
         "Python",
         "Java",
         "AWS",
+        "Kafka"
+      ],
+      "degree_required": true,
+      "min_years_experience": 4,
+      "salary": {
+        "min": 120000,
+        "max": 165000,
+        "currency": "USD",
+        "period": "year"
+      }
+    },
+    {
+      "id": "f37f734adf93940a",
+      "kind": "job",
+      "company": "Okta",
+      "title": "Senior Software Engineer in Test",
+      "location": "Toronto, ON, Canada",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "9d",
+      "posted_at": "2026-12-11",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8301847",
+      "source": "greenhouse:okta",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
+      "tech_tags": [
+        "TypeScript",
+        "Python",
+        "Java",
+        "AWS",
+        "Redis",
         "Kafka"
       ],
       "degree_required": true,
@@ -33985,67 +33836,6 @@
         "Docker",
         "AWS"
       ],
-      "salary": {
-        "min": 120000,
-        "max": 165000,
-        "currency": "USD",
-        "period": "year"
-      }
-    },
-    {
-      "id": "16fa363a8da89fbb",
-      "kind": "job",
-      "company": "Okta",
-      "title": "Senior Software Engineer in Test",
-      "location": "Toronto, ON, Canada",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "9d",
-      "posted_at": "2026-12-11",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359861",
-      "source": "greenhouse:okta",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
-      "tech_tags": [
-        "TypeScript",
-        "Python",
-        "Java",
-        "gRPC",
-        "Kubernetes",
-        "Docker",
-        "AWS"
-      ],
-      "salary": {
-        "min": 120000,
-        "max": 165000,
-        "currency": "USD",
-        "period": "year"
-      }
-    },
-    {
-      "id": "f37f734adf93940a",
-      "kind": "job",
-      "company": "Okta",
-      "title": "Senior Software Engineer in Test",
-      "location": "Toronto, ON, Canada",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "9d",
-      "posted_at": "2026-12-11",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8301847",
-      "source": "greenhouse:okta",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
-      "tech_tags": [
-        "TypeScript",
-        "Python",
-        "Java",
-        "AWS",
-        "Redis",
-        "Kafka"
-      ],
-      "degree_required": true,
-      "min_years_experience": 4,
       "salary": {
         "min": 120000,
         "max": 165000,
@@ -34910,17 +34700,17 @@
       }
     },
     {
-      "id": "c9471dc8637ba9e1",
+      "id": "36b5745efa1f3d07",
       "kind": "job",
       "company": "Okta",
       "title": "Staff Site Reliability Engineer",
-      "location": "Maryland Remote",
+      "location": "Washington D.C.",
       "level": "mid_level",
-      "region": "remote",
+      "region": "north_america",
       "role_type": "infrastructure",
       "date": "9d",
       "posted_at": "2026-12-11",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8458121",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8464418",
       "source": "greenhouse:okta",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
       "tech_tags": [
@@ -34938,17 +34728,17 @@
       }
     },
     {
-      "id": "36b5745efa1f3d07",
+      "id": "c9471dc8637ba9e1",
       "kind": "job",
       "company": "Okta",
       "title": "Staff Site Reliability Engineer",
-      "location": "Washington D.C.",
+      "location": "Maryland Remote",
       "level": "mid_level",
-      "region": "north_america",
+      "region": "remote",
       "role_type": "infrastructure",
       "date": "9d",
       "posted_at": "2026-12-11",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8464418",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8458121",
       "source": "greenhouse:okta",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
       "tech_tags": [
@@ -35056,124 +34846,6 @@
       }
     },
     {
-      "id": "b9046213395b6e6d",
-      "kind": "job",
-      "company": "Okta",
-      "title": "Staff Software Engineer",
-      "location": "Bengaluru, India",
-      "level": "mid_level",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "9d",
-      "posted_at": "2026-12-11",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8266577",
-      "source": "greenhouse:okta",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "Kubernetes",
-        "AWS",
-        "Elasticsearch",
-        "Kafka"
-      ],
-      "min_years_experience": 8
-    },
-    {
-      "id": "a00fc1475816fb01",
-      "kind": "job",
-      "company": "Okta",
-      "title": "Staff Software Engineer",
-      "location": "Bengaluru, India",
-      "level": "mid_level",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "9d",
-      "posted_at": "2026-12-11",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8147075",
-      "source": "greenhouse:okta",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
-      "tech_tags": [
-        "React",
-        "JavaScript",
-        "Java",
-        "Go",
-        "gRPC",
-        "Kubernetes",
-        "Docker",
-        "Terraform",
-        "AWS",
-        "PostgreSQL",
-        "MySQL",
-        "Redis",
-        "Kafka"
-      ],
-      "min_years_experience": 7
-    },
-    {
-      "id": "9ec4e95f66bcaca7",
-      "kind": "job",
-      "company": "Okta",
-      "title": "Staff Software Engineer",
-      "location": "San Francisco, CA, United States",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "9d",
-      "posted_at": "2026-12-11",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8243997",
-      "source": "greenhouse:okta",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "Kotlin",
-        "Go",
-        "AWS",
-        "GCP",
-        "Azure"
-      ],
-      "min_years_experience": 8,
-      "salary": {
-        "min": 202000,
-        "max": 277200,
-        "currency": "USD",
-        "period": "year"
-      }
-    },
-    {
-      "id": "02c24c4f51bb3b42",
-      "kind": "job",
-      "company": "Okta",
-      "title": "Staff Software Engineer",
-      "location": "Washington D.C.",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "9d",
-      "posted_at": "2026-12-11",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8385710",
-      "source": "greenhouse:okta",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "Spring",
-        "Go",
-        "Kubernetes",
-        "Docker",
-        "AWS",
-        "GCP",
-        "Azure",
-        "PostgreSQL",
-        "SQL"
-      ],
-      "min_years_experience": 3,
-      "salary": {
-        "min": 180000,
-        "max": 247500,
-        "currency": "USD",
-        "period": "year"
-      }
-    },
-    {
       "id": "2dcbe50eed08e750",
       "kind": "job",
       "company": "Okta",
@@ -35237,6 +34909,96 @@
       }
     },
     {
+      "id": "7f5d83325b9155be",
+      "kind": "job",
+      "company": "Okta",
+      "title": "Staff Software Engineer",
+      "location": "Bengaluru",
+      "level": "mid_level",
+      "region": "apac",
+      "role_type": "software_engineer",
+      "date": "9d",
+      "posted_at": "2026-12-11",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7599312",
+      "source": "greenhouse:okta",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
+      "tech_tags": [
+        "Go",
+        "Kubernetes",
+        "Terraform",
+        "AWS",
+        "Azure",
+        "PostgreSQL",
+        "MongoDB",
+        "Redis"
+      ]
+    },
+    {
+      "id": "02c24c4f51bb3b42",
+      "kind": "job",
+      "company": "Okta",
+      "title": "Staff Software Engineer",
+      "location": "Washington D.C.",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "9d",
+      "posted_at": "2026-12-11",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8385710",
+      "source": "greenhouse:okta",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "Spring",
+        "Go",
+        "Kubernetes",
+        "Docker",
+        "AWS",
+        "GCP",
+        "Azure",
+        "PostgreSQL",
+        "SQL"
+      ],
+      "min_years_experience": 3,
+      "salary": {
+        "min": 180000,
+        "max": 247500,
+        "currency": "USD",
+        "period": "year"
+      }
+    },
+    {
+      "id": "a00fc1475816fb01",
+      "kind": "job",
+      "company": "Okta",
+      "title": "Staff Software Engineer",
+      "location": "Bengaluru, India",
+      "level": "mid_level",
+      "region": "apac",
+      "role_type": "software_engineer",
+      "date": "9d",
+      "posted_at": "2026-12-11",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8147075",
+      "source": "greenhouse:okta",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
+      "tech_tags": [
+        "React",
+        "JavaScript",
+        "Java",
+        "Go",
+        "gRPC",
+        "Kubernetes",
+        "Docker",
+        "Terraform",
+        "AWS",
+        "PostgreSQL",
+        "MySQL",
+        "Redis",
+        "Kafka"
+      ],
+      "min_years_experience": 7
+    },
+    {
       "id": "cd8ce6953122f895",
       "kind": "job",
       "company": "Okta",
@@ -35289,29 +35051,85 @@
       "min_years_experience": 2
     },
     {
-      "id": "7f5d83325b9155be",
+      "id": "9ec4e95f66bcaca7",
       "kind": "job",
       "company": "Okta",
       "title": "Staff Software Engineer",
-      "location": "Bengaluru",
+      "location": "San Francisco, CA, United States",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "9d",
+      "posted_at": "2026-12-11",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8243997",
+      "source": "greenhouse:okta",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "Kotlin",
+        "Go",
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "min_years_experience": 8,
+      "salary": {
+        "min": 202000,
+        "max": 277200,
+        "currency": "USD",
+        "period": "year"
+      }
+    },
+    {
+      "id": "b9046213395b6e6d",
+      "kind": "job",
+      "company": "Okta",
+      "title": "Staff Software Engineer",
+      "location": "Bengaluru, India",
       "level": "mid_level",
       "region": "apac",
       "role_type": "software_engineer",
       "date": "9d",
       "posted_at": "2026-12-11",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7599312",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8266577",
       "source": "greenhouse:okta",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
       "tech_tags": [
+        "Java",
+        "Kubernetes",
+        "AWS",
+        "Elasticsearch",
+        "Kafka"
+      ],
+      "min_years_experience": 8
+    },
+    {
+      "id": "3070beda132680aa",
+      "kind": "job",
+      "company": "Okta",
+      "title": "Staff Software Engineer",
+      "location": "Bengaluru, India",
+      "level": "mid_level",
+      "region": "apac",
+      "role_type": "software_engineer",
+      "date": "9d",
+      "posted_at": "2026-12-11",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8081016",
+      "source": "greenhouse:okta",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
+      "tech_tags": [
+        "Python",
+        "Java",
         "Go",
         "Kubernetes",
+        "Docker",
         "Terraform",
         "AWS",
-        "Azure",
-        "PostgreSQL",
-        "MongoDB",
-        "Redis"
-      ]
+        "GCP",
+        "MySQL",
+        "MongoDB"
+      ],
+      "min_years_experience": 5
     },
     {
       "id": "94f8b556c4ae0e37",
@@ -35345,34 +35163,6 @@
         "currency": "USD",
         "period": "year"
       }
-    },
-    {
-      "id": "3070beda132680aa",
-      "kind": "job",
-      "company": "Okta",
-      "title": "Staff Software Engineer",
-      "location": "Bengaluru, India",
-      "level": "mid_level",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "9d",
-      "posted_at": "2026-12-11",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8081016",
-      "source": "greenhouse:okta",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
-      "tech_tags": [
-        "Python",
-        "Java",
-        "Go",
-        "Kubernetes",
-        "Docker",
-        "Terraform",
-        "AWS",
-        "GCP",
-        "MySQL",
-        "MongoDB"
-      ],
-      "min_years_experience": 5
     },
     {
       "id": "fa3d4f512c00e24a",
@@ -35990,6 +35780,51 @@
         "PostgreSQL",
         "MongoDB"
       ]
+    },
+    {
+      "id": "d7d6c00f404912ab",
+      "kind": "job",
+      "company": "Snap",
+      "title": "Software Engineer, Augmented Reality, Level 3",
+      "location": "3 Locations",
+      "level": "other",
+      "region": "unknown",
+      "role_type": "software_engineer",
+      "date": "9d",
+      "posted_at": "",
+      "url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer--Augmented-Reality--Level-3_R0047766",
+      "source": "workday:snapchat",
+      "source_url": "https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/sourced/jobs"
+    },
+    {
+      "id": "6577cbcc75dc54c8",
+      "kind": "job",
+      "company": "Snap",
+      "title": "Software Engineer, Specs Full Stack, Level 5",
+      "location": "2 Locations",
+      "level": "other",
+      "region": "unknown",
+      "role_type": "full_stack",
+      "date": "9d",
+      "posted_at": "",
+      "url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Bellevue-Washington/Software-Engineer--Specs-Full-Stack--Level-5_R0047769",
+      "source": "workday:snapchat",
+      "source_url": "https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/sourced/jobs"
+    },
+    {
+      "id": "34258e3cfc7073ea",
+      "kind": "job",
+      "company": "Snap",
+      "title": "Software Engineer, Specs Full Stack, Level 5",
+      "location": "2 Locations",
+      "level": "other",
+      "region": "unknown",
+      "role_type": "full_stack",
+      "date": "9d",
+      "posted_at": "",
+      "url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Bellevue-Washington/Software-Engineer--Specs-Full-Stack--Level-5_R0047767",
+      "source": "workday:snapchat",
+      "source_url": "https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/sourced/jobs"
     },
     {
       "id": "55f81703d80b9a0a",
@@ -46262,25 +46097,6 @@
       }
     },
     {
-      "id": "e7d2a03de44f6faa",
-      "kind": "job",
-      "company": "Databricks",
-      "title": "Senior Software Engineer - Database Engine Internals",
-      "location": "Belgrade, Serbia",
-      "level": "mid_level",
-      "region": "europe",
-      "role_type": "software_engineer",
-      "date": "16d",
-      "posted_at": "2026-12-04",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8012809002",
-      "source": "greenhouse:databricks",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
-      "tech_tags": [
-        "Spark"
-      ],
-      "min_years_experience": 5
-    },
-    {
       "id": "0ba312ee1a09ad16",
       "kind": "job",
       "company": "Databricks",
@@ -46301,6 +46117,25 @@
         "currency": "USD",
         "period": "year"
       }
+    },
+    {
+      "id": "e7d2a03de44f6faa",
+      "kind": "job",
+      "company": "Databricks",
+      "title": "Senior Software Engineer - Database Engine Internals",
+      "location": "Belgrade, Serbia",
+      "level": "mid_level",
+      "region": "europe",
+      "role_type": "software_engineer",
+      "date": "16d",
+      "posted_at": "2026-12-04",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8012809002",
+      "source": "greenhouse:databricks",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
+      "tech_tags": [
+        "Spark"
+      ],
+      "min_years_experience": 5
     },
     {
       "id": "72e912f039a6d6b9",
@@ -46462,6 +46297,28 @@
       "degree_required": false
     },
     {
+      "id": "d9be831edfe51857",
+      "kind": "job",
+      "company": "Databricks",
+      "title": "Senior Staff Software Engineer - Delta",
+      "location": "Berlin, Germany",
+      "level": "mid_level",
+      "region": "europe",
+      "role_type": "software_engineer",
+      "date": "16d",
+      "posted_at": "2026-12-04",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7319791002",
+      "source": "greenhouse:databricks",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "Go",
+        "C++",
+        "Scala"
+      ],
+      "degree_required": false
+    },
+    {
       "id": "893d8bdfdabf2b1c",
       "kind": "job",
       "company": "Databricks",
@@ -46495,28 +46352,6 @@
       "date": "16d",
       "posted_at": "2026-12-04",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8303015002",
-      "source": "greenhouse:databricks",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "Go",
-        "C++",
-        "Scala"
-      ],
-      "degree_required": false
-    },
-    {
-      "id": "d9be831edfe51857",
-      "kind": "job",
-      "company": "Databricks",
-      "title": "Senior Staff Software Engineer - Delta",
-      "location": "Berlin, Germany",
-      "level": "mid_level",
-      "region": "europe",
-      "role_type": "software_engineer",
-      "date": "16d",
-      "posted_at": "2026-12-04",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7319791002",
       "source": "greenhouse:databricks",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
       "tech_tags": [
@@ -46572,31 +46407,6 @@
       }
     },
     {
-      "id": "a7e80bc154ad4ddc",
-      "kind": "job",
-      "company": "Databricks",
-      "title": "Senior Staff Software Engineer - IAM",
-      "location": "Seattle, Washington",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "16d",
-      "posted_at": "2026-12-04",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7274557002",
-      "source": "greenhouse:databricks",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
-      "tech_tags": [
-        "Kubernetes"
-      ],
-      "min_years_experience": 9,
-      "salary": {
-        "min": 220400,
-        "max": 297400,
-        "currency": "USD",
-        "period": "year"
-      }
-    },
-    {
       "id": "90e32f90d2b5d9e0",
       "kind": "job",
       "company": "Databricks",
@@ -46617,6 +46427,31 @@
       "salary": {
         "min": 232000,
         "max": 313000,
+        "currency": "USD",
+        "period": "year"
+      }
+    },
+    {
+      "id": "a7e80bc154ad4ddc",
+      "kind": "job",
+      "company": "Databricks",
+      "title": "Senior Staff Software Engineer - IAM",
+      "location": "Seattle, Washington",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "16d",
+      "posted_at": "2026-12-04",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7274557002",
+      "source": "greenhouse:databricks",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
+      "tech_tags": [
+        "Kubernetes"
+      ],
+      "min_years_experience": 9,
+      "salary": {
+        "min": 220400,
+        "max": 297400,
         "currency": "USD",
         "period": "year"
       }
@@ -47220,27 +47055,6 @@
       }
     },
     {
-      "id": "69bde1e52cc505e2",
-      "kind": "job",
-      "company": "Databricks",
-      "title": "Staff Fullstack Engineer, Agentic Applications",
-      "location": "Mountain View, California",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "full_stack",
-      "date": "16d",
-      "posted_at": "2026-12-04",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8220836002",
-      "source": "greenhouse:databricks",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
-      "salary": {
-        "min": 192000,
-        "max": 260000,
-        "currency": "USD",
-        "period": "year"
-      }
-    },
-    {
       "id": "f277a2bd22190cf1",
       "kind": "job",
       "company": "Databricks",
@@ -47259,6 +47073,27 @@
         "GraphQL"
       ],
       "min_years_experience": 2,
+      "salary": {
+        "min": 192000,
+        "max": 260000,
+        "currency": "USD",
+        "period": "year"
+      }
+    },
+    {
+      "id": "69bde1e52cc505e2",
+      "kind": "job",
+      "company": "Databricks",
+      "title": "Staff Fullstack Engineer, Agentic Applications",
+      "location": "Mountain View, California",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "full_stack",
+      "date": "16d",
+      "posted_at": "2026-12-04",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8220836002",
+      "source": "greenhouse:databricks",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
       "salary": {
         "min": 192000,
         "max": 260000,
@@ -47293,22 +47128,21 @@
       }
     },
     {
-      "id": "cee270926d3d303b",
+      "id": "ef6f23c47c8166fe",
       "kind": "job",
       "company": "Databricks",
       "title": "Staff Software Engineer - Backend",
-      "location": "Belgrade, Serbia",
+      "location": "Berlin, Germany",
       "level": "mid_level",
       "region": "europe",
       "role_type": "backend",
       "date": "16d",
       "posted_at": "2026-12-04",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8012814002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7984907002",
       "source": "greenhouse:databricks",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
       "tech_tags": [
         "Java",
-        "C++",
         "Scala",
         "AWS",
         "GCP",
@@ -47445,21 +47279,22 @@
       }
     },
     {
-      "id": "ef6f23c47c8166fe",
+      "id": "cee270926d3d303b",
       "kind": "job",
       "company": "Databricks",
       "title": "Staff Software Engineer - Backend",
-      "location": "Berlin, Germany",
+      "location": "Belgrade, Serbia",
       "level": "mid_level",
       "region": "europe",
       "role_type": "backend",
       "date": "16d",
       "posted_at": "2026-12-04",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7984907002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8012814002",
       "source": "greenhouse:databricks",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
       "tech_tags": [
         "Java",
+        "C++",
         "Scala",
         "AWS",
         "GCP",
@@ -47581,6 +47416,37 @@
       "min_years_experience": 7
     },
     {
+      "id": "408b5364750c7afe",
+      "kind": "job",
+      "company": "Databricks",
+      "title": "Staff Software Engineer - Distributed Data Systems",
+      "location": "San Francisco, California",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "16d",
+      "posted_at": "2026-12-04",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=5646855002",
+      "source": "greenhouse:databricks",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "C++",
+        "Scala",
+        "AWS",
+        "Azure",
+        "Spark",
+        "SQL"
+      ],
+      "degree_required": false,
+      "salary": {
+        "min": 192000,
+        "max": 260000,
+        "currency": "USD",
+        "period": "year"
+      }
+    },
+    {
       "id": "f88ed55e40ffc257",
       "kind": "job",
       "company": "Databricks",
@@ -47614,37 +47480,6 @@
       "date": "16d",
       "posted_at": "2026-12-04",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6544364002",
-      "source": "greenhouse:databricks",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "C++",
-        "Scala",
-        "AWS",
-        "Azure",
-        "Spark",
-        "SQL"
-      ],
-      "degree_required": false,
-      "salary": {
-        "min": 192000,
-        "max": 260000,
-        "currency": "USD",
-        "period": "year"
-      }
-    },
-    {
-      "id": "408b5364750c7afe",
-      "kind": "job",
-      "company": "Databricks",
-      "title": "Staff Software Engineer - Distributed Data Systems",
-      "location": "San Francisco, California",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "16d",
-      "posted_at": "2026-12-04",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=5646855002",
       "source": "greenhouse:databricks",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
       "tech_tags": [
@@ -48202,21 +48037,6 @@
       }
     },
     {
-      "id": "522085870d6d778e",
-      "kind": "job",
-      "company": "Hitachi",
-      "title": "AI Software Engineer",
-      "location": "Vaesteras, Vastmanland County, Sweden",
-      "level": "other",
-      "region": "europe",
-      "role_type": "software_engineer",
-      "date": "16d",
-      "posted_at": "",
-      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Vaesteras-Vastmanland-County-Sweden/AI-Software-Engineer_R0148953",
-      "source": "workday:hitachi",
-      "source_url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs"
-    },
-    {
       "id": "38cae5ebca76347b",
       "kind": "job",
       "company": "Instacart",
@@ -48340,21 +48160,6 @@
         "currency": "USD",
         "period": "year"
       }
-    },
-    {
-      "id": "eb132f5b3841b616",
-      "kind": "job",
-      "company": "Valeo",
-      "title": "Software Test Engineer",
-      "location": "Queretaro",
-      "level": "other",
-      "region": "unknown",
-      "role_type": "software_engineer",
-      "date": "16d",
-      "posted_at": "",
-      "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Queretaro/Software-Integrator-Engineer_REQ2025067139",
-      "source": "workday:valeo",
-      "source_url": "https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs"
     },
     {
       "id": "2d42be615d23813b",
@@ -48564,21 +48369,6 @@
       "languages_required": [
         "Korean"
       ]
-    },
-    {
-      "id": "468e0b6955d91f20",
-      "kind": "job",
-      "company": "Hitachi",
-      "title": "Team Lead for Software Engineering",
-      "location": "Copenhagen, Denmark",
-      "level": "mid_level",
-      "region": "europe",
-      "role_type": "software_engineer",
-      "date": "17d",
-      "posted_at": "",
-      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Copenhagen-Denmark/Team-Lead-for-Software-Engineering_R1011518",
-      "source": "workday:hitachi",
-      "source_url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs"
     },
     {
       "id": "6ca7a8b6ae0ddf90",
@@ -49269,21 +49059,6 @@
         "Terraform",
         "AWS"
       ]
-    },
-    {
-      "id": "3388d3173b864494",
-      "kind": "job",
-      "company": "Valeo",
-      "title": "Software Requirements Engineer",
-      "location": "Queretaro",
-      "level": "other",
-      "region": "unknown",
-      "role_type": "software_engineer",
-      "date": "18d",
-      "posted_at": "",
-      "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Queretaro/Software-Requirements-Engineer_REQ2025067141",
-      "source": "workday:valeo",
-      "source_url": "https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs"
     },
     {
       "id": "bfb98fdec9cb01cc",
@@ -50038,21 +49813,6 @@
       ],
       "degree_required": false,
       "min_years_experience": 8
-    },
-    {
-      "id": "b1099077e6a019a2",
-      "kind": "job",
-      "company": "Valeo",
-      "title": "Software Engineer",
-      "location": "Martos",
-      "level": "other",
-      "region": "unknown",
-      "role_type": "software_engineer",
-      "date": "24d",
-      "posted_at": "",
-      "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Martos/Software-Engineer_REQ2026069303",
-      "source": "workday:valeo",
-      "source_url": "https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs"
     },
     {
       "id": "2651720cbdd714ef",
@@ -50926,21 +50686,6 @@
       }
     },
     {
-      "id": "1347b63756b75f61",
-      "kind": "job",
-      "company": "Hitachi",
-      "title": "Java Software Engineer",
-      "location": "Cairo, Cairo, Egypt",
-      "level": "other",
-      "region": "mena",
-      "role_type": "software_engineer",
-      "date": "27d",
-      "posted_at": "",
-      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Cairo-Cairo-Egypt/Java-Software-Engineer_R0142049",
-      "source": "workday:hitachi",
-      "source_url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs"
-    },
-    {
       "id": "7db1623be74b9880",
       "kind": "job",
       "company": "Reddit",
@@ -51601,246 +51346,6 @@
       "source_url": "https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/private/jobs"
     },
     {
-      "id": "a49192bfb7511514",
-      "kind": "job",
-      "company": "Hitachi",
-      "title": "Inżynier ds. Rozwoju Oprogramowania (Software Engineer) (f/m/x)",
-      "location": "4 Locations",
-      "level": "other",
-      "region": "unknown",
-      "role_type": "software_engineer",
-      "date": "30d",
-      "posted_at": "",
-      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Warszawa-Masovian-Poland/Inynier-ds-Rozwoju-Oprogramowania--Software-Engineer---f-m-x-_R0150471",
-      "source": "workday:hitachi",
-      "source_url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs"
-    },
-    {
-      "id": "68886932b00686dc",
-      "kind": "job",
-      "company": "Hitachi",
-      "title": "Senior Automation Software Engineer",
-      "location": "(STS) Brisbane - Office",
-      "level": "mid_level",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "30d",
-      "posted_at": "",
-      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/STS-Brisbane---Office/Senior-Automation-Software-Engineer_R0150759",
-      "source": "workday:hitachi",
-      "source_url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs"
-    },
-    {
-      "id": "61f2a49d74b75fa2",
-      "kind": "job",
-      "company": "Hitachi",
-      "title": "Senior Software Developer - Golang",
-      "location": "Pune, Maharashtra, India",
-      "level": "mid_level",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "30d",
-      "posted_at": "",
-      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Pune-Maharashtra-India/Senior-Software-Developer---Golang_R0152148",
-      "source": "workday:hitachi",
-      "source_url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs"
-    },
-    {
-      "id": "8ab3f8c2b13cde46",
-      "kind": "job",
-      "company": "Hitachi",
-      "title": "Senior Software Development Engineer - C++",
-      "location": "Pune, Maharashtra, India",
-      "level": "mid_level",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "30d",
-      "posted_at": "",
-      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Pune-Maharashtra-India/Senior-Software-Development-Engineer---C--_R0152143-1",
-      "source": "workday:hitachi",
-      "source_url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs"
-    },
-    {
-      "id": "75469674287ea2ec",
-      "kind": "job",
-      "company": "Hitachi",
-      "title": "Senior Software Engineer",
-      "location": "Kuala Lumpur, Malaysia",
-      "level": "mid_level",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "30d",
-      "posted_at": "",
-      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Kuala-Lumpur-Malaysia/Senior-Software-Engineer_R0012212",
-      "source": "workday:hitachi",
-      "source_url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs"
-    },
-    {
-      "id": "7ea616fc5edd7686",
-      "kind": "job",
-      "company": "Hitachi",
-      "title": "Senior/Software Engineer (PC based)",
-      "location": "Singapore, Singapore",
-      "level": "mid_level",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "30d",
-      "posted_at": "",
-      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Singapore-Singapore/Senior-Software-Engineer--PC-based-_R0039113",
-      "source": "workday:hitachi",
-      "source_url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs"
-    },
-    {
-      "id": "74e48c3df319b5b7",
-      "kind": "job",
-      "company": "Hitachi",
-      "title": "Software Developer - Cybersecurity (f/m/d)",
-      "location": "Vienna, Vienna, Austria",
-      "level": "other",
-      "region": "europe",
-      "role_type": "software_engineer",
-      "date": "30d",
-      "posted_at": "",
-      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Vienna-Vienna-Austria/Software-Developer---Cybersecurity--f-m-d-_R0138225-1",
-      "source": "workday:hitachi",
-      "source_url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs"
-    },
-    {
-      "id": "8653fdc17951c78a",
-      "kind": "job",
-      "company": "Hitachi",
-      "title": "Software Engineer",
-      "location": "Singapore, Central Singapore, Singapore",
-      "level": "other",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "30d",
-      "posted_at": "",
-      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Singapore-Central-Singapore-Singapore/Software-Engineer_R1012313-1",
-      "source": "workday:hitachi",
-      "source_url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs"
-    },
-    {
-      "id": "ebfaafbdde884b1c",
-      "kind": "job",
-      "company": "Hitachi",
-      "title": "Software Engineer",
-      "location": "Kuala Lumpur, Malaysia",
-      "level": "other",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "30d",
-      "posted_at": "",
-      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Kuala-Lumpur-Malaysia/Software-Engineer_R0017061",
-      "source": "workday:hitachi",
-      "source_url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs"
-    },
-    {
-      "id": "f85515a0c9e93d56",
-      "kind": "job",
-      "company": "Hitachi",
-      "title": "Software Engineer",
-      "location": "Potenza, Basilicata, Italy",
-      "level": "other",
-      "region": "europe",
-      "role_type": "software_engineer",
-      "date": "30d",
-      "posted_at": "",
-      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Potenza-Basilicata-Italy/Software-Engineer_R0015774",
-      "source": "workday:hitachi",
-      "source_url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs"
-    },
-    {
-      "id": "69cd581a24505e7c",
-      "kind": "job",
-      "company": "Hitachi",
-      "title": "Software Engineer Intern (Cross Project Tools)",
-      "location": "Singapore, Central Singapore, Singapore",
-      "level": "internship",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "30d",
-      "posted_at": "",
-      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Singapore-Central-Singapore-Singapore/Software-Engineer-Intern--Cross-Project-Tools-_R0151682",
-      "source": "workday:hitachi",
-      "source_url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs"
-    },
-    {
-      "id": "7311b6f85e9f34ca",
-      "kind": "job",
-      "company": "Hitachi",
-      "title": "Software Engineer Intern (Simulation & Validator Systems)",
-      "location": "Singapore, Central Singapore, Singapore",
-      "level": "internship",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "30d",
-      "posted_at": "",
-      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Singapore-Central-Singapore-Singapore/Software-Engineer-Intern--Simulation---Validator-Systems-_R0151696",
-      "source": "workday:hitachi",
-      "source_url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs"
-    },
-    {
-      "id": "56da726e693bf5ce",
-      "kind": "job",
-      "company": "Hitachi",
-      "title": "Software Engineering Researcher",
-      "location": "Krakow, Lesser Poland, Poland",
-      "level": "other",
-      "region": "europe",
-      "role_type": "software_engineer",
-      "date": "30d",
-      "posted_at": "",
-      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Krakow-Lesser-Poland-Poland/Software-Engineering-Researcher_R0045250",
-      "source": "workday:hitachi",
-      "source_url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs"
-    },
-    {
-      "id": "93276912283d59ef",
-      "kind": "job",
-      "company": "Hitachi",
-      "title": "Software Staff Engineer",
-      "location": "Farmington Hills, Michigan, United States",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "30d",
-      "posted_at": "",
-      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Farmington-Hills-Michigan-United-States/Software-Staff-Engineer_R0003286",
-      "source": "workday:hitachi",
-      "source_url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs"
-    },
-    {
-      "id": "6ea987dba402a281",
-      "kind": "job",
-      "company": "Hitachi",
-      "title": "Software Validation & Test Engineer",
-      "location": "Cairo, Cairo, Egypt",
-      "level": "other",
-      "region": "mena",
-      "role_type": "software_engineer",
-      "date": "30d",
-      "posted_at": "",
-      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Cairo-Cairo-Egypt/Software-Validation---Test-Engineer_R0140070",
-      "source": "workday:hitachi",
-      "source_url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs"
-    },
-    {
-      "id": "deb61e70e8bf5cf4",
-      "kind": "job",
-      "company": "Hitachi",
-      "title": "Solution Architect (Software Engineering)",
-      "location": "Lodz, Lodz, Poland",
-      "level": "mid_level",
-      "region": "europe",
-      "role_type": "software_engineer",
-      "date": "30d",
-      "posted_at": "",
-      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Lodz-Lodz-Poland/Solution-Architect--Software-Engineering-_R0123436",
-      "source": "workday:hitachi",
-      "source_url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs"
-    },
-    {
       "id": "622a0885fff47275",
       "kind": "job",
       "company": "Salesforce",
@@ -51895,201 +51400,6 @@
         "Terraform",
         "AWS"
       ]
-    },
-    {
-      "id": "cca905f6c658c077",
-      "kind": "job",
-      "company": "Valeo",
-      "title": "MBD Software Architect",
-      "location": "Chennai",
-      "level": "mid_level",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "30d",
-      "posted_at": "",
-      "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/MBD-Software-Architect_REQ2026069620",
-      "source": "workday:valeo",
-      "source_url": "https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs"
-    },
-    {
-      "id": "b819e4ab5cae3bf3",
-      "kind": "job",
-      "company": "Valeo",
-      "title": "Software Architect",
-      "location": "Chennai",
-      "level": "mid_level",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "30d",
-      "posted_at": "",
-      "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/Software-Architect_REQ2025068260",
-      "source": "workday:valeo",
-      "source_url": "https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs"
-    },
-    {
-      "id": "065252f7cb3d855d",
-      "kind": "job",
-      "company": "Valeo",
-      "title": "Software Architect",
-      "location": "Chennai",
-      "level": "mid_level",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "30d",
-      "posted_at": "",
-      "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/Software-Architect_REQ2025068263",
-      "source": "workday:valeo",
-      "source_url": "https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs"
-    },
-    {
-      "id": "c0f4f0cbf4390c9f",
-      "kind": "job",
-      "company": "Valeo",
-      "title": "Software Cloud Engineer",
-      "location": "<details><summary><strong>3 locations</strong></summary>Wuhan<br>Shanghai<br>Shenzhen</details>",
-      "level": "other",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "30d",
-      "posted_at": "",
-      "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Wuhan/Software-Cloud-Engineer_REQ2024046074",
-      "source": "workday:valeo",
-      "source_url": "https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs"
-    },
-    {
-      "id": "4d4bf89a6044b575",
-      "kind": "job",
-      "company": "Valeo",
-      "title": "Software Engineer",
-      "location": "Anyang",
-      "level": "other",
-      "region": "unknown",
-      "role_type": "software_engineer",
-      "date": "30d",
-      "posted_at": "",
-      "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Anyang/Software-Engineer_REQ2024031726",
-      "source": "workday:valeo",
-      "source_url": "https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs"
-    },
-    {
-      "id": "b9ee300ec6d361cb",
-      "kind": "job",
-      "company": "Valeo",
-      "title": "Software Engineer",
-      "location": "Shenzhen",
-      "level": "other",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "30d",
-      "posted_at": "",
-      "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Shenzhen/Software-Engineer_REQ2026077658",
-      "source": "workday:valeo",
-      "source_url": "https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs"
-    },
-    {
-      "id": "5aaae63537c8ba67",
-      "kind": "job",
-      "company": "Valeo",
-      "title": "Software Engineer",
-      "location": "Wuhan",
-      "level": "other",
-      "region": "unknown",
-      "role_type": "software_engineer",
-      "date": "30d",
-      "posted_at": "",
-      "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Wuhan/Software-Engineer_REQ2026079667",
-      "source": "workday:valeo",
-      "source_url": "https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs"
-    },
-    {
-      "id": "43aed6a4ed84f0e8",
-      "kind": "job",
-      "company": "Valeo",
-      "title": "Software Engineer",
-      "location": "Nanjing",
-      "level": "other",
-      "region": "unknown",
-      "role_type": "software_engineer",
-      "date": "30d",
-      "posted_at": "",
-      "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Nanjing/Software-Engineer_REQ2026068868",
-      "source": "workday:valeo",
-      "source_url": "https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs"
-    },
-    {
-      "id": "41840acdfaf57edc",
-      "kind": "job",
-      "company": "Valeo",
-      "title": "Software Integration & Application Engineer - Electromobility",
-      "location": "San Luis Potosi",
-      "level": "other",
-      "region": "unknown",
-      "role_type": "software_engineer",
-      "date": "30d",
-      "posted_at": "",
-      "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/San-Luis-Potosi/Integration---Application-Engineer---Electric-Vehicles_REQ2023018232-1",
-      "source": "workday:valeo",
-      "source_url": "https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs"
-    },
-    {
-      "id": "43a1c8f4b4ece9d6",
-      "kind": "job",
-      "company": "Valeo",
-      "title": "System & Software Quality Engineer",
-      "location": "Troy, MI",
-      "level": "other",
-      "region": "unknown",
-      "role_type": "software_engineer",
-      "date": "30d",
-      "posted_at": "",
-      "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Troy-MI/System---Software-Quality-Engineer_REQ2026079732-1",
-      "source": "workday:valeo",
-      "source_url": "https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs"
-    },
-    {
-      "id": "b5bf5ec435f47042",
-      "kind": "job",
-      "company": "Valeo",
-      "title": "VIE Software Engineer",
-      "location": "Tokyo",
-      "level": "other",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "30d",
-      "posted_at": "",
-      "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Tokyo/VIE-Software-Engineer_REQ2025053066",
-      "source": "workday:valeo",
-      "source_url": "https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs"
-    },
-    {
-      "id": "157ecb4070fbe70b",
-      "kind": "job",
-      "company": "Valeo",
-      "title": "VIE Software Ticket Engineer",
-      "location": "Tokyo",
-      "level": "other",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "30d",
-      "posted_at": "",
-      "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Tokyo/VIE-Software-Ticket-Engineer_REQ2025052139",
-      "source": "workday:valeo",
-      "source_url": "https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs"
-    },
-    {
-      "id": "e9b044e7b9c8c83e",
-      "kind": "job",
-      "company": "Valeo",
-      "title": "VIE Telematics Software Integrator Engineer",
-      "location": "Tokyo",
-      "level": "other",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "30d",
-      "posted_at": "",
-      "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Tokyo/VIE-Telematics-Software-Integrator-Engineer_REQ2025066395",
-      "source": "workday:valeo",
-      "source_url": "https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs"
     },
     {
       "id": "0e200cfe81630567",
@@ -70435,26 +69745,26 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "9b2bfc0d82932fb8",
-      "kind": "hackathon",
-      "company": "AWS Student Builder Group – Makerere",
-      "title": "Christmas Build Cafe – Kiro Build Challenge",
-      "location": "COCIS Block A Level 4 Conference Room",
-      "date": "about 8 hours left",
-      "posted_at": "2026-12-20",
-      "url": "https://christmas-build-cafe-kiro.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
       "id": "d760e011a67f0bb6",
       "kind": "hackathon",
       "company": "AccessEDnpo",
       "title": "AccessED Hacks",
       "location": "Online",
-      "date": "about 9 hours left",
+      "date": "about 4 hours left",
       "posted_at": "2026-12-20",
       "url": "https://accessed-hacks.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "9b2bfc0d82932fb8",
+      "kind": "hackathon",
+      "company": "AWS Student Builder Group – Makerere",
+      "title": "Christmas Build Cafe – Kiro Build Challenge",
+      "location": "COCIS Block A Level 4 Conference Room",
+      "date": "about 4 hours left",
+      "posted_at": "2026-12-20",
+      "url": "https://christmas-build-cafe-kiro.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
     },
@@ -70464,33 +69774,9 @@
       "company": "Hackstead",
       "title": "Hackstead: Winterfest",
       "location": "Online",
-      "date": "about 9 hours left",
+      "date": "about 4 hours left",
       "posted_at": "2026-12-20",
       "url": "https://hackstead.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
-      "id": "ad52530dc1ec8956",
-      "kind": "hackathon",
-      "company": "Creators AI",
-      "title": "Creators AI Winter Challenge",
-      "location": "Online",
-      "date": "about 10 hours left",
-      "posted_at": "2026-12-20",
-      "url": "https://creators-ai-winter-challenge.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
-      "id": "f4f9e5cad28774db",
-      "kind": "hackathon",
-      "company": "Hackspire AI",
-      "title": "Dev Winter of Creativity",
-      "location": "Online",
-      "date": "about 10 hours left",
-      "posted_at": "2026-12-20",
-      "url": "https://devwoc.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
     },
@@ -70500,7 +69786,7 @@
       "company": "Arbiter",
       "title": "Arbiter Hacks V1",
       "location": "Online",
-      "date": "about 16 hours left",
+      "date": "about 11 hours left",
       "posted_at": "2026-12-20",
       "url": "https://arbiter-hacks-v1.devpost.com/",
       "source": "devpost",
@@ -70517,6 +69803,30 @@
       "url": "https://unstop.com/hackathons/mca-coding-assessment-aditya-university-1872132",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "ad52530dc1ec8956",
+      "kind": "hackathon",
+      "company": "Creators AI",
+      "title": "Creators AI Winter Challenge",
+      "location": "Online",
+      "date": "1 day left",
+      "posted_at": "2026-12-20",
+      "url": "https://creators-ai-winter-challenge.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "f4f9e5cad28774db",
+      "kind": "hackathon",
+      "company": "Hackspire AI",
+      "title": "Dev Winter of Creativity",
+      "location": "Online",
+      "date": "1 day left",
+      "posted_at": "2026-12-20",
+      "url": "https://devwoc.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
     },
     {
       "id": "99f954ef7925b5d1",
@@ -70699,6 +70009,18 @@
       "source_url": "https://devfolio.co/hackathons"
     },
     {
+      "id": "478f46fd65cd7f9c",
+      "kind": "hackathon",
+      "company": "GlobalInnovationLeague",
+      "title": "BioDiscovery: Exploring the Science of Life",
+      "location": "Online",
+      "date": "6 days left",
+      "posted_at": "2026-12-20",
+      "url": "https://biodiscovery.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
       "id": "ebe5f7d7af4acaaa",
       "kind": "hackathon",
       "company": "GlobalInnovationLeague",
@@ -70783,6 +70105,30 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
+      "id": "55f1a9eb6c9b55b9",
+      "kind": "hackathon",
+      "company": "Unstop Igniters Club SRM AP",
+      "title": "Coding in Christmas",
+      "location": "Online",
+      "date": "6 days left",
+      "posted_at": "2026-12-20",
+      "url": "https://unstop.com/hackathons/coding-in-christmas-unstop-igniters-club-srm-ap-1868053",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "940dc0f9c4cf1c5c",
+      "kind": "hackathon",
+      "company": "ForgeHacks",
+      "title": "ForgeHacks December 2026",
+      "location": "Online",
+      "date": "7 days left",
+      "posted_at": "2026-12-20",
+      "url": "https://forgehacks-december-2026.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
       "id": "dacf08879f215054",
       "kind": "hackathon",
       "company": "GlobalInnovationLeague",
@@ -70795,14 +70141,26 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
-      "id": "478f46fd65cd7f9c",
+      "id": "4aee64e6eb0c2e8d",
       "kind": "hackathon",
       "company": "GlobalInnovationLeague",
-      "title": "BioDiscovery: Exploring the Science of Life",
+      "title": "Global FinTech Innovation Challenge 2026",
       "location": "Online",
       "date": "7 days left",
       "posted_at": "2026-12-20",
-      "url": "https://biodiscovery.devpost.com/",
+      "url": "https://global-fintech-2026.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "d52d95fd1ecc7bcd",
+      "kind": "hackathon",
+      "company": "GlobalInnovationLeague",
+      "title": "Global Mathematical Modeling & Innovation Challenge",
+      "location": "Online",
+      "date": "7 days left",
+      "posted_at": "2026-12-20",
+      "url": "https://gil-math-modeling.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
     },
@@ -70815,6 +70173,18 @@
       "date": "7 days left",
       "posted_at": "2026-12-20",
       "url": "https://mca-2026-projects.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "16b250545cb2e8e5",
+      "kind": "hackathon",
+      "company": "NeuroAI Initiative",
+      "title": "NeuroAI Hackathon",
+      "location": "Online",
+      "date": "7 days left",
+      "posted_at": "2026-12-20",
+      "url": "https://neuroai-hackathon.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
     },
@@ -70867,18 +70237,6 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "55f1a9eb6c9b55b9",
-      "kind": "hackathon",
-      "company": "Unstop Igniters Club SRM AP",
-      "title": "Coding in Christmas",
-      "location": "Online",
-      "date": "7 days left",
-      "posted_at": "2026-12-20",
-      "url": "https://unstop.com/hackathons/coding-in-christmas-unstop-igniters-club-srm-ap-1868053",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
       "id": "f425ecc9a59389b3",
       "kind": "hackathon",
       "company": "Centre of Excellence on Biologically inspired Robots and Drones (CoE-BIRD), IIT Delhi",
@@ -70915,24 +70273,12 @@
       "source_url": "https://www.hackerearth.com/challenges/"
     },
     {
-      "id": "16b250545cb2e8e5",
-      "kind": "hackathon",
-      "company": "NeuroAI Initiative",
-      "title": "NeuroAI Hackathon",
-      "location": "Online",
-      "date": "8 days left",
-      "posted_at": "2026-12-20",
-      "url": "https://neuroai-hackathon.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
       "id": "68345b1b7ee3bdd2",
       "kind": "hackathon",
       "company": "LeapOn",
       "title": "ConstructEd 2026",
       "location": "Online",
-      "date": "9 days left",
+      "date": "8 days left",
       "posted_at": "2026-12-20",
       "url": "https://constructed-2026.devpost.com/",
       "source": "devpost",
@@ -70944,11 +70290,23 @@
       "company": "Devfolio",
       "title": "hack-mas",
       "location": "Online",
-      "date": "10 days left",
+      "date": "9 days left",
       "posted_at": "2026-12-20",
       "url": "https://hack-mas.devfolio.co",
       "source": "devfolio",
       "source_url": "https://devfolio.co/hackathons"
+    },
+    {
+      "id": "35e95add4e42a039",
+      "kind": "hackathon",
+      "company": "Hyperlattice",
+      "title": "CrackleHacks",
+      "location": "Online",
+      "date": "10 days left",
+      "posted_at": "2026-12-20",
+      "url": "https://cracklehacks.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
     },
     {
       "id": "10265893f720965e",
@@ -70983,6 +70341,18 @@
       "date": "11 days left",
       "posted_at": "2026-12-20",
       "url": "https://hackthefashion-global-26.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "4e06b4903b5c4860",
+      "kind": "hackathon",
+      "company": "Cal Poly San Luis Obispo",
+      "title": "CSAI RESEARCH | WINTER 26",
+      "location": "Online",
+      "date": "11 days left",
+      "posted_at": "2026-12-20",
+      "url": "https://csai-research-winter-26.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
     },
@@ -71023,6 +70393,18 @@
       "source_url": "https://www.hackerearth.com/challenges/"
     },
     {
+      "id": "f85abaef514b006f",
+      "kind": "hackathon",
+      "company": "Jaypee Institute of Information Technology (JIIT), Noida",
+      "title": "Inner Circle Hack '26",
+      "location": "Online",
+      "date": "11 days left",
+      "posted_at": "2026-12-20",
+      "url": "https://unstop.com/hackathons/inner-circle-hack-26-jaypee-institute-of-information-technology-jiit-noida-1871073",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
       "id": "629eba940a54f8f6",
       "kind": "hackathon",
       "company": "St. Peter's Engineering College (SPEC), Hyderabad, Telangana",
@@ -71047,18 +70429,6 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
-      "id": "4e06b4903b5c4860",
-      "kind": "hackathon",
-      "company": "Cal Poly San Luis Obispo",
-      "title": "CSAI RESEARCH | WINTER 26",
-      "location": "Online",
-      "date": "12 days left",
-      "posted_at": "2026-12-20",
-      "url": "https://csai-research-winter-26.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
       "id": "12b41f3bfea4ce19",
       "kind": "hackathon",
       "company": "COLORSTACKatFIU",
@@ -71069,18 +70439,6 @@
       "url": "https://305codefestdec2026.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
-    },
-    {
-      "id": "f85abaef514b006f",
-      "kind": "hackathon",
-      "company": "Jaypee Institute of Information Technology (JIIT), Noida",
-      "title": "Inner Circle Hack '26",
-      "location": "Online",
-      "date": "12 days left",
-      "posted_at": "2026-12-20",
-      "url": "https://unstop.com/hackathons/inner-circle-hack-26-jaypee-institute-of-information-technology-jiit-noida-1871073",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
     },
     {
       "id": "d0f9cff09163c7ef",
@@ -71155,6 +70513,18 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
+      "id": "0326747d862f49e8",
+      "kind": "hackathon",
+      "company": "EkamApps",
+      "title": "Ekam AI Build Sprint: Chatbot Accuracy Challenge",
+      "location": "Online",
+      "date": "14 days left",
+      "posted_at": "2026-12-20",
+      "url": "https://unstop.com/hackathons/ekam-ai-build-sprint-chatbot-accuracy-challenge-ekamapps-1870094",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
       "id": "8cbe9e8715d1eb68",
       "kind": "hackathon",
       "company": "Delhi Technological University (DTU), New Delhi",
@@ -71167,16 +70537,16 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "0326747d862f49e8",
+      "id": "99c4d5a41f21386d",
       "kind": "hackathon",
-      "company": "EkamApps",
-      "title": "Ekam AI Build Sprint: Chatbot Accuracy Challenge",
+      "company": "CodeTheCure",
+      "title": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology",
       "location": "Online",
-      "date": "15 days left",
+      "date": "16 days left",
       "posted_at": "2026-12-20",
-      "url": "https://unstop.com/hackathons/ekam-ai-build-sprint-chatbot-accuracy-challenge-ekamapps-1870094",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
+      "url": "https://codethecure-winter-hackathon.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
     },
     {
       "id": "880c3ecbca42fef6",
@@ -71203,16 +70573,16 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "99c4d5a41f21386d",
+      "id": "e778dc04c481730e",
       "kind": "hackathon",
-      "company": "CodeTheCure",
-      "title": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology",
+      "company": "Produck",
+      "title": "Quackathon - 24-Hour Coding Agent Hackathon by Produck",
       "location": "Online",
-      "date": "17 days left",
+      "date": "16 days left",
       "posted_at": "2026-12-20",
-      "url": "https://codethecure-winter-hackathon.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
+      "url": "https://unstop.com/hackathons/quackathon-24-hour-coding-agent-hackathon-by-produck-produck-1864011",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
     },
     {
       "id": "9b2cbcafbfd959c3",
@@ -71239,14 +70609,14 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "e778dc04c481730e",
+      "id": "81c97d34d024143a",
       "kind": "hackathon",
-      "company": "Produck",
-      "title": "Quackathon - 24-Hour Coding Agent Hackathon by Produck",
+      "company": "Indian Institute of Information Technology (IIIT), Allahabad",
+      "title": "Code Guerra 2026",
       "location": "Online",
-      "date": "17 days left",
+      "date": "18 days left",
       "posted_at": "2026-12-20",
-      "url": "https://unstop.com/hackathons/quackathon-24-hour-coding-agent-hackathon-by-produck-produck-1864011",
+      "url": "https://unstop.com/hackathons/code-guerra-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1863695",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -71259,18 +70629,6 @@
       "date": "18 days left",
       "posted_at": "2026-12-20",
       "url": "https://unstop.com/hackathons/swarm-hackathon-sri-shakthi-institute-of-engineeing-and-technology-1847824",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "81c97d34d024143a",
-      "kind": "hackathon",
-      "company": "Indian Institute of Information Technology (IIIT), Allahabad",
-      "title": "Code Guerra 2026",
-      "location": "Online",
-      "date": "19 days left",
-      "posted_at": "2026-12-20",
-      "url": "https://unstop.com/hackathons/code-guerra-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1863695",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -71299,6 +70657,18 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
+      "id": "8c5364e6223b9741",
+      "kind": "hackathon",
+      "company": "Devfolio",
+      "title": "Flat Hack",
+      "location": "Noida, India",
+      "date": "20 days left",
+      "posted_at": "2026-12-20",
+      "url": "https://flat-hack.devfolio.co",
+      "source": "devfolio",
+      "source_url": "https://devfolio.co/hackathons"
+    },
+    {
       "id": "11c277315afc7967",
       "kind": "hackathon",
       "company": "Indian Institute of Technology (IIT), Hyderabad",
@@ -71307,6 +70677,18 @@
       "date": "20 days left",
       "posted_at": "2026-12-20",
       "url": "https://unstop.com/hackathons/innov-ai-thon-elan-nvision-2027-iit-hyderabad-1861730",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "184d44c8a692127b",
+      "kind": "hackathon",
+      "company": "Pepper Build",
+      "title": "SPICE 01",
+      "location": "Online",
+      "date": "20 days left",
+      "posted_at": "2026-12-20",
+      "url": "https://unstop.com/hackathons/spice-01-spice-01-pepper-build-1856934",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -71323,28 +70705,16 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "8c5364e6223b9741",
+      "id": "e3250a558e37205e",
       "kind": "hackathon",
-      "company": "Devfolio",
-      "title": "Flat Hack",
-      "location": "Noida, India",
-      "date": "21 days left",
-      "posted_at": "2026-12-20",
-      "url": "https://flat-hack.devfolio.co",
-      "source": "devfolio",
-      "source_url": "https://devfolio.co/hackathons"
-    },
-    {
-      "id": "184d44c8a692127b",
-      "kind": "hackathon",
-      "company": "Pepper Build",
-      "title": "SPICE 01",
+      "company": "Open Health AI Collective",
+      "title": "AI in Finance: Investing & Financial Decisions",
       "location": "Online",
       "date": "21 days left",
       "posted_at": "2026-12-20",
-      "url": "https://unstop.com/hackathons/spice-01-spice-01-pepper-build-1856934",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
+      "url": "https://ai-in-finance-investing.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
     },
     {
       "id": "27bd5d526972f9b6",
@@ -71383,18 +70753,6 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "e3250a558e37205e",
-      "kind": "hackathon",
-      "company": "Open Health AI Collective",
-      "title": "AI in Finance: Investing & Financial Decisions",
-      "location": "Online",
-      "date": "22 days left",
-      "posted_at": "2026-12-20",
-      "url": "https://ai-in-finance-investing.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
       "id": "604bb89770db1107",
       "kind": "hackathon",
       "company": "Cloud9",
@@ -71405,6 +70763,30 @@
       "url": "https://cloud9.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "e2f00c807a93c3a6",
+      "kind": "hackathon",
+      "company": "Xavier Institute of Engineering",
+      "title": "TechNova 2027",
+      "location": "Offline",
+      "date": "24 days left",
+      "posted_at": "2026-12-20",
+      "url": "https://unstop.com/hackathons/technova-2027-xavier-institute-of-engineering-1857150",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "d14265b7fb60bafa",
+      "kind": "hackathon",
+      "company": "Birla Institute of Technology (BIT), Mesra, Patna Campus",
+      "title": "Competitive Programming",
+      "location": "Hybrid",
+      "date": "25 days left",
+      "posted_at": "2026-12-20",
+      "url": "https://unstop.com/hackathons/competitive-programming-technika-birla-institute-of-technology-bit-mesra-patna-campus-1868499",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
     },
     {
       "id": "f6c8f3780db344dd",
@@ -71419,16 +70801,16 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "d14265b7fb60bafa",
+      "id": "76585d3dc3653b3d",
       "kind": "hackathon",
-      "company": "Birla Institute of Technology (BIT), Mesra, Patna Campus",
-      "title": "Competitive Programming",
-      "location": "Hybrid",
-      "date": "26 days left",
+      "company": "Student Organization",
+      "title": "Syntax Summit",
+      "location": "Online",
+      "date": "25 days left",
       "posted_at": "2026-12-20",
-      "url": "https://unstop.com/hackathons/competitive-programming-technika-birla-institute-of-technology-bit-mesra-patna-campus-1868499",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
+      "url": "https://syntax-summit.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
     },
     {
       "id": "1796d74e92b38fcc",
@@ -71451,18 +70833,6 @@
       "date": "26 days left",
       "posted_at": "2026-12-20",
       "url": "https://code-for-humanity.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
-      "id": "76585d3dc3653b3d",
-      "kind": "hackathon",
-      "company": "Student Organization",
-      "title": "Syntax Summit",
-      "location": "Online",
-      "date": "26 days left",
-      "posted_at": "2026-12-20",
-      "url": "https://syntax-summit.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
     },
@@ -71496,7 +70866,7 @@
       "company": "HackerEarth",
       "title": "ContextCon: Remember Everything",
       "location": "Online",
-      "date": "28 days left",
+      "date": "27 days left",
       "posted_at": "2026-12-20",
       "url": "https://www.hackerearth.com/challenges/hackathon/contextcon-remember-everything/",
       "source": "hackerearth",
@@ -71611,6 +70981,18 @@
       "source_url": "https://devfolio.co/hackathons"
     },
     {
+      "id": "96ae28da35a1ad05",
+      "kind": "hackathon",
+      "company": "Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi",
+      "title": "CodeStorm",
+      "location": "Online",
+      "date": "30 days left",
+      "posted_at": "2026-12-20",
+      "url": "https://unstop.com/hackathons/codestorm-igdtuw-delhi-1844684",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
       "id": "7ce76403af5f4aed",
       "kind": "hackathon",
       "company": "JustCode",
@@ -71683,18 +71065,6 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
-      "id": "96ae28da35a1ad05",
-      "kind": "hackathon",
-      "company": "Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi",
-      "title": "CodeStorm",
-      "location": "Online",
-      "date": "31 days left",
-      "posted_at": "2026-12-20",
-      "url": "https://unstop.com/hackathons/codestorm-igdtuw-delhi-1844684",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
       "id": "37fac47f3d19143f",
       "kind": "hackathon",
       "company": "Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi",
@@ -71743,6 +71113,30 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
+      "id": "78e30896e061aed2",
+      "kind": "hackathon",
+      "company": "Impulse",
+      "title": "SharkHack 2027",
+      "location": "Hybrid",
+      "date": "33 days left",
+      "posted_at": "2026-12-20",
+      "url": "https://unstop.com/hackathons/sharkhack-2027-impulse-1760483",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "71ea644cc46e66ca",
+      "kind": "hackathon",
+      "company": "INNOVATION & DIY CLUB (MITS - DU, Gwalior)",
+      "title": "INCURSION 1.0 - One Reality. Infinite Possibilities.",
+      "location": "Hybrid",
+      "date": "33 days left",
+      "posted_at": "2026-12-20",
+      "url": "https://unstop.com/hackathons/incursion-10-one-reality-infinite-possibilities-innovation-diy-club-mits-du-gwalior-1851287",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
       "id": "39d262118d4e5d6c",
       "kind": "hackathon",
       "company": "JustCode",
@@ -71759,10 +71153,22 @@
       "kind": "hackathon",
       "company": "K. J. Somaiya College of Engineering (KJSCE), Vidyavihar",
       "title": "Bharat AI Launchpad 2027 - National-level AI hackathon",
-      "location": "Offline",
+      "location": "Hybrid",
       "date": "33 days left",
       "posted_at": "2026-12-20",
       "url": "https://unstop.com/hackathons/bharat-ai-launchpad-2027-national-level-ai-hackathon-k-j-somaiya-college-of-engineering-kjsce-vidyavihar-1875729",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "47fbf5e90a9fddef",
+      "kind": "hackathon",
+      "company": "Devengers",
+      "title": "Hack Devengers 3.0",
+      "location": "Online",
+      "date": "34 days left",
+      "posted_at": "2026-12-20",
+      "url": "https://unstop.com/hackathons/hack-devengers-30-devengers-1857389",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -71813,42 +71219,6 @@
       "url": "https://hack-with-gdg-s4.devfolio.co",
       "source": "devfolio",
       "source_url": "https://devfolio.co/hackathons"
-    },
-    {
-      "id": "78e30896e061aed2",
-      "kind": "hackathon",
-      "company": "Impulse",
-      "title": "SharkHack 2027",
-      "location": "Hybrid",
-      "date": "34 days left",
-      "posted_at": "2026-12-20",
-      "url": "https://unstop.com/hackathons/sharkhack-2027-impulse-1760483",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "71ea644cc46e66ca",
-      "kind": "hackathon",
-      "company": "INNOVATION & DIY CLUB (MITS - DU, Gwalior)",
-      "title": "INCURSION 1.0 - One Reality. Infinite Possibilities.",
-      "location": "Hybrid",
-      "date": "34 days left",
-      "posted_at": "2026-12-20",
-      "url": "https://unstop.com/hackathons/incursion-10-one-reality-infinite-possibilities-innovation-diy-club-mits-du-gwalior-1851287",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "47fbf5e90a9fddef",
-      "kind": "hackathon",
-      "company": "Devengers",
-      "title": "Hack Devengers 3.0",
-      "location": "Online",
-      "date": "35 days left",
-      "posted_at": "2026-12-20",
-      "url": "https://unstop.com/hackathons/hack-devengers-30-devengers-1857389",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
     },
     {
       "id": "2ce66be52ad28d2e",
@@ -71947,6 +71317,18 @@
       "source_url": "https://devfolio.co/hackathons"
     },
     {
+      "id": "86609eca0f5e7863",
+      "kind": "hackathon",
+      "company": "Devfolio",
+      "title": "Hackpulse : The heist",
+      "location": "Jaipur, India",
+      "date": "40 days left",
+      "posted_at": "2026-12-20",
+      "url": "https://hackpulse-the-heist.devfolio.co",
+      "source": "devfolio",
+      "source_url": "https://devfolio.co/hackathons"
+    },
+    {
       "id": "8fc6a055eee7c960",
       "kind": "hackathon",
       "company": "Devfolio",
@@ -71979,18 +71361,6 @@
       "date": "41 days left",
       "posted_at": "2026-12-20",
       "url": "https://astrathon.devfolio.co",
-      "source": "devfolio",
-      "source_url": "https://devfolio.co/hackathons"
-    },
-    {
-      "id": "86609eca0f5e7863",
-      "kind": "hackathon",
-      "company": "Devfolio",
-      "title": "Hackpulse : The heist",
-      "location": "Jaipur, India",
-      "date": "41 days left",
-      "posted_at": "2026-12-20",
-      "url": "https://hackpulse-the-heist.devfolio.co",
       "source": "devfolio",
       "source_url": "https://devfolio.co/hackathons"
     },
@@ -72079,6 +71449,18 @@
       "source_url": "https://devfolio.co/hackathons"
     },
     {
+      "id": "3b4c3539d8bab054",
+      "kind": "hackathon",
+      "company": "Devfolio",
+      "title": "Hacksprint 3.0",
+      "location": "Various",
+      "date": "47 days left",
+      "posted_at": "2026-12-20",
+      "url": "https://hacksprint-3.devfolio.co",
+      "source": "devfolio",
+      "source_url": "https://devfolio.co/hackathons"
+    },
+    {
       "id": "f9064a68d07e43cf",
       "kind": "hackathon",
       "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
@@ -72099,18 +71481,6 @@
       "date": "47 days left",
       "posted_at": "2026-12-20",
       "url": "https://unstop.com/hackathons/craft-n-code-bihar-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit--1831393",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "e4bcfb7f3bf4592c",
-      "kind": "hackathon",
-      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
-      "title": "Craft N Code (Delhi)",
-      "location": "Online",
-      "date": "47 days left",
-      "posted_at": "2026-12-20",
-      "url": "https://unstop.com/hackathons/craft-n-code-delhi-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit--1746233",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -72175,18 +71545,6 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "a893befbb20934fd",
-      "kind": "hackathon",
-      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
-      "title": "Craft N Code (Tamil Nadu)",
-      "location": "Online",
-      "date": "47 days left",
-      "posted_at": "2026-12-20",
-      "url": "https://unstop.com/hackathons/craft-n-code-tamil-nadu-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology--1746234",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
       "id": "072041f211cf6bcd",
       "kind": "hackathon",
       "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
@@ -72221,18 +71579,6 @@
       "url": "https://unstop.com/hackathons/craft-n-code-iit-m-bs-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-ii-1868505",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "3b4c3539d8bab054",
-      "kind": "hackathon",
-      "company": "Devfolio",
-      "title": "Hacksprint 3.0",
-      "location": "Various",
-      "date": "48 days left",
-      "posted_at": "2026-12-20",
-      "url": "https://hacksprint-3.devfolio.co",
-      "source": "devfolio",
-      "source_url": "https://devfolio.co/hackathons"
     },
     {
       "id": "dface47c81ecb069",
@@ -72312,7 +71658,7 @@
       "company": "Bharat Academix",
       "title": "Hacknova - National Level Innovation and Technology Hackathon",
       "location": "Online",
-      "date": "54 days left",
+      "date": "53 days left",
       "posted_at": "2026-12-20",
       "url": "https://unstop.com/hackathons/hacknova-national-level-innovation-and-technology-hackathon-bharat-academix-1863062",
       "source": "unstop",
@@ -72343,6 +71689,18 @@
       "source_url": "https://devfolio.co/hackathons"
     },
     {
+      "id": "93c4842fd52d2338",
+      "kind": "hackathon",
+      "company": "Code-A-Nova",
+      "title": "Project Zero 2027 | International 36-Hour Online Hackathon",
+      "location": "Online",
+      "date": "56 days left",
+      "posted_at": "2026-12-20",
+      "url": "https://unstop.com/hackathons/project-zero-2027-international-36-hour-online-hackathon-code-a-nova-1870719",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
       "id": "cdb4180a90389db7",
       "kind": "hackathon",
       "company": "HackerEarth",
@@ -72353,18 +71711,6 @@
       "url": "https://www.hackerearth.com/challenges/hackathon/forge-2027-2/",
       "source": "hackerearth",
       "source_url": "https://www.hackerearth.com/challenges/"
-    },
-    {
-      "id": "93c4842fd52d2338",
-      "kind": "hackathon",
-      "company": "Code-A-Nova",
-      "title": "Project Zero 2027 | International 36-Hour Online Hackathon",
-      "location": "Online",
-      "date": "57 days left",
-      "posted_at": "2026-12-20",
-      "url": "https://unstop.com/hackathons/project-zero-2027-international-36-hour-online-hackathon-code-a-nova-1870719",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
     },
     {
       "id": "f2a8f566ae0cca39",
@@ -72391,6 +71737,18 @@
       "source_url": "https://devfolio.co/hackathons"
     },
     {
+      "id": "45c013f8f920bbf2",
+      "kind": "hackathon",
+      "company": "Indian Institute of Information Technology (IIIT), Bhagalpur",
+      "title": "OSINT Sprint | Enyugma '27-IIIT Bhagalpur",
+      "location": "Hybrid",
+      "date": "60 days left",
+      "posted_at": "2026-12-20",
+      "url": "https://unstop.com/hackathons/osint-sprint-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874967",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
       "id": "841015a2a442578a",
       "kind": "hackathon",
       "company": "Innovation Hacks",
@@ -72415,14 +71773,14 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
-      "id": "45c013f8f920bbf2",
+      "id": "b86f86e93a21d6ce",
       "kind": "hackathon",
       "company": "Indian Institute of Information Technology (IIIT), Bhagalpur",
-      "title": "OSINT Sprint | Enyugma '27-IIIT Bhagalpur",
+      "title": "ML Open | Enyugma '27-IIIT Bhagalpur",
       "location": "Hybrid",
       "date": "61 days left",
       "posted_at": "2026-12-20",
-      "url": "https://unstop.com/hackathons/osint-sprint-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874967",
+      "url": "https://unstop.com/hackathons/ml-open-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874965",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -72444,7 +71802,7 @@
       "company": "Sardar Vallabhbhai National Institute of Technology (SVNIT), Surat",
       "title": "DotSlash 10.0 – Beyond the Binary",
       "location": "Offline",
-      "date": "63 days left",
+      "date": "62 days left",
       "posted_at": "2026-12-20",
       "url": "https://unstop.com/hackathons/dotslash-100-beyond-the-binary-svnit-surat-1872338",
       "source": "unstop",
@@ -72552,7 +71910,7 @@
       "company": "Next Bharat Ventures",
       "title": "Build Your Bharat",
       "location": "Online",
-      "date": "94 days left",
+      "date": "93 days left",
       "posted_at": "2026-12-20",
       "url": "https://unstop.com/hackathons/build-your-bharat-hackathon-next-bharat-ventures-1853486",
       "source": "unstop",
