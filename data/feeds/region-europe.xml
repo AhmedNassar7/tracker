@@ -4,7 +4,21 @@
     <title>tracker — Europe Jobs</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>Software engineering jobs in Europe tracker currently tracks.</description>
-    <lastBuildDate>Mon, 21 Dec 2026 02:04:18 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:56:52 GMT</lastBuildDate>
+    <item>
+      <title>Cohere — Machine Learning Intern/co-Op (winter 2027)</title>
+      <link>https://www.linkedin.com/jobs/view/4414175997</link>
+      <guid isPermaLink="false">7aa8f5e0366281d3</guid>
+      <description>United Kingdom · internship · 0d</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Databricks — Forward Deployed Engineer - full Stack</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8462016002</link>
+      <guid isPermaLink="false">f09a655f379094e7</guid>
+      <description>Amsterdam, Netherlands · other · 0d</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Sony Interactive Entertainment — Kubernetes Platform Engineer (Controllers)</title>
       <link>https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6191600004</link>
@@ -273,16 +287,16 @@
     </item>
     <item>
       <title>Datadog — Software Engineering Intern</title>
-      <link>https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161</link>
-      <guid isPermaLink="false">8cf202608e9096d8</guid>
-      <description>Madrid, Spain · internship · 4d</description>
+      <link>https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186</link>
+      <guid isPermaLink="false">3bf6538464199907</guid>
+      <description>Paris, France · internship · 4d</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Datadog — Software Engineering Intern</title>
-      <link>https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186</link>
-      <guid isPermaLink="false">3bf6538464199907</guid>
-      <description>Paris, France · internship · 4d</description>
+      <link>https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161</link>
+      <guid isPermaLink="false">8cf202608e9096d8</guid>
+      <description>Madrid, Spain · internship · 4d</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -486,13 +500,6 @@
       <link>https://www.coinbase.com/careers/positions/8443257?gh_jid=8443257</link>
       <guid isPermaLink="false">10709188f8d5048d</guid>
       <description>Berlin, Germany · mid_level · 5d</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Databricks — Forward Deployed Engineer - full Stack</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8462016002</link>
-      <guid isPermaLink="false">f09a655f379094e7</guid>
-      <description>Amsterdam, Netherlands · other · 5d</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -728,16 +735,16 @@
     </item>
     <item>
       <title>Stripe — Software Engineer, New Grad</title>
-      <link>https://stripe.com/jobs/search?gh_jid=8130922</link>
-      <guid isPermaLink="false">c543a8c9860ed243</guid>
-      <description>Bucharest · new_grad · 6d</description>
+      <link>https://stripe.com/jobs/search?gh_jid=8130881</link>
+      <guid isPermaLink="false">b836bebf63487343</guid>
+      <description>Dublin · new_grad · 6d</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Stripe — Software Engineer, New Grad</title>
-      <link>https://stripe.com/jobs/search?gh_jid=8130881</link>
-      <guid isPermaLink="false">b836bebf63487343</guid>
-      <description>Dublin · new_grad · 6d</description>
+      <link>https://stripe.com/jobs/search?gh_jid=8130922</link>
+      <guid isPermaLink="false">c543a8c9860ed243</guid>
+      <description>Bucharest · new_grad · 6d</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -924,13 +931,6 @@
     </item>
     <item>
       <title>GoCardless — Senior Site Reliability Engineer (Database Focus)</title>
-      <link>https://job-boards.greenhouse.io/gocardless/jobs/8385160</link>
-      <guid isPermaLink="false">3a2977f98f6690b3</guid>
-      <description>Lisbon, Portugal · mid_level · 10d</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>GoCardless — Senior Site Reliability Engineer (Database Focus)</title>
       <link>https://job-boards.greenhouse.io/gocardless/jobs/8385166</link>
       <guid isPermaLink="false">ae2834d5b6eae637</guid>
       <description>Riga, Latvia · mid_level · 10d</description>
@@ -941,6 +941,13 @@
       <link>https://job-boards.greenhouse.io/gocardless/jobs/7996584</link>
       <guid isPermaLink="false">758be90179cb599f</guid>
       <description>London, UK · mid_level · 10d</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>GoCardless — Senior Site Reliability Engineer (Database Focus)</title>
+      <link>https://job-boards.greenhouse.io/gocardless/jobs/8385160</link>
+      <guid isPermaLink="false">3a2977f98f6690b3</guid>
+      <description>Lisbon, Portugal · mid_level · 10d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -966,16 +973,16 @@
     </item>
     <item>
       <title>SumUp — Senior Backend Engineer (Golang) - Business Account</title>
-      <link>https://sumup.com/careers/positions/8966820002?gh_jid=8966820002</link>
-      <guid isPermaLink="false">55f81703d80b9a0a</guid>
-      <description>Berlin, Germany · mid_level · 10d</description>
+      <link>https://sumup.com/careers/positions/8785374002?gh_jid=8785374002</link>
+      <guid isPermaLink="false">257bf3862b63b002</guid>
+      <description>Vilnius, Lithuania · mid_level · 10d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>SumUp — Senior Backend Engineer (Golang) - Business Account</title>
-      <link>https://sumup.com/careers/positions/8785374002?gh_jid=8785374002</link>
-      <guid isPermaLink="false">257bf3862b63b002</guid>
-      <description>Vilnius, Lithuania · mid_level · 10d</description>
+      <link>https://sumup.com/careers/positions/8966820002?gh_jid=8966820002</link>
+      <guid isPermaLink="false">55f81703d80b9a0a</guid>
+      <description>Berlin, Germany · mid_level · 10d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1652,6 +1659,13 @@
     </item>
     <item>
       <title>MongoDB — Senior Software Engineer</title>
+      <link>https://www.mongodb.com/careers/job/?gh_jid=8349265</link>
+      <guid isPermaLink="false">5ae35058d531e695</guid>
+      <description>Dublin; Dublin, Ireland · mid_level · 13d</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>MongoDB — Senior Software Engineer</title>
       <link>https://www.mongodb.com/careers/job/?gh_jid=8435738</link>
       <guid isPermaLink="false">96bcf47e90f5356a</guid>
       <description>Dublin · mid_level · 13d</description>
@@ -1662,13 +1676,6 @@
       <link>https://www.mongodb.com/careers/job/?gh_jid=8412394</link>
       <guid isPermaLink="false">55aa82bff7bc1911</guid>
       <description>Dublin, Ireland · mid_level · 13d</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>MongoDB — Senior Software Engineer</title>
-      <link>https://www.mongodb.com/careers/job/?gh_jid=8349265</link>
-      <guid isPermaLink="false">5ae35058d531e695</guid>
-      <description>Dublin; Dublin, Ireland · mid_level · 13d</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1833,6 +1840,13 @@
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Wise — Senior Software Engineer - Fraud Handling</title>
+      <link>https://jobs.smartrecruiters.com/Wise/744000165756410</link>
+      <guid isPermaLink="false">747fc71792901146</guid>
+      <description>Budapest, Hungary · mid_level · 14d</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Wise — Senior Software Engineer - Payment Processing Platform</title>
       <link>https://jobs.smartrecruiters.com/Wise/744000165757674</link>
       <guid isPermaLink="false">0f0fed9bd34158de</guid>
@@ -1848,16 +1862,16 @@
     </item>
     <item>
       <title>Databricks — Senior Software Engineer - Backend</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7477087002</link>
-      <guid isPermaLink="false">e1262f4b1afb16ec</guid>
-      <description>Berlin, Germany · mid_level · 17d</description>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8012803002</link>
+      <guid isPermaLink="false">4c3fca2b744fa4a7</guid>
+      <description>Belgrade, Serbia · mid_level · 17d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Databricks — Senior Software Engineer - Backend</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8012803002</link>
-      <guid isPermaLink="false">4c3fca2b744fa4a7</guid>
-      <description>Belgrade, Serbia · mid_level · 17d</description>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7477087002</link>
+      <guid isPermaLink="false">e1262f4b1afb16ec</guid>
+      <description>Berlin, Germany · mid_level · 17d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1883,9 +1897,16 @@
     </item>
     <item>
       <title>Databricks — Senior Staff Software Engineer - Delta</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8303017002</link>
-      <guid isPermaLink="false">96334280637b268a</guid>
-      <description>Zürich, Switzerland · mid_level · 17d</description>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8303015002</link>
+      <guid isPermaLink="false">bcddd175f2cfb885</guid>
+      <description>Amsterdam, Netherlands · mid_level · 17d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Databricks — Senior Staff Software Engineer - Delta</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8303014002</link>
+      <guid isPermaLink="false">11ccc4a3fa96e3bd</guid>
+      <description>Aarhus, Denmark · mid_level · 17d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1897,23 +1918,16 @@
     </item>
     <item>
       <title>Databricks — Senior Staff Software Engineer - Delta</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8303017002</link>
+      <guid isPermaLink="false">96334280637b268a</guid>
+      <description>Zürich, Switzerland · mid_level · 17d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Databricks — Senior Staff Software Engineer - Delta</title>
       <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8303020002</link>
       <guid isPermaLink="false">893d8bdfdabf2b1c</guid>
       <description>London, United Kingdom · mid_level · 17d</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Databricks — Senior Staff Software Engineer - Delta</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8303015002</link>
-      <guid isPermaLink="false">bcddd175f2cfb885</guid>
-      <description>Amsterdam, Netherlands · mid_level · 17d</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Databricks — Senior Staff Software Engineer - Delta</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8303014002</link>
-      <guid isPermaLink="false">11ccc4a3fa96e3bd</guid>
-      <description>Aarhus, Denmark · mid_level · 17d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2009,16 +2023,16 @@
     </item>
     <item>
       <title>Databricks — Staff Software Engineer - Backend</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7984907002</link>
-      <guid isPermaLink="false">ef6f23c47c8166fe</guid>
-      <description>Berlin, Germany · mid_level · 17d</description>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8012814002</link>
+      <guid isPermaLink="false">cee270926d3d303b</guid>
+      <description>Belgrade, Serbia · mid_level · 17d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Databricks — Staff Software Engineer - Backend</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8012814002</link>
-      <guid isPermaLink="false">cee270926d3d303b</guid>
-      <description>Belgrade, Serbia · mid_level · 17d</description>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7984907002</link>
+      <guid isPermaLink="false">ef6f23c47c8166fe</guid>
+      <description>Berlin, Germany · mid_level · 17d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2177,16 +2191,16 @@
     </item>
     <item>
       <title>SumUp — Senior Embedded Software Engineer (AOSP Engineer)- Hardware</title>
-      <link>https://sumup.com/careers/positions/8958363002?gh_jid=8958363002</link>
-      <guid isPermaLink="false">2c3cdf51e87fe7a0</guid>
-      <description>Barcelona, Barcelona, Spain · mid_level · 24d</description>
+      <link>https://sumup.com/careers/positions/8658154002?gh_jid=8658154002</link>
+      <guid isPermaLink="false">a276ce0724e7799d</guid>
+      <description>Berlin, Germany · mid_level · 24d</description>
       <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>SumUp — Senior Embedded Software Engineer (AOSP Engineer)- Hardware</title>
-      <link>https://sumup.com/careers/positions/8658154002?gh_jid=8658154002</link>
-      <guid isPermaLink="false">a276ce0724e7799d</guid>
-      <description>Berlin, Germany · mid_level · 24d</description>
+      <link>https://sumup.com/careers/positions/8958363002?gh_jid=8958363002</link>
+      <guid isPermaLink="false">2c3cdf51e87fe7a0</guid>
+      <description>Barcelona, Barcelona, Spain · mid_level · 24d</description>
       <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2506,16 +2520,16 @@
     </item>
     <item>
       <title>SumUp — Senior Backend Engineer - Run &amp; Grow</title>
-      <link>https://sumup.com/careers/positions/8842256002?gh_jid=8842256002</link>
-      <guid isPermaLink="false">08ef15c78c1feb1b</guid>
-      <description>Berlin, Germany · mid_level · 47d</description>
+      <link>https://sumup.com/careers/positions/8842258002?gh_jid=8842258002</link>
+      <guid isPermaLink="false">6b49240809a5a800</guid>
+      <description>Cologne, Germany · mid_level · 47d</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>SumUp — Senior Backend Engineer - Run &amp; Grow</title>
-      <link>https://sumup.com/careers/positions/8842258002?gh_jid=8842258002</link>
-      <guid isPermaLink="false">6b49240809a5a800</guid>
-      <description>Cologne, Germany · mid_level · 47d</description>
+      <link>https://sumup.com/careers/positions/8842256002?gh_jid=8842256002</link>
+      <guid isPermaLink="false">08ef15c78c1feb1b</guid>
+      <description>Berlin, Germany · mid_level · 47d</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -3180,31 +3194,31 @@
       <title>Salesforce — Senior Manager, Software Engineering</title>
       <link>https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Senior-Manager--Software-Engineering_JR373243-1</link>
       <guid isPermaLink="false">7dd5ad3c16e1af32</guid>
-      <description>United Kingdom - London · mid_level · 2d</description>
+      <description>United Kingdom - London · mid_level · 3d</description>
     </item>
     <item>
       <title>Salesforce — Software Engineering LMTS</title>
       <link>https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Software-Engineering-LMTS_JR373268</link>
       <guid isPermaLink="false">1f3f214ff03ff8e7</guid>
-      <description>United Kingdom - London · other · 2d</description>
+      <description>United Kingdom - London · other · 3d</description>
     </item>
     <item>
       <title>Salesforce — Software Engineering LMTS</title>
       <link>https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Software-Engineering-LMTS_JR373259</link>
       <guid isPermaLink="false">fa3de81ca555accb</guid>
-      <description>United Kingdom - London · other · 2d</description>
+      <description>United Kingdom - London · other · 3d</description>
     </item>
     <item>
       <title>Salesforce — Software Engineering LMTS</title>
       <link>https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Software-Engineering-LMTS_JR373239</link>
       <guid isPermaLink="false">1533c3f7f5cf5b4c</guid>
-      <description>Ireland - Dublin · other · 2d</description>
+      <description>Ireland - Dublin · other · 3d</description>
     </item>
     <item>
       <title>Expedia Group — Senior Manager, Software Development Engineering</title>
       <link>https://expedia.wd108.myworkdayjobs.com/private/job/UK---London/Senior-Manager--Software-Development-Engineering_R-111582</link>
       <guid isPermaLink="false">1da69d21a55eef4c</guid>
-      <description>UK - London · mid_level · 20d</description>
+      <description>UK - London · mid_level · 21d</description>
     </item>
     <item>
       <title>Expedia Group — Mobile Engineering Intern - 2027 - London</title>
