@@ -4,7 +4,14 @@
     <title>tracker — Latin America Jobs</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>Software engineering jobs in Latin America tracker currently tracks.</description>
-    <lastBuildDate>Tue, 22 Dec 2026 08:56:03 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:49:24 GMT</lastBuildDate>
+    <item>
+      <title>MongoDB — Senior Software Engineer, Competitive Benchmarking</title>
+      <link>https://www.mongodb.com/careers/job/?gh_jid=8177031</link>
+      <guid isPermaLink="false">1ce62c63e37bc29e</guid>
+      <description>Mexico · mid_level · 0d</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>SumUp — Backend Engineer - Transfers (Manage My Money Tribe)</title>
       <link>https://sumup.com/careers/positions/8902293002?gh_jid=8902293002</link>
@@ -115,13 +122,6 @@
       <link>https://jobs.elastic.co/jobs?gh_jid=8281841&amp;gh_jid=8281841</link>
       <guid isPermaLink="false">c662a1714c49a425</guid>
       <description>Costa Rica · other · 14d</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>MongoDB — Senior Software Engineer, Competitive Benchmarking</title>
-      <link>https://www.mongodb.com/careers/job/?gh_jid=8177031</link>
-      <guid isPermaLink="false">1ce62c63e37bc29e</guid>
-      <description>Mexico · mid_level · 14d</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -275,12 +275,6 @@
       <link>https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Mexico---Mexico-City/Software-Engineer---Junior---SSR---Automation---Reliability_JR364275</link>
       <guid isPermaLink="false">cb2fabe0289da595</guid>
       <description>Mexico - Mexico City · other · 1d</description>
-    </item>
-    <item>
-      <title>PwC — DevSecOps - Senior Associate</title>
-      <link>https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Mexico-City/DevSecOps---Senior-Associate_780663WD</link>
-      <guid isPermaLink="false">c2c1592aa96c3e2f</guid>
-      <description>Mexico City +3 more · mid_level · 6d</description>
     </item>
   </channel>
 </rss>
