@@ -4,7 +4,21 @@
     <title>tracker — Europe Jobs</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>Software engineering jobs in Europe tracker currently tracks.</description>
-    <lastBuildDate>Tue, 22 Dec 2026 01:28:18 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:56:03 GMT</lastBuildDate>
+    <item>
+      <title>Cohere — Machine Learning Intern/co-Op (winter 2027)</title>
+      <link>https://www.linkedin.com/jobs/view/4414175997</link>
+      <guid isPermaLink="false">7aa8f5e0366281d3</guid>
+      <description>United Kingdom · internship · 0d</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Epic Games — Machine Learning Intern</title>
+      <link>https://www.linkedin.com/jobs/view/4450376410</link>
+      <guid isPermaLink="false">33c3e9a967fbfc5c</guid>
+      <description>Greater London, England, United Kingdom · internship · 0d</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Amazon — Software Development Engineer II, RIVR</title>
       <link>https://www.amazon.jobs/en/jobs/10634384/software-development-engineer-ii-rivr</link>
@@ -94,6 +108,20 @@
       <link>https://stripe.com/jobs/search?gh_jid=8318745</link>
       <guid isPermaLink="false">3a98454725918d17</guid>
       <description>Dublin · other · 1d</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Stripe — Backend/API Engineer, Money as a Service (Product)</title>
+      <link>https://stripe.com/jobs/search?gh_jid=7369543</link>
+      <guid isPermaLink="false">17052c29a6ec4623</guid>
+      <description>United Kingdom · other · 1d</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Stripe — Software Engineer, Money Movement</title>
+      <link>https://stripe.com/jobs/search?gh_jid=7208537</link>
+      <guid isPermaLink="false">390a485034834220</guid>
+      <description>London · other · 1d</description>
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -678,13 +706,6 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Stripe — Backend/API Engineer, Money as a Service (Product)</title>
-      <link>https://stripe.com/jobs/search?gh_jid=7369543</link>
-      <guid isPermaLink="false">17052c29a6ec4623</guid>
-      <description>United Kingdom · other · 7d</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Stripe — Frontend Engineer, UI Platform</title>
       <link>https://stripe.com/jobs/search?gh_jid=8226890</link>
       <guid isPermaLink="false">6920aff8e6f4f80a</guid>
@@ -731,13 +752,6 @@
       <link>https://stripe.com/jobs/search?gh_jid=8097801</link>
       <guid isPermaLink="false">c605f6dad3d2889c</guid>
       <description>Dublin · internship · 7d</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Stripe — Software Engineer, Money Movement</title>
-      <link>https://stripe.com/jobs/search?gh_jid=7208537</link>
-      <guid isPermaLink="false">390a485034834220</guid>
-      <description>London · other · 7d</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1015,16 +1029,16 @@
     </item>
     <item>
       <title>MongoDB — Senior Software Engineer</title>
-      <link>https://www.mongodb.com/careers/job/?gh_jid=8429878</link>
-      <guid isPermaLink="false">8664c403e8516fe9</guid>
-      <description>Munich · mid_level · 13d</description>
+      <link>https://www.mongodb.com/careers/job/?gh_jid=8438101</link>
+      <guid isPermaLink="false">1ebb189f2edd02a5</guid>
+      <description>Ireland · mid_level · 13d</description>
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>MongoDB — Senior Software Engineer</title>
-      <link>https://www.mongodb.com/careers/job/?gh_jid=8438101</link>
-      <guid isPermaLink="false">1ebb189f2edd02a5</guid>
-      <description>Ireland · mid_level · 13d</description>
+      <link>https://www.mongodb.com/careers/job/?gh_jid=8429878</link>
+      <guid isPermaLink="false">8664c403e8516fe9</guid>
+      <description>Munich · mid_level · 13d</description>
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1624,9 +1638,16 @@
     </item>
     <item>
       <title>MongoDB — Senior Software Engineer</title>
-      <link>https://www.mongodb.com/careers/job/?gh_jid=8381944</link>
-      <guid isPermaLink="false">878a87cbd43a6782</guid>
+      <link>https://www.mongodb.com/careers/job/?gh_jid=8412394</link>
+      <guid isPermaLink="false">55aa82bff7bc1911</guid>
       <description>Dublin, Ireland · mid_level · 14d</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>MongoDB — Senior Software Engineer</title>
+      <link>https://www.mongodb.com/careers/job/?gh_jid=8435738</link>
+      <guid isPermaLink="false">96bcf47e90f5356a</guid>
+      <description>Dublin · mid_level · 14d</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1638,16 +1659,9 @@
     </item>
     <item>
       <title>MongoDB — Senior Software Engineer</title>
-      <link>https://www.mongodb.com/careers/job/?gh_jid=8412394</link>
-      <guid isPermaLink="false">55aa82bff7bc1911</guid>
+      <link>https://www.mongodb.com/careers/job/?gh_jid=8381944</link>
+      <guid isPermaLink="false">878a87cbd43a6782</guid>
       <description>Dublin, Ireland · mid_level · 14d</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>MongoDB — Senior Software Engineer</title>
-      <link>https://www.mongodb.com/careers/job/?gh_jid=8435738</link>
-      <guid isPermaLink="false">96bcf47e90f5356a</guid>
-      <description>Dublin · mid_level · 14d</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1827,16 +1841,16 @@
     </item>
     <item>
       <title>Databricks — Senior Software Engineer - Backend</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7477087002</link>
-      <guid isPermaLink="false">e1262f4b1afb16ec</guid>
-      <description>Berlin, Germany · mid_level · 18d</description>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8012803002</link>
+      <guid isPermaLink="false">4c3fca2b744fa4a7</guid>
+      <description>Belgrade, Serbia · mid_level · 18d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Databricks — Senior Software Engineer - Backend</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8012803002</link>
-      <guid isPermaLink="false">4c3fca2b744fa4a7</guid>
-      <description>Belgrade, Serbia · mid_level · 18d</description>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7477087002</link>
+      <guid isPermaLink="false">e1262f4b1afb16ec</guid>
+      <description>Berlin, Germany · mid_level · 18d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1869,6 +1883,13 @@
     </item>
     <item>
       <title>Databricks — Senior Staff Software Engineer - Delta</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8303015002</link>
+      <guid isPermaLink="false">bcddd175f2cfb885</guid>
+      <description>Amsterdam, Netherlands · mid_level · 18d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Databricks — Senior Staff Software Engineer - Delta</title>
       <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7319791002</link>
       <guid isPermaLink="false">d9be831edfe51857</guid>
       <description>Berlin, Germany · mid_level · 18d</description>
@@ -1879,13 +1900,6 @@
       <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8303020002</link>
       <guid isPermaLink="false">893d8bdfdabf2b1c</guid>
       <description>London, United Kingdom · mid_level · 18d</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Databricks — Senior Staff Software Engineer - Delta</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8303015002</link>
-      <guid isPermaLink="false">bcddd175f2cfb885</guid>
-      <description>Amsterdam, Netherlands · mid_level · 18d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1974,16 +1988,16 @@
     </item>
     <item>
       <title>Databricks — Staff Software Engineer - Backend</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7984907002</link>
-      <guid isPermaLink="false">ef6f23c47c8166fe</guid>
-      <description>Berlin, Germany · mid_level · 18d</description>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8012814002</link>
+      <guid isPermaLink="false">cee270926d3d303b</guid>
+      <description>Belgrade, Serbia · mid_level · 18d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Databricks — Staff Software Engineer - Backend</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8012814002</link>
-      <guid isPermaLink="false">cee270926d3d303b</guid>
-      <description>Belgrade, Serbia · mid_level · 18d</description>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7984907002</link>
+      <guid isPermaLink="false">ef6f23c47c8166fe</guid>
+      <description>Berlin, Germany · mid_level · 18d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2286,13 +2300,6 @@
       <guid isPermaLink="false">89d8c6d35f76dd7d</guid>
       <description>The Netherlands · mid_level · 39d</description>
       <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Amazon — Software Development Engineer, Network Fabric Engineering, MONA</title>
-      <link>https://www.amazon.jobs/en/jobs/10602671/software-development-engineer-network-fabric-engineering-mona</link>
-      <guid isPermaLink="false">cabe59803e3d553c</guid>
-      <description>Sydney, New South Wales, AUS · unknown · 41d</description>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer, Simple Email Service</title>
@@ -3058,100 +3065,34 @@
       <pubDate>Mon, 29 Jun 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Cisco — Front-End Software Engineer – Workspace Designer</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Lysaker-Norway/Front-End-Software-Engineer---Workspace-Designer_2034679-1</link>
-      <guid isPermaLink="false">c9b8133d2d54df02</guid>
-      <description>Lysaker, Norway · other · 0d</description>
-    </item>
-    <item>
       <title>Salesforce — Software Engineering LMTS</title>
       <link>https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Software-Engineering-LMTS_JR373268</link>
       <guid isPermaLink="false">1f3f214ff03ff8e7</guid>
-      <description>United Kingdom - London · other · 3d</description>
+      <description>United Kingdom - London · other · 4d</description>
     </item>
     <item>
       <title>Hitachi — Junior Automation Software Engineer</title>
       <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Genoa-Ligura-Italy/Junior-Automation-Software-Engineer_R0139444</link>
       <guid isPermaLink="false">09cb517fcb4a6f57</guid>
-      <description>Genoa, Ligura, Italy · junior · 5d</description>
+      <description>Genoa, Ligura, Italy · junior · 6d</description>
     </item>
     <item>
       <title>Hitachi — Senior .NET Software Developer</title>
       <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Lodz-Lodz-Poland/Senior-NET-Software-Developer-_R0148815</link>
       <guid isPermaLink="false">2a2c2057c4757a6e</guid>
-      <description>Lodz, Lodz, Poland · mid_level · 7d</description>
-    </item>
-    <item>
-      <title>Cisco — Software Engineer - Webex Native Client</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bratislava-Slovakia/Software-Engineer---Webex-Native-Client_2032220-1</link>
-      <guid isPermaLink="false">fd8c21c826962cde</guid>
-      <description>Bratislava, Slovakia · other · 10d</description>
-    </item>
-    <item>
-      <title>Cisco — Senior Software Engineer</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Krakow-Poland/Senior-Software-Engineer_2025806</link>
-      <guid isPermaLink="false">b3265efed7a3ce31</guid>
-      <description>Krakow, Poland +1 more · mid_level · 11d</description>
-    </item>
-    <item>
-      <title>Cisco — Senior Software Engineer - Mobile</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bratislava-Slovakia/Senior-Software-Engineer---Mobile_2032077</link>
-      <guid isPermaLink="false">1696b2b88ca7f245</guid>
-      <description>Bratislava, Slovakia · mid_level · 11d</description>
-    </item>
-    <item>
-      <title>Cisco — Software Engineer</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Krakow-Poland/Software-Engineer_2025796-1</link>
-      <guid isPermaLink="false">72b6b94cba7ce52d</guid>
-      <description>Krakow, Poland +1 more · other · 11d</description>
-    </item>
-    <item>
-      <title>Cisco — Software Engineer - Mobile</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bratislava-Slovakia/Software-Engineer---Mobile_2032074</link>
-      <guid isPermaLink="false">ad232e2c77f5b5eb</guid>
-      <description>Bratislava, Slovakia · other · 11d</description>
-    </item>
-    <item>
-      <title>Cisco — Full-stack Software Engineer</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Lysaker-Norway/Full-stack-Software-Engineer_2033102</link>
-      <guid isPermaLink="false">5c5c6ed762f30093</guid>
-      <description>Lysaker, Norway · other · 12d</description>
-    </item>
-    <item>
-      <title>Cisco — Embedded Software Engineer Wireless</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Lysaker-Norway/Embedded-Software-Engineer-Wireless_2031653</link>
-      <guid isPermaLink="false">7fa4e8883b66032c</guid>
-      <description>Lysaker, Norway · other · 13d</description>
-    </item>
-    <item>
-      <title>Cisco — Leader - Software Engineering</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Galway-Ireland/Leader---Software-Engineering_2032160-1</link>
-      <guid isPermaLink="false">a8aaf0fa2dbed2a5</guid>
-      <description>Galway, Ireland · other · 13d</description>
-    </item>
-    <item>
-      <title>Cisco — Software Engineer (OpenStack)</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Galway-Ireland/Software-Engineer--OpenStack-_2026244</link>
-      <guid isPermaLink="false">a100875ecb6f528a</guid>
-      <description>Galway, Ireland · other · 13d</description>
+      <description>Lodz, Lodz, Poland · mid_level · 8d</description>
     </item>
     <item>
       <title>Hitachi — AI Software Engineer</title>
       <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Vaesteras-Vastmanland-County-Sweden/AI-Software-Engineer_R0148953</link>
       <guid isPermaLink="false">522085870d6d778e</guid>
-      <description>Vaesteras, Vastmanland County, Sweden · other · 17d</description>
-    </item>
-    <item>
-      <title>Hitachi — Team Lead for Software Engineering</title>
-      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Copenhagen-Denmark/Team-Lead-for-Software-Engineering_R1011518</link>
-      <guid isPermaLink="false">468e0b6955d91f20</guid>
-      <description>Copenhagen, Denmark · mid_level · 18d</description>
+      <description>Vaesteras, Vastmanland County, Sweden · other · 18d</description>
     </item>
     <item>
       <title>Expedia Group — Senior Manager, Software Development Engineering</title>
       <link>https://expedia.wd108.myworkdayjobs.com/private/job/UK---London/Senior-Manager--Software-Development-Engineering_R-111582</link>
       <guid isPermaLink="false">1da69d21a55eef4c</guid>
-      <description>UK - London · mid_level · 21d</description>
+      <description>UK - London · mid_level · 22d</description>
     </item>
     <item>
       <title>Expedia Group — Mobile Engineering Intern - 2027 - London</title>
@@ -3164,12 +3105,6 @@
       <link>https://expedia.wd108.myworkdayjobs.com/private/job/UK---London/Software-Development-Engineer-II_R-110950</link>
       <guid isPermaLink="false">1545fa819f7005a5</guid>
       <description>UK - London · mid_level · 30d</description>
-    </item>
-    <item>
-      <title>Hitachi — Software Developer - Cybersecurity (f/m/d)</title>
-      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Vienna-Vienna-Austria/Software-Developer---Cybersecurity--f-m-d-_R0138225-1</link>
-      <guid isPermaLink="false">74e48c3df319b5b7</guid>
-      <description>Vienna, Vienna, Austria · other · 30d</description>
     </item>
     <item>
       <title>Hitachi — Software Engineer</title>

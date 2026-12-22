@@ -1,133 +1,7 @@
 {
-  "updated_at": "2026-12-22T01:28:18Z",
+  "updated_at": "2026-12-22T08:56:03Z",
   "retention_days": 90,
   "snapshots": [
-    {
-      "at": "2026-09-23T05:59:55Z",
-      "curated_roles": 1275,
-      "public_opportunities": 3592,
-      "jobs_total": 4104,
-      "hackathons_total": 91,
-      "events_total": 264,
-      "total_items": 4459,
-      "level_counts": {
-        "internship": 298,
-        "early_career": 76,
-        "mid_level": 3730
-      },
-      "dimensions": {
-        "by_level": {
-          "internship": 261,
-          "mid_level": 2046,
-          "unknown": 762,
-          "new_grad": 58,
-          "entry_level": 15,
-          "junior": 3,
-          "other": 922
-        },
-        "by_region": {
-          "north_america": 2208,
-          "apac": 438,
-          "unknown": 463,
-          "europe": 583,
-          "remote": 263,
-          "mena": 77,
-          "latam": 35
-        },
-        "by_remote_type": {
-          "onsite": 1151,
-          "remote": 1,
-          "unknown": 2915
-        },
-        "by_role_type": {
-          "machine_learning": 82,
-          "software_engineer": 2305,
-          "backend": 286,
-          "other_swe": 1,
-          "mobile": 182,
-          "frontend": 73,
-          "full_stack": 209,
-          "infrastructure": 458,
-          "security": 27,
-          "platform": 444
-        },
-        "by_category": {
-          "faang": 963,
-          "microsoft_group": 9,
-          "big_tech": 38,
-          "product_saas": 16,
-          "fintech": 30,
-          "ride_delivery": 18,
-          "consulting_finance": 12,
-          "apac_tech": 25,
-          "more_global_tech": 36,
-          "ai_research": 4,
-          "cloud_infra": 1,
-          "uncategorized": 2915
-        },
-        "by_country": {
-          "United States": 1995,
-          "Unknown": 579,
-          "India": 309,
-          "Canada": 302,
-          "United Kingdom": 144,
-          "Germany": 90,
-          "Ireland": 77,
-          "France": 53,
-          "Poland": 53,
-          "South Korea": 41,
-          "Spain": 40,
-          "Singapore": 28,
-          "Egypt": 27,
-          "Brazil": 26,
-          "China": 26
-        },
-        "by_source": {
-          "amazon": 826,
-          "greenhouse:spacex": 368,
-          "greenhouse:databricks": 185,
-          "ashby:openai": 120,
-          "greenhouse:anthropic": 118,
-          "greenhouse:elastic": 116,
-          "greenhouse:okta": 109,
-          "greenhouse:roblox": 109,
-          "apple": 105,
-          "greenhouse:stripe": 93,
-          "greenhouse:coupang": 89,
-          "derec4_newgrad": 69,
-          "greenhouse:coinbase": 62,
-          "greenhouse:mongodb": 58,
-          "greenhouse:robinhood": 57,
-          "greenhouse:sonyinteractiveentertainmentglobal": 57,
-          "ashby:snowflake": 56,
-          "greenhouse:cloudflare": 52,
-          "greenhouse:scaleai": 51,
-          "ashby:clickhouse": 50
-        },
-        "top_companies": {
-          "Amazon": 840,
-          "SpaceX": 369,
-          "Databricks": 185,
-          "OpenAI": 120,
-          "Anthropic": 118,
-          "Elastic": 116,
-          "Roblox": 110,
-          "Okta": 109,
-          "Apple": 105,
-          "Stripe": 99,
-          "Coupang": 89,
-          "Robinhood": 71,
-          "Coinbase": 68,
-          "MongoDB": 58,
-          "Sonyinteractiveentertainmentglobal": 57,
-          "Snowflake": 56,
-          "Scale AI": 55,
-          "Lyft": 53,
-          "Cloudflare": 52,
-          "ClickHouse": 50
-        }
-      }
-    },
     {
       "at": "2026-09-23T11:37:42Z",
       "curated_roles": 1293,
@@ -42690,6 +42564,133 @@
           "Sony Interactive Entertainment": 53,
           "DoorDash": 40,
           "Reddit": 38
+        }
+      }
+    },
+    {
+      "at": "2026-12-22T08:56:03Z",
+      "curated_roles": 1473,
+      "public_opportunities": 3311,
+      "jobs_total": 3846,
+      "hackathons_total": 192,
+      "events_total": 115,
+      "total_items": 4153,
+      "level_counts": {
+        "internship": 248,
+        "early_career": 91,
+        "mid_level": 3507
+      },
+      "dimensions": {
+        "by_level": {
+          "internship": 224,
+          "unknown": 701,
+          "new_grad": 63,
+          "mid_level": 1894,
+          "entry_level": 14,
+          "junior": 8,
+          "other": 904
+        },
+        "by_region": {
+          "north_america": 2086,
+          "apac": 383,
+          "europe": 447,
+          "unknown": 543,
+          "remote": 247,
+          "latam": 40,
+          "mena": 62
+        },
+        "by_remote_type": {
+          "onsite": 1115,
+          "remote": 11,
+          "hybrid": 1,
+          "unknown": 2681
+        },
+        "by_role_type": {
+          "machine_learning": 86,
+          "software_engineer": 2255,
+          "security": 51,
+          "infrastructure": 450,
+          "full_stack": 181,
+          "platform": 360,
+          "mobile": 159,
+          "frontend": 60,
+          "backend": 205,
+          "other_swe": 1
+        },
+        "by_category": {
+          "faang": 967,
+          "microsoft_group": 13,
+          "big_tech": 46,
+          "product_saas": 7,
+          "ai_research": 2,
+          "fintech": 13,
+          "ride_delivery": 11,
+          "apac_tech": 2,
+          "more_global_tech": 61,
+          "consulting_finance": 2,
+          "cloud_infra": 3,
+          "uncategorized": 2681
+        },
+        "by_country": {
+          "United States": 1853,
+          "Unknown": 724,
+          "India": 273,
+          "Canada": 263,
+          "United Kingdom": 115,
+          "Ireland": 74,
+          "Germany": 40,
+          "South Korea": 35,
+          "Spain": 35,
+          "Poland": 33,
+          "China": 31,
+          "France": 30,
+          "Brazil": 25,
+          "Egypt": 20,
+          "Portugal": 18
+        },
+        "by_source": {
+          "amazon": 796,
+          "greenhouse:spacex": 527,
+          "greenhouse:okta": 136,
+          "greenhouse:roblox": 122,
+          "greenhouse:anthropic": 121,
+          "apple": 116,
+          "greenhouse:databricks": 114,
+          "greenhouse:elastic": 114,
+          "ashby:openai": 111,
+          "greenhouse:stripe": 87,
+          "ashby:snowflake": 80,
+          "greenhouse:cloudflare": 71,
+          "greenhouse:mongodb": 70,
+          "greenhouse:coupang": 69,
+          "greenhouse:robinhood": 66,
+          "ashby:clickhouse": 58,
+          "greenhouse:coinbase": 58,
+          "greenhouse:sonyinteractiveentertainmentglobal": 49,
+          "ambicuity": 43,
+          "derec4_newgrad": 39
+        },
+        "top_companies": {
+          "Amazon": 838,
+          "SpaceX": 528,
+          "Okta": 138,
+          "Roblox": 137,
+          "Anthropic": 121,
+          "Apple": 116,
+          "Databricks": 114,
+          "Elastic": 114,
+          "OpenAI": 111,
+          "Stripe": 93,
+          "Snowflake": 80,
+          "Robinhood": 73,
+          "Cloudflare": 71,
+          "MongoDB": 71,
+          "Coupang": 69,
+          "Coinbase": 59,
+          "ClickHouse": 58,
+          "Sony Interactive Entertainment": 53,
+          "DoorDash": 38,
+          "Epic Games": 38
         }
       }
     }

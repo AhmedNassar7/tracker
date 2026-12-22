@@ -4,7 +4,63 @@
     <title>tracker — Asia-Pacific Jobs</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>Software engineering jobs in Asia-Pacific tracker currently tracks.</description>
-    <lastBuildDate>Tue, 22 Dec 2026 01:28:18 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:56:03 GMT</lastBuildDate>
+    <item>
+      <title>Amazon — Software Development Engineer</title>
+      <link>https://www.amazon.jobs/en/jobs/10634198/software-development-engineer</link>
+      <guid isPermaLink="false">7ebc00cd7d73c4b2</guid>
+      <description>Noida, Uttar Pradesh, IND · unknown · 0d</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Amazon — Software Development Engineer III, Customer Experience Infrastructure (CXI)</title>
+      <link>https://www.amazon.jobs/en/jobs/10629235/software-development-engineer-iii-customer-experience-infrastructure-cxi</link>
+      <guid isPermaLink="false">b404ef7634b66e12</guid>
+      <description>Bengaluru, Karnataka, IND · unknown · 0d</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Amazon — Software Development Engineer, ESI</title>
+      <link>https://www.amazon.jobs/en/jobs/10632080/software-development-engineer-esi</link>
+      <guid isPermaLink="false">187620d308e9ef45</guid>
+      <description>Hyderabad, Telangana, IND · unknown · 0d</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Apple — ML System Software Engineer</title>
+      <link>https://jobs.apple.com/en-us/details/200702422/ml-system-software-engineer</link>
+      <guid isPermaLink="false">679f8e54c484d903</guid>
+      <description>Bengaluru, India · unknown · 0d</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Coupang — Associate General Counsel, Cloud Infrastructure &amp; Technology (Coupang Intelligent Cloud)</title>
+      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8166210</link>
+      <guid isPermaLink="false">b63f0ab0157c8715</guid>
+      <description>Seoul, South Korea · entry_level · 0d</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Coupang — Senior Manager - Backend Engineering</title>
+      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8076295</link>
+      <guid isPermaLink="false">98bb07fd44fd7cf0</guid>
+      <description>Bengaluru · mid_level · 0d</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Coupang — Senior System Engineer - Fintech Cloud &amp; Infrastructure</title>
+      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8344977</link>
+      <guid isPermaLink="false">bf66f5fed19a0c09</guid>
+      <description>Seoul, South Korea · mid_level · 0d</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Staff Software Engineer - Infra &amp; Database</title>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8022950</link>
+      <guid isPermaLink="false">b0e1c4c55f658229</guid>
+      <description>Bengaluru · mid_level · 0d</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Amazon — Software Development Engineer II, AZai, Smart Commerce</title>
       <link>https://www.amazon.jobs/en/jobs/10634074/software-development-engineer-ii-azai-smart-commerce</link>
@@ -97,10 +153,213 @@
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Coupang — [Coupang Pay Tech] Staff Android Engineer</title>
+      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8194393</link>
+      <guid isPermaLink="false">7d0d7e2bf772dbaf</guid>
+      <description>Seoul, South Korea · mid_level · 1d</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Coupang — [Coupang Pay] Staff Back-end Engineer (Fintech Developer Platform)</title>
+      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8222485</link>
+      <guid isPermaLink="false">df058fb02b24aaef</guid>
+      <description>Seoul, South Korea · mid_level · 1d</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Coupang — [Coupang Pay] Staff Back-end Engineer (Payment Portal)</title>
+      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8416351</link>
+      <guid isPermaLink="false">f4a0bb55f3c2554d</guid>
+      <description>Seoul, South Korea · mid_level · 1d</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Coupang — [Coupang Pay] Staff Front-end Engineer (New Fintech Product)</title>
+      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8054705</link>
+      <guid isPermaLink="false">ed3d9f086033650f</guid>
+      <description>Seoul, South Korea · mid_level · 1d</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Coupang — [쿠팡] Rocket Mobile 상담 지원 (계약직/재택병행/전환가능)</title>
+      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8118772</link>
+      <guid isPermaLink="false">a725d202cb6645d8</guid>
+      <description>Seoul, South Korea · other · 1d</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Coupang — [쿠팡페이] Senior Back-end Engineer (계약직)</title>
+      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8127212</link>
+      <guid isPermaLink="false">a78465d963f0c3d3</guid>
+      <description>Seoul, South Korea · mid_level · 1d</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Coupang — [쿠팡페이] Staff Front-end Engineer (Rocket Pay)</title>
+      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8152191</link>
+      <guid isPermaLink="false">56751809b5cf6aff</guid>
+      <description>Seoul, South Korea · mid_level · 1d</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Coupang — [쿠팡페이] Staff iOS Engineer (Core Payment)</title>
+      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8345064</link>
+      <guid isPermaLink="false">ae477015e790272f</guid>
+      <description>Seoul, South Korea · mid_level · 1d</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Coupang — [쿠팡페이] Staff iOS Engineer (Rocket Pay)</title>
+      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8146512</link>
+      <guid isPermaLink="false">c5a72e9fe7580843</guid>
+      <description>Seoul, South Korea · mid_level · 1d</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Coupang — [쿠팡풀필먼트서비스] Infra Policy 전문가</title>
       <link>https://www.coupang.jobs/en/jobs/?gh_jid=8472789</link>
       <guid isPermaLink="false">b693ee2f4d2f17cd</guid>
       <description>Seoul, South Korea · other · 1d</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Coupang — Director of Back-end Engineering (Rocket Pay)</title>
+      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8401523</link>
+      <guid isPermaLink="false">0e200cfe81630567</guid>
+      <description>Seoul, South Korea · mid_level · 1d</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Coupang — Director, Backend Engineering (Rocket Pay)</title>
+      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8420251</link>
+      <guid isPermaLink="false">03dc8d4e97858562</guid>
+      <description>Seoul, South Korea · mid_level · 1d</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Coupang — Manager, Back-end Engineering (Rocket Pay)</title>
+      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8078891</link>
+      <guid isPermaLink="false">9feefcd8d5347356</guid>
+      <description>Seoul, South Korea · mid_level · 1d</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Coupang — Manager, iOS Engineer (CoupangEats)</title>
+      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8333651</link>
+      <guid isPermaLink="false">f606d6a6d5cd5e9f</guid>
+      <description>Seoul, South Korea · mid_level · 1d</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Coupang — Senior Back-end Engineer (Cloud Infrastructure Automation)</title>
+      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8107804</link>
+      <guid isPermaLink="false">4b52222caf957503</guid>
+      <description>Seoul, South Korea · mid_level · 1d</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Coupang — Senior Back-end Engineer (Developer Experience)</title>
+      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8146685</link>
+      <guid isPermaLink="false">93ca189205f587eb</guid>
+      <description>Seoul, South Korea · mid_level · 1d</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Coupang — Senior Backend Engineer (Video Codec and Media Transcoding) - Coupang Play</title>
+      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8500057</link>
+      <guid isPermaLink="false">41c64b403a6f8b0f</guid>
+      <description>Seoul, South Korea · mid_level · 1d</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Coupang — Senior Staff Back-end Engineer (Core Member Architect)</title>
+      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8500026</link>
+      <guid isPermaLink="false">3c36acfc0bf1887b</guid>
+      <description>Seoul, South Korea · mid_level · 1d</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Coupang — Senior Staff Back-end Engineer (eCommerce Engineering;Interstellar)</title>
+      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8078707</link>
+      <guid isPermaLink="false">8cb2cd7a822bc243</guid>
+      <description>Seoul, South Korea · mid_level · 1d</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Coupang — Senior Staff Back-end Engineer (Rocket Pay)</title>
+      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8155846</link>
+      <guid isPermaLink="false">f7198ab681e3b37c</guid>
+      <description>Seoul, South Korea · mid_level · 1d</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Coupang — Senior Staff, Back-end Engineer (Rocket Pay)</title>
+      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8420257</link>
+      <guid isPermaLink="false">d97ebfe947dd42fe</guid>
+      <description>Seoul, South Korea · mid_level · 1d</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Coupang — Senior, Backend Engineer (Video Codec and Media Transcoding) - Coupang Play</title>
+      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8500265</link>
+      <guid isPermaLink="false">967f76ddfbc508bd</guid>
+      <description>Seoul, South Korea · mid_level · 1d</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Coupang — Staff Back-end Engineer (eCommerce Engineering; Interstellar)</title>
+      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8076371</link>
+      <guid isPermaLink="false">14c96f9812e588d1</guid>
+      <description>Seoul, South Korea · mid_level · 1d</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Coupang — Staff Back-end Engineer (Rocket Pay)</title>
+      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8236155</link>
+      <guid isPermaLink="false">1dec286f162f86c6</guid>
+      <description>Seoul, South Korea · mid_level · 1d</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Coupang — Staff Back-end Engineer (Rocket Pay)</title>
+      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8345259</link>
+      <guid isPermaLink="false">f48d79d021f2eb30</guid>
+      <description>Seoul, South Korea · mid_level · 1d</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Coupang — Staff Backend Engineer (Fintech Data Platform)</title>
+      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8302736</link>
+      <guid isPermaLink="false">48e8fdb665c624ed</guid>
+      <description>Seoul, South Korea · mid_level · 1d</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Coupang — Staff Backend Engineer (GST Product Engineering)</title>
+      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8445107</link>
+      <guid isPermaLink="false">83c72d6cd22bb58f</guid>
+      <description>Seoul, South Korea · mid_level · 1d</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Coupang — Staff Front-end Engineer (Experimentation Platform)</title>
+      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8460992</link>
+      <guid isPermaLink="false">d6592c71944028dc</guid>
+      <description>Seoul, South Korea · mid_level · 1d</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Coupang — Staff Software Engineer, AI Platform (GenAI &amp; Agent Infrastructure)</title>
+      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8382373</link>
+      <guid isPermaLink="false">2f26de189aa310cf</guid>
+      <description>Seoul, South Korea · mid_level · 1d</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Coupang — Staff, Backend Engineer (Monetization) - Coupang Play</title>
+      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8394940</link>
+      <guid isPermaLink="false">a05aa95d0ee2b65c</guid>
+      <description>Seoul, South Korea · mid_level · 1d</description>
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -272,20 +531,6 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Coupang — Senior Backend Engineer (Video Codec and Media Transcoding) - Coupang Play</title>
-      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8500057</link>
-      <guid isPermaLink="false">41c64b403a6f8b0f</guid>
-      <description>Seoul, South Korea · mid_level · 4d</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Coupang — Senior, Backend Engineer (Video Codec and Media Transcoding) - Coupang Play</title>
-      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8500265</link>
-      <guid isPermaLink="false">967f76ddfbc508bd</guid>
-      <description>Seoul, South Korea · mid_level · 4d</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Okta — Staff DevSecOps Engineer, Enterprise Technology</title>
       <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8130056</link>
       <guid isPermaLink="false">6231b3107ee34a7f</guid>
@@ -342,9 +587,9 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Amazon — Software Development Engineer II, Workplace Productivity</title>
-      <link>https://www.amazon.jobs/en/jobs/10632646/software-development-engineer-ii-workplace-productivity</link>
-      <guid isPermaLink="false">78d079a36086fecc</guid>
+      <title>Amazon — Software Development Engineer II, Fintelligence Agentic</title>
+      <link>https://www.amazon.jobs/en/jobs/10632646/software-development-engineer-ii-fintelligence-agentic</link>
+      <guid isPermaLink="false">3b07bc52334cfacc</guid>
       <description>Hyderabad, Telangana, IND · mid_level · 5d</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -353,13 +598,6 @@
       <link>https://jobs.apple.com/en-us/details/200700703/fullstack-engineer-enterprise-business-apps</link>
       <guid isPermaLink="false">6bfbf2fb3cc79725</guid>
       <description>Hyderabad, India · unknown · 5d</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Coupang — Senior Staff Back-end Engineer (Core Member Architect)</title>
-      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8500026</link>
-      <guid isPermaLink="false">3c36acfc0bf1887b</guid>
-      <description>Seoul, South Korea · mid_level · 5d</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -454,13 +692,6 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Coupang — [Coupang Pay] Staff Back-end Engineer (Fintech Developer Platform)</title>
-      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8222485</link>
-      <guid isPermaLink="false">df058fb02b24aaef</guid>
-      <description>Seoul, South Korea · mid_level · 6d</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Databricks — Senior Engineering Manager - Backend</title>
       <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7495457002</link>
       <guid isPermaLink="false">812c05e6f0ffdaeb</guid>
@@ -479,13 +710,6 @@
       <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8236508</link>
       <guid isPermaLink="false">1863fc7ce8861f83</guid>
       <description>Bengaluru, India · mid_level · 6d</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Staff Software Engineer - Infra &amp; Database</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8022950</link>
-      <guid isPermaLink="false">b0e1c4c55f658229</guid>
-      <description>Bengaluru · mid_level · 6d</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -868,16 +1092,16 @@
     </item>
     <item>
       <title>Okta — Senior Software Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8039085</link>
-      <guid isPermaLink="false">e7314a2b5245c4b3</guid>
-      <description>Bengaluru, India · mid_level · 11d</description>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8432329</link>
+      <guid isPermaLink="false">ef17d9fe3302b0cd</guid>
+      <description>Bengaluru · mid_level · 11d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Okta — Senior Software Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8432329</link>
-      <guid isPermaLink="false">ef17d9fe3302b0cd</guid>
-      <description>Bengaluru · mid_level · 11d</description>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8039085</link>
+      <guid isPermaLink="false">e7314a2b5245c4b3</guid>
+      <description>Bengaluru, India · mid_level · 11d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -973,9 +1197,16 @@
     </item>
     <item>
       <title>Okta — Staff Software Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=7599312</link>
-      <guid isPermaLink="false">7f5d83325b9155be</guid>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8450541</link>
+      <guid isPermaLink="false">dde885dac30dc3af</guid>
       <description>Bengaluru · mid_level · 11d</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Staff Software Engineer</title>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8266577</link>
+      <guid isPermaLink="false">b9046213395b6e6d</guid>
+      <description>Bengaluru, India · mid_level · 11d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -987,16 +1218,9 @@
     </item>
     <item>
       <title>Okta — Staff Software Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8450541</link>
-      <guid isPermaLink="false">dde885dac30dc3af</guid>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=7599312</link>
+      <guid isPermaLink="false">7f5d83325b9155be</guid>
       <description>Bengaluru · mid_level · 11d</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Staff Software Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8266577</link>
-      <guid isPermaLink="false">b9046213395b6e6d</guid>
-      <description>Bengaluru, India · mid_level · 11d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1112,20 +1336,6 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Coupang — [Coupang Pay] Staff Back-end Engineer (Payment Portal)</title>
-      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8416351</link>
-      <guid isPermaLink="false">f4a0bb55f3c2554d</guid>
-      <description>Seoul, South Korea · mid_level · 13d</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Coupang — Manager, iOS Engineer (CoupangEats)</title>
-      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8333651</link>
-      <guid isPermaLink="false">f606d6a6d5cd5e9f</guid>
-      <description>Seoul, South Korea · mid_level · 13d</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>MongoDB — Software Engineer 3</title>
       <link>https://www.mongodb.com/careers/job/?gh_jid=8415284</link>
       <guid isPermaLink="false">fab882f6a4bea581</guid>
@@ -1214,20 +1424,6 @@
       <link>https://job-boards.greenhouse.io/celonis/jobs/7791343003?gh_jid=7791343003</link>
       <guid isPermaLink="false">9b0cae39cdef4a4e</guid>
       <description>Bangalore, India · mid_level · 14d</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Coupang — Senior Manager - Backend Engineering</title>
-      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8076295</link>
-      <guid isPermaLink="false">98bb07fd44fd7cf0</guid>
-      <description>Bengaluru · mid_level · 14d</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Coupang — Staff Backend Engineer (Fintech Data Platform)</title>
-      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8302736</link>
-      <guid isPermaLink="false">48e8fdb665c624ed</guid>
-      <description>Seoul, South Korea · mid_level · 14d</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1364,24 +1560,10 @@
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Coupang — [쿠팡] Rocket Mobile 상담 지원 (계약직/재택병행/전환가능)</title>
-      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8118772</link>
-      <guid isPermaLink="false">a725d202cb6645d8</guid>
-      <description>Seoul, South Korea · other · 15d</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Coupang — Staff Back-end Engineer (GenAI Creative)</title>
       <link>https://www.coupang.jobs/en/jobs/?gh_jid=8242187</link>
       <guid isPermaLink="false">e501ea8adcc135b0</guid>
       <description>Shanghai, China · mid_level · 15d</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Coupang — Staff Front-end Engineer (Experimentation Platform)</title>
-      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8460992</link>
-      <guid isPermaLink="false">d6592c71944028dc</guid>
-      <description>Seoul, South Korea · mid_level · 15d</description>
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1406,31 +1588,10 @@
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Coupang — Senior Back-end Engineer (Cloud Infrastructure Automation)</title>
-      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8107804</link>
-      <guid isPermaLink="false">4b52222caf957503</guid>
-      <description>Seoul, South Korea · mid_level · 16d</description>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Coupang — Senior Back-end Engineer (Developer Experience)</title>
-      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8146685</link>
-      <guid isPermaLink="false">93ca189205f587eb</guid>
-      <description>Seoul, South Korea · mid_level · 16d</description>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Amazon — Software Development Engineer II, Amazon Business</title>
       <link>https://www.amazon.jobs/en/jobs/10620731/software-development-engineer-ii-amazon-business</link>
       <guid isPermaLink="false">609ced42711b4445</guid>
       <description>Hyderabad, Telangana, IND · mid_level · 18d</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Coupang — Staff Backend Engineer (GST Product Engineering)</title>
-      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8445107</link>
-      <guid isPermaLink="false">83c72d6cd22bb58f</guid>
-      <description>Seoul, South Korea · mid_level · 18d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1602,20 +1763,6 @@
       <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Coupang — Director, Backend Engineering (Rocket Pay)</title>
-      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8420251</link>
-      <guid isPermaLink="false">03dc8d4e97858562</guid>
-      <description>Seoul, South Korea · mid_level · 25d</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Coupang — Senior Staff, Back-end Engineer (Rocket Pay)</title>
-      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8420257</link>
-      <guid isPermaLink="false">d97ebfe947dd42fe</guid>
-      <description>Seoul, South Korea · mid_level · 25d</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Amazon — Software Development Engineer - II, Verification Services-Fixed</title>
       <link>https://www.amazon.jobs/en/jobs/10597580/software-development-engineer-ii-verification-services-fixed</link>
       <guid isPermaLink="false">97d3d82257fca846</guid>
@@ -1648,13 +1795,6 @@
       <link>https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351420</link>
       <guid isPermaLink="false">9cfa0d812a448f58</guid>
       <description>BENGALURU, KARNATAKA, India · mid_level · 27d</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Coupang — Associate General Counsel, Cloud Infrastructure &amp; Technology (Coupang Intelligent Cloud)</title>
-      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8166210</link>
-      <guid isPermaLink="false">b63f0ab0157c8715</guid>
-      <description>Seoul, South Korea · entry_level · 27d</description>
       <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1693,109 +1833,11 @@
       <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Coupang — [Coupang Pay Tech] Staff Android Engineer</title>
-      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8194393</link>
-      <guid isPermaLink="false">7d0d7e2bf772dbaf</guid>
-      <description>Seoul, South Korea · mid_level · 29d</description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Coupang — [Coupang Pay] Staff Front-end Engineer (New Fintech Product)</title>
-      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8054705</link>
-      <guid isPermaLink="false">ed3d9f086033650f</guid>
-      <description>Seoul, South Korea · mid_level · 29d</description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Coupang — [쿠팡페이] Senior Back-end Engineer (계약직)</title>
-      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8127212</link>
-      <guid isPermaLink="false">a78465d963f0c3d3</guid>
-      <description>Seoul, South Korea · mid_level · 29d</description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Coupang — [쿠팡페이] Staff Front-end Engineer (Rocket Pay)</title>
-      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8152191</link>
-      <guid isPermaLink="false">56751809b5cf6aff</guid>
-      <description>Seoul, South Korea · mid_level · 29d</description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Coupang — [쿠팡페이] Staff iOS Engineer (Core Payment)</title>
-      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8345064</link>
-      <guid isPermaLink="false">ae477015e790272f</guid>
-      <description>Seoul, South Korea · mid_level · 29d</description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Coupang — [쿠팡페이] Staff iOS Engineer (Rocket Pay)</title>
-      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8146512</link>
-      <guid isPermaLink="false">c5a72e9fe7580843</guid>
-      <description>Seoul, South Korea · mid_level · 29d</description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Coupang — Manager, Back-end Engineering (Rocket Pay)</title>
-      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8078891</link>
-      <guid isPermaLink="false">9feefcd8d5347356</guid>
-      <description>Seoul, South Korea · mid_level · 29d</description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Coupang — Senior Staff Back-end Engineer (Rocket Pay)</title>
-      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8155846</link>
-      <guid isPermaLink="false">f7198ab681e3b37c</guid>
-      <description>Seoul, South Korea · mid_level · 29d</description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Coupang — Senior System Engineer - Fintech Cloud &amp; Infrastructure</title>
-      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8344977</link>
-      <guid isPermaLink="false">bf66f5fed19a0c09</guid>
-      <description>Seoul, South Korea · mid_level · 29d</description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Coupang — Staff Back-end Engineer (Rocket Pay)</title>
-      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8236155</link>
-      <guid isPermaLink="false">1dec286f162f86c6</guid>
-      <description>Seoul, South Korea · mid_level · 29d</description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Coupang — Staff Back-end Engineer (Rocket Pay)</title>
-      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8345259</link>
-      <guid isPermaLink="false">f48d79d021f2eb30</guid>
-      <description>Seoul, South Korea · mid_level · 29d</description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Coupang — Staff Software Engineer, AI Platform (GenAI &amp; Agent Infrastructure)</title>
-      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8382373</link>
-      <guid isPermaLink="false">2f26de189aa310cf</guid>
-      <description>Seoul, South Korea · mid_level · 29d</description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Coupang — Staff, Backend Engineer (Monetization) - Coupang Play</title>
-      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8394940</link>
-      <guid isPermaLink="false">a05aa95d0ee2b65c</guid>
-      <description>Seoul, South Korea · mid_level · 29d</description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Apple — Software Engineer - AI &amp; Data Platforms</title>
       <link>https://jobs.apple.com/en-us/details/200696143/software-engineer-ai-data-platforms</link>
       <guid isPermaLink="false">b696155fb3372260</guid>
       <description>Hyderabad, India · unknown · 32d</description>
       <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Coupang — Director of Back-end Engineering (Rocket Pay)</title>
-      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8401523</link>
-      <guid isPermaLink="false">0e200cfe81630567</guid>
-      <description>Seoul, South Korea · mid_level · 33d</description>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer II, Account Compliance Tech</title>
@@ -1830,13 +1872,6 @@
       <link>https://jobs.apple.com/en-us/details/200695373/software-engineering-intern-full-stack-ai-integration-shanghai</link>
       <guid isPermaLink="false">55f4ddab0b0bc408</guid>
       <description>Shanghai, China · internship · 34d</description>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Coupang — Sr. Director, Back-End Engineering</title>
-      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8118859</link>
-      <guid isPermaLink="false">4c63e9a34c143091</guid>
-      <description>Seoul, South Korea · mid_level · 34d</description>
       <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2058,15 +2093,15 @@
     </item>
     <item>
       <title>Amazon — Software Development Engineer, Alexa Connections</title>
-      <link>https://www.amazon.jobs/en/jobs/10592247/software-development-engineer-alexa-connections</link>
-      <guid isPermaLink="false">907538e5d40af42c</guid>
+      <link>https://www.amazon.jobs/en/jobs/10592055/software-development-engineer-alexa-connections</link>
+      <guid isPermaLink="false">b7dda5f8d74d95f9</guid>
       <description>Chennai, Tamil Nadu, IND · unknown · 54d</description>
       <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer, Alexa Connections</title>
-      <link>https://www.amazon.jobs/en/jobs/10592055/software-development-engineer-alexa-connections</link>
-      <guid isPermaLink="false">b7dda5f8d74d95f9</guid>
+      <link>https://www.amazon.jobs/en/jobs/10592247/software-development-engineer-alexa-connections</link>
+      <guid isPermaLink="false">907538e5d40af42c</guid>
       <description>Chennai, Tamil Nadu, IND · unknown · 54d</description>
       <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
     </item>
@@ -2162,13 +2197,6 @@
       <pubDate>Fri, 16 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Apple — Wireless Software &amp; AI/ML Engineer Intern - Beijing</title>
-      <link>https://jobs.apple.com/en-us/details/200688346/wireless-software-ai-ml-engineer-intern-beijing</link>
-      <guid isPermaLink="false">f2a6ef7bbb1274fb</guid>
-      <description>Beijing, China · internship · 67d</description>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Amazon — Software Development Engineer I</title>
       <link>https://www.amazon.jobs/en/jobs/10580008/software-development-engineer-i</link>
       <guid isPermaLink="false">c0f4bc35762b592b</guid>
@@ -2194,20 +2222,6 @@
       <link>https://www.amazon.jobs/en/jobs/10578193/software-development-engineer-sw-device-os</link>
       <guid isPermaLink="false">51200c1e049ef33c</guid>
       <description>Bengaluru, Karnataka, IND · unknown · 69d</description>
-      <pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Coupang — Senior Staff Back-end Engineer (eCommerce Engineering;Interstellar)</title>
-      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8078707</link>
-      <guid isPermaLink="false">8cb2cd7a822bc243</guid>
-      <description>Seoul, South Korea · mid_level · 69d</description>
-      <pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Coupang — Staff Back-end Engineer (eCommerce Engineering; Interstellar)</title>
-      <link>https://www.coupang.jobs/en/jobs/?gh_jid=8076371</link>
-      <guid isPermaLink="false">14c96f9812e588d1</guid>
-      <description>Seoul, South Korea · mid_level · 69d</description>
       <pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2327,13 +2341,6 @@
       <link>https://www.amazon.jobs/en/jobs/10557329/software-development-engineer-ii-amazon-payment-services</link>
       <guid isPermaLink="false">fd1cc8d053fcf3b6</guid>
       <description>Chennai, Tamil Nadu, IND · mid_level · 90d</description>
-      <pubDate>Wed, 23 Sep 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Amazon — Software Development Engineer, Tax Engine Services</title>
-      <link>https://www.amazon.jobs/en/jobs/10557759/software-development-engineer-tax-engine-services</link>
-      <guid isPermaLink="false">4b2fb75e811500ed</guid>
-      <description>Bengaluru, Karnataka, IND · unknown · 90d</description>
       <pubDate>Wed, 23 Sep 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2491,82 +2498,82 @@
       <pubDate>Thu, 09 Jul 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Salesforce — PMTS, Software Engineering</title>
+      <link>https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Principal-Member-of-Technical-Staff--PMTS----Core-Metadata-Platform--Informatica-CDGC-_JR339999</link>
+      <guid isPermaLink="false">9159bae52a5b7965</guid>
+      <description>India - Bangalore · other · 0d</description>
+    </item>
+    <item>
+      <title>PayPal — Senior Software Engineer-FullStack</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Senior-Software-Engineer-FullStack_R0137267</link>
+      <guid isPermaLink="false">621dff1fa979bb44</guid>
+      <description>Bangalore, Karnataka, India · mid_level · 1d</description>
+    </item>
+    <item>
+      <title>PayPal — Senior Staff Software Engineer</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Senior-Staff-Software-Engineer_R0139724</link>
+      <guid isPermaLink="false">cd411bfea977ae50</guid>
+      <description>Chennai, Tamil Nadu, India · mid_level · 1d</description>
+    </item>
+    <item>
+      <title>PayPal — Sr Software Engineer</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139726-1</link>
+      <guid isPermaLink="false">71dbbac69ede31f1</guid>
+      <description>Chennai, Tamil Nadu, India · mid_level · 1d</description>
+    </item>
+    <item>
+      <title>PayPal — Sr Software Engineer</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0138431</link>
+      <guid isPermaLink="false">f75d3d830446f319</guid>
+      <description>Bangalore, Karnataka, India · mid_level · 1d</description>
+    </item>
+    <item>
+      <title>PayPal — Sr Software Engineer</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0139719</link>
+      <guid isPermaLink="false">30691c90172fa7e2</guid>
+      <description>Bangalore, Karnataka, India · mid_level · 1d</description>
+    </item>
+    <item>
+      <title>PayPal — Sr Software Engineer</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Tokyo-Tokyo-Prefecture-Japan/Sr-Software-Engineer_R0139578</link>
+      <guid isPermaLink="false">75c4bff24a193bc6</guid>
+      <description>Tokyo, Tokyo Prefecture, Japan · mid_level · 1d</description>
+    </item>
+    <item>
       <title>Salesforce — Software Engineering MTS</title>
       <link>https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-MTS--Salesforce-Developer_JR366273</link>
       <guid isPermaLink="false">d9b83ad823a54176</guid>
-      <description>India - Hyderabad · other · 0d</description>
+      <description>India - Hyderabad · other · 1d</description>
     </item>
     <item>
-      <title>Hitachi — Senior Software Architect – Detailed Design</title>
-      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Brisbane-Queensland-Australia/Senior-Software-Architect---Detailed-Design_R0154510</link>
-      <guid isPermaLink="false">5bf35c0f287a9695</guid>
-      <description>Brisbane, Queensland, Australia · mid_level · 1d</description>
+      <title>PayPal — Staff Software Engineer</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Central-Singapore-Singapore/Staff-Software-Engineer_R0138949-1</link>
+      <guid isPermaLink="false">bb57d05acbc95bbe</guid>
+      <description>Central Singapore, Singapore · mid_level · 3d</description>
     </item>
     <item>
       <title>Hitachi — Software Engineer</title>
       <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/STSPhilippines/Software-Engineer_R0135603</link>
       <guid isPermaLink="false">caa10fa104916bba</guid>
-      <description>(STS)Philippines · other · 3d</description>
+      <description>(STS)Philippines · other · 4d</description>
     </item>
     <item>
       <title>Salesforce — Product Management Director, AI SRE and Event Intelligence</title>
       <link>https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576</link>
       <guid isPermaLink="false">05a59ca481c3a76f</guid>
-      <description>India - Hyderabad · mid_level · 3d</description>
+      <description>India - Hyderabad · mid_level · 4d</description>
     </item>
     <item>
       <title>Hitachi — Senior Software Developer - Golang</title>
       <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Pune-Maharashtra-India/Senior-Software-Developer---Golang_R0152057</link>
       <guid isPermaLink="false">a17f64d624814d87</guid>
-      <description>Pune, Maharashtra, India · mid_level · 5d</description>
-    </item>
-    <item>
-      <title>Valeo — Software Engineer</title>
-      <link>https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Shenzhen/Software-Engineer_REQ2026081408</link>
-      <guid isPermaLink="false">2bd48c29cda0048c</guid>
-      <description>Shenzhen · other · 6d</description>
-    </item>
-    <item>
-      <title>Cisco — Senior Software Engineer - AI Platform</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/North-Sydney-Australia/Senior-Software-Engineer---AI-Platform_2031605-1</link>
-      <guid isPermaLink="false">c94f67c9c07f774c</guid>
-      <description>North Sydney, Australia · mid_level · 10d</description>
-    </item>
-    <item>
-      <title>Cisco — Software Engineer - AI Platform</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/North-Sydney-Australia/Software-Engineer---AI-Platform_2031604-1</link>
-      <guid isPermaLink="false">e4cae22756a38631</guid>
-      <description>North Sydney, Australia · other · 10d</description>
-    </item>
-    <item>
-      <title>Hitachi — Senior Bridge Software Engineer (in Tokyo)</title>
-      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Tokyo-Tokyo-Japan/Senior-Bridge-Software-Engineer--in-Tokyo-_R0154974</link>
-      <guid isPermaLink="false">2e9dddb490e39ae7</guid>
-      <description>Tokyo, Tokyo, Japan · mid_level · 11d</description>
-    </item>
-    <item>
-      <title>Hitachi — Control &amp; Protection Software Engineer- HVDC Service</title>
-      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Chennai-Tamil-Nadu-India/Control---Protection-Software-Engineer--HVDC-Service_R0149150</link>
-      <guid isPermaLink="false">2697b7c8e27aae0f</guid>
-      <description>Chennai, Tamil Nadu, India · other · 14d</description>
-    </item>
-    <item>
-      <title>Hitachi — Japanese Speaking Software Engineer (in Tokyo)</title>
-      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Tokyo-Tokyo-Japan/Japanese-Speaking-Software-Engineer--in-Tokyo-_R0154340</link>
-      <guid isPermaLink="false">de714a4aef28c01c</guid>
-      <description>Tokyo, Tokyo, Japan · other · 14d</description>
-    </item>
-    <item>
-      <title>Hitachi — Japanese Speaking Software Engineer (in Tokyo)</title>
-      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Tokyo-Tokyo-Japan/Japanese-Speaking-Software-Engineer--in-Tokyo-_R0154342</link>
-      <guid isPermaLink="false">95e651573f430a62</guid>
-      <description>Tokyo, Tokyo, Japan · other · 17d</description>
+      <description>Pune, Maharashtra, India · mid_level · 6d</description>
     </item>
     <item>
       <title>Adobe — Software Development Engineer 3</title>
       <link>https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Software-Development-Engineer-3_R173673</link>
       <guid isPermaLink="false">e324cb2d756337d7</guid>
-      <description>Noida · other · 24d</description>
+      <description>Noida · other · 25d</description>
     </item>
     <item>
       <title>Hitachi — Senior Automation Software Engineer</title>
@@ -2581,22 +2588,10 @@
       <description>Pune, Maharashtra, India · mid_level · 30d</description>
     </item>
     <item>
-      <title>Hitachi — Senior Software Development Engineer - C++</title>
-      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Pune-Maharashtra-India/Senior-Software-Development-Engineer---C--_R0152143-1</link>
-      <guid isPermaLink="false">8ab3f8c2b13cde46</guid>
-      <description>Pune, Maharashtra, India · mid_level · 30d</description>
-    </item>
-    <item>
       <title>Hitachi — Senior Software Engineer</title>
       <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Kuala-Lumpur-Malaysia/Senior-Software-Engineer_R0012212</link>
       <guid isPermaLink="false">75469674287ea2ec</guid>
       <description>Kuala Lumpur, Malaysia · mid_level · 30d</description>
-    </item>
-    <item>
-      <title>Hitachi — Senior/Software Engineer (PC based)</title>
-      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Singapore-Singapore/Senior-Software-Engineer--PC-based-_R0039113</link>
-      <guid isPermaLink="false">7ea616fc5edd7686</guid>
-      <description>Singapore, Singapore · mid_level · 30d</description>
     </item>
     <item>
       <title>Hitachi — Software Engineer</title>
@@ -2609,66 +2604,6 @@
       <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Kuala-Lumpur-Malaysia/Software-Engineer_R0017061</link>
       <guid isPermaLink="false">ebfaafbdde884b1c</guid>
       <description>Kuala Lumpur, Malaysia · other · 30d</description>
-    </item>
-    <item>
-      <title>Hitachi — Software Engineer Intern (Cross Project Tools)</title>
-      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Singapore-Central-Singapore-Singapore/Software-Engineer-Intern--Cross-Project-Tools-_R0151682</link>
-      <guid isPermaLink="false">69cd581a24505e7c</guid>
-      <description>Singapore, Central Singapore, Singapore · internship · 30d</description>
-    </item>
-    <item>
-      <title>Hitachi — Software Engineer Intern (Simulation &amp; Validator Systems)</title>
-      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Singapore-Central-Singapore-Singapore/Software-Engineer-Intern--Simulation---Validator-Systems-_R0151696</link>
-      <guid isPermaLink="false">7311b6f85e9f34ca</guid>
-      <description>Singapore, Central Singapore, Singapore · internship · 30d</description>
-    </item>
-    <item>
-      <title>Valeo — MBD Software Architect</title>
-      <link>https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/MBD-Software-Architect_REQ2026069620</link>
-      <guid isPermaLink="false">cca905f6c658c077</guid>
-      <description>Chennai · mid_level · 30d</description>
-    </item>
-    <item>
-      <title>Valeo — Platform Software Architect - Camera module</title>
-      <link>https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/CHENNAI---CHE7-2/Platform-Software-Architect---Camera-module_REQ2025061394</link>
-      <guid isPermaLink="false">82d0c1a6db95429c</guid>
-      <description>CHENNAI - CHE7-2 · mid_level · 30d</description>
-    </item>
-    <item>
-      <title>Valeo — Software Architect</title>
-      <link>https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/Software-Architect_REQ2025068260</link>
-      <guid isPermaLink="false">b819e4ab5cae3bf3</guid>
-      <description>Chennai · mid_level · 30d</description>
-    </item>
-    <item>
-      <title>Valeo — Software Architect</title>
-      <link>https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/Software-Architect_REQ2025068263</link>
-      <guid isPermaLink="false">065252f7cb3d855d</guid>
-      <description>Chennai · mid_level · 30d</description>
-    </item>
-    <item>
-      <title>Valeo — Software Engineer</title>
-      <link>https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Shenzhen/Software-Engineer_REQ2026077658</link>
-      <guid isPermaLink="false">b9ee300ec6d361cb</guid>
-      <description>Shenzhen · other · 30d</description>
-    </item>
-    <item>
-      <title>Valeo — VIE Software Engineer</title>
-      <link>https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Tokyo/VIE-Software-Engineer_REQ2025053066</link>
-      <guid isPermaLink="false">b5bf5ec435f47042</guid>
-      <description>Tokyo · other · 30d</description>
-    </item>
-    <item>
-      <title>Valeo — VIE Software Ticket Engineer</title>
-      <link>https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Tokyo/VIE-Software-Ticket-Engineer_REQ2025052139</link>
-      <guid isPermaLink="false">157ecb4070fbe70b</guid>
-      <description>Tokyo · other · 30d</description>
-    </item>
-    <item>
-      <title>Valeo — VIE Telematics Software Integrator Engineer</title>
-      <link>https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Tokyo/VIE-Telematics-Software-Integrator-Engineer_REQ2025066395</link>
-      <guid isPermaLink="false">e9b044e7b9c8c83e</guid>
-      <description>Tokyo · other · 30d</description>
     </item>
     <item>
       <title>Sequoia Applied Technologies — Automation Software Engineer - Python Pytest</title>
