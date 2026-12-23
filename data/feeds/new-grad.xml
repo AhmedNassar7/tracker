@@ -4,12 +4,19 @@
     <title>tracker — New Grad Roles</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>New-grad software engineering roles tracker currently tracks.</description>
-    <lastBuildDate>Wed, 23 Dec 2026 10:01:51 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 17:19:33 GMT</lastBuildDate>
     <item>
       <title>Amazon — Software Engineer Early Career - AWS Data Services</title>
       <link>https://amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us?utm_source=Simplify&amp;ref=Simplify</link>
       <guid isPermaLink="false">17327113aab40e7b</guid>
       <description>Boston, MA +4 more · new_grad · 0d</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Apple — Machine Learning Engineer - NLP/LLM (2027 New Grad)</title>
+      <link>https://jobs.apple.com/en-us/details/200702747/machine-learning-engineer-nlp-llm-2027-new-grad</link>
+      <guid isPermaLink="false">c0cc9facea71b9f0</guid>
+      <description>Beijing, China · new_grad · 0d</description>
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -25,6 +32,13 @@
       <guid isPermaLink="false">4995e611e1eb7a1a</guid>
       <description>United States · new_grad · 1d</description>
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Amazon — Software Development Engineer, AWS Data Services, Early Career - 2027 (US)</title>
+      <link>https://www.indeed.com/viewjob?jk=12740da6147a9eb8</link>
+      <guid isPermaLink="false">dc60f96533dde3d1</guid>
+      <description>New York, NY, US · new_grad · 1d</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>NVIDIA — System Software Engineer New Grad</title>
@@ -203,9 +217,16 @@
     </item>
     <item>
       <title>Stripe — Software Engineer, New Grad</title>
-      <link>https://stripe.com/jobs/search?gh_jid=8157838</link>
-      <guid isPermaLink="false">485c7a19842acde7</guid>
-      <description>Toronto · new_grad · 8d</description>
+      <link>https://stripe.com/jobs/search?gh_jid=8128744</link>
+      <guid isPermaLink="false">ceb9ea1fb24b1574</guid>
+      <description>San Francisco, Seattle, New York · new_grad · 8d</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Stripe — Software Engineer, New Grad</title>
+      <link>https://stripe.com/jobs/search?gh_jid=8130922</link>
+      <guid isPermaLink="false">c543a8c9860ed243</guid>
+      <description>Bucharest · new_grad · 8d</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -224,16 +245,9 @@
     </item>
     <item>
       <title>Stripe — Software Engineer, New Grad</title>
-      <link>https://stripe.com/jobs/search?gh_jid=8128744</link>
-      <guid isPermaLink="false">ceb9ea1fb24b1574</guid>
-      <description>San Francisco, Seattle, New York · new_grad · 8d</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Stripe — Software Engineer, New Grad</title>
-      <link>https://stripe.com/jobs/search?gh_jid=8130922</link>
-      <guid isPermaLink="false">c543a8c9860ed243</guid>
-      <description>Bucharest · new_grad · 8d</description>
+      <link>https://stripe.com/jobs/search?gh_jid=8157838</link>
+      <guid isPermaLink="false">485c7a19842acde7</guid>
+      <description>Toronto · new_grad · 8d</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -266,16 +280,16 @@
     </item>
     <item>
       <title>SpaceX — New Graduate Engineer, Software (Starship)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8729121002?gh_jid=8729121002</link>
-      <guid isPermaLink="false">2941817fa5d89dfd</guid>
-      <description>Starbase, TX · new_grad · 11d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8743362002?gh_jid=8743362002</link>
+      <guid isPermaLink="false">9dd9ff0985350417</guid>
+      <description>Hawthorne, CA · new_grad · 11d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>SpaceX — New Graduate Engineer, Software (Starship)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8743362002?gh_jid=8743362002</link>
-      <guid isPermaLink="false">9dd9ff0985350417</guid>
-      <description>Hawthorne, CA · new_grad · 11d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8729121002?gh_jid=8729121002</link>
+      <guid isPermaLink="false">2941817fa5d89dfd</guid>
+      <description>Starbase, TX · new_grad · 11d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -342,6 +356,20 @@
       <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Cisco — Graduate Site Reliability Engineer</title>
+      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/London-United-Kingdom/Graduate-Site-Reliability-Engineer_2033056</link>
+      <guid isPermaLink="false">d60a4dcb6842dec9</guid>
+      <description>London, United Kingdom · new_grad · 26d</description>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>NVIDIA — AI Computing Software Developer - New College Graduate 2027</title>
+      <link>https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/AI-Computing-Software-Developer---New-College-Graduate-2027_JR2029372</link>
+      <guid isPermaLink="false">d1c4da087faef04b</guid>
+      <description>Taiwan, Taipei · new_grad · 30d</description>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Scale AI — Software Engineer - New Grad</title>
       <link>https://job-boards.greenhouse.io/scaleai/jobs/4730851005</link>
       <guid isPermaLink="false">13659721b3995c0d</guid>
@@ -354,6 +382,13 @@
       <guid isPermaLink="false">aa7703399fd7c449</guid>
       <description>San Francisco, CA · new_grad · 35d</description>
       <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Amazon — Software Development Engineer (Database) Early Career- 2027 (US)</title>
+      <link>https://www.amazon.jobs/en/jobs/10593902/software-development-engineer-database-early-career-2027-us</link>
+      <guid isPermaLink="false">704ef55e2c9aa5b0</guid>
+      <description>Seattle, Washington, USA · new_grad · 54d</description>
+      <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Palantir — Forward Deployed Software Engineer, New Grad - Warp Speed</title>
