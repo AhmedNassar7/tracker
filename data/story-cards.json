@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-23T10:01:52Z",
+  "generated_at": "2026-12-23T17:19:34Z",
   "cards": [
     {
       "id": "internship-trend",
       "title": "This month",
-      "detail": "Internships down 31%",
+      "detail": "Internships down 29%",
       "filter": {
         "kind": "job",
         "levels": [
@@ -15,7 +15,7 @@
     {
       "id": "new_grad-trend",
       "title": "This month",
-      "detail": "New-grad roles up 12%",
+      "detail": "New-grad roles up 19%",
       "filter": {
         "kind": "job",
         "levels": [
@@ -26,13 +26,13 @@
     {
       "id": "top-companies",
       "title": "Hiring most this week",
-      "detail": "Amazon, SpaceX, Okta",
+      "detail": "Amazon, SpaceX, Roblox",
       "filter": {
         "kind": "job",
         "companies": [
           "Amazon",
           "SpaceX",
-          "Okta"
+          "Roblox"
         ]
       }
     },
