@@ -4,7 +4,7 @@
     <title>tracker — Middle East &amp; Africa Jobs</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>Software engineering jobs in Middle East &amp; Africa tracker currently tracks.</description>
-    <lastBuildDate>Thu, 24 Dec 2026 10:24:06 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 17:46:54 GMT</lastBuildDate>
     <item>
       <title>Careers.naseej.com — Senior Full Stack Developer</title>
       <link>https://careers.naseej.com/jobs/8925097-senior-full-stack-developer</link>
@@ -70,6 +70,13 @@
     </item>
     <item>
       <title>Amazon — Software Development Engineer</title>
+      <link>https://www.amazon.jobs/en/jobs/10609864/software-development-engineer</link>
+      <guid isPermaLink="false">a8906b5e0a78c4af</guid>
+      <description>Cape Town, Western Cape, ZAF · unknown · 31d</description>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Amazon — Software Development Engineer</title>
       <link>https://www.amazon.jobs/en/jobs/10609850/software-development-engineer</link>
       <guid isPermaLink="false">b7c690daded2f246</guid>
       <description>Cape Town, Western Cape, ZAF · unknown · 31d</description>
@@ -79,13 +86,6 @@
       <title>Amazon — Software Development Engineer</title>
       <link>https://www.amazon.jobs/en/jobs/10609865/software-development-engineer</link>
       <guid isPermaLink="false">b7b721b568ee0c48</guid>
-      <description>Cape Town, Western Cape, ZAF · unknown · 31d</description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Amazon — Software Development Engineer</title>
-      <link>https://www.amazon.jobs/en/jobs/10609864/software-development-engineer</link>
-      <guid isPermaLink="false">a8906b5e0a78c4af</guid>
       <description>Cape Town, Western Cape, ZAF · unknown · 31d</description>
       <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
     </item>
@@ -377,22 +377,40 @@
       <pubDate>Mon, 29 Jun 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Hitachi — Embedded Application Developer</title>
-      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Cairo-Cairo-Egypt/Embedded-Application-Developer_R0139897</link>
-      <guid isPermaLink="false">3ecf7c6eb1e56004</guid>
-      <description>Cairo, Cairo, Egypt · other · 30d</description>
+      <title>Workday — Principal Software Engineer, Distributed Systems (Platform)</title>
+      <link>https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Principal-Software-Engineer--Distributed-Systems--Platform-_JR-0112750</link>
+      <guid isPermaLink="false">2e6b3140284dcd71</guid>
+      <description>Israel, Tel Aviv · mid_level · 1d</description>
     </item>
     <item>
-      <title>Hitachi — Java Software Engineer</title>
-      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Cairo-Cairo-Egypt/Java-Software-Engineer_R0142049</link>
-      <guid isPermaLink="false">1347b63756b75f61</guid>
-      <description>Cairo, Cairo, Egypt · other · 30d</description>
+      <title>Workday — Principal Software Engineer, Distributed Systems (Semantic Compiler)</title>
+      <link>https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Principal-Software-Engineer--Distributed-Systems--Semantic-Compiler-_JR-0112754</link>
+      <guid isPermaLink="false">a961399d1e5663e4</guid>
+      <description>Israel, Tel Aviv · mid_level · 1d</description>
     </item>
     <item>
-      <title>Hitachi — Software Validation &amp; Test Engineer</title>
-      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Cairo-Cairo-Egypt/Software-Validation---Test-Engineer_R0140070</link>
-      <guid isPermaLink="false">6ea987dba402a281</guid>
-      <description>Cairo, Cairo, Egypt · other · 30d</description>
+      <title>Workday — Senior Software Engineer, Distributed Systems (Platform)</title>
+      <link>https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Senior-Software-Engineer--Distributed-Systems--Platform-_JR-0112749</link>
+      <guid isPermaLink="false">7b09340fedf307e5</guid>
+      <description>Israel, Tel Aviv · mid_level · 1d</description>
+    </item>
+    <item>
+      <title>Workday — Senior Software Engineer, Distributed Systems (Semantic Compiler)</title>
+      <link>https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Senior-Software-Engineer--Distributed-Systems--Semantic-Compiler-_JR-0112753</link>
+      <guid isPermaLink="false">f3aa590a76ed623b</guid>
+      <description>Israel, Tel Aviv · mid_level · 1d</description>
+    </item>
+    <item>
+      <title>Workday — Software Development Engineer, Full Stack</title>
+      <link>https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Software-Development-Engineer--Full-Stack_JR-0112755</link>
+      <guid isPermaLink="false">9c0bf9fdf1ed0285</guid>
+      <description>Israel, Tel Aviv · other · 1d</description>
+    </item>
+    <item>
+      <title>Workday — Software Development Engineer, Platform</title>
+      <link>https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Software-Development-Engineer--Platform_JR-0112748</link>
+      <guid isPermaLink="false">7afee93d5a67b3e9</guid>
+      <description>Israel, Tel Aviv · other · 1d</description>
     </item>
   </channel>
 </rss>
