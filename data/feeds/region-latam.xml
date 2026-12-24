@@ -4,7 +4,7 @@
     <title>tracker — Latin America Jobs</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>Software engineering jobs in Latin America tracker currently tracks.</description>
-    <lastBuildDate>Thu, 24 Dec 2026 02:41:10 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 10:24:06 GMT</lastBuildDate>
     <item>
       <title>Wise — Wise Platform Enterprise Specialist</title>
       <link>https://jobs.smartrecruiters.com/Wise/744000168817199</link>
@@ -167,13 +167,6 @@
       <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Amazon — Software Development Engineer Intern, Amazon University Talent Acquisition</title>
-      <link>https://www.amazon.jobs/en/jobs/10590270/software-development-engineer-intern-amazon-university-talent-acquisition</link>
-      <guid isPermaLink="false">8d27efa66b7b4399</guid>
-      <description>Sao Paulo, Sao Paulo, BRA · internship · 58d</description>
-      <pubDate>Tue, 27 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Amazon — Software Development Engineer, São Paulo</title>
       <link>https://www.amazon.jobs/en/jobs/10587859/software-development-engineer-sao-paulo</link>
       <guid isPermaLink="false">f82a008130ff6d6f</guid>
@@ -237,22 +230,22 @@
       <pubDate>Thu, 13 Aug 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>PwC — Senior - Capital Projects &amp; Infrastructure</title>
+      <link>https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Montevideo/Senior---Capital-Projects---Infrastructure_782109WD</link>
+      <guid isPermaLink="false">a1af656a748f276b</guid>
+      <description>Montevideo · mid_level · 1d</description>
+    </item>
+    <item>
       <title>Salesforce — Front-end / AI Developer, Lead</title>
       <link>https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Mexico---Mexico-City/Experimentation-Developer--Lead_JR370401</link>
       <guid isPermaLink="false">5a5863263d0a714d</guid>
-      <description>Mexico - Mexico City · mid_level · 0d</description>
+      <description>Mexico - Mexico City · mid_level · 1d</description>
     </item>
     <item>
       <title>Salesforce — Software Engineer SSR - Software Engineer — AI, Automation &amp; Data</title>
       <link>https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Mexico---Mexico-City/Software-Engineer---Junior---SSR---Automation---Reliability_JR364275</link>
       <guid isPermaLink="false">cb2fabe0289da595</guid>
-      <description>Mexico - Mexico City · other · 2d</description>
-    </item>
-    <item>
-      <title>PwC — DevSecOps - Senior Associate</title>
-      <link>https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Mexico-City/DevSecOps---Senior-Associate_780663WD</link>
-      <guid isPermaLink="false">c2c1592aa96c3e2f</guid>
-      <description>Mexico City +3 more · mid_level · 7d</description>
+      <description>Mexico - Mexico City · other · 3d</description>
     </item>
   </channel>
 </rss>
