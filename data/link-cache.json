@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T10:19:58Z",
+ "generated_at": "2026-12-24T17:44:19Z",
  "entries": {
   "/DC2?k=c": {
    "alive": true,
@@ -491,7 +491,7 @@
   },
   "https://app.careerpuck.com/job-board/lyft/job/8817974002?gh_jid=8817974002&utm_source=zapply": {
    "alive": true,
-   "at": "2026-12-23T17:14:50Z"
+   "at": "2026-12-24T17:42:14Z"
   },
   "https://app.careerpuck.com/job-board/lyft/job/8831430002?gh_jid=8831430002": {
    "alive": true,
@@ -3657,10 +3657,6 @@
    "alive": true,
    "at": "2026-12-18T13:51:01Z"
   },
-  "https://careers.airbnb.com/positions/8496968?gh_jid=8496968": {
-   "alive": true,
-   "at": "2026-12-17T16:31:58Z"
-  },
   "https://careers.airbnb.com/positions/8497092?gh_jid=8497092": {
    "alive": true,
    "at": "2026-12-24T10:19:58Z"
@@ -5515,7 +5511,7 @@
   },
   "https://expedia.wd108.myworkdayjobs.com/private/job/USA---Illinois---Chicago/Senior-Software-Development-Engineer---GenAI_R-109437": {
    "alive": true,
-   "at": "2026-12-24T02:38:00Z"
+   "at": "2026-12-24T17:44:19Z"
   },
   "https://expedia.wd108.myworkdayjobs.com/private/job/USA---Illinois---Chicago/Senior-Software-Development-Engineer_R-111866": {
    "alive": true,
@@ -6051,7 +6047,7 @@
   },
   "https://go.vansh.nyc/28L?utm_source=github-vansh-ouckah": {
    "alive": true,
-   "at": "2026-12-24T02:35:51Z"
+   "at": "2026-12-24T17:42:14Z"
   },
   "https://go.vansh.nyc/33?utm_source=github-vansh-ouckah": {
    "alive": true,
@@ -9031,7 +9027,7 @@
   },
   "https://jobs.apple.com/en-us/details/200702747/machine-learning-engineer-llm-agentic-ai-2027-new-grad": {
    "alive": true,
-   "at": "2026-12-24T02:35:51Z"
+   "at": "2026-12-24T17:42:14Z"
   },
   "https://jobs.apple.com/en-us/details/200702747/machine-learning-engineer-nlp-llm-2027-new-grad": {
    "alive": true,
@@ -9047,7 +9043,7 @@
   },
   "https://jobs.apple.com/en-us/details/200702844/wireless-software-development-engineer-wireless-technologies-ecosystems": {
    "alive": true,
-   "at": "2026-12-24T02:35:51Z"
+   "at": "2026-12-24T17:42:14Z"
   },
   "https://jobs.ashbyhq.com/ElevenLabs/0547cf3a-856f-4db2-8307-73db634c4096": {
    "alive": true,
@@ -10793,6 +10789,10 @@
    "alive": true,
    "at": "2026-12-24T10:19:58Z"
   },
+  "https://jobs.ashbyhq.com/pennylane/b7c3bdef-92c8-44b3-a1f9-1b34698a862d": {
+   "alive": true,
+   "at": "2026-12-24T17:44:19Z"
+  },
   "https://jobs.ashbyhq.com/pennylane/c9e2bc2f-cb01-4584-a646-aa5fd06db461": {
    "alive": true,
    "at": "2026-12-18T06:33:04Z"
@@ -12511,7 +12511,7 @@
   },
   "https://jobs.lever.co/palantir/94984771-0704-446c-88c6-91ce748f6d92/apply?utm_source=Simplify&ref=Simplify": {
    "alive": true,
-   "at": "2026-12-23T17:14:50Z"
+   "at": "2026-12-24T17:42:14Z"
   },
   "https://jobs.lever.co/palantir/95e0d2b0-437a-4096-a5c6-0f247f426c90": {
    "alive": true,
@@ -13011,7 +13011,7 @@
   },
   "https://jobs.smartrecruiters.com/Wise/744000168817199": {
    "alive": true,
-   "at": "2026-12-24T02:38:00Z"
+   "at": "2026-12-24T17:44:19Z"
   },
   "https://jobs.unifonic.com/o/infrastructure-engineering-manager-2": {
    "alive": true,
@@ -13271,7 +13271,7 @@
   },
   "https://mca-2026-projects.devpost.com/": {
    "alive": true,
-   "at": "2026-12-22T21:58:27Z"
+   "at": "2026-12-24T17:44:19Z"
   },
   "https://medtech-innovators-challenge.devfolio.co": {
    "alive": true,
@@ -14821,6 +14821,14 @@
    "alive": true,
    "at": "2026-12-24T10:19:58Z"
   },
+  "https://unstop.com/hackathons/bit-by-bit-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1884563": {
+   "alive": true,
+   "at": "2026-12-24T17:44:19Z"
+  },
+  "https://unstop.com/hackathons/blinkpals-ai-hackathon-blinkpals-1886554": {
+   "alive": true,
+   "at": "2026-12-24T17:44:19Z"
+  },
   "https://unstop.com/hackathons/blockchain-hackathon-elan-nvision-2027-iit-hyderabad-1845922": {
    "alive": true,
    "at": "2026-12-22T01:24:33Z"
@@ -14869,6 +14877,10 @@
    "alive": true,
    "at": "2026-12-22T21:58:27Z"
   },
+  "https://unstop.com/hackathons/chem-hack-27-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1888478": {
+   "alive": true,
+   "at": "2026-12-24T17:44:19Z"
+  },
   "https://unstop.com/hackathons/cloudathon-cloudathon-thiran-2027-sri-eshwar-college-of-engineering-sece-1858130": {
    "alive": true,
    "at": "2026-12-22T21:58:27Z"
@@ -14891,7 +14903,7 @@
   },
   "https://unstop.com/hackathons/codedreamer-hackathon-justcode-1872189": {
    "alive": true,
-   "at": "2026-12-23T22:00:28Z"
+   "at": "2026-12-24T17:44:19Z"
   },
   "https://unstop.com/hackathons/coderrr-hackathon-001-rs30000-cash-prize-pool-vishwakarma-institute-of-information-technology-viit-pune-mahar-1874821": {
    "alive": true,
@@ -14984,6 +14996,10 @@
   "https://unstop.com/hackathons/crp-india-ai-fest-2027-ai-hackathon-internet-and-mobile-association-of-india-1814354": {
    "alive": true,
    "at": "2026-12-24T10:19:58Z"
+  },
+  "https://unstop.com/hackathons/crp-sozo-honda-digital-innovation-india-private-ltd-1883353": {
+   "alive": true,
+   "at": "2026-12-24T17:44:19Z"
   },
   "https://unstop.com/hackathons/cyber-cypher-60-taqneeq-190-mukesh-patel-school-of-technology-management-engineering-1860418": {
    "alive": true,
@@ -15101,6 +15117,10 @@
    "alive": true,
    "at": "2026-12-19T14:08:49Z"
   },
+  "https://unstop.com/hackathons/hack4insights-2026-27-24-hour-data-analytics-hackathon-itm-dataminds-club-itm-skills-university-1879955": {
+   "alive": true,
+   "at": "2026-12-24T17:44:19Z"
+  },
   "https://unstop.com/hackathons/hackastra10-ellusion-the-technical-society-1870235": {
    "alive": true,
    "at": "2026-12-24T10:19:58Z"
@@ -15119,7 +15139,7 @@
   },
   "https://unstop.com/hackathons/hackfortomorrow-hackathon-justcode-1869009": {
    "alive": true,
-   "at": "2026-12-23T17:17:02Z"
+   "at": "2026-12-24T17:44:19Z"
   },
   "https://unstop.com/hackathons/hackmor-2027-manav-rachna-university-faridabad-1851375": {
    "alive": true,
@@ -15353,6 +15373,10 @@
    "alive": true,
    "at": "2026-12-22T01:24:33Z"
   },
+  "https://unstop.com/hackathons/technocrats-innovation-challenge-2k27-technocrats-institute-of-technology-science-1851454": {
+   "alive": true,
+   "at": "2026-12-24T17:44:19Z"
+  },
   "https://unstop.com/hackathons/technova-2027-xavier-institute-of-engineering-1857150": {
    "alive": true,
    "at": "2026-12-24T10:19:58Z"
@@ -15364,6 +15388,10 @@
   "https://unstop.com/hackathons/the-codesolstice-netaji-subhas-university-of-technology-nsut-delhi-1866438": {
    "alive": true,
    "at": "2026-12-22T16:45:56Z"
+  },
+  "https://unstop.com/hackathons/ti-forge-20-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1885153": {
+   "alive": true,
+   "at": "2026-12-24T17:44:19Z"
   },
   "https://unstop.com/hackathons/uec-buildfest-hackathon-2027-uec-buildfest-ujjain-engineering-college-uec-ujjain-1857225": {
    "alive": true,
@@ -15384,6 +15412,10 @@
   "https://unstop.com/hackathons/vibe-a-thon-2026-the-18-hour-ai-build-a-thon-sipna-college-of-engineering-and-technology-scet-amravati-1862660": {
    "alive": true,
    "at": "2026-12-24T10:19:58Z"
+  },
+  "https://unstop.com/hackathons/vibex-20-gdg-on-campus-paavai-engineering-college-paavai-engineering-college-pec-namakkal-1887398": {
+   "alive": true,
+   "at": "2026-12-24T17:44:19Z"
   },
   "https://unstop.com/hackathons/vishwanova-20-national-level-project-hackathon-mit-world-peace-university-pune-maharashtra-1858769": {
    "alive": true,
@@ -15427,11 +15459,11 @@
   },
   "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Anyang/Software-Engineer_REQ2024031726": {
    "alive": true,
-   "at": "2026-12-23T09:58:07Z"
+   "at": "2026-12-24T17:44:19Z"
   },
   "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/CHENNAI---CHE7-2/Platform-Software-Architect---Camera-module_REQ2025061394": {
    "alive": true,
-   "at": "2026-12-22T01:24:33Z"
+   "at": "2026-12-24T17:44:19Z"
   },
   "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Cairo/GISACC---Senior-Full-Stack-Developer_REQ2025051662": {
    "alive": true,
@@ -15439,15 +15471,15 @@
   },
   "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/MBD-Software-Architect_REQ2026069620": {
    "alive": true,
-   "at": "2026-12-23T09:58:07Z"
+   "at": "2026-12-24T17:44:19Z"
   },
   "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/Software-Architect_REQ2025068260": {
    "alive": true,
-   "at": "2026-12-23T09:58:07Z"
+   "at": "2026-12-24T17:44:19Z"
   },
   "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/Software-Architect_REQ2025068263": {
    "alive": true,
-   "at": "2026-12-23T09:58:07Z"
+   "at": "2026-12-24T17:44:19Z"
   },
   "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Isehara/-Lighting-Controller-Platform-Software-Engineer_REQ2026081753": {
    "alive": true,
@@ -15455,59 +15487,59 @@
   },
   "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Martos/Software-Engineer_REQ2026069303": {
    "alive": true,
-   "at": "2026-12-23T09:58:07Z"
+   "at": "2026-12-24T17:44:19Z"
   },
   "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Nanjing/Software-Engineer_REQ2026068868": {
    "alive": true,
-   "at": "2026-12-23T09:58:07Z"
+   "at": "2026-12-24T17:44:19Z"
   },
   "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Queretaro/Automotive-Software-Developer_REQ2026084832-1": {
    "alive": true,
-   "at": "2026-12-23T09:58:07Z"
+   "at": "2026-12-24T17:44:19Z"
   },
   "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Queretaro/Software-Integrator-Engineer_REQ2025067139": {
    "alive": true,
-   "at": "2026-12-23T09:58:07Z"
+   "at": "2026-12-24T17:44:19Z"
   },
   "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Queretaro/Software-Requirements-Engineer_REQ2025067141": {
    "alive": true,
-   "at": "2026-12-23T09:58:07Z"
+   "at": "2026-12-24T17:44:19Z"
   },
   "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/San-Luis-Potosi/Integration---Application-Engineer---Electric-Vehicles_REQ2023018232-1": {
    "alive": true,
-   "at": "2026-12-23T09:58:07Z"
+   "at": "2026-12-24T17:44:19Z"
   },
   "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Shenzhen/Software-Engineer_REQ2026077658": {
    "alive": true,
-   "at": "2026-12-23T09:58:07Z"
+   "at": "2026-12-24T17:44:19Z"
   },
   "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Shenzhen/Software-Engineer_REQ2026081408": {
    "alive": true,
-   "at": "2026-12-23T09:58:07Z"
+   "at": "2026-12-24T17:44:19Z"
   },
   "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Tokyo/VIE-Software-Engineer_REQ2025053066": {
    "alive": true,
-   "at": "2026-12-23T09:58:07Z"
+   "at": "2026-12-24T17:44:19Z"
   },
   "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Tokyo/VIE-Software-Ticket-Engineer_REQ2025052139": {
    "alive": true,
-   "at": "2026-12-23T09:58:07Z"
+   "at": "2026-12-24T17:44:19Z"
   },
   "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Tokyo/VIE-Telematics-Software-Integrator-Engineer_REQ2025066395": {
    "alive": true,
-   "at": "2026-12-23T09:58:07Z"
+   "at": "2026-12-24T17:44:19Z"
   },
   "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Troy-MI/System---Software-Quality-Engineer_REQ2026079732-1": {
    "alive": true,
-   "at": "2026-12-23T09:58:07Z"
+   "at": "2026-12-24T17:44:19Z"
   },
   "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Wuhan/Software-Cloud-Engineer_REQ2024046074": {
    "alive": true,
-   "at": "2026-12-23T09:58:07Z"
+   "at": "2026-12-24T17:44:19Z"
   },
   "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Wuhan/Software-Engineer_REQ2026079667": {
    "alive": true,
-   "at": "2026-12-23T09:58:07Z"
+   "at": "2026-12-24T17:44:19Z"
   },
   "https://vdz27.voxxeddays.ch": {
    "alive": true,
@@ -15627,27 +15659,27 @@
   },
   "https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Principal-Software-Engineer--Distributed-Systems--Platform-_JR-0112750": {
    "alive": true,
-   "at": "2026-12-24T02:38:00Z"
+   "at": "2026-12-24T17:44:19Z"
   },
   "https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Principal-Software-Engineer--Distributed-Systems--Semantic-Compiler-_JR-0112754": {
    "alive": true,
-   "at": "2026-12-24T02:38:00Z"
+   "at": "2026-12-24T17:44:19Z"
   },
   "https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Senior-Software-Engineer--Distributed-Systems--Platform-_JR-0112749": {
    "alive": true,
-   "at": "2026-12-24T02:38:00Z"
+   "at": "2026-12-24T17:44:19Z"
   },
   "https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Senior-Software-Engineer--Distributed-Systems--Semantic-Compiler-_JR-0112753": {
    "alive": true,
-   "at": "2026-12-24T02:38:00Z"
+   "at": "2026-12-24T17:44:19Z"
   },
   "https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Software-Development-Engineer--Full-Stack_JR-0112755": {
    "alive": true,
-   "at": "2026-12-24T02:38:00Z"
+   "at": "2026-12-24T17:44:19Z"
   },
   "https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Software-Development-Engineer--Platform_JR-0112748": {
    "alive": true,
-   "at": "2026-12-24T02:38:00Z"
+   "at": "2026-12-24T17:44:19Z"
   },
   "https://workday.wd5.myworkdayjobs.com/Workday/job/Netherlands-Amsterdam/Senior-Principal-Account-Executive---Platform--Workday-Extend-and-Workday-Data-Cloud-_JR-0112093": {
    "alive": true,
@@ -15659,7 +15691,7 @@
   },
   "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-Pleasanton/P4-Senior-Software-Development-Engineer_JR-0112528": {
    "alive": true,
-   "at": "2026-12-24T02:38:00Z"
+   "at": "2026-12-24T17:44:19Z"
   },
   "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-Pleasanton/Principal-Full-Stack-Engineer---Agent-Platform_JR-0109720-1": {
    "alive": true,
@@ -15691,7 +15723,7 @@
   },
   "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CO-Boulder/Platform-Product-Marketing-Manager_JR-0109687": {
    "alive": true,
-   "at": "2026-12-24T02:38:00Z"
+   "at": "2026-12-24T17:44:19Z"
   },
   "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CO-Boulder/Principal--Software-Development-Engineer_JR-0111943": {
    "alive": true,
@@ -15711,7 +15743,7 @@
   },
   "https://workday.wd5.myworkdayjobs.com/Workday/job/USAVAReston/Software-Development-Engineer---US-Federal_JR-0111561": {
    "alive": true,
-   "at": "2026-12-24T02:38:00Z"
+   "at": "2026-12-24T17:44:19Z"
   },
   "https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/Canada-BC-Vancouver/Software-Development-Engineer-Intern_JR-0110807": {
    "alive": true,
@@ -16067,7 +16099,7 @@
   },
   "https://www.amazon.jobs/en/jobs/10487771/software-development-engineer-iii-aws-sagemaker-lakehouse-catalog": {
    "alive": true,
-   "at": "2026-12-24T02:35:51Z"
+   "at": "2026-12-24T17:42:14Z"
   },
   "https://www.amazon.jobs/en/jobs/10488471/software-development-engineer-opensearch-ai-search-team": {
    "alive": true,
@@ -16275,7 +16307,7 @@
   },
   "https://www.amazon.jobs/en/jobs/10512938/embedded-software-development-engineer-sensor-compute-amazon-robotics": {
    "alive": true,
-   "at": "2026-12-23T17:14:50Z"
+   "at": "2026-12-24T17:42:14Z"
   },
   "https://www.amazon.jobs/en/jobs/10513110/software-development-engineer-amazon-leo-early-career-2026": {
    "alive": true,
@@ -16387,7 +16419,7 @@
   },
   "https://www.amazon.jobs/en/jobs/10525063/software-development-engineer-marketing-measurement-and-performance-science": {
    "alive": true,
-   "at": "2026-12-24T02:35:51Z"
+   "at": "2026-12-24T17:42:14Z"
   },
   "https://www.amazon.jobs/en/jobs/10525157/software-development-engineer-amazon-vulnerability-management-services": {
    "alive": true,
@@ -16559,7 +16591,7 @@
   },
   "https://www.amazon.jobs/en/jobs/10551920/software-development-engineer-frontier-amazon-dedicated-cloud-adc": {
    "alive": true,
-   "at": "2026-12-24T02:35:51Z"
+   "at": "2026-12-24T17:42:14Z"
   },
   "https://www.amazon.jobs/en/jobs/10552584/software-development-engineer-distributed-systems-annapurna-labs": {
    "alive": true,
@@ -16939,7 +16971,7 @@
   },
   "https://www.amazon.jobs/en/jobs/10571989/software-development-engineer-amazon-dedicated-cloud-adc-networking": {
    "alive": true,
-   "at": "2026-12-23T17:14:50Z"
+   "at": "2026-12-24T17:42:14Z"
   },
   "https://www.amazon.jobs/en/jobs/10572015/software-development-engineer-amazon": {
    "alive": true,
@@ -16967,7 +16999,7 @@
   },
   "https://www.amazon.jobs/en/jobs/10573553/software-development-engineer-device-privacy-and-data-handling": {
    "alive": true,
-   "at": "2026-12-23T17:14:50Z"
+   "at": "2026-12-24T17:42:14Z"
   },
   "https://www.amazon.jobs/en/jobs/10573798/software-development-engineer-amazon-university-talent-acquisition": {
    "alive": true,
@@ -17383,7 +17415,7 @@
   },
   "https://www.amazon.jobs/en/jobs/10587906/software-development-engineer-lambda-aws-lambda-control-plane": {
    "alive": true,
-   "at": "2026-12-24T02:35:51Z"
+   "at": "2026-12-24T17:42:14Z"
   },
   "https://www.amazon.jobs/en/jobs/10587925/software-development-engineer-amazon-elastic-vmware-service-evs": {
    "alive": true,
@@ -17495,7 +17527,7 @@
   },
   "https://www.amazon.jobs/en/jobs/10590270/software-development-engineer-intern-amazon-university-talent-acquisition": {
    "alive": true,
-   "at": "2026-12-23T17:14:50Z"
+   "at": "2026-12-24T17:42:14Z"
   },
   "https://www.amazon.jobs/en/jobs/10590271/software-development-engineer-sponsored-products-and-brands": {
    "alive": true,
@@ -17963,7 +17995,7 @@
   },
   "https://www.amazon.jobs/en/jobs/10602542/software-development-engineer-customer-experience-and-business-trends": {
    "alive": true,
-   "at": "2026-12-23T17:14:50Z"
+   "at": "2026-12-24T17:42:14Z"
   },
   "https://www.amazon.jobs/en/jobs/10602558/software-development-engineer-ii-aws-security-secdevops": {
    "alive": true,
@@ -18575,7 +18607,7 @@
   },
   "https://www.amazon.jobs/en/jobs/10617297/software-development-engineer-ii-dc-capacity-delivery-tech": {
    "alive": true,
-   "at": "2026-12-24T02:35:51Z"
+   "at": "2026-12-24T17:42:14Z"
   },
   "https://www.amazon.jobs/en/jobs/10617316/software-development-engineer-ii-aws-identity-iam-identity-center?utm_source=zapply": {
    "alive": true,
@@ -18807,7 +18839,7 @@
   },
   "https://www.amazon.jobs/en/jobs/10621608/software-development-engineer-ii-intelligent-cloud-hosting-icon": {
    "alive": true,
-   "at": "2026-12-24T02:35:51Z"
+   "at": "2026-12-24T17:42:14Z"
   },
   "https://www.amazon.jobs/en/jobs/10621608/software-development-engineer-ii-intelligent-cloud-hosting-icon?utm_source=zapply": {
    "alive": true,
@@ -19055,7 +19087,7 @@
   },
   "https://www.amazon.jobs/en/jobs/10627782/software-development-engineer-lambda-aws-lambda-control-plane": {
    "alive": true,
-   "at": "2026-12-24T02:35:51Z"
+   "at": "2026-12-24T17:42:14Z"
   },
   "https://www.amazon.jobs/en/jobs/10627787/software-development-engineer-lambda-aws-lambda-control-plane": {
    "alive": true,
@@ -19309,10 +19341,6 @@
    "alive": true,
    "at": "2026-12-24T10:17:26Z"
   },
-  "https://www.amazon.jobs/en/jobs/10631516/software-development-engineer-amazon-quick": {
-   "alive": true,
-   "at": "2026-12-17T16:31:25Z"
-  },
   "https://www.amazon.jobs/en/jobs/10631549/software-development-engineer-amazon-leo": {
    "alive": true,
    "at": "2026-12-24T10:17:26Z"
@@ -19335,7 +19363,7 @@
   },
   "https://www.amazon.jobs/en/jobs/10631984/software-development-engineer-ii-embedded-networking-amazon-leo": {
    "alive": true,
-   "at": "2026-12-24T02:35:51Z"
+   "at": "2026-12-24T17:42:14Z"
   },
   "https://www.amazon.jobs/en/jobs/10631985/software-development-engineer-ii-embedded-networking-amazon-leo": {
    "alive": true,
@@ -19459,7 +19487,7 @@
   },
   "https://www.amazon.jobs/en/jobs/10633494/software-development-engineer-global-connectivity-infrastructure-development-devlabs": {
    "alive": true,
-   "at": "2026-12-24T02:35:51Z"
+   "at": "2026-12-24T17:42:14Z"
   },
   "https://www.amazon.jobs/en/jobs/10633506/software-development-engineer-ii-ml-engineering": {
    "alive": true,
@@ -19607,27 +19635,27 @@
   },
   "https://www.amazon.jobs/en/jobs/10637092/software-development-engineer-iii-controllership-engineering": {
    "alive": true,
-   "at": "2026-12-24T02:35:51Z"
+   "at": "2026-12-24T17:42:14Z"
   },
   "https://www.amazon.jobs/en/jobs/10637136/software-development-engineer-leo-telemetry-platform": {
    "alive": true,
-   "at": "2026-12-24T02:35:51Z"
+   "at": "2026-12-24T17:42:14Z"
   },
   "https://www.amazon.jobs/en/jobs/10637150/software-development-engineer-leo-telemetry-platform": {
    "alive": true,
-   "at": "2026-12-24T02:35:51Z"
+   "at": "2026-12-24T17:42:14Z"
   },
   "https://www.amazon.jobs/en/jobs/10637151/software-development-engineer-leo-telemetry-platform": {
    "alive": true,
-   "at": "2026-12-24T02:35:51Z"
+   "at": "2026-12-24T17:42:14Z"
   },
   "https://www.amazon.jobs/en/jobs/10637152/software-development-engineer-leo-telemetry-platform": {
    "alive": true,
-   "at": "2026-12-24T02:35:51Z"
+   "at": "2026-12-24T17:42:14Z"
   },
   "https://www.amazon.jobs/en/jobs/10637153/software-development-engineer-leo-telemetry-platform": {
    "alive": true,
-   "at": "2026-12-24T02:35:51Z"
+   "at": "2026-12-24T17:42:14Z"
   },
   "https://www.amazon.jobs/en/jobs/3151212/software-development-engineer-ii": {
    "alive": true,
@@ -20632,10 +20660,6 @@
   "https://www.capgemini.com/jobs/509129-fr_FR_SAPBTP/": {
    "alive": true,
    "at": "2026-12-20T06:16:21Z"
-  },
-  "https://www.capgemini.com/jobs/509154-en_GB_SAPBTP/": {
-   "alive": true,
-   "at": "2026-12-17T16:31:25Z"
   },
   "https://www.capgemini.com/jobs/511382-en_US_SAPBTP/": {
    "alive": true,
@@ -22647,7 +22671,7 @@
   },
   "https://www.coupang.jobs/en/jobs/?gh_jid=8376987": {
    "alive": true,
-   "at": "2026-12-24T02:38:00Z"
+   "at": "2026-12-24T17:44:19Z"
   },
   "https://www.coupang.jobs/en/jobs/?gh_jid=8382373": {
    "alive": true,
@@ -22956,6 +22980,10 @@
   "https://www.linkedin.com/jobs/view/4461530764": {
    "alive": true,
    "at": "2026-12-24T10:17:26Z"
+  },
+  "https://www.linkedin.com/jobs/view/4472552295": {
+   "alive": true,
+   "at": "2026-12-24T17:42:14Z"
   },
   "https://www.linkedin.com/jobs/view/4475832754": {
    "alive": true,
