@@ -6,7 +6,7 @@
       "failing_since": "2026-12-25T10:27:06Z"
     }
   },
-  "generated_at": "2026-12-25T10:29:13Z",
+  "generated_at": "2026-12-25T17:46:03Z",
   "public": {
     "https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/accenturecareers/jobs": {
       "carried_rows": 0,
@@ -23,13 +23,18 @@
       "error": "The read operation timed out",
       "failing_since": "2026-12-25T10:29:13Z"
     },
+    "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs": {
+      "carried_rows": 27,
+      "error": "HTTP Error 429: Too Many Requests",
+      "failing_since": "2026-12-25T17:46:03Z"
+    },
     "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/cisco_careers/jobs": {
-      "carried_rows": 0,
+      "carried_rows": 14,
       "error": "HTTP Error 429: Too Many Requests",
       "failing_since": "2026-12-25T10:29:13Z"
     },
     "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs": {
-      "carried_rows": 0,
+      "carried_rows": 36,
       "error": "HTTP Error 429: Too Many Requests",
       "failing_since": "2026-12-25T10:29:13Z"
     },
@@ -44,7 +49,7 @@
       "failing_since": "2026-12-25T10:29:13Z"
     },
     "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs": {
-      "carried_rows": 0,
+      "carried_rows": 10,
       "error": "HTTP Error 429: Too Many Requests",
       "failing_since": "2026-12-25T10:29:13Z"
     },
@@ -54,7 +59,7 @@
       "failing_since": "2026-12-25T10:29:13Z"
     },
     "https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Campus_Careers/jobs": {
-      "carried_rows": 0,
+      "carried_rows": 1,
       "error": "HTTP Error 429: Too Many Requests",
       "failing_since": "2026-12-25T10:29:13Z"
     },

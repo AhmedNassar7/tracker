@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T10:29:13Z",
-  "total": 3350,
+  "generated_at": "2026-12-25T17:46:03Z",
+  "total": 3370,
   "jobs": [
     {
       "id": "8ddc192dd929ccd8",
@@ -51,6 +51,106 @@
         "AWS",
         "Azure"
       ],
+      "min_years_experience": 8
+    },
+    {
+      "id": "72b687573d2cec1d",
+      "kind": "job",
+      "company": "Twilio",
+      "title": "DevOps Engineer (Observability)",
+      "location": "Remote - United Kingdom",
+      "level": "other",
+      "region": "remote",
+      "role_type": "infrastructure",
+      "date": "0d",
+      "posted_at": "2026-12-25",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8507111",
+      "source": "greenhouse:twilio",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/twilio/jobs?content=true",
+      "tech_tags": [
+        "Python",
+        "Java",
+        "Go",
+        "Kubernetes",
+        "AWS",
+        "Kafka"
+      ]
+    },
+    {
+      "id": "919d04d7462d5773",
+      "kind": "job",
+      "company": "Twilio",
+      "title": "Software Engineer (DevOps Observability)",
+      "location": "Remote - Ireland",
+      "level": "other",
+      "region": "remote",
+      "role_type": "infrastructure",
+      "date": "0d",
+      "posted_at": "2026-12-25",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8108771",
+      "source": "greenhouse:twilio",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/twilio/jobs?content=true",
+      "tech_tags": [
+        "Python",
+        "Java",
+        "Go",
+        "Kubernetes",
+        "AWS",
+        "Kafka"
+      ]
+    },
+    {
+      "id": "a1dff3f4d0a879c4",
+      "kind": "job",
+      "company": "Twilio",
+      "title": "Software Engineer (L2) Supernetwork",
+      "location": "Remote - Estonia",
+      "level": "other",
+      "region": "remote",
+      "role_type": "software_engineer",
+      "date": "0d",
+      "posted_at": "2026-12-25",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8494651",
+      "source": "greenhouse:twilio",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/twilio/jobs?content=true",
+      "tech_tags": [
+        "Java"
+      ],
+      "min_years_experience": 2
+    },
+    {
+      "id": "1a62560605f826e3",
+      "kind": "job",
+      "company": "Twilio",
+      "title": "Software Engineer Supernetwork",
+      "location": "Remote - Ireland",
+      "level": "other",
+      "region": "remote",
+      "role_type": "software_engineer",
+      "date": "0d",
+      "posted_at": "2026-12-25",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8494647",
+      "source": "greenhouse:twilio",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/twilio/jobs?content=true",
+      "tech_tags": [
+        "Java"
+      ],
+      "min_years_experience": 2
+    },
+    {
+      "id": "f779bf46f629ed16",
+      "kind": "job",
+      "company": "Twilio",
+      "title": "Staff Software Engineer (L4)",
+      "location": "Remote - Ireland",
+      "level": "mid_level",
+      "region": "remote",
+      "role_type": "software_engineer",
+      "date": "0d",
+      "posted_at": "2026-12-25",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8240288",
+      "source": "greenhouse:twilio",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/twilio/jobs?content=true",
       "min_years_experience": 8
     },
     {
@@ -330,106 +430,6 @@
         "currency": "USD",
         "period": "year"
       }
-    },
-    {
-      "id": "72b687573d2cec1d",
-      "kind": "job",
-      "company": "Twilio",
-      "title": "DevOps Engineer (Observability)",
-      "location": "Remote - United Kingdom",
-      "level": "other",
-      "region": "remote",
-      "role_type": "infrastructure",
-      "date": "1d",
-      "posted_at": "2026-12-24",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8507111",
-      "source": "greenhouse:twilio",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/twilio/jobs?content=true",
-      "tech_tags": [
-        "Python",
-        "Java",
-        "Go",
-        "Kubernetes",
-        "AWS",
-        "Kafka"
-      ]
-    },
-    {
-      "id": "919d04d7462d5773",
-      "kind": "job",
-      "company": "Twilio",
-      "title": "Software Engineer (DevOps Observability)",
-      "location": "Remote - Ireland",
-      "level": "other",
-      "region": "remote",
-      "role_type": "infrastructure",
-      "date": "1d",
-      "posted_at": "2026-12-24",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8108771",
-      "source": "greenhouse:twilio",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/twilio/jobs?content=true",
-      "tech_tags": [
-        "Python",
-        "Java",
-        "Go",
-        "Kubernetes",
-        "AWS",
-        "Kafka"
-      ]
-    },
-    {
-      "id": "a1dff3f4d0a879c4",
-      "kind": "job",
-      "company": "Twilio",
-      "title": "Software Engineer (L2) Supernetwork",
-      "location": "Remote - Estonia",
-      "level": "other",
-      "region": "remote",
-      "role_type": "software_engineer",
-      "date": "1d",
-      "posted_at": "2026-12-24",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8494651",
-      "source": "greenhouse:twilio",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/twilio/jobs?content=true",
-      "tech_tags": [
-        "Java"
-      ],
-      "min_years_experience": 2
-    },
-    {
-      "id": "1a62560605f826e3",
-      "kind": "job",
-      "company": "Twilio",
-      "title": "Software Engineer Supernetwork",
-      "location": "Remote - Ireland",
-      "level": "other",
-      "region": "remote",
-      "role_type": "software_engineer",
-      "date": "1d",
-      "posted_at": "2026-12-24",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8494647",
-      "source": "greenhouse:twilio",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/twilio/jobs?content=true",
-      "tech_tags": [
-        "Java"
-      ],
-      "min_years_experience": 2
-    },
-    {
-      "id": "f779bf46f629ed16",
-      "kind": "job",
-      "company": "Twilio",
-      "title": "Staff Software Engineer (L4)",
-      "location": "Remote - Ireland",
-      "level": "mid_level",
-      "region": "remote",
-      "role_type": "software_engineer",
-      "date": "1d",
-      "posted_at": "2026-12-24",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8240288",
-      "source": "greenhouse:twilio",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/twilio/jobs?content=true",
-      "min_years_experience": 8
     },
     {
       "id": "cb665703960d8fbf",
@@ -23213,6 +23213,21 @@
       "min_years_experience": 10
     },
     {
+      "id": "2bd48c29cda0048c",
+      "kind": "job",
+      "company": "Valeo",
+      "title": "Software Engineer",
+      "location": "Shenzhen",
+      "level": "other",
+      "region": "apac",
+      "role_type": "software_engineer",
+      "date": "10d",
+      "posted_at": "",
+      "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Shenzhen/Software-Engineer_REQ2026081408",
+      "source": "workday:valeo",
+      "source_url": "https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs"
+    },
+    {
       "id": "4396896780ab6aac",
       "kind": "job",
       "company": "Wise",
@@ -26082,6 +26097,21 @@
         "Kotlin"
       ],
       "min_years_experience": 2
+    },
+    {
+      "id": "af7dae3bd05dda37",
+      "kind": "job",
+      "company": "Valeo",
+      "title": "Automotive Software Developer",
+      "location": "Queretaro",
+      "level": "other",
+      "region": "unknown",
+      "role_type": "software_engineer",
+      "date": "11d",
+      "posted_at": "",
+      "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Queretaro/Automotive-Software-Developer_REQ2026084832-1",
+      "source": "workday:valeo",
+      "source_url": "https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs"
     },
     {
       "id": "76c81ff0d6bb7c31",
@@ -50551,6 +50581,36 @@
       }
     },
     {
+      "id": "eb132f5b3841b616",
+      "kind": "job",
+      "company": "Valeo",
+      "title": "Software Test Engineer",
+      "location": "Queretaro",
+      "level": "other",
+      "region": "unknown",
+      "role_type": "software_engineer",
+      "date": "21d",
+      "posted_at": "",
+      "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Queretaro/Software-Integrator-Engineer_REQ2025067139",
+      "source": "workday:valeo",
+      "source_url": "https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs"
+    },
+    {
+      "id": "01e6a1b635cad744",
+      "kind": "job",
+      "company": "Wise",
+      "title": "Software Engineer - GBP",
+      "location": "Tallinn, Estonia",
+      "level": "other",
+      "region": "europe",
+      "role_type": "software_engineer",
+      "date": "21d",
+      "posted_at": "2026-12-04",
+      "url": "https://jobs.smartrecruiters.com/Wise/744000165213091",
+      "source": "smartrecruiters:Wise",
+      "source_url": "https://api.smartrecruiters.com/v1/companies/Wise/postings?limit=100"
+    },
+    {
       "id": "2d42be615d23813b",
       "kind": "job",
       "company": "Coinbase",
@@ -51038,6 +51098,21 @@
         "Terraform",
         "AWS"
       ]
+    },
+    {
+      "id": "3388d3173b864494",
+      "kind": "job",
+      "company": "Valeo",
+      "title": "Software Requirements Engineer",
+      "location": "Queretaro",
+      "level": "other",
+      "region": "unknown",
+      "role_type": "software_engineer",
+      "date": "23d",
+      "posted_at": "",
+      "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Queretaro/Software-Requirements-Engineer_REQ2025067141",
+      "source": "workday:valeo",
+      "source_url": "https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs"
     },
     {
       "id": "86bfba6fb272e06a",
@@ -51731,6 +51806,21 @@
       "min_years_experience": 8
     },
     {
+      "id": "b1099077e6a019a2",
+      "kind": "job",
+      "company": "Valeo",
+      "title": "Software Engineer",
+      "location": "Martos",
+      "level": "other",
+      "region": "unknown",
+      "role_type": "software_engineer",
+      "date": "29d",
+      "posted_at": "",
+      "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Martos/Software-Engineer_REQ2026069303",
+      "source": "workday:valeo",
+      "source_url": "https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs"
+    },
+    {
       "id": "08d10b3a3fc53921",
       "kind": "job",
       "company": "Cisco",
@@ -52413,6 +52503,216 @@
       "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047",
       "source": "workday:salesforce",
       "source_url": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/Futureforce_NewGradRoles/jobs"
+    },
+    {
+      "id": "cca905f6c658c077",
+      "kind": "job",
+      "company": "Valeo",
+      "title": "MBD Software Architect",
+      "location": "Chennai",
+      "level": "mid_level",
+      "region": "apac",
+      "role_type": "software_engineer",
+      "date": "30d",
+      "posted_at": "",
+      "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/MBD-Software-Architect_REQ2026069620",
+      "source": "workday:valeo",
+      "source_url": "https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs"
+    },
+    {
+      "id": "82d0c1a6db95429c",
+      "kind": "job",
+      "company": "Valeo",
+      "title": "Platform Software Architect - Camera module",
+      "location": "CHENNAI - CHE7-2",
+      "level": "mid_level",
+      "region": "apac",
+      "role_type": "platform",
+      "date": "30d",
+      "posted_at": "",
+      "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/CHENNAI---CHE7-2/Platform-Software-Architect---Camera-module_REQ2025061394",
+      "source": "workday:valeo",
+      "source_url": "https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs"
+    },
+    {
+      "id": "b819e4ab5cae3bf3",
+      "kind": "job",
+      "company": "Valeo",
+      "title": "Software Architect",
+      "location": "Chennai",
+      "level": "mid_level",
+      "region": "apac",
+      "role_type": "software_engineer",
+      "date": "30d",
+      "posted_at": "",
+      "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/Software-Architect_REQ2025068260",
+      "source": "workday:valeo",
+      "source_url": "https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs"
+    },
+    {
+      "id": "065252f7cb3d855d",
+      "kind": "job",
+      "company": "Valeo",
+      "title": "Software Architect",
+      "location": "Chennai",
+      "level": "mid_level",
+      "region": "apac",
+      "role_type": "software_engineer",
+      "date": "30d",
+      "posted_at": "",
+      "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/Software-Architect_REQ2025068263",
+      "source": "workday:valeo",
+      "source_url": "https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs"
+    },
+    {
+      "id": "c0f4f0cbf4390c9f",
+      "kind": "job",
+      "company": "Valeo",
+      "title": "Software Cloud Engineer",
+      "location": "3 Locations",
+      "level": "other",
+      "region": "unknown",
+      "role_type": "software_engineer",
+      "date": "30d",
+      "posted_at": "",
+      "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Wuhan/Software-Cloud-Engineer_REQ2024046074",
+      "source": "workday:valeo",
+      "source_url": "https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs"
+    },
+    {
+      "id": "4d4bf89a6044b575",
+      "kind": "job",
+      "company": "Valeo",
+      "title": "Software Engineer",
+      "location": "Anyang",
+      "level": "other",
+      "region": "unknown",
+      "role_type": "software_engineer",
+      "date": "30d",
+      "posted_at": "",
+      "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Anyang/Software-Engineer_REQ2024031726",
+      "source": "workday:valeo",
+      "source_url": "https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs"
+    },
+    {
+      "id": "b9ee300ec6d361cb",
+      "kind": "job",
+      "company": "Valeo",
+      "title": "Software Engineer",
+      "location": "Shenzhen",
+      "level": "other",
+      "region": "apac",
+      "role_type": "software_engineer",
+      "date": "30d",
+      "posted_at": "",
+      "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Shenzhen/Software-Engineer_REQ2026077658",
+      "source": "workday:valeo",
+      "source_url": "https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs"
+    },
+    {
+      "id": "5aaae63537c8ba67",
+      "kind": "job",
+      "company": "Valeo",
+      "title": "Software Engineer",
+      "location": "Wuhan",
+      "level": "other",
+      "region": "unknown",
+      "role_type": "software_engineer",
+      "date": "30d",
+      "posted_at": "",
+      "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Wuhan/Software-Engineer_REQ2026079667",
+      "source": "workday:valeo",
+      "source_url": "https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs"
+    },
+    {
+      "id": "43aed6a4ed84f0e8",
+      "kind": "job",
+      "company": "Valeo",
+      "title": "Software Engineer",
+      "location": "Nanjing",
+      "level": "other",
+      "region": "unknown",
+      "role_type": "software_engineer",
+      "date": "30d",
+      "posted_at": "",
+      "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Nanjing/Software-Engineer_REQ2026068868",
+      "source": "workday:valeo",
+      "source_url": "https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs"
+    },
+    {
+      "id": "41840acdfaf57edc",
+      "kind": "job",
+      "company": "Valeo",
+      "title": "Software Integration & Application Engineer - Electromobility",
+      "location": "San Luis Potosi",
+      "level": "other",
+      "region": "unknown",
+      "role_type": "software_engineer",
+      "date": "30d",
+      "posted_at": "",
+      "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/San-Luis-Potosi/Integration---Application-Engineer---Electric-Vehicles_REQ2023018232-1",
+      "source": "workday:valeo",
+      "source_url": "https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs"
+    },
+    {
+      "id": "43a1c8f4b4ece9d6",
+      "kind": "job",
+      "company": "Valeo",
+      "title": "System & Software Quality Engineer",
+      "location": "Troy, MI",
+      "level": "other",
+      "region": "unknown",
+      "role_type": "software_engineer",
+      "date": "30d",
+      "posted_at": "",
+      "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Troy-MI/System---Software-Quality-Engineer_REQ2026079732-1",
+      "source": "workday:valeo",
+      "source_url": "https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs"
+    },
+    {
+      "id": "b5bf5ec435f47042",
+      "kind": "job",
+      "company": "Valeo",
+      "title": "VIE Software Engineer",
+      "location": "Tokyo",
+      "level": "other",
+      "region": "apac",
+      "role_type": "software_engineer",
+      "date": "30d",
+      "posted_at": "",
+      "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Tokyo/VIE-Software-Engineer_REQ2025053066",
+      "source": "workday:valeo",
+      "source_url": "https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs"
+    },
+    {
+      "id": "157ecb4070fbe70b",
+      "kind": "job",
+      "company": "Valeo",
+      "title": "VIE Software Ticket Engineer",
+      "location": "Tokyo",
+      "level": "other",
+      "region": "apac",
+      "role_type": "software_engineer",
+      "date": "30d",
+      "posted_at": "",
+      "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Tokyo/VIE-Software-Ticket-Engineer_REQ2025052139",
+      "source": "workday:valeo",
+      "source_url": "https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs"
+    },
+    {
+      "id": "e9b044e7b9c8c83e",
+      "kind": "job",
+      "company": "Valeo",
+      "title": "VIE Telematics Software Integrator Engineer",
+      "location": "Tokyo",
+      "level": "other",
+      "region": "apac",
+      "role_type": "software_engineer",
+      "date": "30d",
+      "posted_at": "",
+      "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Tokyo/VIE-Telematics-Software-Integrator-Engineer_REQ2025066395",
+      "source": "workday:valeo",
+      "source_url": "https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs"
     },
     {
       "id": "54c29ac8f0a55f08",
@@ -70537,7 +70837,7 @@
       "company": "cite & slayy",
       "title": "SLAY HACKS",
       "location": "Online",
-      "date": "about 12 hours left",
+      "date": "about 4 hours left",
       "posted_at": "2026-12-25",
       "url": "https://slayy-hacks.devpost.com/",
       "source": "devpost",
@@ -70549,7 +70849,7 @@
       "company": "Creators AI",
       "title": "Creators AI Winter Challenge",
       "location": "Online",
-      "date": "about 12 hours left",
+      "date": "about 4 hours left",
       "posted_at": "2026-12-25",
       "url": "https://creators-ai-winter-challenge.devpost.com/",
       "source": "devpost",
@@ -70561,7 +70861,7 @@
       "company": "Hackspire AI",
       "title": "Dev Winter of Creativity",
       "location": "Online",
-      "date": "about 12 hours left",
+      "date": "about 5 hours left",
       "posted_at": "2026-12-25",
       "url": "https://devwoc.devpost.com/",
       "source": "devpost",
@@ -70573,7 +70873,7 @@
       "company": "AWS Student Builder Group – Makerere",
       "title": "Christmas Build Cafe – Kiro Build Challenge",
       "location": "COCIS Block A Level 4 Conference Room",
-      "date": "about 13 hours left",
+      "date": "about 6 hours left",
       "posted_at": "2026-12-25",
       "url": "https://christmas-build-cafe-kiro.devpost.com/",
       "source": "devpost",
@@ -70585,21 +70885,9 @@
       "company": "GlobalInnovationLeague",
       "title": "Computational Science Challenge",
       "location": "Online",
-      "date": "about 22 hours left",
+      "date": "about 15 hours left",
       "posted_at": "2026-12-25",
       "url": "https://computational-science.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
-      "id": "684549ede841a47a",
-      "kind": "hackathon",
-      "company": "Perceive",
-      "title": "Global Perceive Drawing Challenge",
-      "location": "Online",
-      "date": "about 22 hours left",
-      "posted_at": "2026-12-25",
-      "url": "https://perceive-drawing-challenge.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
     },
@@ -70609,9 +70897,45 @@
       "company": "GlobalInnovationLeague",
       "title": "Future Materials",
       "location": "Online",
-      "date": "about 23 hours left",
+      "date": "about 15 hours left",
       "posted_at": "2026-12-25",
       "url": "https://future-materials.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "4ec1d69ebce11430",
+      "kind": "hackathon",
+      "company": "GlobalInnovationLeague",
+      "title": "GenomeX: Decoding the Blueprint of Life",
+      "location": "Online",
+      "date": "about 15 hours left",
+      "posted_at": "2026-12-25",
+      "url": "https://genomex.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "687a817e0fe01146",
+      "kind": "hackathon",
+      "company": "GlobalInnovationLeague",
+      "title": "Smart Infrastructure",
+      "location": "Online",
+      "date": "about 15 hours left",
+      "posted_at": "2026-12-25",
+      "url": "https://smart-infrastructure.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "684549ede841a47a",
+      "kind": "hackathon",
+      "company": "Perceive",
+      "title": "Global Perceive Drawing Challenge",
+      "location": "Online",
+      "date": "about 16 hours left",
+      "posted_at": "2026-12-25",
+      "url": "https://perceive-drawing-challenge.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
     },
@@ -70628,6 +70952,18 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
+      "id": "dacf08879f215054",
+      "kind": "hackathon",
+      "company": "GlobalInnovationLeague",
+      "title": "AI for Humanity",
+      "location": "Online",
+      "date": "1 day left",
+      "posted_at": "2026-12-25",
+      "url": "https://ai-for-humanity.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
       "id": "478f46fd65cd7f9c",
       "kind": "hackathon",
       "company": "GlobalInnovationLeague",
@@ -70640,14 +70976,14 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
-      "id": "4ec1d69ebce11430",
+      "id": "4aee64e6eb0c2e8d",
       "kind": "hackathon",
       "company": "GlobalInnovationLeague",
-      "title": "GenomeX: Decoding the Blueprint of Life",
+      "title": "Global FinTech Innovation Challenge 2026",
       "location": "Online",
       "date": "1 day left",
       "posted_at": "2026-12-25",
-      "url": "https://genomex.devpost.com/",
+      "url": "https://global-fintech-2026.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
     },
@@ -70660,18 +70996,6 @@
       "date": "1 day left",
       "posted_at": "2026-12-25",
       "url": "https://neuro-quest.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
-      "id": "687a817e0fe01146",
-      "kind": "hackathon",
-      "company": "GlobalInnovationLeague",
-      "title": "Smart Infrastructure",
-      "location": "Online",
-      "date": "1 day left",
-      "posted_at": "2026-12-25",
-      "url": "https://smart-infrastructure.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
     },
@@ -70712,30 +71036,6 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
-      "id": "dacf08879f215054",
-      "kind": "hackathon",
-      "company": "GlobalInnovationLeague",
-      "title": "AI for Humanity",
-      "location": "Online",
-      "date": "2 days left",
-      "posted_at": "2026-12-25",
-      "url": "https://ai-for-humanity.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
-      "id": "4aee64e6eb0c2e8d",
-      "kind": "hackathon",
-      "company": "GlobalInnovationLeague",
-      "title": "Global FinTech Innovation Challenge 2026",
-      "location": "Online",
-      "date": "2 days left",
-      "posted_at": "2026-12-25",
-      "url": "https://global-fintech-2026.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
       "id": "d52d95fd1ecc7bcd",
       "kind": "hackathon",
       "company": "GlobalInnovationLeague",
@@ -70760,6 +71060,18 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
+      "id": "16b250545cb2e8e5",
+      "kind": "hackathon",
+      "company": "NeuroAI Initiative",
+      "title": "NeuroAI Hackathon",
+      "location": "Online",
+      "date": "2 days left",
+      "posted_at": "2026-12-25",
+      "url": "https://neuroai-hackathon.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
       "id": "f425ecc9a59389b3",
       "kind": "hackathon",
       "company": "Centre of Excellence on Biologically inspired Robots and Drones (CoE-BIRD), IIT Delhi",
@@ -70780,18 +71092,6 @@
       "date": "3 days left",
       "posted_at": "2026-12-25",
       "url": "https://urbanforge.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
-      "id": "16b250545cb2e8e5",
-      "kind": "hackathon",
-      "company": "NeuroAI Initiative",
-      "title": "NeuroAI Hackathon",
-      "location": "Online",
-      "date": "3 days left",
-      "posted_at": "2026-12-25",
-      "url": "https://neuroai-hackathon.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
     },
@@ -70844,6 +71144,42 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
+      "id": "cf197ad8d500716c",
+      "kind": "hackathon",
+      "company": "Indian Institute of Information Technology (IIIT), Allahabad",
+      "title": "Brand Rebrand 2026",
+      "location": "Online",
+      "date": "5 days left",
+      "posted_at": "2026-12-25",
+      "url": "https://unstop.com/hackathons/brand-rebrand-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1878816",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "4e06b4903b5c4860",
+      "kind": "hackathon",
+      "company": "Cal Poly San Luis Obispo",
+      "title": "CSAI RESEARCH | WINTER 26",
+      "location": "Online",
+      "date": "6 days left",
+      "posted_at": "2026-12-25",
+      "url": "https://csai-research-winter-26.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "e6269f77b80bcb07",
+      "kind": "hackathon",
+      "company": "elite coders",
+      "title": "Global Open source competition (Elite Coders Winter of Code)",
+      "location": "Online",
+      "date": "6 days left",
+      "posted_at": "2026-12-25",
+      "url": "https://ecwoc.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
       "id": "14e5597e5f1ccd28",
       "kind": "hackathon",
       "company": "HackerEarth",
@@ -70868,14 +71204,14 @@
       "source_url": "https://www.hackerearth.com/challenges/"
     },
     {
-      "id": "cf197ad8d500716c",
+      "id": "c0330d49d5a859b3",
       "kind": "hackathon",
-      "company": "Indian Institute of Information Technology (IIIT), Allahabad",
-      "title": "Brand Rebrand 2026",
-      "location": "Online",
+      "company": "VNIT Ventures Vault Foundation (V3F)",
+      "title": "Wellness Vault – National Health-Tech Hackathon | ₹1.5 Lakh Prize Pool + 18-Month Incubation Opportunity",
+      "location": "Offline",
       "date": "6 days left",
       "posted_at": "2026-12-25",
-      "url": "https://unstop.com/hackathons/brand-rebrand-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1878816",
+      "url": "https://unstop.com/hackathons/wellness-vault-national-health-tech-hackathon-rs15-lakh-prize-pool-18-month-incubation-opportunity-vnit-ventu-1889657",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -70888,18 +71224,6 @@
       "date": "6 days left",
       "posted_at": "2026-12-25",
       "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
-      "id": "4e06b4903b5c4860",
-      "kind": "hackathon",
-      "company": "Cal Poly San Luis Obispo",
-      "title": "CSAI RESEARCH | WINTER 26",
-      "location": "Online",
-      "date": "7 days left",
-      "posted_at": "2026-12-25",
-      "url": "https://csai-research-winter-26.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
     },
@@ -70924,30 +71248,6 @@
       "date": "7 days left",
       "posted_at": "2026-12-25",
       "url": "https://unstop.com/hackathons/neural-vault-the-black-box-ml-challenge-neural-nexus27-neural-nexus27-the-ai-bootcamp-dy-patil-ramrao-adik-in-1880095",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "e6269f77b80bcb07",
-      "kind": "hackathon",
-      "company": "elite coders",
-      "title": "Global Open source competition (Elite Coders Winter of Code)",
-      "location": "Online",
-      "date": "7 days left",
-      "posted_at": "2026-12-25",
-      "url": "https://ecwoc.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
-      "id": "f85abaef514b006f",
-      "kind": "hackathon",
-      "company": "Jaypee Institute of Information Technology (JIIT), Noida",
-      "title": "Inner Circle Hack '26",
-      "location": "Online",
-      "date": "7 days left",
-      "posted_at": "2026-12-25",
-      "url": "https://unstop.com/hackathons/inner-circle-hack-26-jaypee-institute-of-information-technology-jiit-noida-1871073",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -71000,6 +71300,18 @@
       "source_url": "https://devfolio.co/hackathons"
     },
     {
+      "id": "a2dc231e85a50c7d",
+      "kind": "hackathon",
+      "company": "InfoTechiezz",
+      "title": "DREAMSPARK 2026 – Open Innovation Hackathon",
+      "location": "Online",
+      "date": "8 days left",
+      "posted_at": "2026-12-25",
+      "url": "https://unstop.com/hackathons/dreamspark-2026-open-innovation-hackathon-infotechiezz-1880853",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
       "id": "8b4dda77da72c18a",
       "kind": "hackathon",
       "company": "VIT Bhopal University (VIT), Bhopal",
@@ -71032,18 +71344,6 @@
       "date": "9 days left",
       "posted_at": "2026-12-25",
       "url": "https://unstop.com/hackathons/dv-python-debugging-test-unit-4-set-2-interactive-visualization-abes-engineering-college-1877356",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "a2dc231e85a50c7d",
-      "kind": "hackathon",
-      "company": "InfoTechiezz",
-      "title": "DREAMSPARK 2026 – Open Innovation Hackathon",
-      "location": "Online",
-      "date": "9 days left",
-      "posted_at": "2026-12-25",
-      "url": "https://unstop.com/hackathons/dreamspark-2026-open-innovation-hackathon-infotechiezz-1880853",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -71084,6 +71384,18 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
+      "id": "8cbe9e8715d1eb68",
+      "kind": "hackathon",
+      "company": "Delhi Technological University (DTU), New Delhi",
+      "title": "JoyStix DTU Winter 2026 Game Jam",
+      "location": "Online",
+      "date": "10 days left",
+      "posted_at": "2026-12-25",
+      "url": "https://unstop.com/hackathons/joystix-winter-game-jam-dtu-new-delhi-1870928",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
       "id": "0a62a0b8f81e2fbf",
       "kind": "hackathon",
       "company": "Anil Neerukonda Institute of Technology and Sciences",
@@ -71096,16 +71408,16 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "8cbe9e8715d1eb68",
+      "id": "99c4d5a41f21386d",
       "kind": "hackathon",
-      "company": "Delhi Technological University (DTU), New Delhi",
-      "title": "JoyStix DTU Winter 2026 Game Jam",
+      "company": "CodeTheCure",
+      "title": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology",
       "location": "Online",
       "date": "11 days left",
       "posted_at": "2026-12-25",
-      "url": "https://unstop.com/hackathons/joystix-winter-game-jam-dtu-new-delhi-1870928",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
+      "url": "https://codethecure-winter-hackathon.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
     },
     {
       "id": "880c3ecbca42fef6",
@@ -71132,18 +71444,6 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "99c4d5a41f21386d",
-      "kind": "hackathon",
-      "company": "CodeTheCure",
-      "title": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology",
-      "location": "Online",
-      "date": "12 days left",
-      "posted_at": "2026-12-25",
-      "url": "https://codethecure-winter-hackathon.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
       "id": "9b2cbcafbfd959c3",
       "kind": "hackathon",
       "company": "Devfolio",
@@ -71164,6 +71464,18 @@
       "date": "12 days left",
       "posted_at": "2026-12-25",
       "url": "https://unstop.com/hackathons/pulse-quest-elan-nvision-2027-iit-hyderabad-1845929",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "af8e55ae9279dcaa",
+      "kind": "hackathon",
+      "company": "JM VERTEX TECHNOLOGIES PVT LTD",
+      "title": "VERTEX INNOVATE 2027",
+      "location": "Offline",
+      "date": "12 days left",
+      "posted_at": "2026-12-25",
+      "url": "https://unstop.com/hackathons/vertex-innovate-2027-jm-vertex-technologies-pvt-ltd-1882204",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -71192,24 +71504,12 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "af8e55ae9279dcaa",
-      "kind": "hackathon",
-      "company": "JM VERTEX TECHNOLOGIES PVT LTD",
-      "title": "VERTEX INNOVATE 2027",
-      "location": "Offline",
-      "date": "13 days left",
-      "posted_at": "2026-12-25",
-      "url": "https://unstop.com/hackathons/vertex-innovate-2027-jm-vertex-technologies-pvt-ltd-1882204",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
       "id": "13337a301e49168b",
       "kind": "hackathon",
       "company": "Ujjain Engineering College (UEC), Ujjain",
       "title": "UEC BuildFest Hackathon 2027",
       "location": "Hybrid",
-      "date": "13 days left",
+      "date": "12 days left",
       "posted_at": "2026-12-25",
       "url": "https://unstop.com/hackathons/uec-buildfest-hackathon-2027-uec-buildfest-ujjain-engineering-college-uec-ujjain-1857225",
       "source": "unstop",
@@ -71252,6 +71552,18 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
+      "id": "8c5364e6223b9741",
+      "kind": "hackathon",
+      "company": "Devfolio",
+      "title": "Flat Hack",
+      "location": "Noida, India",
+      "date": "15 days left",
+      "posted_at": "2026-12-25",
+      "url": "https://flat-hack.devfolio.co",
+      "source": "devfolio",
+      "source_url": "https://devfolio.co/hackathons"
+    },
+    {
       "id": "0a37982707f61777",
       "kind": "hackathon",
       "company": "Honda Digital Innovation India Private Ltd",
@@ -71264,16 +71576,16 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "8c5364e6223b9741",
+      "id": "ed5bfa5714b386fb",
       "kind": "hackathon",
-      "company": "Devfolio",
-      "title": "Flat Hack",
-      "location": "Noida, India",
-      "date": "16 days left",
+      "company": "Indian Institute of Technology (IIT), Dharwad",
+      "title": "BitHunt 5.0",
+      "location": "Online",
+      "date": "15 days left",
       "posted_at": "2026-12-25",
-      "url": "https://flat-hack.devfolio.co",
-      "source": "devfolio",
-      "source_url": "https://devfolio.co/hackathons"
+      "url": "https://unstop.com/hackathons/bithunt-50-indian-institute-of-technology-iit-dharwad-1888781",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
     },
     {
       "id": "184d44c8a692127b",
@@ -71281,9 +71593,21 @@
       "company": "Pepper Build",
       "title": "SPICE 01",
       "location": "Online",
-      "date": "16 days left",
+      "date": "15 days left",
       "posted_at": "2026-12-25",
       "url": "https://unstop.com/hackathons/spice-01-spice-01-pepper-build-1856934",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "ce4c1f91de8e14eb",
+      "kind": "hackathon",
+      "company": "Invoqe",
+      "title": "DOOMVERSE Hackathon 2026",
+      "location": "Online",
+      "date": "16 days left",
+      "posted_at": "2026-12-25",
+      "url": "https://unstop.com/hackathons/doomverse-hackathon-2026-invoqe-1876152",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -71298,18 +71622,6 @@
       "url": "https://cognizant-agenticweb.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
-    },
-    {
-      "id": "ce4c1f91de8e14eb",
-      "kind": "hackathon",
-      "company": "Invoqe",
-      "title": "DOOMVERSE Hackathon 2026",
-      "location": "Online",
-      "date": "17 days left",
-      "posted_at": "2026-12-25",
-      "url": "https://unstop.com/hackathons/doomverse-hackathon-2026-invoqe-1876152",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
     },
     {
       "id": "e3250a558e37205e",
@@ -71461,11 +71773,23 @@
       "company": "HackerEarth",
       "title": "ContextCon: Remember Everything",
       "location": "Online",
-      "date": "23 days left",
+      "date": "22 days left",
       "posted_at": "2026-12-25",
       "url": "https://www.hackerearth.com/challenges/hackathon/contextcon-remember-everything/",
       "source": "hackerearth",
       "source_url": "https://www.hackerearth.com/challenges/"
+    },
+    {
+      "id": "9f084f9bc8c1fde8",
+      "kind": "hackathon",
+      "company": "RANKUP",
+      "title": "CodeStorm X – AI Cybersecurity Open Innovation Hackathon",
+      "location": "Online",
+      "date": "23 days left",
+      "posted_at": "2026-12-25",
+      "url": "https://unstop.com/hackathons/codestorm-x-ai-cybersecurity-open-innovation-hackathon-rankup-1889876",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
     },
     {
       "id": "b72624387e961264",
@@ -71552,6 +71876,18 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
+      "id": "96ae28da35a1ad05",
+      "kind": "hackathon",
+      "company": "Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi",
+      "title": "CodeStorm",
+      "location": "Online",
+      "date": "25 days left",
+      "posted_at": "2026-12-25",
+      "url": "https://unstop.com/hackathons/codestorm-igdtuw-delhi-1844684",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
       "id": "744dfe4527f174de",
       "kind": "hackathon",
       "company": "ITM Skills University",
@@ -71576,18 +71912,6 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "1dca6cddd9cc7b62",
-      "kind": "hackathon",
-      "company": "Tech Fusion Club",
-      "title": "HACKWARTS – The Wizarding Hackathon",
-      "location": "Hybrid",
-      "date": "25 days left",
-      "posted_at": "2026-12-25",
-      "url": "https://unstop.com/hackathons/hackwarts-the-wizarding-hackathon-tech-fusion-club-1871933",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
       "id": "5e28732761e3cdf2",
       "kind": "hackathon",
       "company": "Amazon",
@@ -71600,14 +71924,14 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
-      "id": "96ae28da35a1ad05",
+      "id": "bf519faa3f31c5ca",
       "kind": "hackathon",
-      "company": "Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi",
-      "title": "CodeStorm",
+      "company": "HackHire",
+      "title": "OpenGrid 1.0",
       "location": "Online",
       "date": "26 days left",
       "posted_at": "2026-12-25",
-      "url": "https://unstop.com/hackathons/codestorm-igdtuw-delhi-1844684",
+      "url": "https://unstop.com/hackathons/opengrid-10-hackhire-1879273",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -71696,24 +72020,12 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "bf519faa3f31c5ca",
-      "kind": "hackathon",
-      "company": "HackHire",
-      "title": "OpenGrid 1.0",
-      "location": "Online",
-      "date": "27 days left",
-      "posted_at": "2026-12-25",
-      "url": "https://unstop.com/hackathons/opengrid-10-hackhire-1879273",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
       "id": "3a61dba49b6e8be5",
       "kind": "hackathon",
       "company": "AI SKILLS LAB KIET",
       "title": "HackTheFashion Global'26",
       "location": "Online",
-      "date": "28 days left",
+      "date": "27 days left",
       "posted_at": "2026-12-25",
       "url": "https://hackthefashion-global-26.devpost.com/",
       "source": "devpost",
@@ -71725,9 +72037,21 @@
       "company": "HackWithPune",
       "title": "HackTheThrone Hackathon",
       "location": "Online",
-      "date": "28 days left",
+      "date": "27 days left",
       "posted_at": "2026-12-25",
       "url": "https://unstop.com/hackathons/hackthethrone-hackathon-hackwithpune-1874819",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "b7e7721d18e7eac0",
+      "kind": "hackathon",
+      "company": "G.H. Raisoni College of Engineering and Management, Pune",
+      "title": "NIRMAAN Hackathon",
+      "location": "Offline",
+      "date": "28 days left",
+      "posted_at": "2026-12-25",
+      "url": "https://unstop.com/hackathons/nirmaan-hackathon-gh-raisoni-college-of-engineering-and-management-pune-1874095",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -71744,6 +72068,30 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
+      "id": "d2a3239aad3db761",
+      "kind": "hackathon",
+      "company": "K. J. Somaiya College of Engineering (KJSCE), Vidyavihar",
+      "title": "Bharat AI Launchpad 2027 - National-level AI hackathon",
+      "location": "Hybrid",
+      "date": "28 days left",
+      "posted_at": "2026-12-25",
+      "url": "https://unstop.com/hackathons/bharat-ai-launchpad-2027-national-level-ai-hackathon-k-j-somaiya-college-of-engineering-kjsce-vidyavihar-1875729",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "6b71f6fd35eadfb7",
+      "kind": "hackathon",
+      "company": "Devfolio",
+      "title": "DevNexus Vidisha",
+      "location": "Vidisha, India",
+      "date": "29 days left",
+      "posted_at": "2026-12-25",
+      "url": "https://devnexus-3.devfolio.co",
+      "source": "devfolio",
+      "source_url": "https://devfolio.co/hackathons"
+    },
+    {
       "id": "a0f0df6af384d7a0",
       "kind": "hackathon",
       "company": "Devfolio",
@@ -71752,6 +72100,18 @@
       "date": "29 days left",
       "posted_at": "2026-12-25",
       "url": "https://hack-1736.devfolio.co",
+      "source": "devfolio",
+      "source_url": "https://devfolio.co/hackathons"
+    },
+    {
+      "id": "8511b89e52526ebd",
+      "kind": "hackathon",
+      "company": "Devfolio",
+      "title": "Hack Nexus 2027",
+      "location": "Various",
+      "date": "29 days left",
+      "posted_at": "2026-12-25",
+      "url": "https://hack-nexus.devfolio.co",
       "source": "devfolio",
       "source_url": "https://devfolio.co/hackathons"
     },
@@ -71766,42 +72126,6 @@
       "url": "https://hack-with-gdg-s4.devfolio.co",
       "source": "devfolio",
       "source_url": "https://devfolio.co/hackathons"
-    },
-    {
-      "id": "b7e7721d18e7eac0",
-      "kind": "hackathon",
-      "company": "G.H. Raisoni College of Engineering and Management, Pune",
-      "title": "NIRMAAN Hackathon",
-      "location": "Offline",
-      "date": "29 days left",
-      "posted_at": "2026-12-25",
-      "url": "https://unstop.com/hackathons/nirmaan-hackathon-gh-raisoni-college-of-engineering-and-management-pune-1874095",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "78e30896e061aed2",
-      "kind": "hackathon",
-      "company": "Impulse",
-      "title": "SharkHack 2027",
-      "location": "Hybrid",
-      "date": "29 days left",
-      "posted_at": "2026-12-25",
-      "url": "https://unstop.com/hackathons/sharkhack-2027-impulse-1760483",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "d2a3239aad3db761",
-      "kind": "hackathon",
-      "company": "K. J. Somaiya College of Engineering (KJSCE), Vidyavihar",
-      "title": "Bharat AI Launchpad 2027 - National-level AI hackathon",
-      "location": "Hybrid",
-      "date": "29 days left",
-      "posted_at": "2026-12-25",
-      "url": "https://unstop.com/hackathons/bharat-ai-launchpad-2027-national-level-ai-hackathon-k-j-somaiya-college-of-engineering-kjsce-vidyavihar-1875729",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
     },
     {
       "id": "a6c4600e3f72cb1d",
@@ -71826,30 +72150,6 @@
       "url": "https://unstop.com/hackathons/beyond-tomorrow-summit-chapter-2-datanovathon-1874525",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "6b71f6fd35eadfb7",
-      "kind": "hackathon",
-      "company": "Devfolio",
-      "title": "DevNexus Vidisha",
-      "location": "Vidisha, India",
-      "date": "30 days left",
-      "posted_at": "2026-12-25",
-      "url": "https://devnexus-3.devfolio.co",
-      "source": "devfolio",
-      "source_url": "https://devfolio.co/hackathons"
-    },
-    {
-      "id": "8511b89e52526ebd",
-      "kind": "hackathon",
-      "company": "Devfolio",
-      "title": "Hack Nexus 2027",
-      "location": "Various",
-      "date": "30 days left",
-      "posted_at": "2026-12-25",
-      "url": "https://hack-nexus.devfolio.co",
-      "source": "devfolio",
-      "source_url": "https://devfolio.co/hackathons"
     },
     {
       "id": "dbbb32e7cbd92a38",
@@ -71960,6 +72260,18 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
+      "id": "2448b189643701f6",
+      "kind": "hackathon",
+      "company": "Devfolio",
+      "title": "Health Hackathon 3.0",
+      "location": "Kothri Kalan, India",
+      "date": "34 days left",
+      "posted_at": "2026-12-25",
+      "url": "https://health-hackathon.devfolio.co",
+      "source": "devfolio",
+      "source_url": "https://devfolio.co/hackathons"
+    },
+    {
       "id": "9388c834426729e5",
       "kind": "hackathon",
       "company": "Hirext Intelligence Private Limited",
@@ -71968,6 +72280,30 @@
       "date": "34 days left",
       "posted_at": "2026-12-25",
       "url": "https://unstop.com/hackathons/hirext-dsa-dangal-24-hour-dsa-hackathon-2027-hirext-intelligence-private-limited-1874279",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "f21caf5bffa30354",
+      "kind": "hackathon",
+      "company": "Paavai Engineering College (PEC), Namakkal",
+      "title": "VibeX 2.0 – Vibe Coding Hackathon| Google Developers Group On Campus",
+      "location": "Offline",
+      "date": "34 days left",
+      "posted_at": "2026-12-25",
+      "url": "https://unstop.com/hackathons/vibex-20-gdg-on-campus-paavai-engineering-college-paavai-engineering-college-pec-namakkal-1887398",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "ca27b66998bd63bd",
+      "kind": "hackathon",
+      "company": "Army Institute of Technology (AIT), Pune",
+      "title": "INNERVE 11",
+      "location": "Hybrid",
+      "date": "35 days left",
+      "posted_at": "2026-12-25",
+      "url": "https://unstop.com/hackathons/innerve-11-army-institute-of-technology-ait-pune-1879265",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -72008,18 +72344,6 @@
       "source_url": "https://devfolio.co/hackathons"
     },
     {
-      "id": "2448b189643701f6",
-      "kind": "hackathon",
-      "company": "Devfolio",
-      "title": "Health Hackathon 3.0",
-      "location": "Kothri Kalan, India",
-      "date": "35 days left",
-      "posted_at": "2026-12-25",
-      "url": "https://health-hackathon.devfolio.co",
-      "source": "devfolio",
-      "source_url": "https://devfolio.co/hackathons"
-    },
-    {
       "id": "8fc6a055eee7c960",
       "kind": "hackathon",
       "company": "Devfolio",
@@ -72044,18 +72368,6 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "f21caf5bffa30354",
-      "kind": "hackathon",
-      "company": "Paavai Engineering College (PEC), Namakkal",
-      "title": "VibeX 2.0 – Vibe Coding Hackathon| Google Developers Group On Campus",
-      "location": "Offline",
-      "date": "35 days left",
-      "posted_at": "2026-12-25",
-      "url": "https://unstop.com/hackathons/vibex-20-gdg-on-campus-paavai-engineering-college-paavai-engineering-college-pec-namakkal-1887398",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
       "id": "047b7b0226bc38c1",
       "kind": "hackathon",
       "company": "SRM University, Ramapuram, Chennai",
@@ -72064,18 +72376,6 @@
       "date": "35 days left",
       "posted_at": "2026-12-25",
       "url": "https://unstop.com/hackathons/hackcelerate-27-national-level-24-hour-innovation-hackathon-srm-university-ramapuram-chennai-1876816",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "ca27b66998bd63bd",
-      "kind": "hackathon",
-      "company": "Army Institute of Technology (AIT), Pune",
-      "title": "INNERVE 11",
-      "location": "Hybrid",
-      "date": "36 days left",
-      "posted_at": "2026-12-25",
-      "url": "https://unstop.com/hackathons/innerve-11-army-institute-of-technology-ait-pune-1879265",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -72164,18 +72464,6 @@
       "source_url": "https://devfolio.co/hackathons"
     },
     {
-      "id": "a5285b84cca37e7f",
-      "kind": "hackathon",
-      "company": "Pillai HOC College Of Engineering & Technology (PHCET), Maharashtra",
-      "title": "HackOverflow 5.0",
-      "location": "Offline",
-      "date": "37 days left",
-      "posted_at": "2026-12-25",
-      "url": "https://unstop.com/hackathons/hackoverflow-50-pillai-hoc-college-of-engineering-technology-phcet-maharashtra-1866332",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
       "id": "dff6c8dba8558c07",
       "kind": "hackathon",
       "company": "WeCodeCoders",
@@ -72205,9 +72493,153 @@
       "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
       "title": "QuantFest",
       "location": "Online",
-      "date": "42 days left",
+      "date": "41 days left",
       "posted_at": "2026-12-25",
       "url": "https://unstop.com/hackathons/quantfest-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhubanesw-1868952",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "413531facca2bf9b",
+      "kind": "hackathon",
+      "company": "Devfolio",
+      "title": "Convergence-1.0",
+      "location": "Kalyani, India",
+      "date": "42 days left",
+      "posted_at": "2026-12-25",
+      "url": "https://convergence2027.devfolio.co",
+      "source": "devfolio",
+      "source_url": "https://devfolio.co/hackathons"
+    },
+    {
+      "id": "3b4c3539d8bab054",
+      "kind": "hackathon",
+      "company": "Devfolio",
+      "title": "Hacksprint 3.0",
+      "location": "Various",
+      "date": "42 days left",
+      "posted_at": "2026-12-25",
+      "url": "https://hacksprint-3.devfolio.co",
+      "source": "devfolio",
+      "source_url": "https://devfolio.co/hackathons"
+    },
+    {
+      "id": "f9064a68d07e43cf",
+      "kind": "hackathon",
+      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
+      "title": "Craft N Code (Andhra Pradesh)",
+      "location": "Online",
+      "date": "42 days left",
+      "posted_at": "2026-12-25",
+      "url": "https://unstop.com/hackathons/craft-n-code-andhra-pradesh-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technol-1831381",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "a7e6506f101f598f",
+      "kind": "hackathon",
+      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
+      "title": "Craft N Code (Bihar)",
+      "location": "Online",
+      "date": "42 days left",
+      "posted_at": "2026-12-25",
+      "url": "https://unstop.com/hackathons/craft-n-code-bihar-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit--1831393",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "e4bcfb7f3bf4592c",
+      "kind": "hackathon",
+      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
+      "title": "Craft N Code (Delhi)",
+      "location": "Online",
+      "date": "42 days left",
+      "posted_at": "2026-12-25",
+      "url": "https://unstop.com/hackathons/craft-n-code-delhi-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit--1746233",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "608d8c4840365587",
+      "kind": "hackathon",
+      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
+      "title": "Craft N Code (Haryana)",
+      "location": "Online",
+      "date": "42 days left",
+      "posted_at": "2026-12-25",
+      "url": "https://unstop.com/hackathons/craft-n-code-haryana-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iii-1746142",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "58f01bb0fa1093e2",
+      "kind": "hackathon",
+      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
+      "title": "Craft N Code (Jharkhand)",
+      "location": "Online",
+      "date": "42 days left",
+      "posted_at": "2026-12-25",
+      "url": "https://unstop.com/hackathons/craft-n-code-jharkhand-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-i-1831390",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "3e4ada635d63a732",
+      "kind": "hackathon",
+      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
+      "title": "Craft N Code (Madhya Pradesh)",
+      "location": "Online",
+      "date": "42 days left",
+      "posted_at": "2026-12-25",
+      "url": "https://unstop.com/hackathons/craft-n-code-madhya-pradesh-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technol-1831389",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "48f508a2a89b6056",
+      "kind": "hackathon",
+      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
+      "title": "Craft N Code (Punjab)",
+      "location": "Online",
+      "date": "42 days left",
+      "posted_at": "2026-12-25",
+      "url": "https://unstop.com/hackathons/craft-n-code-punjab-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-1831394",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "a893befbb20934fd",
+      "kind": "hackathon",
+      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
+      "title": "Craft N Code (Tamil Nadu)",
+      "location": "Online",
+      "date": "42 days left",
+      "posted_at": "2026-12-25",
+      "url": "https://unstop.com/hackathons/craft-n-code-tamil-nadu-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology--1746234",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "072041f211cf6bcd",
+      "kind": "hackathon",
+      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
+      "title": "Craft N Code (Telangana)",
+      "location": "Online",
+      "date": "42 days left",
+      "posted_at": "2026-12-25",
+      "url": "https://unstop.com/hackathons/craft-n-code-telangana-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-i-1746232",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "c53835077aae6432",
+      "kind": "hackathon",
+      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
+      "title": "Craft N Code (UP)",
+      "location": "Online",
+      "date": "42 days left",
+      "posted_at": "2026-12-25",
+      "url": "https://unstop.com/hackathons/craft-n-code-up-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhu-1730325",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -72224,30 +72656,6 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "413531facca2bf9b",
-      "kind": "hackathon",
-      "company": "Devfolio",
-      "title": "Convergence-1.0",
-      "location": "Kalyani, India",
-      "date": "43 days left",
-      "posted_at": "2026-12-25",
-      "url": "https://convergence2027.devfolio.co",
-      "source": "devfolio",
-      "source_url": "https://devfolio.co/hackathons"
-    },
-    {
-      "id": "3b4c3539d8bab054",
-      "kind": "hackathon",
-      "company": "Devfolio",
-      "title": "Hacksprint 3.0",
-      "location": "Various",
-      "date": "43 days left",
-      "posted_at": "2026-12-25",
-      "url": "https://hacksprint-3.devfolio.co",
-      "source": "devfolio",
-      "source_url": "https://devfolio.co/hackathons"
-    },
-    {
       "id": "dface47c81ecb069",
       "kind": "hackathon",
       "company": "Devfolio",
@@ -72260,122 +72668,14 @@
       "source_url": "https://devfolio.co/hackathons"
     },
     {
-      "id": "f9064a68d07e43cf",
+      "id": "e468c24ea90ea6e6",
       "kind": "hackathon",
       "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
-      "title": "Craft N Code (Andhra Pradesh)",
+      "title": "Code Kombat",
       "location": "Online",
       "date": "43 days left",
       "posted_at": "2026-12-25",
-      "url": "https://unstop.com/hackathons/craft-n-code-andhra-pradesh-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technol-1831381",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "a7e6506f101f598f",
-      "kind": "hackathon",
-      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
-      "title": "Craft N Code (Bihar)",
-      "location": "Online",
-      "date": "43 days left",
-      "posted_at": "2026-12-25",
-      "url": "https://unstop.com/hackathons/craft-n-code-bihar-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit--1831393",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "e4bcfb7f3bf4592c",
-      "kind": "hackathon",
-      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
-      "title": "Craft N Code (Delhi)",
-      "location": "Online",
-      "date": "43 days left",
-      "posted_at": "2026-12-25",
-      "url": "https://unstop.com/hackathons/craft-n-code-delhi-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit--1746233",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "608d8c4840365587",
-      "kind": "hackathon",
-      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
-      "title": "Craft N Code (Haryana)",
-      "location": "Online",
-      "date": "43 days left",
-      "posted_at": "2026-12-25",
-      "url": "https://unstop.com/hackathons/craft-n-code-haryana-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iii-1746142",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "58f01bb0fa1093e2",
-      "kind": "hackathon",
-      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
-      "title": "Craft N Code (Jharkhand)",
-      "location": "Online",
-      "date": "43 days left",
-      "posted_at": "2026-12-25",
-      "url": "https://unstop.com/hackathons/craft-n-code-jharkhand-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-i-1831390",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "3e4ada635d63a732",
-      "kind": "hackathon",
-      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
-      "title": "Craft N Code (Madhya Pradesh)",
-      "location": "Online",
-      "date": "43 days left",
-      "posted_at": "2026-12-25",
-      "url": "https://unstop.com/hackathons/craft-n-code-madhya-pradesh-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technol-1831389",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "48f508a2a89b6056",
-      "kind": "hackathon",
-      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
-      "title": "Craft N Code (Punjab)",
-      "location": "Online",
-      "date": "43 days left",
-      "posted_at": "2026-12-25",
-      "url": "https://unstop.com/hackathons/craft-n-code-punjab-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-1831394",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "a893befbb20934fd",
-      "kind": "hackathon",
-      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
-      "title": "Craft N Code (Tamil Nadu)",
-      "location": "Online",
-      "date": "43 days left",
-      "posted_at": "2026-12-25",
-      "url": "https://unstop.com/hackathons/craft-n-code-tamil-nadu-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology--1746234",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "072041f211cf6bcd",
-      "kind": "hackathon",
-      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
-      "title": "Craft N Code (Telangana)",
-      "location": "Online",
-      "date": "43 days left",
-      "posted_at": "2026-12-25",
-      "url": "https://unstop.com/hackathons/craft-n-code-telangana-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-i-1746232",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "c53835077aae6432",
-      "kind": "hackathon",
-      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
-      "title": "Craft N Code (UP)",
-      "location": "Online",
-      "date": "43 days left",
-      "posted_at": "2026-12-25",
-      "url": "https://unstop.com/hackathons/craft-n-code-up-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhu-1730325",
+      "url": "https://unstop.com/hackathons/code-kombat-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhubane-1848744",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -72392,18 +72692,6 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "e468c24ea90ea6e6",
-      "kind": "hackathon",
-      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
-      "title": "Code Kombat",
-      "location": "Online",
-      "date": "44 days left",
-      "posted_at": "2026-12-25",
-      "url": "https://unstop.com/hackathons/code-kombat-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhubane-1848744",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
       "id": "1335dd960e070384",
       "kind": "hackathon",
       "company": "ScaleFox Media Private Limited",
@@ -72414,6 +72702,18 @@
       "url": "https://unstop.com/hackathons/build2hire-build-scalefox-media-private-limited-1846985",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "12a4a4599626679c",
+      "kind": "hackathon",
+      "company": "Devfolio",
+      "title": "CODERAVE 2.0",
+      "location": "Various",
+      "date": "50 days left",
+      "posted_at": "2026-12-25",
+      "url": "https://coderave-2.devfolio.co",
+      "source": "devfolio",
+      "source_url": "https://devfolio.co/hackathons"
     },
     {
       "id": "fa3df00625e243e9",
@@ -72428,16 +72728,16 @@
       "source_url": "https://devfolio.co/hackathons"
     },
     {
-      "id": "12a4a4599626679c",
+      "id": "7ac55094292bca09",
       "kind": "hackathon",
-      "company": "Devfolio",
-      "title": "CODERAVE 2.0",
-      "location": "Various",
-      "date": "51 days left",
+      "company": "SRM Institute of Science and Technology (SRMIST), Kattankulathur, Chennai",
+      "title": "NeuraMorphix HackForge 2.0",
+      "location": "Online",
+      "date": "50 days left",
       "posted_at": "2026-12-25",
-      "url": "https://coderave-2.devfolio.co",
-      "source": "devfolio",
-      "source_url": "https://devfolio.co/hackathons"
+      "url": "https://unstop.com/hackathons/neuramorphix-hackforge-20-srm-institute-of-science-and-technology-kattankulathur-chennai-1868404",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
     },
     {
       "id": "325b96b16db7fe02",
@@ -72452,24 +72752,12 @@
       "source_url": "https://www.hackerearth.com/challenges/"
     },
     {
-      "id": "7ac55094292bca09",
-      "kind": "hackathon",
-      "company": "SRM Institute of Science and Technology (SRMIST), Kattankulathur, Chennai",
-      "title": "NeuraMorphix HackForge 2.0",
-      "location": "Online",
-      "date": "51 days left",
-      "posted_at": "2026-12-25",
-      "url": "https://unstop.com/hackathons/neuramorphix-hackforge-20-srm-institute-of-science-and-technology-kattankulathur-chennai-1868404",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
       "id": "f2a8f566ae0cca39",
       "kind": "hackathon",
       "company": "Devfolio",
       "title": "MedTech Innovators Challenge",
       "location": "Online",
-      "date": "54 days left",
+      "date": "53 days left",
       "posted_at": "2026-12-25",
       "url": "https://medtech-innovators-challenge.devfolio.co",
       "source": "devfolio",
@@ -72505,9 +72793,21 @@
       "company": "Indian Institute of Information Technology (IIIT), Bhagalpur",
       "title": "Bit By Bit | Enyugma '27-IIIT Bhagalpur",
       "location": "Offline",
-      "date": "56 days left",
+      "date": "55 days left",
       "posted_at": "2026-12-25",
       "url": "https://unstop.com/hackathons/bit-by-bit-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1884563",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "45c013f8f920bbf2",
+      "kind": "hackathon",
+      "company": "Indian Institute of Information Technology (IIIT), Bhagalpur",
+      "title": "OSINT Sprint | Enyugma '27-IIIT Bhagalpur",
+      "location": "Hybrid",
+      "date": "55 days left",
+      "posted_at": "2026-12-25",
+      "url": "https://unstop.com/hackathons/osint-sprint-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874967",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -72524,14 +72824,14 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "45c013f8f920bbf2",
+      "id": "bce174478ecbab31",
       "kind": "hackathon",
-      "company": "Indian Institute of Information Technology (IIIT), Bhagalpur",
-      "title": "OSINT Sprint | Enyugma '27-IIIT Bhagalpur",
-      "location": "Hybrid",
-      "date": "56 days left",
+      "company": "ACM NIT Surat",
+      "title": "DotSlash 10.0 – Beyond the Binary",
+      "location": "Offline",
+      "date": "57 days left",
       "posted_at": "2026-12-25",
-      "url": "https://unstop.com/hackathons/osint-sprint-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874967",
+      "url": "https://unstop.com/hackathons/dotslash-100-beyond-the-binary-acm-nit-surat-1873255",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -72544,18 +72844,6 @@
       "date": "57 days left",
       "posted_at": "2026-12-25",
       "url": "https://unstop.com/hackathons/codestorm-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874969",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "bce174478ecbab31",
-      "kind": "hackathon",
-      "company": "ACM NIT Surat",
-      "title": "DotSlash 10.0 – Beyond the Binary",
-      "location": "Offline",
-      "date": "58 days left",
-      "posted_at": "2026-12-25",
-      "url": "https://unstop.com/hackathons/dotslash-100-beyond-the-binary-acm-nit-surat-1873255",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -72656,12 +72944,24 @@
       "source_url": "https://devfolio.co/hackathons"
     },
     {
+      "id": "1255d17149e0acfb",
+      "kind": "hackathon",
+      "company": "SSOJET",
+      "title": "SSOJet Hackathon India 2027: Build a B2B SaaS App",
+      "location": "Online",
+      "date": "65 days left",
+      "posted_at": "2026-12-25",
+      "url": "https://unstop.com/hackathons/ssojet-hackathon-india-2027-build-a-b2b-saas-app-ssojet-1889873",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
       "id": "620d14701ea8dc83",
       "kind": "hackathon",
       "company": "Technocrats Institute Of Technology & Science",
       "title": "Technocrats Innovation Challenge 2k27",
       "location": "Offline",
-      "date": "70 days left",
+      "date": "69 days left",
       "posted_at": "2026-12-25",
       "url": "https://unstop.com/hackathons/technocrats-innovation-challenge-2k27-technocrats-institute-of-technology-science-1851454",
       "source": "unstop",
@@ -72709,7 +73009,7 @@
       "company": "Devfolio",
       "title": "Binary v3",
       "location": "Kalyani, India",
-      "date": "79 days left",
+      "date": "78 days left",
       "posted_at": "2026-12-25",
       "url": "https://binary-v3.devfolio.co",
       "source": "devfolio",
@@ -72721,7 +73021,7 @@
       "company": "Devfolio",
       "title": "DevsHouse'27",
       "location": "Chennai, India",
-      "date": "86 days left",
+      "date": "85 days left",
       "posted_at": "2026-12-25",
       "url": "https://devshouse27.devfolio.co",
       "source": "devfolio",
@@ -72733,7 +73033,7 @@
       "company": "Next Bharat Ventures",
       "title": "Build Your Bharat",
       "location": "Online",
-      "date": "89 days left",
+      "date": "88 days left",
       "posted_at": "2026-12-25",
       "url": "https://unstop.com/hackathons/build-your-bharat-hackathon-next-bharat-ventures-1853486",
       "source": "unstop",
@@ -72752,6 +73052,18 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
+      "id": "480a3f027a92eda4",
+      "kind": "hackathon",
+      "company": "Devfolio",
+      "title": "EDUC-A-THON '27",
+      "location": "Kolkata, India",
+      "date": "92 days left",
+      "posted_at": "2026-12-25",
+      "url": "https://educathon.devfolio.co",
+      "source": "devfolio",
+      "source_url": "https://devfolio.co/hackathons"
+    },
+    {
       "id": "a3d7852d80e2344e",
       "kind": "hackathon",
       "company": "Devfolio",
@@ -72760,18 +73072,6 @@
       "date": "92 days left",
       "posted_at": "2026-12-25",
       "url": "https://hacktonix-27.devfolio.co",
-      "source": "devfolio",
-      "source_url": "https://devfolio.co/hackathons"
-    },
-    {
-      "id": "480a3f027a92eda4",
-      "kind": "hackathon",
-      "company": "Devfolio",
-      "title": "EDUC-A-THON '27",
-      "location": "Kolkata, India",
-      "date": "93 days left",
-      "posted_at": "2026-12-25",
-      "url": "https://educathon.devfolio.co",
       "source": "devfolio",
       "source_url": "https://devfolio.co/hackathons"
     },
