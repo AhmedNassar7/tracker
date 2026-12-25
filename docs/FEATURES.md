@@ -100,7 +100,7 @@ flowchart LR
 
 ## Cover letter builder (site, `/toolkit/cover-letter`)
 
-**Purpose:** Turn your profile + one job description into a structured cover-letter *draft* — templated and editable, never a finished ghostwritten letter. Free, offline, no AI (APPLICANT-TOOLKIT-PLAN.md Phase 4a).
+**Purpose:** Turn your profile + one job description into a structured cover-letter *draft* — templated and editable, never a finished ghostwritten letter. Free and offline by default (APPLICANT-TOOLKIT-PLAN.md Phase 4a), with an optional AI polish on the user's own key (4b).
 
 **Where it lives:** [site/src/lib/coverLetter.ts](../site/src/lib/coverLetter.ts)
 - `buildCoverLetter(input, profile)` merges the role (company, title), the JD's tech tags also on your profile (`analyzeKeywordGap(jd, profile).present`), your latest experience entry + a bullet from it, your derived years-of-experience, and your own "why this company" text into `{ greeting, paragraphs, signoff, signature, placeholders }`; `coverLetterToText` / `coverLetterToMarkdown` serialize it.
@@ -114,7 +114,15 @@ flowchart LR
 - `[bracketed]` prompts show a "N placeholders to fill" line.
 - Export: **Copy text**, **Download PDF** (opens the browser print dialog → *Save as PDF*; `document.title` seeds the filename as `Cover letter — {company}`), **Save to application** (writes `TrackedApplication.coverLetterUsed`).
 
-**No fabrication:** the engine only substitutes values the user typed (profile fields, the role, the "why" text). Anything it can't fill — a metric, a specific reason, a referrer's name — stays a visible `[bracket]`, counted in the "placeholders to fill" hint. Nothing is sent anywhere.
+**No fabrication:** the engine only substitutes values the user typed (profile fields, the role, the "why" text). Anything it can't fill — a metric, a specific reason, a referrer's name — stays a visible `[bracket]`, counted in the "placeholders to fill" hint. Nothing is sent anywhere unless the user runs the AI polish below.
+
+**Polish with AI (optional, `lib/aiPolish.ts` + `AiPolish.tsx`):**
+- Bring-your-own-key: the browser calls Anthropic, OpenAI, Gemini or a local Ollama directly. No provider is preselected and the model name is editable (names retire).
+- Sent: the letter's paragraphs and the pasted JD, only on click. Not sent: greeting and signature (name, email, phone).
+- The key stays in `sessionStorage` unless "Remember on this device" is ticked (`localStorage`). It is cleared when the provider changes, and never put in a URL, an analytics event or an export.
+- Suggestions appear as a word diff, accepted one paragraph at a time. A rewrite is keyed by its original paragraph, so editing an input drops the stale rewrite.
+- The prompt forbids new facts; `rewriteWarnings` also flags any number that isn't in the draft and any `[placeholder]` that disappeared.
+- Gemini shows a warning: its free-tier terms allow human review and say not to submit personal information, and require the paid tier for apps offered in the EEA, UK and Switzerland (checked 2026-12-25).
 
 ## Dead-link detection and archiving
 

@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
+import AiPolish from "./AiPolish";
 import { BASE_URL } from "../lib/basePath";
 import {
   buildCoverLetter,
@@ -19,7 +20,8 @@ import { trackEvent } from "../lib/analytics";
 // generated from your résumé (profile) + the pasted JD, with template / tone /
 // length auto-picked from what the profile actually carries. Every control is
 // visible to override; anything the tool can't fill from your inputs stays a
-// visible [bracket]. No network, no AI.
+// visible [bracket]. No network, no AI — except the optional, bring-your-own-key
+// AiPolish panel (Phase 4b), whose accepted rewrites are layered on top here.
 
 function printLetter(text: string, docTitle: string) {
   const w = window.open("", "_blank", "width=800,height=900");
@@ -68,6 +70,9 @@ export default function CoverLetterBuilder() {
   const [tplOverride, setTplOverride] = useState<Template | null>(null);
   const [toneOverride, setToneOverride] = useState<Tone | null>(null);
   const [lenOverride, setLenOverride] = useState<Length | null>(null);
+  // template paragraph → accepted AI rewrite. Keyed by the exact original text,
+  // so changing an input that regenerates a paragraph drops its old rewrite.
+  const [rewrites, setRewrites] = useState<Record<string, string>>({});
   const [flash, setFlash] = useState("");
 
   useEffect(() => {
@@ -100,7 +105,7 @@ export default function CoverLetterBuilder() {
   const length = lenOverride ?? rec.length;
   const overridden = tplOverride !== null || toneOverride !== null || lenOverride !== null;
 
-  const letter = useMemo(
+  const draft = useMemo(
     () =>
       buildCoverLetter(
         { company, title, matchedSkills, whyCompany, referralName, template, tone, length },
@@ -108,6 +113,12 @@ export default function CoverLetterBuilder() {
       ),
     [company, title, matchedSkills, whyCompany, referralName, template, tone, length, p],
   );
+
+  const letter = useMemo(() => {
+    const paragraphs = draft.paragraphs.map((para) => rewrites[para] ?? para);
+    const placeholders = Array.from(new Set(paragraphs.join("\n\n").match(/\[[^\]]+\]/g) ?? []));
+    return { ...draft, paragraphs, placeholders };
+  }, [draft, rewrites]);
 
   const text = coverLetterToText(letter);
   const docTitle = `Cover letter${company.trim() ? ` — ${company.trim()}` : ""}`;
@@ -311,6 +322,8 @@ export default function CoverLetterBuilder() {
         <p className="text-xs text-slate-400">
           Download PDF opens your browser's print dialog — choose <em>Save as PDF</em>.
         </p>
+
+        <AiPolish paragraphs={draft.paragraphs} jd={jd} accepted={rewrites} onAcceptedChange={setRewrites} />
 
         {letter.placeholders.length > 0 && (
           <p className="text-xs text-amber-700 dark:text-amber-300">

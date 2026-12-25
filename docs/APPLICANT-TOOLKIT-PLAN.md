@@ -256,7 +256,7 @@ keep. Ours: subscribe with an RSS reader (zero identity) or opt into on-device p
 > dialog → *Save as PDF*, filename seeded from `document.title`) + **Save to application**
 > (`TrackedApplication.coverLetterUsed`). The "impact" opener and the fit paragraph pull
 > different bullets so no line repeats. Every merged value comes from the profile or the
-> user's own inputs — nothing invented. **4b (BYO-key AI polish) is still open.**
+> user's own inputs — nothing invented. **4b shipped 2026-12-25** (see below).
 
 **4a — Template engine (free, offline, the default).**
 Pick a tracked application or paste a JD URL → the tool pulls `company`, `title`, top
@@ -269,7 +269,10 @@ company" free-text box into a structured letter:
 - Placeholder highlighting for anything unfilled ("`[a metric]`"), counted in a "N placeholders to fill" line.
 - Output: **Copy text**, **Download PDF** (browser print dialog → *Save as PDF*; no layout engine, no dependency), and **"save to this application"** (stored on the `TrackedApplication`).
 
-**4b — "Polish with AI" (optional, BYO-key).**
+**4b — "Polish with AI" (optional, BYO-key).** ✅ *Shipped 2026-12-25* — `lib/aiPolish.ts` +
+`AiPolish.tsx`. One change from the plan below: **Gemini is not the default.** Google's
+free-tier terms now say not to submit personal information, and require the paid tier in the
+EEA/UK/Switzerland, so the user picks a provider and Gemini carries a warning.
 If the user has set a key in `aiKey.ts`, a button sends *the draft + the JD* to their provider
 and returns a rewrite shown in a **diff view** — the user accepts hunks, nothing auto-replaces.
 Show an estimated token cost before sending. Falls back silently to 4a when no key is set.
