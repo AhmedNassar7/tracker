@@ -1,3 +1,4 @@
+import http.client
 import contextlib
 import importlib.util
 import io
@@ -92,6 +93,11 @@ def main():
             "fetch_with_retry retries transient URLError and recovers",
             status == 200 and body == b"recovered" and call_count["n"] == 3,
         ))
+
+    dropped = [http.client.IncompleteRead(b"par"), ConnectionResetError("reset"), _FakeResponse(200, b"whole")]
+    with patch("urllib.request.urlopen", side_effect=dropped), patch("time.sleep", return_value=None):
+        _status, body = net.fetch_with_retry(object(), timeout=5, retries=2)
+        run("fetch_with_retry retries a download dropped midway", lambda: check("dropped download", body == b"whole"))
 
     with patch("urllib.request.urlopen", side_effect=urllib.error.URLError("timed out")), patch("time.sleep", return_value=None):
         try:

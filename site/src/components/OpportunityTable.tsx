@@ -4,6 +4,7 @@ import Flag from "./Flag";
 import { BASE_URL } from "../lib/basePath";
 import { trackEvent } from "../lib/analytics";
 import { formatAge, formatLevel, formatRelativeTime, formatSalaryShort, prettifyCompany } from "../lib/labels";
+import { deadlineUrgency } from "../lib/deadline";
 import { countryForItem } from "../lib/geo";
 import type { JobMatch } from "../lib/profileMatch";
 import type { SiteIndexEntry } from "../lib/types";
@@ -110,6 +111,22 @@ function MatchChips({ m }: { m: JobMatch }) {
         </span>
       )}
     </div>
+  );
+}
+
+// E4 — highlight a hackathon/event that is about to close. The text itself
+// says how long is left, so the colour is never the only signal.
+function AgeCell({ item }: { item: SiteIndexEntry }) {
+  const urgency = deadlineUrgency(item);
+  if (!urgency) return <>{formatAge(item.age)}</>;
+  const tone =
+    urgency === "last-day"
+      ? "bg-rose-50 text-rose-700 dark:bg-rose-950 dark:text-rose-300"
+      : "bg-amber-100 text-amber-800 dark:bg-amber-900 dark:text-amber-200";
+  return (
+    <span className={`whitespace-nowrap rounded-full px-2 py-0.5 text-xs font-semibold ${tone}`}>
+      {formatAge(item.age)}
+    </span>
   );
 }
 
@@ -325,7 +342,7 @@ export default function OpportunityTable({
                 </td>
               )}
               <td className="px-3 py-2 text-slate-500 dark:text-slate-400"><LocationCell item={item} /></td>
-              <td className="px-3 py-2 text-slate-500 dark:text-slate-400">{formatAge(item.age)}</td>
+              <td className="px-3 py-2 text-slate-500 dark:text-slate-400"><AgeCell item={item} /></td>
             </tr>
             );
           })}

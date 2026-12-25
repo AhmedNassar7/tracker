@@ -57,8 +57,10 @@ from patterns import (
 )
 from simplify_jobs_parser import format_location_display
 from company_names import prettify_company_name
-from public_outputs import write_public_outputs
+from public_outputs import PUBLIC_ENTRY_SCHEMA, write_public_outputs
+from schema_validator import validate_records
 from net import check_url_alive, fetch_with_retry, run_and_collect
+from source_health import SourceHealth
 
 
 ROOT = Path(__file__).parent.parent
@@ -72,6 +74,13 @@ TODAY = datetime.datetime.now(datetime.UTC).strftime("%Y-%m-%d")
 LEVEL_PATTERNS = PUBLIC_LEVEL_PATTERNS
 SOFTWARE_ROLE_TYPES = PUBLIC_SOFTWARE_ROLE_TYPES
 NON_SOFTWARE_TITLE_PATTERNS = PUBLIC_NON_SOFTWARE_TITLE_PATTERNS
+
+SOURCE_HEALTH_PATH = DATA_OUT / "source-health.json"
+
+# Job-board fetchers report a failed fetch here, keyed by the `source_url` their
+# rows carry (unique per board), so main() can keep that board's last-known rows
+# instead of publishing the outage as "every job closed". See source_health.py.
+HEALTH = SourceHealth("public")
 
 
 def log_info(msg):
@@ -270,6 +279,7 @@ def fetch_greenhouse_board_jobs(board_token, company_name):
         payload = fetch_json(api_url)
     except Exception as exc:
         log_warn(f"Greenhouse fetch failed for {board_token}: {exc}")
+        HEALTH.record_failure(api_url, exc)
         return []
 
     jobs = []
@@ -308,6 +318,7 @@ def fetch_lever_jobs(company_slug, company_name):
         payload = fetch_json(api_url)
     except Exception as exc:
         log_warn(f"Lever fetch failed for {company_slug}: {exc}")
+        HEALTH.record_failure(api_url, exc)
         return []
 
     jobs = []
@@ -356,6 +367,7 @@ def fetch_ashby_board_jobs(board_token, company_name):
         payload = fetch_json(api_url)
     except Exception as exc:
         log_warn(f"Ashby fetch failed for {board_token}: {exc}")
+        HEALTH.record_failure(api_url, exc)
         return []
 
     jobs = []
@@ -446,6 +458,7 @@ def fetch_pinpoint_jobs(host, company_name):
         payload = fetch_json(api_url)
     except Exception as exc:
         log_warn(f"Pinpoint fetch failed for {host}: {exc}")
+        HEALTH.record_failure(api_url, exc)
         return []
 
     postings = payload if isinstance(payload, list) else (payload.get("data") or payload.get("postings") or [])
@@ -528,6 +541,7 @@ def fetch_workable_jobs(account_token, company_name):
         payload = fetch_json(api_url)
     except Exception as exc:
         log_warn(f"Workable fetch failed for {account_token}: {exc}")
+        HEALTH.record_failure(api_url, exc)
         return []
 
     board_name = payload.get("name") if isinstance(payload, dict) else None
@@ -608,6 +622,7 @@ def fetch_recruitee_jobs(slug, company_name):
         payload = fetch_json(api_url)
     except Exception as exc:
         log_warn(f"Recruitee fetch failed for {slug}: {exc}")
+        HEALTH.record_failure(f"https://{slug}.recruitee.com/", exc)
         return []
 
     jobs = []
@@ -689,6 +704,7 @@ def fetch_bamboohr_jobs(token, company_name):
         payload = fetch_json(list_url)
     except Exception as exc:
         log_warn(f"BambooHR fetch failed for {token}: {exc}")
+        HEALTH.record_failure(list_url, exc)
         return []
 
     jobs = []
@@ -763,6 +779,7 @@ def fetch_freshteam_jobs(slug, company_name):
         page = fetch_url(list_url)
     except Exception as exc:
         log_warn(f"Freshteam fetch failed for {slug}: {exc}")
+        HEALTH.record_failure(list_url, exc)
         return []
 
     jobs = []
@@ -860,6 +877,7 @@ def fetch_teamtailor_jobs(host, company_name):
         payload = fetch_json(api_url)
     except Exception as exc:
         log_warn(f"Teamtailor fetch failed for {host}: {exc}")
+        HEALTH.record_failure(api_url, exc)
         return []
 
     board_name = clean_text(payload.get("title") or "") if isinstance(payload, dict) else ""
@@ -951,6 +969,7 @@ def fetch_recruitera_jobs(slug, company_name):
             payload = fetch_json(list_url + (f"?cursor={quote(cursor)}" if cursor else ""))
         except Exception as exc:
             log_warn(f"Recruitera fetch failed for {slug}: {exc}")
+            HEALTH.record_failure(f"https://app.recruitera.ai/careers/{slug}/", exc)
             break
         if not isinstance(payload, dict):
             break
@@ -1058,6 +1077,7 @@ def fetch_jibe_jobs(host):
             # Skip it rather than abandon every later page; only a run of
             # consecutive failures means the host is really down.
             log_warn(f"Jibe fetch failed for {host} (page {page}): {exc}")
+            HEALTH.record_failure(f"https://{host}/jobs", exc)
             failed_pages.append(page)
             consecutive_failures += 1
             if consecutive_failures >= JIBE_MAX_CONSECUTIVE_FAILURES:
@@ -1117,8 +1137,35 @@ def fetch_jibe_jobs(host):
     return jobs
 
 
-def _fetch_workday_board(host, site, company_name, search_text):
-    return fetch_workday_jobs(host, site, company_name, search_text=search_text)
+def _workday_api_url(host, site):
+    return f"https://{host}/wday/cxs/{host.split('.')[0]}/{site}/jobs"
+
+
+def _poll_workday_boards(boards, previous_failures):
+    """Poll `(host, site, company, search_text)` boards one after another.
+
+    Boards that failed last run go first, longest-failing first, so throttling
+    or the time budget can't starve the same tenants every run. After those,
+    the short plain walks run before the deep search walks.
+    """
+    def order(board):
+        host, site, _company, search_text = board
+        entry = previous_failures.get(_workday_api_url(host, site)) or {}
+        return (entry.get("failing_since") or "9999", bool(search_text), host, site)
+
+    rows = []
+    deadline = time.monotonic() + WORKDAY_TIME_BUDGET_SECONDS
+    for host, site, company, search_text in sorted(boards, key=order):
+        if time.monotonic() > deadline:
+            log_warn(f"Workday time budget used up, skipping {host}/{site} this run")
+            HEALTH.record_failure(_workday_api_url(host, site), "skipped: Workday time budget used up")
+            continue
+        try:
+            rows.extend(fetch_workday_jobs(host, site, company, search_text=search_text))
+        except Exception as exc:
+            log_warn(f"Workday poll failed for {host}/{site}: {exc}")
+            HEALTH.record_failure(_workday_api_url(host, site), exc)
+    return rows
 
 
 def fetch_smartrecruiters_jobs(company_slug, company_name):
@@ -1127,6 +1174,7 @@ def fetch_smartrecruiters_jobs(company_slug, company_name):
         payload = fetch_json(api_url)
     except Exception as exc:
         log_warn(f"SmartRecruiters fetch failed for {company_slug}: {exc}")
+        HEALTH.record_failure(api_url, exc)
         return []
 
     jobs = []
@@ -1189,12 +1237,18 @@ WORKDAY_LOCATION_COUNT_RE = re.compile(r"^\d+\s+locations?$", re.I)
 # tenant too big for the default walk: the newest 100 rows of an unfiltered
 # board can be under a day of postings (Hitachi's group-wide tenant has 2,000+
 # open), so a role posted last week is never seen. With a search term the walk
-# narrows server-side and goes deeper — up to the whole result set. Workday
-# 429s a fast sequential walk (seen live after ~15 back-to-back pages, and
-# again when the per-job location lookups ran unpaced between pages), so every
-# request of a deep walk is paced; at 1s a 960-row walk ran clean.
+# narrows server-side and goes deeper — up to the whole result set.
 WORKDAY_SEARCH_MAX_PAGES = 60
-WORKDAY_SEARCH_PAGE_DELAY_SECONDS = 1.0
+
+# Workday's throttle spans tenants, and only about 1 request/second was seen to
+# run clean. Polling boards in parallel got most tenants 429'd on most runs
+# (Dec 2026: Cisco, PayPal, Visa, … at zero rows in ~3 of every 4 runs), so all
+# Workday requests go out one at a time at that pace. The time budget keeps the
+# job well inside its 25-minute limit; boards it doesn't reach keep their
+# last-known rows and go first next run (see _poll_workday_boards).
+WORKDAY_REQUEST_DELAY_SECONDS = 1.0
+WORKDAY_TIME_BUDGET_SECONDS = 600
+WORKDAY_MAX_LOOKUP_FAILURES = 2  # consecutive, per board
 
 
 def fetch_workday_job_locations(host, tenant, site, external_path):
@@ -1202,14 +1256,15 @@ def fetch_workday_job_locations(host, tenant, site, external_path):
     "2 Locations" for a multi-location posting — the actual location names
     live behind a separate per-job detail call. Only worth making for
     postings that hit that bare-count case (most postings are single-location
-    and already have a real name from the listing).
+    and already have a real name from the listing). None means the lookup
+    itself failed, as opposed to a posting with no locations.
     """
     detail_url = f"https://{host}/wday/cxs/{tenant}/{site}{external_path}"
     try:
         detail = fetch_json(detail_url)
     except Exception as exc:
         log_warn(f"Workday location detail fetch failed for {external_path}: {exc}")
-        return []
+        return None
 
     info = detail.get("jobPostingInfo") or {}
     locations = []
@@ -1229,32 +1284,26 @@ def fetch_workday_jobs(host, site, company_name, max_pages=5, max_location_looku
     rather than one big page like the other board fetchers use.
 
     `search_text` (from a hand-seeded config line's 4th field) filters
-    server-side and switches to a deeper, paced walk — see
-    WORKDAY_SEARCH_MAX_PAGES.
+    server-side and switches to a deeper walk — see
+    WORKDAY_SEARCH_MAX_PAGES. Every request is paced; see
+    WORKDAY_REQUEST_DELAY_SECONDS.
     """
     tenant = host.split(".")[0]
-    api_url = f"https://{host}/wday/cxs/{tenant}/{site}/jobs"
+    api_url = _workday_api_url(host, site)
     page_size = 20
-    location_lookups = 0
+    location_lookups = lookup_failures = 0
     if search_text:
         max_pages = max(max_pages, WORKDAY_SEARCH_MAX_PAGES)
 
     jobs = []
-    def pace():
-        if search_text:
-            time.sleep(WORKDAY_SEARCH_PAGE_DELAY_SECONDS)
-
     for page in range(max_pages):
-        if page:
-            pace()
+        time.sleep(WORKDAY_REQUEST_DELAY_SECONDS)
         payload = {"appliedFacets": {}, "limit": page_size, "offset": page * page_size, "searchText": search_text}
         try:
             result = fetch_json_post(api_url, payload)
         except Exception as exc:
-            if page == 0:
-                log_warn(f"Workday fetch failed for {host}/{site}: {exc}")
-            elif search_text:
-                log_warn(f"Workday {host}/{site} search {search_text!r} stopped at page {page}: {exc}")
+            log_warn(f"Workday {host}/{site} (search {search_text!r}) stopped at page {page}: {exc}")
+            HEALTH.record_failure(api_url, exc)
             break
 
         postings = result.get("jobPostings", [])
@@ -1270,10 +1319,15 @@ def fetch_workday_jobs(host, site, company_name, max_pages=5, max_location_looku
             url = f"https://{host}/{site}{external_path}"
 
             location_details = []
-            if WORKDAY_LOCATION_COUNT_RE.match(location) and location_lookups < max_location_lookups:
+            # Workday throttles these detail calls harder than the listing
+            # (seen live: every lookup 429'd while every page succeeded), so
+            # stop asking once it's refusing rather than burn the time budget.
+            if (WORKDAY_LOCATION_COUNT_RE.match(location) and location_lookups < max_location_lookups
+                    and lookup_failures < WORKDAY_MAX_LOOKUP_FAILURES):
                 location_lookups += 1
-                pace()
+                time.sleep(WORKDAY_REQUEST_DELAY_SECONDS)
                 location_details = fetch_workday_job_locations(host, tenant, site, external_path)
+                lookup_failures = lookup_failures + 1 if location_details is None else 0
             display_location = format_location_display(location, location_details) if location_details else location
 
             jobs.append(
@@ -1964,6 +2018,37 @@ def dedupe(rows):
     return out
 
 
+def _advance_age(row, days):
+    """Age a carried row: recompute from posted_at, or for a source that only
+    gives a relative age (Workday) add the days since that age was written."""
+    if row.get("posted_at"):
+        return format_age_from_date(row["posted_at"])
+    match = re.match(r"^(\d+)d$", row.get("date") or "")
+    return f"{int(match.group(1)) + days}d" if match else row.get("date") or ""
+
+
+def carry_forward_failed_boards(rows):
+    """Last run's jobs for every board that couldn't be fetched this run. Jobs
+    only: a hackathon's stored "N days left" would go stale."""
+    try:
+        previous = json.loads((DATA_OUT / "public-opportunities.json").read_text(encoding="utf-8"))
+        days = (datetime.date.fromisoformat(NOW_ISO[:10])
+                - datetime.date.fromisoformat(previous["generated_at"][:10])).days
+        jobs = previous["jobs"]
+    except Exception as exc:
+        log_warn(f"No previous public jobs to fall back on: {exc}")
+        jobs, days = [], 0
+    kept = HEALTH.carry_forward(
+        # Re-apply today's rules, so a filter or schema change isn't undone
+        # (or the run aborted) by a row written under the old ones.
+        [row for row in jobs if is_software_job(row.get("title"))
+         and not validate_records([row], PUBLIC_ENTRY_SCHEMA, label="carried")],
+        {row.get("id") for row in rows},
+        key_field="source_url", path=SOURCE_HEALTH_PATH, now_iso=NOW_ISO, log_warn=log_warn,
+    )
+    return [{**row, "date": _advance_age(row, max(days, 0))} for row in kept]
+
+
 def write_outputs(rows):
     write_public_outputs(
         rows,
@@ -2029,9 +2114,8 @@ def main():
     # Greenhouse/Lever/Ashby/SmartRecruiters each serve *every* company from
     # one shared API host, so a wide-open worker count risks tripping that
     # host's rate limiting; keep those bursts modest (fetch_with_retry still
-    # backs off and retries a 429 if one slips through). Workday is the
-    # exception — each company gets its own subdomain, so there's no shared
-    # host to be polite to and the higher default concurrency is fine.
+    # backs off and retries a 429 if one slips through). Workday is stricter
+    # still and is polled one request at a time — see _poll_workday_boards.
     SHARED_HOST_WORKERS = 5
 
     rows.extend(_run_concurrently(
@@ -2056,25 +2140,15 @@ def main():
         max_workers=SHARED_HOST_WORKERS,
     ))
 
-    # Plain boards (newest-100 walk) in parallel as before. Search-text boards
-    # are long paced walks (~40-50 pages each); run them one after another
-    # afterwards, since Workday's throttle was observed to span tenants — three
-    # 1s-paced walks at once is 3 req/s, and only 1 req/s was seen to run clean.
-    rows.extend(_run_concurrently(
-        _fetch_workday_board,
-        [(host, site, company, "") for (host, site), company in sorted(workday.items())
-         if (host, site) not in workday_search],
+    rows.extend(_poll_workday_boards(
+        [(host, site, company, workday_search.get((host, site), "")) for (host, site), company in workday.items()],
+        HEALTH.previous_failures(SOURCE_HEALTH_PATH),
     ))
-    for (host, site), search_text in sorted(workday_search.items()):
-        try:
-            rows.extend(fetch_workday_jobs(host, site, workday[(host, site)], search_text=search_text))
-        except Exception as exc:
-            log_warn(f"Workday deep walk failed for {host}/{site}: {exc}")
     if workday:
         log_info(f"Fetched Workday postings from {len(workday)} discovered host(s)")
 
     # PinpointHQ (config only — no auto-discovery). Each company is its own
-    # host, so no shared-host worker cap needed (same as Workday).
+    # host, so no shared-host worker cap needed.
     if extra_boards["pinpoint"]:
         log_info(f"Loaded {len(extra_boards['pinpoint'])} PinpointHQ boards from config")
         rows.extend(_run_concurrently(
@@ -2093,7 +2167,7 @@ def main():
         ))
 
     # Recruitee (config only). Each account is its own <slug>.recruitee.com
-    # subdomain, so no shared-host cap needed (same as Workday/PinpointHQ).
+    # subdomain, so no shared-host cap needed (same as PinpointHQ).
     if extra_boards["recruitee"]:
         log_info(f"Loaded {len(extra_boards['recruitee'])} Recruitee boards from config")
         rows.extend(_run_concurrently(
@@ -2102,7 +2176,7 @@ def main():
         ))
 
     # BambooHR (config only). Each account is its own <token>.bamboohr.com
-    # subdomain, so no shared-host cap needed — same as Workday/PinpointHQ/Recruitee.
+    # subdomain, so no shared-host cap needed — same as PinpointHQ/Recruitee.
     if extra_boards["bamboohr"]:
         log_info(f"Loaded {len(extra_boards['bamboohr'])} BambooHR boards from config")
         rows.extend(_run_concurrently(
@@ -2111,7 +2185,7 @@ def main():
         ))
 
     # Freshteam (config only). Each account is its own <slug>.freshteam.com
-    # subdomain, so no shared-host cap needed — same as Workday/PinpointHQ/Recruitee.
+    # subdomain, so no shared-host cap needed — same as PinpointHQ/Recruitee.
     if extra_boards["freshteam"]:
         log_info(f"Loaded {len(extra_boards['freshteam'])} Freshteam boards from config")
         rows.extend(_run_concurrently(
@@ -2120,7 +2194,7 @@ def main():
         ))
 
     # Teamtailor (config only). Each account is its own host (subdomain or
-    # custom domain), so no shared-host cap needed — same as Workday/PinpointHQ.
+    # custom domain), so no shared-host cap needed — same as PinpointHQ.
     if extra_boards["teamtailor"]:
         log_info(f"Loaded {len(extra_boards['teamtailor'])} Teamtailor boards from config")
         rows.extend(_run_concurrently(
@@ -2145,6 +2219,7 @@ def main():
         log_info(f"Loaded {len(extra_boards['jibe'])} Jibe boards from config")
         rows.extend(_run_concurrently(fetch_jibe_jobs, [(host,) for host in extra_boards["jibe"]]))
 
+    rows.extend(carry_forward_failed_boards(rows))
     rows = dedupe(rows)
     write_outputs(rows)
 

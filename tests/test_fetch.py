@@ -1,5 +1,6 @@
 import importlib.util
 import json
+import re
 import tempfile
 import io
 import contextlib
@@ -1183,6 +1184,41 @@ def main():
             and active_payload["jobs"][0]["id"] == existing_row["id"]
             and archive_payload["total"] == 0,
         ))
+
+    # A source that couldn't be fetched must not have its postings archived as
+    # closed (an API outage did exactly that to 556 Capgemini roles).
+    with tempfile.TemporaryDirectory() as tmp:
+        data_out = Path(tmp)
+        other_row = {**existing_row, "id": "other", "url": "https://example.com/other", "source": "healthy_source"}
+        (data_out / "jobs-global.json").write_text(json.dumps({"generated_at": "2026-01-01T00:00:00Z", "total": 2, "jobs": [existing_row, other_row]}), encoding="utf-8")
+        (data_out / "jobs-global-archive.json").write_text(json.dumps({"generated_at": "2026-01-01T00:00:00Z", "total": 0, "jobs": []}), encoding="utf-8")
+        with patch.object(fetch, "DATA_OUT", data_out), patch.object(fetch, "NOW_ISO", "2026-01-02T00:00:00Z"), \
+                patch.object(fetch, "HEALTH", fetch.SourceHealth("curated")) as health, \
+                patch.object(fetch, "check_url_alive", return_value=True), patch.object(fetch, "log_warn"):
+            health.record_failure(existing_row["source"], "timed out")
+            fetch.write_outputs([])
+        active_payload = json.loads((data_out / "jobs-global.json").read_text(encoding="utf-8"))
+        archive_payload = json.loads((data_out / "jobs-global-archive.json").read_text(encoding="utf-8"))
+        stats_payload = json.loads((data_out / "stats.json").read_text(encoding="utf-8"))
+        run("a failed source keeps its postings while a healthy source's missing one is archived", lambda: check(
+            "failed source kept",
+            [r["id"] for r in active_payload["jobs"]] == [existing_row["id"]]
+            and [r["id"] for r in archive_payload["jobs"]] == ["other"]
+            and stats_payload["total"] == 1,
+        ))
+
+    # Every fetcher, run against a dead network, must report itself failed.
+    with patch.object(fetch, "HEALTH", fetch.SourceHealth("curated")) as health, \
+            patch.object(fetch, "fetch_with_retry", side_effect=urllib.error.URLError("down")), \
+            patch("urllib.request.OpenerDirector.open", side_effect=urllib.error.URLError("down")), \
+            patch.object(fetch, "log_warn"), patch.object(fetch, "log_error"), patch.object(fetch, "log_info"):
+        for name in fetch.SOURCE_FETCHER_NAMES:
+            fetch._call_fetcher_by_name(name)
+        reported = set(health.failed)
+    expected = {fetch._FETCHER_SOURCE_IDS.get(n, n.removeprefix("fetch_")) for n in fetch.SOURCE_FETCHER_NAMES}
+    run("every curated fetcher reports a failed fetch", lambda: check("fetchers report", reported == expected, str(expected - reported)))
+    known_ids = set(re.findall(r'"([a-z0-9_]+)"', Path(fetch.__file__).read_text(encoding="utf-8")))
+    run("each fetcher's reported id is a source id its rows use", lambda: check("ids known", expected <= known_ids, str(expected - known_ids)))
 
     # Sourced from fetch.SOURCE_FETCHER_NAMES itself (rather than a second
     # hardcoded copy here) so this check can't silently drift out of sync

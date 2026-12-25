@@ -37,6 +37,7 @@ def main():
     mod.log_info = lambda *_args, **_kwargs: None
     mod.log_warn = lambda *_args, **_kwargs: None
     mod.log_error = lambda *_args, **_kwargs: None
+    mod.WORKDAY_REQUEST_DELAY_SECONDS = 0
 
     total = 0
 
@@ -960,8 +961,7 @@ def main():
             for j in range(20)
         ]}
     wd_search_pages = [wd_full_page(i) for i in range(7)] + [{"jobPostings": []}]
-    with patch.object(mod, "fetch_json_post", side_effect=wd_search_pages) as wd_search_mock, \
-            patch.object(mod, "WORKDAY_SEARCH_PAGE_DELAY_SECONDS", 0):
+    with patch.object(mod, "fetch_json_post", side_effect=wd_search_pages) as wd_search_mock:
         wd_search_rows = mod.fetch_workday_jobs("acme.wd1.myworkdayjobs.com", "acme", "Acme", search_text="software")
         wd_search_payloads = [c.args[1] for c in wd_search_mock.call_args_list]
     run("workday search_text filters server-side and walks past the default 5 pages", lambda: check(
@@ -972,6 +972,107 @@ def main():
         and wd_search_payloads[7]["offset"] == 140,
         details=f"rows={len(wd_search_rows)} calls={len(wd_search_payloads)}",
     ))
+
+    # A walk cut off part-way must be reported, or the rows it never reached
+    # look like closed jobs.
+    acme_api = mod._workday_api_url("acme.wd1.myworkdayjobs.com", "acme")
+    throttled = urllib.error.HTTPError("u", 429, "Too Many Requests", {}, None)
+    with patch.object(mod, "HEALTH", mod.SourceHealth("public")) as health, \
+            patch.object(mod, "fetch_json_post", side_effect=[wd_full_page(0), throttled]):
+        partial_rows = mod.fetch_workday_jobs("acme.wd1.myworkdayjobs.com", "acme", "Acme")
+        partial_failed = dict(health.failed)
+    run("workday walk stopped by a 429 keeps its rows and reports the board", lambda: check(
+        "workday partial", len(partial_rows) == 20 and list(partial_failed) == [acme_api]
+        and partial_rows[0]["source_url"] == acme_api, details=str(partial_failed),
+    ))
+
+    multi_page = wd_full_page(0)
+    for posting in multi_page["jobPostings"]:
+        posting["locationsText"] = "2 Locations"
+    with patch.object(mod, "fetch_json_post", side_effect=[multi_page, {"jobPostings": []}]), \
+            patch.object(mod, "fetch_json", side_effect=throttled) as detail_mock:
+        throttled_rows = mod.fetch_workday_jobs("acme.wd1.myworkdayjobs.com", "acme", "Acme")
+        detail_calls = detail_mock.call_count
+    run("workday gives up on location lookups once they're refused, keeping the rows", lambda: check(
+        "workday lookups", len(throttled_rows) == 20 and detail_calls == 2, details=str(detail_calls),
+    ))
+
+    polled = []
+    boards = [("a.x", "s", "A", ""), ("b.x", "s", "B", "software"), ("c.x", "s", "C", ""), ("d.x", "s", "D", "")]
+    with patch.object(mod, "fetch_workday_jobs", side_effect=lambda host, *_a, **_k: polled.append(host) or []):
+        mod._poll_workday_boards(boards, {
+            mod._workday_api_url("d.x", "s"): {"failing_since": "2026-12-24T00:00:00Z"},
+            mod._workday_api_url("c.x", "s"): {"failing_since": "2026-12-25T00:00:00Z"},
+        })
+        with patch.object(mod, "HEALTH", mod.SourceHealth("public")) as health, \
+                patch.object(mod, "WORKDAY_TIME_BUDGET_SECONDS", -1):
+            mod._poll_workday_boards(boards, {})
+            budget_failed = set(health.failed)
+    run("workday polls longest-failing boards first, and reports the ones the budget skipped", lambda: check(
+        "workday order", polled == ["d.x", "c.x", "a.x", "b.x"] and len(budget_failed) == 4,
+        details=f"{polled} {budget_failed}",
+    ))
+
+    # One representative per plain board fetcher: the reported key must equal
+    # the source_url its rows carry, or carry-forward silently matches nothing.
+    failing_fetchers = [
+        (mod.fetch_greenhouse_board_jobs, ("t", "T"), "https://boards-api.greenhouse.io/v1/boards/t/jobs?content=true"),
+        (mod.fetch_recruitee_jobs, ("t", "T"), "https://t.recruitee.com/"),
+        (mod.fetch_bamboohr_jobs, ("t", "T"), "https://t.bamboohr.com/careers/list"),
+        (mod.fetch_recruitera_jobs, ("t", "T"), "https://app.recruitera.ai/careers/t/"),
+        (mod.fetch_jibe_jobs, ("careers.t.com",), "https://careers.t.com/jobs"),
+    ]
+    down = urllib.error.HTTPError("u", 403, "Forbidden", {}, None)
+    with patch.object(mod, "HEALTH", mod.SourceHealth("public")) as health, \
+            patch.object(mod, "fetch_with_retry", side_effect=down):
+        for fetcher, args, _key in failing_fetchers:
+            fetcher(*args)
+        failed_keys = set(health.failed)
+    run("a blocked board is reported under its rows' source_url", lambda: check(
+        "failure keys", failed_keys == {key for *_x, key in failing_fetchers}, details=str(failed_keys),
+    ))
+
+    def board_row(url_id, source_url, **extra):
+        return {
+            "id": mod.make_id(url_id), "kind": "job", "company": "Acme", "title": "Software Engineer", "location": "Cairo",
+            "level": "other", "region": "mena", "role_type": "software_engineer", "date": "3d", "posted_at": "",
+            "url": f"https://acme/{url_id}", "source": "workday:acme", "source_url": source_url, **extra,
+        }
+
+    with tempfile.TemporaryDirectory() as tmp:
+        out = Path(tmp)
+        health_path = out / "source-health.json"
+        down_url = "https://down/jobs"
+        (out / "public-opportunities.json").write_text(json.dumps({
+            "generated_at": "2026-12-24T20:00:00Z",
+            "jobs": [board_row("old", down_url), board_row("seen", down_url), board_row("closed", "https://healthy/jobs"),
+                     board_row("notsw", down_url, title="Sales Manager"), {**board_row("bad", down_url), "level": "bogus"}],
+        }), encoding="utf-8")
+
+        def carry(now_iso, failures):
+            with patch.object(mod, "DATA_OUT", out), patch.object(mod, "SOURCE_HEALTH_PATH", health_path), \
+                    patch.object(mod, "NOW_ISO", now_iso), \
+                    patch.object(mod, "HEALTH", mod.SourceHealth("public")) as h, \
+                    contextlib.redirect_stdout(io.StringIO()):
+                for key, error in failures:
+                    h.record_failure(key, error)
+                kept = mod.carry_forward_failed_boards([{"id": mod.make_id("seen")}])
+            return kept, json.loads(health_path.read_text(encoding="utf-8"))["public"]
+
+        first, first_health = carry("2026-12-25T01:00:00Z", [(down_url, throttled)])
+        later, later_health = carry("2026-12-27T00:00:00Z", [(down_url, throttled)])
+        expired, expired_health = carry("2026-12-28T02:00:00Z", [(down_url, throttled)])
+        gone, gone_health = carry("2026-12-28T03:00:00Z", [(down_url, urllib.error.HTTPError("u", 404, "x", {}, None))])
+    run("a failed board keeps its last-known jobs, a healthy one doesn't", lambda: check(
+        "carry", [r["id"] for r in first] == [mod.make_id("old")] and first[0]["date"] == "4d"
+        and first_health[down_url]["carried_rows"] == 1, details=f"{first} {first_health}",
+    ))
+    run("carried jobs expire after the window, counted from the first failure", lambda: check(
+        "carry expiry", len(later) == 1 and later_health[down_url]["failing_since"] == "2026-12-25T01:00:00Z"
+        and expired == [] and expired_health[down_url]["failing_since"] == "2026-12-25T01:00:00Z",
+        details=f"{later_health} {expired_health}",
+    ))
+    run("a 404 board is gone, not failing", lambda: check("404", gone == [] and gone_health == {}))
 
     run("workday posted-on parsing", lambda: check(
         "workday posted-on parsing",

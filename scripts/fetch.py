@@ -20,6 +20,7 @@ import urllib.parse
 import urllib.request
 import urllib.error
 import sys
+import threading
 from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
@@ -49,6 +50,7 @@ from community_board_parser import parse_job_table
 from company_names import prettify_company_name, smart_title_case
 from fetch_outputs import write_fetch_outputs
 from net import check_url_alive, fetch_with_retry, find_dead_links, run_and_collect
+from source_health import SourceHealth
 
 # Setup paths and directories
 ROOT = Path(__file__).parent.parent
@@ -61,6 +63,18 @@ DATA_OUT.mkdir(parents=True, exist_ok=True)
 
 NOW_ISO = datetime.datetime.now(datetime.UTC).strftime("%Y-%m-%dT%H:%M:%SZ")
 TODAY = datetime.datetime.now(datetime.UTC).strftime("%Y-%m-%d")
+
+# Failed sources, keyed by the `source` id their rows carry, so write_outputs can
+# keep a source's last-known rows instead of archiving them all as closed. Each
+# fetcher runs on its own worker thread, and _call_fetcher_by_name notes which
+# source that thread is on, so shared helpers like fetch_url can report for it.
+HEALTH = SourceHealth("curated")
+_CURRENT = threading.local()
+
+def mark_source_failed(error):
+    source = getattr(_CURRENT, "source", None)
+    if source:
+        HEALTH.record_failure(source, error)
 
 # Logging helpers
 ERRORS = []
@@ -316,12 +330,15 @@ def fetch_url(url, dest, timeout=25, headers=None):
         return True
     except urllib.error.HTTPError as e:
         log_warn(f"HTTP {e.code} from {url}: {e.reason}")
+        mark_source_failed(e)
         return False
     except urllib.error.URLError as e:
         log_warn(f"URL error from {url}: {e.reason}")
+        mark_source_failed(e)
         return False
     except Exception as e:
         log_error(f"Unexpected error fetching {url}: {type(e).__name__}: {e}")
+        mark_source_failed(e)
         return False
 
 def normalize(company, title, location, url, posted_at, source, source_url, age="", location_details=None, description=""):
@@ -375,9 +392,11 @@ def fetch_remotive():
         log_debug(f"Remotive returned {len(jobs)} total jobs")
     except json.JSONDecodeError as e:
         log_error(f"Invalid JSON from Remotive: {e}")
+        mark_source_failed(e)
         return out
     except Exception as e:
         log_error(f"Error parsing Remotive: {e}")
+        mark_source_failed(e)
         return out
     
     skipped = {"role": 0, "level": 0, "region": 0, "company": 0}
@@ -437,9 +456,11 @@ def fetch_arbeitnow():
         log_debug(f"ArbeitNow returned {len(jobs)} total jobs")
     except json.JSONDecodeError as e:
         log_error(f"Invalid JSON from ArbeitNow: {e}")
+        mark_source_failed(e)
         return out
     except Exception as e:
         log_error(f"Error parsing ArbeitNow: {e}")
+        mark_source_failed(e)
         return out
     
     skipped = {"role": 0, "level": 0, "region": 0, "company": 0}
@@ -500,6 +521,7 @@ def fetch_simplify_internships():
         log_debug(f"Internships parser extracted {len(entries)} entries")
     except Exception as e:
         log_error(f"Error reading internships markdown: {e}")
+        mark_source_failed(e)
         return out
     
     skipped = {"role": 0, "level": 0, "region": 0, "company": 0, "parse": 0}
@@ -561,6 +583,7 @@ def fetch_simplify_newgrad():
         log_debug(f"New grad parser extracted {len(entries)} entries")
     except Exception as e:
         log_error(f"Error reading new grad markdown: {e}")
+        mark_source_failed(e)
         return out
     
     skipped = {"role": 0, "level": 0, "region": 0, "company": 0, "parse": 0}
@@ -622,6 +645,7 @@ def _fetch_community_board(source_id, source_url, raw_readme_url, cache_name, *,
         log_debug(f"{source_id} parser extracted {len(entries)} entries")
     except Exception as e:
         log_error(f"Error reading {source_id} markdown: {e}")
+        mark_source_failed(e)
         return out
 
     skipped = {"role": 0, "region": 0, "company": 0, "parse": 0}
@@ -886,6 +910,7 @@ def fetch_amazon(max_pages=10, result_limit=100):
             jobs = data.get("jobs", [])
         except Exception as e:
             log_error(f"Error parsing Amazon page {page}: {e}")
+            mark_source_failed(e)
             break
 
         if not jobs:
@@ -975,6 +1000,7 @@ def fetch_netflix(max_pages=20, page_size=10):
             positions = data.get("positions", [])
         except Exception as e:
             log_error(f"Error parsing Netflix page {page}: {e}")
+            mark_source_failed(e)
             break
 
         if not positions:
@@ -1132,6 +1158,7 @@ def fetch_apple(max_pages=20, page_size=20):
         token, cookies = _apple_session()
     except Exception as e:
         log_warn(f"Apple: could not get a session token ({type(e).__name__}: {e}), skipping")
+        mark_source_failed(e)
         return out
 
     seen_ids = set()
@@ -1141,9 +1168,11 @@ def fetch_apple(max_pages=20, page_size=20):
                 data = _apple_search_page(token, cookies, keywords, page)
             except urllib.error.HTTPError as e:
                 log_warn(f"Apple: HTTP {e.code} on {keywords} page {page}, stopping this pass")
+                mark_source_failed(e)
                 break
             except Exception as e:
                 log_error(f"Apple: error on {keywords} page {page}: {type(e).__name__}: {e}")
+                mark_source_failed(e)
                 break
 
             res = (data or {}).get("res") or {}
@@ -1310,6 +1339,7 @@ def fetch_capgemini(max_pages=_CAPGEMINI_MAX_PAGES, page_size=_CAPGEMINI_PAGE_SI
         except Exception as e:
             # A page is ~3MB; one dropping mid-download shouldn't lose the rest.
             log_warn(f"Capgemini: page {page} failed ({type(e).__name__}: {e})")
+            mark_source_failed(e)
             failed_pages.append(page)
             consecutive_failures += 1
             if consecutive_failures >= _CAPGEMINI_MAX_CONSECUTIVE_FAILURES:
@@ -1430,6 +1460,7 @@ def fetch_arbeitsagentur(max_pages=10, page_size=100):
             jobs = data.get("ergebnisliste", [])
         except Exception as e:
             log_error(f"Error parsing Arbeitsagentur page {page}: {e}")
+            mark_source_failed(e)
             break
 
         if not jobs:
@@ -1488,6 +1519,7 @@ def fetch_ambicuity_newgrad():
         log_debug(f"ambicuity returned {len(jobs)} total jobs")
     except Exception as e:
         log_error(f"Error parsing ambicuity feed: {e}")
+        mark_source_failed(e)
         return out
 
     skipped = {"role": 0, "level": 0, "region": 0, "company": 0, "closed": 0}
@@ -1575,6 +1607,10 @@ def write_outputs(rows):
         log_error=log_error,
         check_url_alive=check_url_alive,
         link_cache_path=DATA_OUT / "link-cache.json",
+        carry_forward=lambda previous_rows, fresh_ids: HEALTH.carry_forward(
+            previous_rows, fresh_ids, key_field="source",
+            path=DATA_OUT / "source-health.json", now_iso=NOW_ISO, log_warn=log_warn,
+        ),
     )
 
 
@@ -1604,10 +1640,20 @@ SOURCE_FETCHER_NAMES = [
     "fetch_arbeitsagentur",
 ]
 
+# A fetcher is named after the `source` id of its rows, except:
+_FETCHER_SOURCE_IDS = {"fetch_ambicuity_newgrad": "ambicuity"}
+
 def _call_fetcher_by_name(name):
     # Looked up via globals() rather than a captured function reference so
     # tests can still patch e.g. fetch.fetch_remotive on the module.
-    return globals()[name]()
+    _CURRENT.source = _FETCHER_SOURCE_IDS.get(name, name.removeprefix("fetch_"))
+    try:
+        return globals()[name]()
+    except Exception as e:
+        mark_source_failed(e)
+        raise
+    finally:
+        _CURRENT.source = None
 
 # Most of these sources (SimplifyJobs, speedyapply, zapplyjobs,
 # LorenzoLaCorte, hanzili) are all README files on raw.githubusercontent.com

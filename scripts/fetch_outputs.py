@@ -55,6 +55,7 @@ def write_fetch_outputs(
     log_error,
     check_url_alive=None,
     link_cache_path=None,
+    carry_forward=None,
 ):
     rows = sorted(rows, key=job_sort_key)
     public_rows = [public_job_record(row) for row in rows]
@@ -83,6 +84,15 @@ def write_fetch_outputs(
     previous_archive_rows = _load_jobs_payload(archive_file)
     previous_active_by_id = {row.get("id"): row for row in previous_active_rows if row.get("id")}
     previous_archive_by_id = {row.get("id"): row for row in previous_archive_rows if row.get("id")}
+
+    # A source that failed this run says nothing about whether its postings
+    # closed, so keep its last-known rows rather than archiving them below.
+    # They then go through the same dead-link check as fresh ones.
+    carried_rows = []
+    if carry_forward is not None:
+        carried_rows = carry_forward(previous_active_rows, {row["id"] for row in public_rows})
+        if carried_rows:
+            public_rows = sorted(public_rows + carried_rows, key=job_sort_key)
 
     changed = not active_file.exists() or not archive_file.exists()
     merged_public_rows = []
@@ -194,6 +204,7 @@ def write_fetch_outputs(
     except Exception as e:
         log_error(f"Failed to write archive JSON: {e}")
 
+    rows = rows + carried_rows
     stats = {
         "generated_at": now_iso,
         "total": len(rows),

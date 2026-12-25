@@ -4,6 +4,7 @@
 
 import concurrent.futures
 import datetime
+import http.client
 import json
 import math
 import re
@@ -37,7 +38,10 @@ def fetch_with_retry(req, timeout, retries=2, backoff=0.6):
                 raise
             retry_after = _parse_retry_after(e.headers)
             time.sleep(retry_after if retry_after is not None else backoff * (attempt + 1))
-        except urllib.error.URLError:
+        except (urllib.error.URLError, ConnectionError, http.client.IncompleteRead):
+            # urllib wraps only connect-phase errors in URLError; a drop during
+            # read() surfaces raw. A read *timeout* is deliberately not retried:
+            # a hung host would cost retries x timeout on every page.
             if attempt == retries:
                 raise
             time.sleep(backoff * (attempt + 1))
