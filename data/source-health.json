@@ -1,0 +1,97 @@
+{
+  "curated": {
+    "capgemini": {
+      "carried_rows": 0,
+      "error": "The read operation timed out",
+      "failing_since": "2026-12-25T10:27:06Z"
+    }
+  },
+  "generated_at": "2026-12-25T10:29:13Z",
+  "public": {
+    "https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/accenturecareers/jobs": {
+      "carried_rows": 0,
+      "error": "HTTP Error 429: Too Many Requests",
+      "failing_since": "2026-12-25T10:29:13Z"
+    },
+    "https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs": {
+      "carried_rows": 0,
+      "error": "HTTP Error 429: Too Many Requests",
+      "failing_since": "2026-12-25T10:29:13Z"
+    },
+    "https://careers.se.com/jobs": {
+      "carried_rows": 0,
+      "error": "The read operation timed out",
+      "failing_since": "2026-12-25T10:29:13Z"
+    },
+    "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/cisco_careers/jobs": {
+      "carried_rows": 0,
+      "error": "HTTP Error 429: Too Many Requests",
+      "failing_since": "2026-12-25T10:29:13Z"
+    },
+    "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs": {
+      "carried_rows": 0,
+      "error": "HTTP Error 429: Too Many Requests",
+      "failing_since": "2026-12-25T10:29:13Z"
+    },
+    "https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/Campus/jobs": {
+      "carried_rows": 0,
+      "error": "HTTP Error 429: Too Many Requests",
+      "failing_since": "2026-12-25T10:29:13Z"
+    },
+    "https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs": {
+      "carried_rows": 0,
+      "error": "HTTP Error 429: Too Many Requests",
+      "failing_since": "2026-12-25T10:29:13Z"
+    },
+    "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs": {
+      "carried_rows": 0,
+      "error": "HTTP Error 429: Too Many Requests",
+      "failing_since": "2026-12-25T10:29:13Z"
+    },
+    "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs": {
+      "carried_rows": 0,
+      "error": "HTTP Error 429: Too Many Requests",
+      "failing_since": "2026-12-25T10:29:13Z"
+    },
+    "https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Campus_Careers/jobs": {
+      "carried_rows": 0,
+      "error": "HTTP Error 429: Too Many Requests",
+      "failing_since": "2026-12-25T10:29:13Z"
+    },
+    "https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs": {
+      "carried_rows": 0,
+      "error": "HTTP Error 429: Too Many Requests",
+      "failing_since": "2026-12-25T10:29:13Z"
+    },
+    "https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/samsung_careers/jobs": {
+      "carried_rows": 0,
+      "error": "HTTP Error 429: Too Many Requests",
+      "failing_since": "2026-12-25T10:29:13Z"
+    },
+    "https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/sourced/jobs": {
+      "carried_rows": 0,
+      "error": "HTTP Error 429: Too Many Requests",
+      "failing_since": "2026-12-25T10:29:13Z"
+    },
+    "https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs": {
+      "carried_rows": 0,
+      "error": "HTTP Error 429: Too Many Requests",
+      "failing_since": "2026-12-25T10:29:13Z"
+    },
+    "https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs": {
+      "carried_rows": 2,
+      "error": "HTTP Error 429: Too Many Requests",
+      "failing_since": "2026-12-25T10:29:13Z"
+    },
+    "https://warnerbros.wd5.myworkdayjobs.com/wday/cxs/warnerbros/global/jobs": {
+      "carried_rows": 0,
+      "error": "HTTP Error 429: Too Many Requests",
+      "failing_since": "2026-12-25T10:29:13Z"
+    },
+    "https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs": {
+      "carried_rows": 0,
+      "error": "HTTP Error 429: Too Many Requests",
+      "failing_since": "2026-12-25T10:29:13Z"
+    }
+  }
+}
