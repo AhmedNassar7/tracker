@@ -170,7 +170,7 @@ export default function CoverLetterBuilder() {
         </div>
 
         <label className="block text-sm font-medium">
-          Job description <span className="font-normal text-slate-400">(this is what makes it a match — paste the full posting)</span>
+          Job description <span className="font-normal text-slate-500 dark:text-slate-400">(this is what makes it a match — paste the full posting)</span>
           <textarea
             className={inputCls}
             rows={5}
@@ -186,7 +186,7 @@ export default function CoverLetterBuilder() {
         </label>
 
         <label className="block text-sm font-medium">
-          Why this company <span className="font-normal text-slate-400">(your own words — 2–3 sentences)</span>
+          Why this company <span className="font-normal text-slate-500 dark:text-slate-400">(your own words — 2–3 sentences)</span>
           <textarea
             className={inputCls}
             rows={3}
@@ -194,7 +194,7 @@ export default function CoverLetterBuilder() {
             onChange={(e) => setWhyCompany(e.target.value)}
             placeholder="What actually draws you to them — the product, the team, the problem…"
           />
-          <span className="mt-1 block text-xs text-slate-400">
+          <span className="mt-1 block text-xs text-slate-500 dark:text-slate-400">
             Left blank, this stays a highlighted prompt — nothing is invented for you.
           </span>
         </label>
@@ -260,7 +260,7 @@ export default function CoverLetterBuilder() {
                   setToneOverride(null);
                   setLenOverride(null);
                 }}
-                className="font-medium text-teal-600 underline hover:text-teal-700 dark:text-teal-400"
+                className="font-medium text-teal-700 underline hover:text-teal-800 dark:text-teal-400"
               >
                 Reset to auto
               </button>
@@ -295,7 +295,7 @@ export default function CoverLetterBuilder() {
               navigator.clipboard?.writeText(text);
               setFlash("Copied.");
             }}
-            className="rounded-md bg-teal-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-teal-700"
+            className="rounded-md bg-teal-700 px-3 py-1.5 text-sm font-medium text-white hover:bg-teal-800"
           >
             Copy text
           </button>
@@ -319,7 +319,7 @@ export default function CoverLetterBuilder() {
             </button>
           )}
         </div>
-        <p className="text-xs text-slate-400">
+        <p className="text-xs text-slate-500 dark:text-slate-400">
           Download PDF opens your browser's print dialog — choose <em>Save as PDF</em>.
         </p>
 

@@ -21,7 +21,7 @@ function LivenessBadge({ item }: { item: SiteIndexEntry }) {
   const checked = formatRelativeTime(item.last_checked);
   return (
     <span
-      className="inline-flex items-center gap-1 text-[11px] text-slate-400 dark:text-slate-500"
+      className="inline-flex items-center gap-1 text-[11px] text-slate-500 dark:text-slate-400"
       title={checked ? `Apply link confirmed reachable ${checked}` : "Apply link confirmed reachable"}
     >
       <span aria-hidden="true" className="inline-block h-1.5 w-1.5 rounded-full bg-emerald-500 dark:bg-emerald-400" />
@@ -52,7 +52,7 @@ function FacetChips({ item, hideTags = false }: { item: SiteIndexEntry; hideTags
         </span>
       ))}
       {restCount > 0 && (
-        <span className="text-[10px] text-slate-400" title={tags.join(", ")}>
+        <span className="text-[10px] text-slate-500 dark:text-slate-400" title={tags.join(", ")}>
           +{restCount}
         </span>
       )}
@@ -169,7 +169,7 @@ function LocationCell({ item }: { item: SiteIndexEntry }) {
             {flag}
             {locs[0]}
           </span>{" "}
-          <span className="text-xs text-slate-400">+{locs.length - 1} more</span>
+          <span className="text-xs text-slate-500 dark:text-slate-400">+{locs.length - 1} more</span>
         </summary>
         <ul className="mt-1 space-y-0.5 text-xs text-slate-500 dark:text-slate-400">
           {locs.map((loc) => (
@@ -222,16 +222,16 @@ export default function OpportunityTable({
         <thead>
           <tr className="bg-slate-50 text-left text-xs uppercase tracking-wide text-slate-500 dark:bg-slate-900 dark:text-slate-400">
             {showBookmark && (
-              <th className="px-3 py-2">
+              <th scope="col" className="px-3 py-2">
                 <span className="sr-only">Track</span>
               </th>
             )}
-            <th className="px-3 py-2">Company</th>
-            <th className="px-3 py-2">Title</th>
-            <th className="px-3 py-2">Kind</th>
-            {hasJobs && <th className="px-3 py-2">Level</th>}
-            <th className="px-3 py-2">Location</th>
-            <th
+            <th scope="col" className="px-3 py-2">Company</th>
+            <th scope="col" className="px-3 py-2">Title</th>
+            <th scope="col" className="px-3 py-2">Kind</th>
+            {hasJobs && <th scope="col" className="px-3 py-2">Level</th>}
+            <th scope="col" className="px-3 py-2">Location</th>
+            <th scope="col"
               className="px-3 py-2"
               title={
                 hasJobs
@@ -286,7 +286,7 @@ export default function OpportunityTable({
               </td>
               <td className="px-3 py-2">
                 <a
-                  className="text-teal-700 underline-offset-2 hover:underline dark:text-teal-400"
+                  className="inline-block py-[3px] text-teal-700 underline-offset-2 hover:underline dark:text-teal-400"
                   href={item.url}
                   target="_blank"
                   rel="noopener noreferrer"

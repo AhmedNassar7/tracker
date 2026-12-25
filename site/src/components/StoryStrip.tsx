@@ -72,7 +72,7 @@ function splitTrend(detail: string): { lead: string; trend: Trend; move: string 
 }
 
 const TREND_TEXT: Record<Trend, string> = {
-  up: "text-emerald-600 dark:text-emerald-400",
+  up: "text-emerald-700 dark:text-emerald-400",
   down: "text-rose-600 dark:text-rose-400",
   flat: "",
 };
@@ -83,7 +83,7 @@ export default function StoryStrip({ cards, onSelect, linkBase }: Props) {
 
   return (
     <section aria-label="This week's hiring snapshot">
-      <h2 className="mb-3 flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wide text-slate-400 dark:text-slate-500">
+      <h2 className="mb-3 flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">
         <span aria-hidden="true">📊</span> This week&apos;s hiring trends
       </h2>
       <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
@@ -106,7 +106,7 @@ export default function StoryStrip({ cards, onSelect, linkBase }: Props) {
                 >
                   {skin.emoji}
                 </span>
-                <span className="text-[11px] font-semibold uppercase tracking-wide text-slate-400 dark:text-slate-500">
+                <span className="text-[11px] font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">
                   {card.title}
                 </span>
               </div>

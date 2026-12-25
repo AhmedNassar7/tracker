@@ -106,7 +106,7 @@ export default function PersonalDashboard() {
       ) : total === 0 ? (
         <p className="py-6 text-sm text-slate-500 dark:text-slate-400">
           No tracked applications yet. Bookmark a job from the{" "}
-          <a href={BASE_URL} className="text-teal-700 underline-offset-2 hover:underline dark:text-teal-400">
+          <a href={BASE_URL} className="text-teal-700 underline underline-offset-2 dark:text-teal-400">
             listings
           </a>{" "}
           to see your funnel here.
@@ -154,7 +154,7 @@ export default function PersonalDashboard() {
           {scoredCount > 0 && (
             <div>
               <h3 className="mb-2 text-sm font-semibold text-slate-700 dark:text-slate-300">
-                Match quality <span className="font-normal text-slate-400">· at track time</span>
+                Match quality <span className="font-normal text-slate-500 dark:text-slate-400">· at track time</span>
               </h3>
               <BarList
                 items={[

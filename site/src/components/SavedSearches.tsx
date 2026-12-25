@@ -54,7 +54,7 @@ export default function SavedSearches({ filters, onApply }: Props) {
   return (
     <div className="mb-4 flex flex-wrap items-center gap-2 text-sm">
       {saved.length > 0 && (
-        <span className="text-xs font-medium uppercase tracking-wide text-slate-400 dark:text-slate-500">Saved</span>
+        <span className="text-xs font-medium uppercase tracking-wide text-slate-500 dark:text-slate-400">Saved</span>
       )}
       {saved.map((s) => {
         const active = s.query === currentQuery;
@@ -64,7 +64,7 @@ export default function SavedSearches({ filters, onApply }: Props) {
             className={
               "inline-flex items-center gap-1 rounded-full border py-0.5 pl-3 pr-1 " +
               (active
-                ? "border-teal-700 bg-teal-700 text-white dark:border-teal-600 dark:bg-teal-600"
+                ? "border-teal-700 bg-teal-700 text-white dark:border-teal-600"
                 : "border-slate-300 text-slate-600 dark:border-slate-700 dark:text-slate-300")
             }
           >
@@ -89,7 +89,7 @@ export default function SavedSearches({ filters, onApply }: Props) {
               aria-label={`${s.webhookUrl ? "Edit" : "Set"} a webhook alert for ${s.name}`}
               className={
                 "rounded-full px-1 text-xs leading-none " +
-                (active ? "hover:bg-teal-800/60" : "text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800") +
+                (active ? "hover:bg-teal-800/60" : "text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800") +
                 (s.webhookUrl ? " opacity-100" : " opacity-50")
               }
             >
@@ -104,7 +104,7 @@ export default function SavedSearches({ filters, onApply }: Props) {
               aria-label={`Delete saved search ${s.name}`}
               className={
                 "rounded-full px-1 text-xs leading-none " +
-                (active ? "hover:bg-teal-800/60" : "text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800")
+                (active ? "hover:bg-teal-800/60" : "text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800")
               }
             >
               ×

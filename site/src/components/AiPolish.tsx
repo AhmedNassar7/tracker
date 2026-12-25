@@ -26,7 +26,7 @@ const inputCls =
 const secondaryBtn =
   "rounded-md border border-slate-300 px-3 py-1.5 text-sm hover:bg-slate-50 disabled:opacity-50 dark:border-slate-700 dark:hover:bg-slate-800";
 const primaryBtn =
-  "rounded-md bg-teal-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-teal-700 disabled:cursor-not-allowed disabled:opacity-50";
+  "rounded-md bg-teal-700 px-3 py-1.5 text-sm font-medium text-white hover:bg-teal-800 disabled:cursor-not-allowed disabled:opacity-50";
 
 interface Props {
   /** The template's own paragraphs, before any accepted rewrite. */
@@ -144,7 +144,7 @@ export default function AiPolish({ paragraphs, jd, accepted, onAcceptedChange }:
   if (!open) {
     return (
       <button type="button" className={secondaryBtn} aria-expanded={false} onClick={() => setOpen(true)}>
-        <span aria-hidden="true">✨</span> Polish with AI <span className="text-slate-400">(optional, your own key)</span>
+        <span aria-hidden="true">✨</span> Polish with AI <span className="text-slate-500 dark:text-slate-400">(optional, your own key)</span>
       </button>
     );
   }

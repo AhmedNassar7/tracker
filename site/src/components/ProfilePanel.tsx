@@ -52,7 +52,7 @@ function titleCase(s: string): string {
 // ---- small field primitives ----------------------------------------------
 
 const inputClass =
-  "w-full rounded-md border border-slate-300 bg-white px-2.5 py-1.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-teal-600 focus:outline-none focus:ring-1 focus:ring-teal-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100";
+  "w-full rounded-md border border-slate-300 bg-white px-2.5 py-1.5 text-sm text-slate-900 placeholder:text-slate-500 dark:placeholder:text-slate-400 focus:border-teal-600 focus:outline-none focus:ring-1 focus:ring-teal-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100";
 const btnClass =
   "rounded-md border border-slate-300 px-3 py-1.5 text-sm font-medium text-slate-700 transition-colors hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-50 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-900";
 
@@ -96,7 +96,7 @@ function Field({
           ))}
         </datalist>
       ) : null}
-      {hint ? <span className="mt-0.5 block text-xs text-slate-400">{hint}</span> : null}
+      {hint ? <span className="mt-0.5 block text-xs text-slate-500 dark:text-slate-400">{hint}</span> : null}
     </label>
   );
 }
@@ -183,7 +183,7 @@ function TextArea({
         onChange={(e) => onChange(e.target.value)}
         className={`mt-1 ${inputClass}`}
       />
-      {hint ? <span className="mt-0.5 block text-xs text-slate-400">{hint}</span> : null}
+      {hint ? <span className="mt-0.5 block text-xs text-slate-500 dark:text-slate-400">{hint}</span> : null}
     </label>
   );
 }
@@ -227,7 +227,7 @@ function TagInput({
               type="button"
               onClick={() => onChange(values.filter((x) => x !== v))}
               aria-label={`Remove ${v}`}
-              className="text-slate-400 transition-colors hover:text-red-600 dark:hover:text-red-400"
+              className="text-slate-500 dark:text-slate-400 transition-colors hover:text-red-600 dark:hover:text-red-400"
             >
               &times;
             </button>
@@ -250,7 +250,7 @@ function TagInput({
             }
           }}
           onBlur={() => commit(draft)}
-          className="min-w-[8rem] flex-1 bg-transparent text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none dark:text-slate-100"
+          className="min-w-[8rem] flex-1 bg-transparent text-sm text-slate-900 placeholder:text-slate-500 dark:placeholder:text-slate-400 focus:outline-none dark:text-slate-100"
         />
       </div>
       {suggestions ? (
@@ -335,14 +335,14 @@ function Section({
         <span
           aria-hidden="true"
           className={
-            "text-xs text-slate-400 motion-safe:transition-transform motion-safe:duration-200 " + (open ? "rotate-90" : "")
+            "text-xs text-slate-500 dark:text-slate-400 motion-safe:transition-transform motion-safe:duration-200 " + (open ? "rotate-90" : "")
           }
         >
           ▶
         </span>
         <span className="text-sm font-semibold text-slate-800 dark:text-slate-200">{title}</span>
         {done ? (
-          <span className="text-teal-600 dark:text-teal-400" title="Counted as complete" aria-label="complete">
+          <span className="text-teal-700 dark:text-teal-400" title="Counted as complete" aria-label="complete">
             ✓
           </span>
         ) : null}
@@ -739,7 +739,7 @@ export default function ProfilePanel() {
               ))}
           </ul>
         ) : null}
-        <p className="mt-2 text-xs text-slate-400">
+        <p className="mt-2 text-xs text-slate-500 dark:text-slate-400">
           Everything here is stored only in this browser — nothing is uploaded. Use{" "}
           <span className="font-medium">Download a copy</span> to keep a backup or move your profile to
           another browser (drop the file on the box above to load it back).
@@ -1095,7 +1095,7 @@ export default function ProfilePanel() {
               <option value="hour">per hour</option>
             </select>
           </div>
-          <span className="mt-0.5 block text-xs text-slate-400">
+          <span className="mt-0.5 block text-xs text-slate-500 dark:text-slate-400">
             Only compared against a posting when it discloses pay in the same currency.
           </span>
         </div>

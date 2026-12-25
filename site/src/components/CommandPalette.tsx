@@ -263,7 +263,6 @@ export default function CommandPalette() {
       onClick={openPalette}
       onPointerEnter={prefetchCompanies}
       onFocus={prefetchCompanies}
-      aria-label="Open command palette"
       aria-keyshortcuts="Control+K Meta+K"
       aria-haspopup="dialog"
       title="Search & commands"
@@ -273,7 +272,7 @@ export default function CommandPalette() {
         <circle cx="11" cy="11" r="7" />
         <path d="m20 20-3.5-3.5" />
       </svg>
-      <span className="hidden sm:inline">Search</span>
+      <span className="sr-only sm:not-sr-only">Search</span>
       <kbd className="hidden rounded border border-slate-300 px-1.5 text-[11px] font-medium text-slate-500 dark:border-slate-600 dark:text-slate-400 sm:inline">
         {isMac ? "⌘K" : "Ctrl K"}
       </kbd>
@@ -295,7 +294,7 @@ export default function CommandPalette() {
             className="mx-auto mt-[10vh] w-full max-w-xl overflow-hidden rounded-xl border border-slate-200 bg-white shadow-2xl dark:border-slate-700 dark:bg-slate-900"
           >
             <div className="flex items-center gap-2 border-b border-slate-200 px-3 dark:border-slate-800">
-              <svg aria-hidden="true" className="h-4 w-4 shrink-0 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+              <svg aria-hidden="true" className="h-4 w-4 shrink-0 text-slate-500 dark:text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
                 <circle cx="11" cy="11" r="7" />
                 <path d="m20 20-3.5-3.5" />
               </svg>
@@ -318,7 +317,7 @@ export default function CommandPalette() {
                 autoCorrect="off"
                 spellCheck={false}
                 // 16px: anything smaller makes iOS Safari zoom the page on focus.
-                className="h-12 w-full bg-transparent text-base text-slate-900 placeholder:text-slate-400 focus:outline-none dark:text-slate-100"
+                className="h-12 w-full bg-transparent text-base text-slate-900 placeholder:text-slate-500 dark:placeholder:text-slate-400 focus:outline-none dark:text-slate-100"
               />
               <kbd className="hidden shrink-0 rounded border border-slate-300 px-1.5 text-[11px] text-slate-500 dark:border-slate-600 dark:text-slate-400 sm:inline">
                 esc
@@ -330,7 +329,7 @@ export default function CommandPalette() {
                 const headingId = `${baseId}-g-${section.group.replace(/\W+/g, "-")}`;
                 return (
                   <div key={section.group} role="group" aria-labelledby={headingId}>
-                    <div id={headingId} className="px-3 pb-1 pt-2 text-[11px] font-semibold uppercase tracking-wide text-slate-400 dark:text-slate-500">
+                    <div id={headingId} className="px-3 pb-1 pt-2 text-[11px] font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">
                       {section.group}
                     </div>
                     {section.rows.map(({ command, index }) => {

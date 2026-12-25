@@ -48,7 +48,11 @@ def extract_cell_url(cell: str) -> str:
     up: a markdown link `[...](url)` (optionally with the url wrapped in
     `<...>`, which CommonMark allows for URLs with special characters), a
     raw `href="url"` attribute, or a bare URL as a last resort.
+
+    Images are dropped first: a badge button is a link wrapped around one
+    (`[![Apply](badge.svg)](url)`), and the image's own URL comes first.
     """
+    cell = re.sub(r"!\[[^\]]*\]\([^)]*\)|<img\b[^>]*>", "", cell)
     match = re.search(r"\]\(<?(https?://[^()<>]+)>?\)", cell)
     if match:
         return match.group(1).strip()
@@ -87,11 +91,24 @@ def parse_job_table(content, *, company_idx, title_idx, location_idx):
 
     for line in content.splitlines():
         line = line.strip()
-        if not line.startswith("|") or "http" not in line or "---" in line:
+        # Only a row made of nothing but rule characters is a separator: Workday
+        # job URLs routinely contain "---" too.
+        if not line.startswith("|") or not line.strip("|:- \t"):
             continue
 
         cells = [c.strip() for c in line.split("|")[1:-1]]
         if len(cells) < min_cells:
+            continue
+
+        # Before any row is skipped: a closed or link-less row can still be the
+        # one that names the company for the "↳" rows under it.
+        company = clean_cell_text(cells[company_idx])
+        if company in DITTO_MARKERS:
+            company = last_company
+        else:
+            last_company = company
+
+        if "http" not in line:
             continue
 
         # Skip rows the source itself has flagged closed — a standalone
@@ -103,11 +120,6 @@ def parse_job_table(content, *, company_idx, title_idx, location_idx):
         if STRIKETHROUGH_RE.match(cells[title_idx].strip()):
             continue
 
-        company = clean_cell_text(cells[company_idx])
-        if company in DITTO_MARKERS:
-            company = last_company
-        else:
-            last_company = company
         title = clean_cell_text(cells[title_idx])
         location = clean_cell_text(cells[location_idx]) or "Remote"
 

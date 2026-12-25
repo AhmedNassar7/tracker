@@ -428,6 +428,18 @@ There is no separate preferences panel — level/region/work-type live in exactl
 - Nav + sub-tab links carry `data-astro-prefetch="viewport"` (config `prefetch: { prefetchAll: false }`) — switching between the three personal pages fetches the next document before you click; only island hydration remains a perceptible cost.
 - *(Standalone `/mena`, `/resources`, and `/today` pages were each built and then removed 2026-09-10 — `/mena` duplicated the Region filter, `/resources` was static link lists beside a live feed, `/today`'s "new since last visit" was near-always empty on the visit that opened it (the Jobs page advances last-visit) while its "top picks"/"pipeline" just restated the Best-match sort and the dashboard. `data/resources.md` stays as the hand-curated doc, linked from the README.)*
 
+## Accessibility
+
+**Target:** WCAG 2.2 AA. Last checked 2026-12-25 with axe-core on every page in light and dark mode (no violations), plus a scripted keyboard run. Not yet tested with a real screen reader, and CI does not check it.
+
+**Rules to keep when editing `site/`:**
+
+- **Muted text** is `text-slate-500 dark:text-slate-400`. `slate-400` on white (2.6:1) and `slate-500` on the dark background (4.2:1) both fail the 4.5:1 minimum. White text needs `bg-teal-700`; `teal-600` fails. Don't dim text with `opacity-*`.
+- **Accessible names** must contain the visible text. Prefer extra `sr-only` text over an `aria-label` that says something else.
+- **Dialogs** (command palette, tour) take focus on open, keep Tab inside, close on Escape and return focus. Filter dropdowns close on Escape (focus goes back to the button) or when focus leaves.
+- **Page structure:** a "Skip to content" link, one `h1` per page, `scope="col"` on table headers.
+- **Motion that doesn't stop by itself** needs a control: "Pause motion" on the homepage stops the logo strip and the rotating tagline (`data-motion="paused"` on `<html>`). The freshness dot pulses four times, then rests.
+
 ## Design system & motion
 
 **Purpose:** One small, consistent set of color and motion tokens across the site, applied sparingly — not a per-component grab-bag of transitions.
@@ -451,4 +463,4 @@ The tour's spotlight box and callout **position** themselves with a plain `trans
 
 **Not CSS-animated:** the company-logo marquee (`CompanyShowcase.tsx`) drives its scroll/drag from a `requestAnimationFrame` loop that sets `transform` directly — a CSS keyframe animation can't blend live with a pointer-drag offset without a visible jump back to the keyframe's own position. CSS there only handles the edge fade mask and the reduced-motion fallback (static wrapped grid, duplicate copy hidden).
 
-**Reduced motion:** every entrance/pop keyframe is scoped inside `@media (prefers-reduced-motion: no-preference)` — none of them play for a user who has asked for less motion. The tagline shows only its first word, static; the tour's position `transition` is explicitly set to `none`; the logo marquee's JS auto-scroll/drag never starts.
+**Reduced motion:** every entrance/pop keyframe is scoped inside `@media (prefers-reduced-motion: no-preference)` — none of them play for a user who has asked for less motion. The tagline shows only its first word, static (also when paused); the tour's position `transition` is explicitly set to `none`; the logo marquee's JS auto-scroll/drag never starts.

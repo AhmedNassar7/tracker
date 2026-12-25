@@ -123,12 +123,12 @@ export default function FilterBar({
               className={
                 "rounded-full border px-3 py-1 text-sm font-medium transition-colors " +
                 (filters.kind === tab.value
-                  ? "border-teal-700 bg-teal-700 text-white dark:border-teal-600 dark:bg-teal-600"
+                  ? "border-teal-700 bg-teal-700 text-white dark:border-teal-600"
                   : "border-slate-200 text-slate-600 hover:border-slate-300 hover:bg-slate-50 dark:border-slate-700 dark:text-slate-300 dark:hover:border-slate-600 dark:hover:bg-slate-900")
               }
             >
               {tab.label}
-              {n !== undefined && <span className="ml-1.5 text-xs tabular-nums opacity-70">{n.toLocaleString()}</span>}
+              {n !== undefined && <span className="ml-1.5 text-xs tabular-nums">{n.toLocaleString()}</span>}
             </button>
           );
         })}
@@ -172,7 +172,7 @@ export default function FilterBar({
           className={
             "rounded-full border px-3 py-1 text-sm font-medium transition-colors " +
             (filters.visa === "yes"
-              ? "border-teal-700 bg-teal-700 text-white dark:border-teal-600 dark:bg-teal-600"
+              ? "border-teal-700 bg-teal-700 text-white dark:border-teal-600"
               : "border-slate-200 text-slate-600 hover:border-slate-300 hover:bg-slate-50 dark:border-slate-700 dark:text-slate-300 dark:hover:border-slate-600 dark:hover:bg-slate-900")
           }
         >
@@ -201,7 +201,7 @@ export default function FilterBar({
               className={
                 "rounded-md border px-2.5 py-1 text-xs font-medium transition-colors " +
                 (currentIsSaved
-                  ? "cursor-default border-slate-200 text-slate-400 dark:border-slate-700 dark:text-slate-500"
+                  ? "cursor-default border-slate-200 text-slate-500 dark:border-slate-700 dark:text-slate-400"
                   : "border-teal-600 text-teal-700 hover:bg-teal-50 dark:border-teal-500 dark:text-teal-300 dark:hover:bg-teal-950")
               }
             >
@@ -213,7 +213,7 @@ export default function FilterBar({
           <button
             type="button"
             onClick={onClearPrefs}
-            className="text-slate-400 underline-offset-2 hover:text-slate-600 hover:underline dark:text-slate-500 dark:hover:text-slate-300"
+            className="text-slate-500 underline-offset-2 hover:text-slate-600 hover:underline dark:text-slate-400 dark:hover:text-slate-300"
           >
             Forget my preferences
           </button>

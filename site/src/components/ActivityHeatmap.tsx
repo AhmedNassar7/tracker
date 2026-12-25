@@ -55,7 +55,7 @@ export default function ActivityHeatmap() {
           </span>
         )}
         {streak.longest > streak.current && (
-          <span className="text-xs text-slate-400 dark:text-slate-500">Best: {streak.longest}d</span>
+          <span className="text-xs text-slate-500 dark:text-slate-400">Best: {streak.longest}d</span>
         )}
       </div>
 
@@ -85,7 +85,7 @@ export default function ActivityHeatmap() {
               ))}
             </div>
           </div>
-          <div className="mt-2 flex items-center gap-1 text-xs text-slate-400 dark:text-slate-500">
+          <div className="mt-2 flex items-center gap-1 text-xs text-slate-500 dark:text-slate-400">
             <span>Less</span>
             <div className="h-2.5 w-2.5 rounded-sm bg-slate-100 dark:bg-slate-800" />
             {ACTIVITY_RAMP.map((color, i) => (

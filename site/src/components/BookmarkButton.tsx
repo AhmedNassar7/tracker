@@ -35,7 +35,7 @@ export default function BookmarkButton({ tracked, onToggle, label }: Props) {
         (popping ? "motion-safe:animate-pop " : "") +
         (tracked
           ? "border-amber-400 bg-amber-50 text-amber-600 dark:border-amber-500 dark:bg-amber-950 dark:text-amber-400"
-          : "border-slate-200 text-slate-400 hover:border-slate-300 hover:text-slate-600 dark:border-slate-700 dark:text-slate-500 dark:hover:text-slate-300")
+          : "border-slate-200 text-slate-500 hover:border-slate-300 hover:text-slate-600 dark:border-slate-700 dark:text-slate-400 dark:hover:text-slate-300")
       }
     >
       <svg

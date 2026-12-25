@@ -165,8 +165,8 @@ export default function TrendLine({ points, label, valueFormatter = (n) => n.toL
         <table className="mt-2 w-full border-collapse">
           <thead>
             <tr className="text-left text-slate-500 dark:text-slate-400">
-              <th className="py-1 pr-4 font-medium">Date</th>
-              <th className="py-1 font-medium">{label}</th>
+              <th scope="col" className="py-1 pr-4 font-medium">Date</th>
+              <th scope="col" className="py-1 font-medium">{label}</th>
             </tr>
           </thead>
           <tbody>

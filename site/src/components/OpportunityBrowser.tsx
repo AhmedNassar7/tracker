@@ -516,7 +516,7 @@ export default function OpportunityBrowser({ presetFilters }: { presetFilters?: 
             className={
               "rounded-full border px-3 py-0.5 text-xs font-medium " +
               (showOnlyNew
-                ? "border-teal-700 bg-teal-700 text-white dark:border-teal-600 dark:bg-teal-600"
+                ? "border-teal-700 bg-teal-700 text-white dark:border-teal-600"
                 : "border-teal-300 text-teal-800 hover:bg-teal-100 dark:border-teal-700 dark:text-teal-200 dark:hover:bg-teal-900")
             }
           >
@@ -537,7 +537,7 @@ export default function OpportunityBrowser({ presetFilters }: { presetFilters?: 
       )}
 
       <div className="mb-4 flex flex-wrap items-center gap-x-3 gap-y-2">
-        <span className="text-xs font-medium uppercase tracking-wide text-slate-400 dark:text-slate-500">Sort</span>
+        <span className="text-xs font-medium uppercase tracking-wide text-slate-500 dark:text-slate-400">Sort</span>
         <div data-tour-target="sort-mode" className="inline-flex overflow-hidden rounded-md border border-slate-200 text-sm dark:border-slate-700">
           {(["tier", "newest", "match"] as const).map((mode) => {
             const disabled = mode === "match" && !canMatch && !hasSavedPrefs;
@@ -557,7 +557,7 @@ export default function OpportunityBrowser({ presetFilters }: { presetFilters?: 
                 className={
                   "px-3 py-1 font-medium transition-colors " +
                   (active
-                    ? "bg-teal-700 text-white dark:bg-teal-600"
+                    ? "bg-teal-700 text-white"
                     : disabled
                       ? "cursor-not-allowed text-slate-300 dark:text-slate-600"
                       : "text-slate-600 hover:bg-slate-50 dark:text-slate-300 dark:hover:bg-slate-900")
@@ -568,7 +568,7 @@ export default function OpportunityBrowser({ presetFilters }: { presetFilters?: 
             );
           })}
         </div>
-        <span className="text-xs text-slate-400 dark:text-slate-500">
+        <span className="text-xs text-slate-500 dark:text-slate-400">
           {sortMode === "match"
             ? useProfileScoring
               ? "Ranked against your profile — skills, targets, experience."

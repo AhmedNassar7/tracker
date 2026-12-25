@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type ReactElement } from "react";
+import { useEffect, useRef, useState, type MouseEvent, type ReactElement } from "react";
 import { BASE_URL } from "../lib/basePath";
 import { hasSeenTour, markTourSeen } from "../lib/tour";
 import { trackEvent } from "../lib/analytics";
@@ -149,6 +149,7 @@ export default function TourModal() {
   const [targetRect, setTargetRect] = useState<Rect | null>(null);
   const [calloutSize, setCalloutSize] = useState(DEFAULT_CALLOUT_SIZE);
   const calloutRef = useRef<HTMLDivElement | null>(null);
+  const openerRef = useRef<HTMLElement | null>(null);
   const stepRef = useRef(0);
   stepRef.current = step;
 
@@ -204,11 +205,38 @@ export default function TourModal() {
       if (e.key === "Escape") close();
       if (e.key === "ArrowRight") next();
       if (e.key === "ArrowLeft") back();
+      if (e.key === "Tab") {
+        // The page behind is inert to the mouse; keep Tab out of it too.
+        const stops = [...(calloutRef.current?.querySelectorAll<HTMLElement>("a[href], button:not(:disabled)") ?? [])];
+        if (stops.length === 0) return;
+        const at = stops.indexOf(document.activeElement as HTMLElement);
+        const to = e.shiftKey ? (at <= 0 ? stops.length - 1 : at - 1) : (at + 1) % stops.length;
+        e.preventDefault();
+        stops[to].focus();
+      }
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [open, step]);
+
+  // aria-modal promises that focus is in the dialog: move it to the main action
+  // on open, and again when the focused button goes away (Next becomes a link
+  // on the last step, Back is disabled on the first).
+  useEffect(() => {
+    if (!open) return;
+    const callout = calloutRef.current;
+    const active = document.activeElement;
+    if (callout?.contains(active) && !active?.matches(":disabled")) return;
+    callout?.querySelector<HTMLElement>("[data-tour-primary]")?.focus({ preventScroll: true });
+  }, [open, step]);
+
+  // ...and hand it back to whatever had it before the tour.
+  useEffect(() => {
+    if (!open) return;
+    const opener = openerRef.current;
+    return () => opener?.focus({ preventScroll: true });
+  }, [open]);
 
   function close(reason: "skip" | "complete" = "skip") {
     trackEvent(reason === "complete" ? "tour_complete" : "tour_skip", { step: step + 1, total: STEPS.length });
@@ -221,7 +249,8 @@ export default function TourModal() {
   function back() {
     if (step > 0) setStep(step - 1);
   }
-  function start() {
+  function start(e: MouseEvent<HTMLButtonElement>) {
+    openerRef.current = e.currentTarget;
     trackEvent("tour_start", { trigger: "manual" });
     setStep(0);
     setCalloutSize(DEFAULT_CALLOUT_SIZE);
@@ -308,6 +337,7 @@ export default function TourModal() {
             role="dialog"
             aria-modal="true"
             aria-labelledby="tour-title"
+            aria-describedby="tour-body"
             className="tour-callout fixed z-[60] w-[min(300px,calc(100vw-32px))] rounded-xl border border-slate-200 bg-white p-4 shadow-xl dark:border-slate-800 dark:bg-slate-900"
             style={calloutStyle}
             onClick={(e) => e.stopPropagation()}
@@ -323,6 +353,11 @@ export default function TourModal() {
               />
             )}
 
+            {/* Focus stays on Next, so the new step has to be announced. */}
+            <p className="sr-only" aria-live="polite">
+              {step > 0 ? `${current.title}. ${current.body}` : ""}
+            </p>
+
             {/* key={step} replays .tour-callout-enter / .tour-icon-pop for
                 the new content each time Next/Back is clicked. */}
             <div key={step}>
@@ -333,7 +368,7 @@ export default function TourModal() {
                 <button
                   type="button"
                   onClick={() => close()}
-                  className="mt-1 shrink-0 text-xs text-slate-400 hover:text-slate-600 dark:text-slate-500 dark:hover:text-slate-300"
+                  className="mt-1 shrink-0 text-xs text-slate-500 hover:text-slate-600 dark:text-slate-400 dark:hover:text-slate-300"
                 >
                   Skip
                 </button>
@@ -342,12 +377,12 @@ export default function TourModal() {
                 <h2 id="tour-title" className="mb-1 text-sm font-semibold text-slate-900 dark:text-slate-100">
                   {current.title}
                 </h2>
-                <p className="mb-3 text-xs leading-relaxed text-slate-600 dark:text-slate-400">{current.body}</p>
+                <p id="tour-body" className="mb-3 text-xs leading-relaxed text-slate-600 dark:text-slate-400">{current.body}</p>
               </div>
             </div>
 
             <div className="flex items-center justify-between gap-2">
-              <span className="text-[11px] font-medium text-slate-400 dark:text-slate-500">
+              <span className="text-[11px] font-medium text-slate-500 dark:text-slate-400">
                 {step + 1} / {STEPS.length}
               </span>
               <div className="flex items-center gap-2">
@@ -361,17 +396,19 @@ export default function TourModal() {
                 </button>
                 {isLast ? (
                   <a
+                    data-tour-primary
                     href={`${BASE_URL}profile`}
                     onClick={() => close("complete")}
-                    className="rounded-md bg-teal-600 px-3 py-1 text-xs font-medium text-white hover:bg-teal-700 dark:bg-teal-500 dark:hover:bg-teal-400"
+                    className="rounded-md bg-teal-700 px-3 py-1 text-xs font-medium text-white hover:bg-teal-800"
                   >
                     Set up your profile
                   </a>
                 ) : (
                   <button
+                    data-tour-primary
                     type="button"
                     onClick={next}
-                    className="rounded-md bg-teal-600 px-3 py-1 text-xs font-medium text-white hover:bg-teal-700 dark:bg-teal-500 dark:hover:bg-teal-400"
+                    className="rounded-md bg-teal-700 px-3 py-1 text-xs font-medium text-white hover:bg-teal-800"
                   >
                     Next
                   </button>

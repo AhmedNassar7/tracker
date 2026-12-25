@@ -30,6 +30,7 @@ export default function MultiSelect({ label, options, selected, onChange, search
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState("");
   const rootRef = useRef<HTMLDivElement>(null);
+  const buttonRef = useRef<HTMLButtonElement>(null);
   const listId = useId();
 
   useEffect(() => {
@@ -38,7 +39,10 @@ export default function MultiSelect({ label, options, selected, onChange, search
       if (rootRef.current && !rootRef.current.contains(e.target as Node)) setOpen(false);
     };
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") setOpen(false);
+      if (e.key !== "Escape") return;
+      setOpen(false);
+      // The focused option is about to unmount; don't drop focus to <body>.
+      buttonRef.current?.focus();
     };
     document.addEventListener("mousedown", onDocClick);
     document.addEventListener("keydown", onKey);
@@ -73,12 +77,21 @@ export default function MultiSelect({ label, options, selected, onChange, search
   const count = selected.length;
 
   return (
-    <div ref={rootRef} className="relative">
+    <div
+      ref={rootRef}
+      className="relative"
+      // Tabbing past the last option closes the popover instead of leaving it
+      // open over the content behind.
+      onBlur={(e) => {
+        if (e.relatedTarget && !e.currentTarget.contains(e.relatedTarget)) setOpen(false);
+      }}
+    >
       <button
+        ref={buttonRef}
         type="button"
         onClick={() => setOpen((v) => !v)}
         aria-expanded={open}
-        aria-haspopup="true"
+        aria-controls={open ? listId : undefined}
         className={
           "inline-flex items-center gap-1.5 rounded-md border px-2.5 py-1.5 text-sm transition-colors " +
           (count > 0
@@ -88,11 +101,11 @@ export default function MultiSelect({ label, options, selected, onChange, search
       >
         {label}
         {count > 0 && (
-          <span className="rounded-full bg-teal-600 px-1.5 text-xs font-semibold text-white dark:bg-teal-500">
+          <span className="rounded-full bg-teal-700 px-1.5 text-xs font-semibold text-white">
             {count}
           </span>
         )}
-        <span aria-hidden="true" className="text-xs text-slate-400">{open ? "▲" : "▼"}</span>
+        <span aria-hidden="true" className="text-xs text-slate-500 dark:text-slate-400">{open ? "▲" : "▼"}</span>
       </button>
 
       {open && (
@@ -109,6 +122,7 @@ export default function MultiSelect({ label, options, selected, onChange, search
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder={`Search ${label.toLowerCase()}…`}
+              aria-label={`Search ${label.toLowerCase()}`}
               className="mb-1.5 w-full rounded border border-slate-300 bg-white px-2 py-1 text-sm text-slate-900 focus:border-teal-600 focus:outline-none dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100"
             />
           )}
@@ -122,15 +136,17 @@ export default function MultiSelect({ label, options, selected, onChange, search
             </button>
           )}
           {visible.length === 0 ? (
-            <p className="px-2 py-1 text-xs text-slate-400">No matches</p>
+            <p className="px-2 py-1 text-xs text-slate-500 dark:text-slate-400">No matches</p>
           ) : (
             <>
             {visible.map((opt) => (
               <label
                 key={opt.value}
                 className={
-                  "flex cursor-pointer items-center gap-2 rounded px-2 py-1 text-sm text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800" +
-                  (opt.count === 0 && !selected.includes(opt.value) ? " opacity-45" : "")
+                  "flex cursor-pointer items-center gap-2 rounded px-2 py-1 text-sm hover:bg-slate-100 dark:hover:bg-slate-800 " +
+                  (opt.count === 0 && !selected.includes(opt.value)
+                    ? "text-slate-500 dark:text-slate-400"
+                    : "text-slate-700 dark:text-slate-200")
                 }
               >
                 <input
@@ -142,12 +158,12 @@ export default function MultiSelect({ label, options, selected, onChange, search
                 {opt.flagCountry && <Flag country={opt.flagCountry} />}
                 <span className="truncate">{opt.label}</span>
                 {opt.count !== undefined && (
-                  <span className="ml-auto shrink-0 text-xs tabular-nums text-slate-400">{opt.count.toLocaleString()}</span>
+                  <span className="ml-auto shrink-0 text-xs tabular-nums text-slate-500 dark:text-slate-400">{opt.count.toLocaleString()}</span>
                 )}
               </label>
             ))}
             {hiddenCount > 0 && (
-              <p className="px-2 py-1 text-xs text-slate-400">
+              <p className="px-2 py-1 text-xs text-slate-500 dark:text-slate-400">
                 +{hiddenCount.toLocaleString()} more — keep typing to narrow
               </p>
             )}

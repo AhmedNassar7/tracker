@@ -131,7 +131,7 @@ export default function ResumeGapCheck() {
             type="button"
             onClick={handleAnalyze}
             disabled={jd.trim().length === 0}
-            className="rounded-md bg-teal-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-teal-700 disabled:cursor-not-allowed disabled:opacity-50"
+            className="rounded-md bg-teal-700 px-3 py-1.5 text-sm font-medium text-white hover:bg-teal-800 disabled:cursor-not-allowed disabled:opacity-50"
           >
             Check the gap
           </button>
@@ -152,7 +152,7 @@ export default function ResumeGapCheck() {
                 setJd("");
                 setAnalyzed(null);
               }}
-              className="rounded-md px-3 py-1.5 text-sm text-slate-500 hover:text-slate-700 dark:hover:text-slate-300"
+              className="rounded-md px-3 py-1.5 text-sm text-slate-500 dark:text-slate-400 hover:text-slate-700 dark:hover:text-slate-300"
             >
               Clear
             </button>
@@ -175,13 +175,13 @@ export default function ResumeGapCheck() {
                 <h2 className="text-sm font-semibold">Skill coverage</h2>
                 <span className="text-2xl font-semibold tabular-nums">
                   {result.score}
-                  <span className="text-sm font-normal text-slate-500">/100</span>
+                  <span className="text-sm font-normal text-slate-500 dark:text-slate-400">/100</span>
                 </span>
               </div>
               <ul className="mt-3 space-y-1.5 text-xs">
                 {result.rubric.map((line, i) => (
                   <li key={i} className="flex items-start gap-2">
-                    <span className={line.ok ? "text-emerald-600" : "text-slate-400"}>
+                    <span className={line.ok ? "text-emerald-700 dark:text-emerald-400" : "text-slate-500 dark:text-slate-400"}>
                       {line.ok ? "✓" : "•"}
                     </span>
                     <span className={line.ok ? "" : "text-slate-500 dark:text-slate-400"}>{line.label}</span>
@@ -203,24 +203,24 @@ export default function ResumeGapCheck() {
           {result.jdTags.length > 0 && (
             <div className="grid gap-4 sm:grid-cols-3">
               <div>
-                <h3 className="text-xs font-semibold uppercase tracking-wide text-slate-500">
+                <h3 className="text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">
                   In the JD &amp; on your profile ({result.present.length})
                 </h3>
                 <div className="mt-2 flex flex-wrap gap-1.5">
                   {result.present.length === 0 ? (
-                    <span className="text-xs text-slate-400">None yet</span>
+                    <span className="text-xs text-slate-500 dark:text-slate-400">None yet</span>
                   ) : (
                     result.present.map((t) => <Chip key={t} label={t} tone="present" />)
                   )}
                 </div>
               </div>
               <div>
-                <h3 className="text-xs font-semibold uppercase tracking-wide text-slate-500">
+                <h3 className="text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">
                   In the JD, missing from your profile ({result.missing.length})
                 </h3>
                 <div className="mt-2 flex flex-wrap gap-1.5">
                   {result.missing.length === 0 ? (
-                    <span className="text-xs text-slate-400">Nothing missing — nice.</span>
+                    <span className="text-xs text-slate-500 dark:text-slate-400">Nothing missing — nice.</span>
                   ) : (
                     result.missing.map((t) => {
                       const inResume = result.missingInResume.includes(t);
@@ -251,12 +251,12 @@ export default function ResumeGapCheck() {
                 )}
               </div>
               <div>
-                <h3 className="text-xs font-semibold uppercase tracking-wide text-slate-500">
+                <h3 className="text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">
                   On your profile, not in this JD ({result.extra.length})
                 </h3>
                 <div className="mt-2 flex flex-wrap gap-1.5">
                   {result.extra.length === 0 ? (
-                    <span className="text-xs text-slate-400">—</span>
+                    <span className="text-xs text-slate-500 dark:text-slate-400">—</span>
                   ) : (
                     result.extra.map((t) => <Chip key={t} label={t} tone="extra" />)
                   )}
@@ -274,10 +274,10 @@ export default function ResumeGapCheck() {
                     <span
                       className={
                         r.status === "ok"
-                          ? "text-emerald-600"
+                          ? "text-emerald-700 dark:text-emerald-400"
                           : r.status === "warn"
-                            ? "text-rose-600"
-                            : "text-slate-400"
+                            ? "text-rose-700 dark:text-rose-400"
+                            : "text-slate-500 dark:text-slate-400"
                       }
                     >
                       {r.status === "ok" ? "✓" : r.status === "warn" ? "!" : "•"}

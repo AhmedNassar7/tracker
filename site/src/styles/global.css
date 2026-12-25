@@ -75,7 +75,9 @@
    reflows; the `.tagline-word` spans are absolutely positioned over it,
    centered on the slot's midpoint (translateX(-50%)) so the phrase stays
    balanced whichever word is showing, and share one 16s keyframe offset by a
-   quarter each. Under reduced motion only the first word shows, static. */
+   quarter each. Under reduced motion, or once paused with CompanyShowcase's
+   button (data-motion="paused" on <html>), only the first word shows, static.
+   The sizer is also a <span>, so the words are nth-of-type 2 to 5. */
 .tagline-rotate {
   position: relative;
   display: inline-flex;
@@ -100,7 +102,7 @@
   color: #2dd4bf;
 }
 @media (prefers-reduced-motion: reduce) {
-  .tagline-word:first-of-type {
+  .tagline-word:nth-of-type(2) {
     opacity: 1;
   }
 }
@@ -108,18 +110,24 @@
   .tagline-word {
     animation: tagline-cycle 16s ease-in-out infinite;
   }
-  .tagline-word:nth-of-type(1) {
+  .tagline-word:nth-of-type(2) {
     animation-delay: 0s;
   }
-  .tagline-word:nth-of-type(2) {
+  .tagline-word:nth-of-type(3) {
     animation-delay: 4s;
   }
-  .tagline-word:nth-of-type(3) {
+  .tagline-word:nth-of-type(4) {
     animation-delay: 8s;
   }
-  .tagline-word:nth-of-type(4) {
+  .tagline-word:nth-of-type(5) {
     animation-delay: 12s;
   }
+}
+:root[data-motion="paused"] .tagline-word {
+  animation: none;
+}
+:root[data-motion="paused"] .tagline-word:nth-of-type(2) {
+  opacity: 1;
 }
 @keyframes tagline-cycle {
   0% {

@@ -114,6 +114,9 @@ export default function CompanyShowcase({ onSelect, activeCompanies, items }: Pr
   const pointerDownRef = useRef(false);
   const draggingRef = useRef(false);
   const hoveredRef = useRef(false);
+  const [paused, setPaused] = useState(false);
+  const pausedRef = useRef(false);
+  pausedRef.current = paused;
   const lastXRef = useRef(0);
   const dragDistanceRef = useRef(0);
   const reducedMotionRef = useRef(false);
@@ -152,6 +155,17 @@ export default function CompanyShowcase({ onSelect, activeCompanies, items }: Pr
     return () => mq.removeEventListener("change", onChange);
   }, []);
 
+  // WCAG 2.2.2: motion that starts by itself and keeps going needs a way to
+  // stop it. One button covers this strip and the hero's rotating word
+  // (global.css reads data-motion).
+  useEffect(() => {
+    if (!paused) return;
+    document.documentElement.dataset.motion = "paused";
+    return () => {
+      delete document.documentElement.dataset.motion;
+    };
+  }, [paused]);
+
   // The auto-scroll loop. Skipped entirely under reduced motion — the track
   // then keeps CSS's static wrapped-grid layout with no inline transform,
   // and drag is disabled too (nothing to grab-scroll on a wrapped grid).
@@ -173,7 +187,7 @@ export default function CompanyShowcase({ onSelect, activeCompanies, items }: Pr
       const dt = (now - last) / 1000;
       last = now;
       if (track) {
-        if (!draggingRef.current && !hoveredRef.current) {
+        if (!draggingRef.current && !hoveredRef.current && !pausedRef.current) {
           offsetRef.current -= AUTO_SCROLL_SPEED * dt;
           wrap(track);
         }
@@ -240,9 +254,16 @@ export default function CompanyShowcase({ onSelect, activeCompanies, items }: Pr
 
   return (
     <section aria-label="Companies tracked on this site" className="mb-6">
-      <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-slate-400 dark:text-slate-500">
-        Companies we track
-      </p>
+      <div className="mb-2 flex items-center justify-between gap-2 text-xs text-slate-500 dark:text-slate-400">
+        <p className="font-semibold uppercase tracking-wide">Companies we track</p>
+        <button
+          type="button"
+          onClick={() => setPaused((p) => !p)}
+          className="rounded px-2 py-1 hover:bg-slate-100 hover:text-slate-700 motion-reduce:hidden dark:hover:bg-slate-800 dark:hover:text-slate-200"
+        >
+          {paused ? "Resume motion" : "Pause motion"}
+        </button>
+      </div>
       <div
         className="logo-marquee-viewport touch-pan-y cursor-grab select-none rounded-xl border border-slate-200 bg-slate-50/60 py-3 active:cursor-grabbing dark:border-slate-800 dark:bg-slate-900/40"
         onMouseEnter={() => {

@@ -47,7 +47,7 @@ export default function SnapshotHero({ items, generatedAt }: Props) {
         </div>
       )}
 
-      <p className="text-sm text-slate-500 dark:text-slate-400">
+      <h1 className="text-sm text-slate-500 dark:text-slate-400">
         Software-Engineering{" "}
         <span className="tagline-rotate">
           <span className="tagline-sizer" aria-hidden="true">Internships</span>
@@ -57,8 +57,8 @@ export default function SnapshotHero({ items, generatedAt }: Props) {
           <span className="tagline-word" aria-hidden="true">Events</span>
           <span className="sr-only">Roles, internships, hackathons and events</span>
         </span>
-      </p>
-      <p className="mt-1 text-xs text-slate-400 dark:text-slate-500">
+      </h1>
+      <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
         Refreshed hourly · no signup · no fabricated data
       </p>
 

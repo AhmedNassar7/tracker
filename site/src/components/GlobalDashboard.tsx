@@ -116,9 +116,9 @@ export default function GlobalDashboard() {
 
       {historyState.status === "loaded" && historyState.data.snapshots.length > 0 && (
         <div>
-          <h3 className="mb-2 text-sm font-semibold text-slate-700 dark:text-slate-300">
+          <h2 className="mb-2 text-sm font-semibold text-slate-700 dark:text-slate-300">
             Total opportunities over time
-          </h3>
+          </h2>
           <TrendLine
             label="Total opportunities tracked"
             points={historyState.data.snapshots.map((snapshot) => ({ at: snapshot.at, value: snapshot.total_items }))}
@@ -128,7 +128,7 @@ export default function GlobalDashboard() {
 
       {regionCounts.size > 0 && (
         <div>
-          <h3 className="mb-2 text-sm font-semibold text-slate-700 dark:text-slate-300">Jobs by region</h3>
+          <h2 className="mb-2 text-sm font-semibold text-slate-700 dark:text-slate-300">Jobs by region</h2>
           <BarList
             items={topEntries(regionCounts, 6).map(([region, count]) => ({
               key: region,
@@ -142,7 +142,7 @@ export default function GlobalDashboard() {
 
       {levelCounts.size > 0 && (
         <div>
-          <h3 className="mb-2 text-sm font-semibold text-slate-700 dark:text-slate-300">Jobs by level</h3>
+          <h2 className="mb-2 text-sm font-semibold text-slate-700 dark:text-slate-300">Jobs by level</h2>
           <BarList
             items={topEntries(levelCounts, 7).map(([level, count]) => ({
               key: level,
@@ -156,7 +156,7 @@ export default function GlobalDashboard() {
 
       {sourceCounts.size > 0 && (
         <div>
-          <h3 className="mb-2 text-sm font-semibold text-slate-700 dark:text-slate-300">Top sources</h3>
+          <h2 className="mb-2 text-sm font-semibold text-slate-700 dark:text-slate-300">Top sources</h2>
           <BarList
             items={topEntries(sourceCounts, 8).map(([source, count]) => ({
               key: source,

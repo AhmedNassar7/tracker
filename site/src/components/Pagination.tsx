@@ -42,7 +42,7 @@ export default function Pagination({ page, totalPages, onChange }: Props) {
 
       {pageList(page, totalPages).map((p, i) =>
         p === "gap" ? (
-          <span key={`gap-${i}`} className="px-1 text-slate-400 select-none">
+          <span key={`gap-${i}`} className="px-1 text-slate-500 dark:text-slate-400 select-none">
             …
           </span>
         ) : (
@@ -53,7 +53,7 @@ export default function Pagination({ page, totalPages, onChange }: Props) {
             aria-current={p === page ? "page" : undefined}
             className={
               p === page
-                ? "min-w-[2rem] rounded-md border border-teal-600 bg-teal-600 px-2 py-1 text-sm font-semibold text-white dark:border-teal-500 dark:bg-teal-500"
+                ? "min-w-[2rem] rounded-md border border-teal-700 bg-teal-700 px-2 py-1 text-sm font-semibold text-white dark:border-teal-500"
                 : btn
             }
           >

@@ -101,7 +101,7 @@ export default function ApplicationsTracker() {
     return (
       <p className="py-10 text-center text-slate-500 dark:text-slate-400">
         No tracked applications yet. Bookmark a job from the{" "}
-        <a href={BASE_URL} className="text-teal-700 underline-offset-2 hover:underline dark:text-teal-400">
+        <a href={BASE_URL} className="text-teal-700 underline underline-offset-2 dark:text-teal-400">
           listings
         </a>{" "}
         to get started.

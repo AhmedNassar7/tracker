@@ -471,6 +471,40 @@ def main():
         and ditto_rows[1]["url"] == "https://example.com/vb2",
     ))
 
+    # A badge button is a link wrapped around an image; the posting's URL is the
+    # outer link, not the image's (negarprh published shields.io URLs that way).
+    from community_board_parser import extract_cell_url
+    badge = "https://img.shields.io/badge/-Apply-blue?style=for-the-badge"
+    run("a badge-image apply button yields the posting URL", lambda: check(
+        "a badge-image apply button yields the posting URL",
+        extract_cell_url(f"[![Apply]({badge})](https://example.com/job/1)") == "https://example.com/job/1"
+        and extract_cell_url(f'<a href="https://example.com/job/2"><img src="{badge}" alt="Apply"></a>') == "https://example.com/job/2"
+        and extract_cell_url(f'[<img src="{badge}">](https://example.com/job/3)') == "https://example.com/job/3"
+        and extract_cell_url(f"![Apply]({badge})") == "",
+    ))
+
+    # A row is not a separator because its URL contains "---" (Workday), and a
+    # skipped row still names the company for the "↳" rows below it.
+    from community_board_parser import parse_job_table
+    skipped_md = "\n".join([
+        "| Company | Role | Location | Apply |",
+        "| --- | :---: | --- | --- |",
+        "| Alpha | Engineer Intern | Toronto | [Apply](https://example.com/Intern---Team-A) |",
+        "| Beta | Closed Intern | Toronto | Closed🔒 |",
+        "| ↳ | Backend Intern | Toronto | [Apply](https://example.com/b2) |",
+        "| Gamma | Old Intern | Toronto | 🔒 | [Apply](https://example.com/g1) |",
+        "| ↳ | Data Intern | Toronto | [Apply](https://example.com/g2) |",
+    ])
+    skipped_rows = [(r[0], r[3]) for r in parse_job_table(skipped_md, company_idx=0, title_idx=1, location_idx=2)]
+    run("community-board parser keeps '---' URLs and the right company after a skipped row", lambda: check(
+        "community-board parser keeps '---' URLs and the right company after a skipped row",
+        skipped_rows == [
+            ("Alpha", "https://example.com/Intern---Team-A"),
+            ("Beta", "https://example.com/b2"),
+            ("Gamma", "https://example.com/g2"),
+        ],
+    ))
+
     # A community tracker flags a closed posting with a bare 🔒 status cell
     # ("🔒 - Job application is closed" in its legend). A struck-through title
     # means the same. Both should be dropped so users stop hitting dead links.
