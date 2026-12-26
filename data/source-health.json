@@ -6,7 +6,7 @@
       "failing_since": "2026-12-25T10:27:06Z"
     }
   },
-  "generated_at": "2026-12-26T03:00:00Z",
+  "generated_at": "2026-12-26T09:56:50Z",
   "public": {
     "https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/accenturecareers/jobs": {
       "carried_rows": 2,
@@ -14,7 +14,7 @@
       "failing_since": "2026-12-26T03:00:00Z"
     },
     "https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs": {
-      "carried_rows": 3,
+      "carried_rows": 4,
       "error": "HTTP Error 429: Too Many Requests",
       "failing_since": "2026-12-26T03:00:00Z"
     },
