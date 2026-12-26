@@ -4,7 +4,7 @@
     <title>tracker — North America Jobs</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>Software engineering jobs in North America tracker currently tracks.</description>
-    <lastBuildDate>Sat, 26 Dec 2026 16:28:08 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 20:58:17 GMT</lastBuildDate>
     <item>
       <title>Meta — Software Engineer Intern, Machine Learning (PhD)</title>
       <link>https://www.metacareers.com/profile/job_details/2180490782513668/?utm_source=zapply</link>
@@ -24,6 +24,20 @@
       <link>https://job-boards.greenhouse.io/doordashusa/jobs/8233953?utm_source=zapply</link>
       <guid isPermaLink="false">f7ffa539b3cef8b7</guid>
       <description>San Francisco, CA · internship · 0d</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>ByteDance — Site Reliability Graduate (Data Infrastructure) - 2027 Start</title>
+      <link>https://joinbytedance.com/search/7675096204766054709?utm_source=zapply</link>
+      <guid isPermaLink="false">eac5944df949be1c</guid>
+      <description>San Jose, California · new_grad · 0d</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>ByteDance — Video/Image AI/ML Software Engineer Intern (Multimedia) - 2027 Start (PhD) - Intern (Video and...</title>
+      <link>https://joinbytedance.com/search/7670354329765464373?utm_source=zapply</link>
+      <guid isPermaLink="false">fc5dcca40cfc2f7b</guid>
+      <description>San Diego, California · internship · 0d</description>
       <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -377,13 +391,6 @@
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>ByteDance — Multi-Cloud CDN Scheduling Platform Engineer Intern (CDN Platform) - 2027 Summer</title>
-      <link>https://joinbytedance.com/search/7670359660813895989?utm_source=zapply</link>
-      <guid isPermaLink="false">7f9e098133d8d2da</guid>
-      <description>San Jose, California · internship · 2d</description>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>ByteDance — Product Security Engineer Graduate (Security BP) - 2027 Start</title>
       <link>https://joinbytedance.com/search/7668636404159858997?utm_source=zapply</link>
       <guid isPermaLink="false">044ec9570acac727</guid>
@@ -394,13 +401,6 @@
       <title>ByteDance — Site Reliability Engineer - Intern (Data-Video and Edge-Global Engineering) - 2027 Start</title>
       <link>https://joinbytedance.com/search/7673617571165620533?utm_source=zapply</link>
       <guid isPermaLink="false">3e95f295e8dc869d</guid>
-      <description>San Jose, California · internship · 2d</description>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>ByteDance — Site Reliability Engineer - Intern (Data-Video and Edge-Global Engineering) - 2027 Start</title>
-      <link>https://joinbytedance.com/search/7670364362450733317?utm_source=zapply</link>
-      <guid isPermaLink="false">6d5edd554577b3a1</guid>
       <description>San Jose, California · internship · 2d</description>
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -769,13 +769,6 @@
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Tesla — Embedded Software Engineer Intern</title>
-      <link>https://www.tesla.com/careers/search/job/293546?utm_source=Simplify&amp;ref=Simplify</link>
-      <guid isPermaLink="false">523379d6f9447204</guid>
-      <description>Palo Alto, CA · internship · 4d</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Tesla — Software Engineer Intern - Integration Tools</title>
       <link>https://www.tesla.com/careers/search/job/293543?utm_source=Simplify&amp;ref=Simplify</link>
       <guid isPermaLink="false">98021676e62f6ec4</guid>
@@ -857,6 +850,13 @@
       <link>https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---New-College-Grad-2027_JR2031573?utm_source=Simplify&amp;ref=Simplify</link>
       <guid isPermaLink="false">f9c050d5e3bbdaa5</guid>
       <description>United States · new_grad · 4d</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tesla — Embedded Software Engineer Intern</title>
+      <link>https://www.tesla.com/careers/search/job/293546?utm_source=Simplify&amp;ref=Simplify</link>
+      <guid isPermaLink="false">523379d6f9447204</guid>
+      <description>Palo Alto, CA · internship · 4d</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1561,16 +1561,9 @@
     </item>
     <item>
       <title>Amazon — Junior Software Development Engineer Intern - Jr. Developer Program</title>
-      <link>https://amazon.jobs/en/jobs/10628277/jr-software-development-engineer-austin-tx-jr-developer-program?utm_source=Simplify&amp;ref=Simplify</link>
-      <guid isPermaLink="false">a7c9355da94a2f06</guid>
-      <description>Austin, TX · internship · 7d</description>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Amazon — Junior Software Development Engineer Intern - Jr. Developer Program</title>
-      <link>https://amazon.jobs/en/jobs/10633697/jr-software-development-engineer-vancouver-bc-jr-developer-program?utm_source=Simplify&amp;ref=Simplify</link>
-      <guid isPermaLink="false">7c36e50aa93d6edb</guid>
-      <description>Vancouver, BC, Canada · internship · 7d</description>
+      <link>https://amazon.jobs/en/jobs/10629546/jr-software-development-engineer-seattle-bellevue-wa-jr-developer-program?utm_source=Simplify&amp;ref=Simplify</link>
+      <guid isPermaLink="false">c1653d11df16f79a</guid>
+      <description>Seattle, WA Bellevue, WA · internship · 7d</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1582,16 +1575,16 @@
     </item>
     <item>
       <title>Amazon — Junior Software Development Engineer Intern - Jr. Developer Program</title>
-      <link>https://amazon.jobs/en/jobs/10629546/jr-software-development-engineer-seattle-bellevue-wa-jr-developer-program?utm_source=Simplify&amp;ref=Simplify</link>
-      <guid isPermaLink="false">c1653d11df16f79a</guid>
-      <description>Seattle, WA Bellevue, WA · internship · 7d</description>
+      <link>https://amazon.jobs/en/jobs/10633697/jr-software-development-engineer-vancouver-bc-jr-developer-program?utm_source=Simplify&amp;ref=Simplify</link>
+      <guid isPermaLink="false">7c36e50aa93d6edb</guid>
+      <description>Vancouver, BC, Canada · internship · 7d</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Amazon — Junior Software Development Engineer Intern, Junior Developer Program</title>
-      <link>https://go.vansh.nyc/25A?utm_source=github-vansh-ouckah</link>
-      <guid isPermaLink="false">a31aeca3a3d18424</guid>
-      <description>Sunnyvale, CA · internship · 7d</description>
+      <title>Amazon — Junior Software Development Engineer Intern - Jr. Developer Program</title>
+      <link>https://amazon.jobs/en/jobs/10628277/jr-software-development-engineer-austin-tx-jr-developer-program?utm_source=Simplify&amp;ref=Simplify</link>
+      <guid isPermaLink="false">a7c9355da94a2f06</guid>
+      <description>Austin, TX · internship · 7d</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1599,6 +1592,13 @@
       <link>https://go.vansh.nyc/25w?utm_source=github-vansh-ouckah</link>
       <guid isPermaLink="false">689dd481885c7745</guid>
       <description>Vancouver, Canada · internship · 7d</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Amazon — Junior Software Development Engineer Intern, Junior Developer Program</title>
+      <link>https://go.vansh.nyc/25A?utm_source=github-vansh-ouckah</link>
+      <guid isPermaLink="false">a31aeca3a3d18424</guid>
+      <description>Sunnyvale, CA · internship · 7d</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2050,13 +2050,6 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Amazon — Software Development Engineer – Early Career - Robotics</title>
-      <link>https://amazon.jobs/en/jobs/10633466/software-development-engineer-robotics-early-career-2027?utm_source=Simplify&amp;ref=Simplify</link>
-      <guid isPermaLink="false">dc88db82792eabd8</guid>
-      <description>Toronto, ON, Canada · new_grad · 8d</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Nokia — Bell Labs Machine Learning &amp; AI Intern</title>
       <link>https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42732?utm_source=zapply</link>
       <guid isPermaLink="false">1eee9c7b2170f61b</guid>
@@ -2068,6 +2061,13 @@
       <link>https://careers.roblox.com/jobs/8486186?gh_jid=8486186&amp;utm_source=zapply</link>
       <guid isPermaLink="false">abfe1bd16b229e48</guid>
       <description>San Mateo, CA, United States · new_grad · 8d</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Amazon — Software Development Engineer – Early Career - Robotics</title>
+      <link>https://amazon.jobs/en/jobs/10633466/software-development-engineer-robotics-early-career-2027?utm_source=Simplify&amp;ref=Simplify</link>
+      <guid isPermaLink="false">dc88db82792eabd8</guid>
+      <description>Toronto, ON, Canada · new_grad · 8d</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -3464,13 +3464,6 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Tesla — Software Engineer Intern - SI Infrastructure</title>
-      <link>https://www.tesla.com/careers/search/job/293013?utm_source=Simplify&amp;ref=Simplify</link>
-      <guid isPermaLink="false">1686596b13307b5d</guid>
-      <description>Palo Alto, CA · internship · 10d</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Amazon — Software Development Engineer</title>
       <link>https://www.amazon.jobs/en/jobs/10630479/software-development-engineer</link>
       <guid isPermaLink="false">a97c6c2bb0b1b26c</guid>
@@ -3618,17 +3611,10 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Snap — Machine Learning Engineer Intern - Summer 2027</title>
-      <link>https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/Los-Angeles-California/Machine-Learning-Engineer-Intern--Summer-2027_H127SWEMLEI</link>
-      <guid isPermaLink="false">e6e58fc7db8458f4</guid>
-      <description>Los Angeles, CA +2 · internship · 10d</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Snap — Software Engineer Intern - Summer 2027</title>
-      <link>https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI</link>
-      <guid isPermaLink="false">4512cf3acf6bf0f9</guid>
-      <description>Los Angeles, CA +3 · internship · 10d</description>
+      <title>Tesla — Software Engineer Intern - SI Infrastructure</title>
+      <link>https://www.tesla.com/careers/search/job/293013?utm_source=Simplify&amp;ref=Simplify</link>
+      <guid isPermaLink="false">1686596b13307b5d</guid>
+      <description>Palo Alto, CA · internship · 10d</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -3639,10 +3625,24 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Snap — Machine Learning Engineer Intern - Summer 2027</title>
+      <link>https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/Los-Angeles-California/Machine-Learning-Engineer-Intern--Summer-2027_H127SWEMLEI</link>
+      <guid isPermaLink="false">e6e58fc7db8458f4</guid>
+      <description>Los Angeles, CA +2 · internship · 10d</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Snap — Software Engineer Intern - Summer 2027</title>
       <link>https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI?utm_source=Simplify&amp;ref=Simplify</link>
       <guid isPermaLink="false">8816f101c831ae6f</guid>
       <description>LA +3 more · internship · 10d</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Snap — Software Engineer Intern - Summer 2027</title>
+      <link>https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI</link>
+      <guid isPermaLink="false">4512cf3acf6bf0f9</guid>
+      <description>Los Angeles, CA +3 · internship · 10d</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -4417,6 +4417,13 @@
     </item>
     <item>
       <title>Okta — Staff Software Engineer</title>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8384022</link>
+      <guid isPermaLink="false">4f72b19a08650d34</guid>
+      <description>Toronto, ON, Canada · mid_level · 11d</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Staff Software Engineer</title>
       <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8487724</link>
       <guid isPermaLink="false">374daa328b15e54c</guid>
       <description>Toronto, ON, Canada · mid_level · 11d</description>
@@ -4426,13 +4433,6 @@
       <title>Okta — Staff Software Engineer</title>
       <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8385692</link>
       <guid isPermaLink="false">b77410e7f73170a4</guid>
-      <description>Toronto, ON, Canada · mid_level · 11d</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Staff Software Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8384022</link>
-      <guid isPermaLink="false">4f72b19a08650d34</guid>
       <description>Toronto, ON, Canada · mid_level · 11d</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -7385,8 +7385,8 @@
     </item>
     <item>
       <title>Okta — Senior Software Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8396761</link>
-      <guid isPermaLink="false">ff640c433b1b0cc2</guid>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8401257</link>
+      <guid isPermaLink="false">ff58ec60a43e5b0e</guid>
       <description>Toronto, ON, Canada · mid_level · 15d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -7406,16 +7406,16 @@
     </item>
     <item>
       <title>Okta — Senior Software Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8401257</link>
-      <guid isPermaLink="false">ff58ec60a43e5b0e</guid>
-      <description>Toronto, ON, Canada · mid_level · 15d</description>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8359949</link>
+      <guid isPermaLink="false">f288ea3ff6b71459</guid>
+      <description>San Francisco, CA, United States · mid_level · 15d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Okta — Senior Software Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8359949</link>
-      <guid isPermaLink="false">f288ea3ff6b71459</guid>
-      <description>San Francisco, CA, United States · mid_level · 15d</description>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8396761</link>
+      <guid isPermaLink="false">ff640c433b1b0cc2</guid>
+      <description>Toronto, ON, Canada · mid_level · 15d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -7441,20 +7441,6 @@
     </item>
     <item>
       <title>Okta — Senior Software Engineer in Test</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8359861</link>
-      <guid isPermaLink="false">16fa363a8da89fbb</guid>
-      <description>Toronto, ON, Canada · mid_level · 15d</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Senior Software Engineer in Test</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8240685</link>
-      <guid isPermaLink="false">b8137943a5267af3</guid>
-      <description>Toronto, ON, Canada · mid_level · 15d</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Senior Software Engineer in Test</title>
       <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8143141</link>
       <guid isPermaLink="false">d192f16ca8f2bee2</guid>
       <description>Toronto, ON, Canada · mid_level · 15d</description>
@@ -7462,8 +7448,22 @@
     </item>
     <item>
       <title>Okta — Senior Software Engineer in Test</title>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8359861</link>
+      <guid isPermaLink="false">16fa363a8da89fbb</guid>
+      <description>Toronto, ON, Canada · mid_level · 15d</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Senior Software Engineer in Test</title>
       <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8301847</link>
       <guid isPermaLink="false">f37f734adf93940a</guid>
+      <description>Toronto, ON, Canada · mid_level · 15d</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Senior Software Engineer in Test</title>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8240685</link>
+      <guid isPermaLink="false">b8137943a5267af3</guid>
       <description>Toronto, ON, Canada · mid_level · 15d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -7532,9 +7532,9 @@
     </item>
     <item>
       <title>Okta — Senior Software Engineer, OIG</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8264443</link>
-      <guid isPermaLink="false">d6383bc742996e6f</guid>
-      <description>Toronto, Ontario, Canada · mid_level · 15d</description>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8243128</link>
+      <guid isPermaLink="false">d3f963931f165218</guid>
+      <description>San Francisco, CA, United States · mid_level · 15d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -7546,9 +7546,9 @@
     </item>
     <item>
       <title>Okta — Senior Software Engineer, OIG</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8243128</link>
-      <guid isPermaLink="false">d3f963931f165218</guid>
-      <description>San Francisco, CA, United States · mid_level · 15d</description>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8264443</link>
+      <guid isPermaLink="false">d6383bc742996e6f</guid>
+      <description>Toronto, Ontario, Canada · mid_level · 15d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -7623,20 +7623,6 @@
     </item>
     <item>
       <title>Okta — Staff Software Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8359934</link>
-      <guid isPermaLink="false">dba0c75b61827163</guid>
-      <description>Bellevue, WA, United States · mid_level · 15d</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Staff Software Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8359831</link>
-      <guid isPermaLink="false">2dcbe50eed08e750</guid>
-      <description>Toronto, ON, Canada · mid_level · 15d</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Staff Software Engineer</title>
       <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8385710</link>
       <guid isPermaLink="false">02c24c4f51bb3b42</guid>
       <description>Washington D.C. · mid_level · 15d</description>
@@ -7647,6 +7633,20 @@
       <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8243997</link>
       <guid isPermaLink="false">9ec4e95f66bcaca7</guid>
       <description>San Francisco, CA, United States · mid_level · 15d</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Staff Software Engineer</title>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8359934</link>
+      <guid isPermaLink="false">dba0c75b61827163</guid>
+      <description>Bellevue, WA, United States · mid_level · 15d</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Staff Software Engineer</title>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8359831</link>
+      <guid isPermaLink="false">2dcbe50eed08e750</guid>
+      <description>Toronto, ON, Canada · mid_level · 15d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -8952,17 +8952,17 @@
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Pinterest — Software Engineer Intern, AI Enablement</title>
-      <link>https://go.vansh.nyc/1U7?utm_source=github-vansh-ouckah</link>
-      <guid isPermaLink="false">92c98541478c2a5d</guid>
-      <description>San Francisco, CA, Seattle, WA · internship · 19d</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Microsoft — Software Engineer Intern - CoreAI</title>
       <link>https://apply.careers.microsoft.com/careers/job/1970393557114913?utm_source=Simplify&amp;ref=Simplify</link>
       <guid isPermaLink="false">9b99ab03f3eb544a</guid>
       <description>SF Redmond, WA NYC · internship · 19d</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Pinterest — Software Engineer Intern, AI Enablement</title>
+      <link>https://go.vansh.nyc/1U7?utm_source=github-vansh-ouckah</link>
+      <guid isPermaLink="false">92c98541478c2a5d</guid>
+      <description>San Francisco, CA, Seattle, WA · internship · 19d</description>
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -9086,15 +9086,15 @@
     </item>
     <item>
       <title>Amazon — Software Engineer Intern</title>
-      <link>https://go.vansh.nyc/1T3?utm_source=github-vansh-ouckah</link>
-      <guid isPermaLink="false">a6c202484c236802</guid>
+      <link>https://go.vansh.nyc/1T1?utm_source=github-vansh-ouckah</link>
+      <guid isPermaLink="false">831bff04fc486fbc</guid>
       <description>San Francisco, CA · internship · 21d</description>
       <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Engineer Intern</title>
-      <link>https://go.vansh.nyc/1T1?utm_source=github-vansh-ouckah</link>
-      <guid isPermaLink="false">831bff04fc486fbc</guid>
+      <link>https://go.vansh.nyc/1T3?utm_source=github-vansh-ouckah</link>
+      <guid isPermaLink="false">a6c202484c236802</guid>
       <description>San Francisco, CA · internship · 21d</description>
       <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -9659,13 +9659,6 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Meta — Research Scientist Intern - AI Core Machine Learning - PhD</title>
-      <link>https://www.metacareers.com/jobs/2725531314532977</link>
-      <guid isPermaLink="false">41c16cadef8d4c0c</guid>
-      <description>New York City, NY · internship · 24d</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Netflix — Machine Learning/Artificial Intelligence Scientist Intern 🎓</title>
       <link>https://explore.jobs.netflix.net/careers/job/790319819645?utm_source=Simplify&amp;ref=Simplify</link>
       <guid isPermaLink="false">8280981e32186bb6</guid>
@@ -9747,6 +9740,13 @@
       <link>https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UberCareers/job/303402</link>
       <guid isPermaLink="false">1ec69712e0efbe3d</guid>
       <description>New York City, NY, United States · mid_level · 24d</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Meta — Research Scientist Intern - AI Core Machine Learning - PhD</title>
+      <link>https://www.metacareers.com/jobs/2725531314532977</link>
+      <guid isPermaLink="false">41c16cadef8d4c0c</guid>
+      <description>New York City, NY · internship · 24d</description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -10051,13 +10051,6 @@
       <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Meta — Research Scientist Intern - Machine Learning for Robust 3D Perception - PhD</title>
-      <link>https://www.metacareers.com/jobs/1482835147112669</link>
-      <guid isPermaLink="false">97043a0b1229be55</guid>
-      <description>Redmond, WA · internship · 30d</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Amazon — Software Development Engineer, US ADC Security</title>
       <link>https://www.amazon.jobs/en/jobs/10615132/software-development-engineer-us-adc-security</link>
       <guid isPermaLink="false">60c72bec3f4ff8d0</guid>
@@ -10072,6 +10065,13 @@
       <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Meta — Research Scientist Intern - Machine Learning for Robust 3D Perception - PhD</title>
+      <link>https://www.metacareers.com/jobs/1482835147112669</link>
+      <guid isPermaLink="false">97043a0b1229be55</guid>
+      <description>Redmond, WA · internship · 30d</description>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Amazon — Front-End Engineer Internship - 2027 - US</title>
       <link>https://www.amazon.jobs/jobs/10609992/apply</link>
       <guid isPermaLink="false">5c500cf99a09d308</guid>
@@ -10080,16 +10080,16 @@
     </item>
     <item>
       <title>Amazon — Software Development Engineer</title>
-      <link>https://www.amazon.jobs/en/jobs/10614210/software-development-engineer</link>
-      <guid isPermaLink="false">d6304c1610ac24ce</guid>
-      <description>Vancouver, British Columbia, CAN · unknown · 31d</description>
+      <link>https://www.amazon.jobs/en/jobs/10614341/software-development-engineer</link>
+      <guid isPermaLink="false">349e4cda8b3229a5</guid>
+      <description>New York, New York, USA · unknown · 31d</description>
       <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer</title>
-      <link>https://www.amazon.jobs/en/jobs/10614341/software-development-engineer</link>
-      <guid isPermaLink="false">349e4cda8b3229a5</guid>
-      <description>New York, New York, USA · unknown · 31d</description>
+      <link>https://www.amazon.jobs/en/jobs/10614210/software-development-engineer</link>
+      <guid isPermaLink="false">d6304c1610ac24ce</guid>
+      <description>Vancouver, British Columbia, CAN · unknown · 31d</description>
       <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -14825,14 +14825,32 @@
       <pubDate>Mon, 29 Jun 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>PayPal — Staff Software Engineer - Cloud Networking/Routing</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Staff-Software-Engineer_R0134048-1</link>
+      <guid isPermaLink="false">4329b70fb8170fa0</guid>
+      <description>San Jose, California, United States of America +2 more · mid_level · 3d</description>
+    </item>
+    <item>
       <title>Cisco — SDK Software Engineer</title>
       <link>https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Silicon-Validation-Engineer_2029023</link>
       <guid isPermaLink="false">5b20f3c7f689861d</guid>
       <description>San Jose, California, US · other · 4d</description>
     </item>
     <item>
+      <title>Cisco — SDK Software Engineer</title>
+      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/San-Jose-California-US/Silicon-Validation-Engineer_2029023</link>
+      <guid isPermaLink="false">5b20f3c7f689861d</guid>
+      <description>San Jose, California, US · other · 4d</description>
+    </item>
+    <item>
       <title>Cisco — Software Engineer</title>
       <link>https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Milpitas-California-US/Software-Engineer_2028719</link>
+      <guid isPermaLink="false">d2240fbc4d72f2df</guid>
+      <description>Milpitas, California, US · other · 4d</description>
+    </item>
+    <item>
+      <title>Cisco — Software Engineer</title>
+      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Milpitas-California-US/Software-Engineer_2028719</link>
       <guid isPermaLink="false">d2240fbc4d72f2df</guid>
       <description>Milpitas, California, US · other · 4d</description>
     </item>
