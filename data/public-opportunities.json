@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T16:23:15Z",
-  "total": 3388,
+  "generated_at": "2026-12-26T20:53:47Z",
+  "total": 3403,
   "jobs": [
     {
       "id": "8ddc192dd929ccd8",
@@ -16,6 +16,21 @@
       "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Armenia/Software-Engineer_2034829",
       "source": "workday:cisco",
       "source_url": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/cisco_careers/jobs"
+    },
+    {
+      "id": "8ddc192dd929ccd8",
+      "kind": "job",
+      "company": "Cisco",
+      "title": "Software Engineer",
+      "location": "Armenia",
+      "level": "other",
+      "region": "unknown",
+      "role_type": "software_engineer",
+      "date": "1d",
+      "posted_at": "",
+      "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Armenia/Software-Engineer_2034829",
+      "source": "workday:cisco",
+      "source_url": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
     },
     {
       "id": "9131f20b1d4dd3f3",
@@ -450,6 +465,81 @@
         "Azure"
       ],
       "min_years_experience": 3
+    },
+    {
+      "id": "5d2add4f0f2edc32",
+      "kind": "job",
+      "company": "PayPal",
+      "title": "Java Backend Engineer",
+      "location": "Guatemala (Virtual)",
+      "level": "other",
+      "region": "unknown",
+      "role_type": "backend",
+      "date": "2d",
+      "posted_at": "",
+      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Guatemala-Virtual/Java-Backend-Engineer_R0139750",
+      "source": "workday:paypal",
+      "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
+    },
+    {
+      "id": "8bf02bec5c3f05f1",
+      "kind": "job",
+      "company": "PayPal",
+      "title": "Java Backend Engineer",
+      "location": "Guatemala (Virtual)",
+      "level": "other",
+      "region": "unknown",
+      "role_type": "backend",
+      "date": "2d",
+      "posted_at": "",
+      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Guatemala-Virtual/Java-Backend-Engineer_R0139756",
+      "source": "workday:paypal",
+      "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
+    },
+    {
+      "id": "08e71a1dffb0932b",
+      "kind": "job",
+      "company": "PayPal",
+      "title": "Java Backend Engineer",
+      "location": "Guatemala (Virtual)",
+      "level": "other",
+      "region": "unknown",
+      "role_type": "backend",
+      "date": "2d",
+      "posted_at": "",
+      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Guatemala-Virtual/Java-Backend-Engineer_R0139746",
+      "source": "workday:paypal",
+      "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
+    },
+    {
+      "id": "fd9787e3174d7dfb",
+      "kind": "job",
+      "company": "PayPal",
+      "title": "Java Backend Engineer",
+      "location": "Guatemala (Virtual)",
+      "level": "other",
+      "region": "unknown",
+      "role_type": "backend",
+      "date": "2d",
+      "posted_at": "",
+      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Guatemala-Virtual/Java-Backend-Engineer_R0139753",
+      "source": "workday:paypal",
+      "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
+    },
+    {
+      "id": "40eb172ab2e49286",
+      "kind": "job",
+      "company": "PayPal",
+      "title": "Java Backend Engineer",
+      "location": "Guatemala (Virtual)",
+      "level": "other",
+      "region": "unknown",
+      "role_type": "backend",
+      "date": "2d",
+      "posted_at": "",
+      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Guatemala-Virtual/Java-Backend-Engineer_R0139754",
+      "source": "workday:paypal",
+      "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
     },
     {
       "id": "4814c296e15bc8c1",
@@ -1019,6 +1109,21 @@
       "source_url": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/cisco_careers/jobs"
     },
     {
+      "id": "679cc9f30f0135f3",
+      "kind": "job",
+      "company": "Cisco",
+      "title": "Software Engineering Technical Leader",
+      "location": "2 Locations",
+      "level": "other",
+      "region": "unknown",
+      "role_type": "software_engineer",
+      "date": "3d",
+      "posted_at": "",
+      "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Boulder-Colorado-US/Software-Engineering-Technical-Leader_2024745",
+      "source": "workday:cisco",
+      "source_url": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
+    },
+    {
       "id": "8bc24670530c7134",
       "kind": "job",
       "company": "Cloudflare",
@@ -1528,6 +1633,66 @@
       }
     },
     {
+      "id": "4774ea9c1f6f83ed",
+      "kind": "job",
+      "company": "PayPal",
+      "title": "Software Engineer",
+      "location": "2 Locations",
+      "level": "other",
+      "region": "unknown",
+      "role_type": "software_engineer",
+      "date": "3d",
+      "posted_at": "",
+      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer_R0139641-1",
+      "source": "workday:paypal",
+      "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
+    },
+    {
+      "id": "3bf24203f91d53f5",
+      "kind": "job",
+      "company": "PayPal",
+      "title": "Sr Software Engineer",
+      "location": "Bangalore, Karnataka, India",
+      "level": "mid_level",
+      "region": "apac",
+      "role_type": "software_engineer",
+      "date": "3d",
+      "posted_at": "",
+      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0139717-1",
+      "source": "workday:paypal",
+      "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
+    },
+    {
+      "id": "b49c763f5be0b810",
+      "kind": "job",
+      "company": "PayPal",
+      "title": "Sr Software Engineer - Cloud Networking/Routing",
+      "location": "3 Locations",
+      "level": "mid_level",
+      "region": "unknown",
+      "role_type": "software_engineer",
+      "date": "3d",
+      "posted_at": "",
+      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Austin-Texas-United-States-of-America/Sr-Software-Engineer---Cloud-Infrastructure-and-Devops_R0136772-1",
+      "source": "workday:paypal",
+      "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
+    },
+    {
+      "id": "4329b70fb8170fa0",
+      "kind": "job",
+      "company": "PayPal",
+      "title": "Staff Software Engineer - Cloud Networking/Routing",
+      "location": "<details><summary><strong>3 locations</strong></summary>San Jose, California, United States of America<br>Scottsdale, Arizona, United States of America<br>Austin, Texas, United States of America</details>",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "3d",
+      "posted_at": "",
+      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Staff-Software-Engineer_R0134048-1",
+      "source": "workday:paypal",
+      "source_url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
+    },
+    {
       "id": "5e829bfd7cff9276",
       "kind": "job",
       "company": "Pinterest",
@@ -1734,36 +1899,6 @@
       "date": "3d",
       "posted_at": "",
       "url": "https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/Mexico---Mexico-City/Experimentation-Developer--Lead_JR370401",
-      "source": "workday:salesforce",
-      "source_url": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/external_career_site/jobs"
-    },
-    {
-      "id": "04d7d78b4ae11e09",
-      "kind": "job",
-      "company": "Salesforce",
-      "title": "Senior Salesforce Developer- SMTS",
-      "location": "<details><summary><strong>2 locations</strong></summary>India - Hyderabad<br>India - Bangalore</details>",
-      "level": "mid_level",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "3d",
-      "posted_at": "",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Senior-Salesforce-Developer--SMTS_JR373781",
-      "source": "workday:salesforce",
-      "source_url": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
-    },
-    {
-      "id": "04d7d78b4ae11e09",
-      "kind": "job",
-      "company": "Salesforce",
-      "title": "Senior Salesforce Developer- SMTS",
-      "location": "<details><summary><strong>2 locations</strong></summary>India - Hyderabad<br>India - Bangalore</details>",
-      "level": "mid_level",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "3d",
-      "posted_at": "",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/India---Hyderabad/Senior-Salesforce-Developer--SMTS_JR373781",
       "source": "workday:salesforce",
       "source_url": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/external_career_site/jobs"
     },
@@ -2119,6 +2254,21 @@
       "source_url": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/cisco_careers/jobs"
     },
     {
+      "id": "5b20f3c7f689861d",
+      "kind": "job",
+      "company": "Cisco",
+      "title": "SDK Software Engineer",
+      "location": "San Jose, California, US",
+      "level": "other",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "4d",
+      "posted_at": "",
+      "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/San-Jose-California-US/Silicon-Validation-Engineer_2029023",
+      "source": "workday:cisco",
+      "source_url": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
+    },
+    {
       "id": "d2240fbc4d72f2df",
       "kind": "job",
       "company": "Cisco",
@@ -2132,6 +2282,21 @@
       "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Milpitas-California-US/Software-Engineer_2028719",
       "source": "workday:cisco",
       "source_url": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/cisco_careers/jobs"
+    },
+    {
+      "id": "d2240fbc4d72f2df",
+      "kind": "job",
+      "company": "Cisco",
+      "title": "Software Engineer",
+      "location": "Milpitas, California, US",
+      "level": "other",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "4d",
+      "posted_at": "",
+      "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Milpitas-California-US/Software-Engineer_2028719",
+      "source": "workday:cisco",
+      "source_url": "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
     },
     {
       "id": "54de6048151a1c0d",
@@ -3239,6 +3404,21 @@
         "Elasticsearch",
         "Kafka"
       ]
+    },
+    {
+      "id": "21c23d78c75a64d1",
+      "kind": "job",
+      "company": "Mastercard",
+      "title": "Lead Software Engineer (Architecture)",
+      "location": "O'Fallon, Missouri",
+      "level": "mid_level",
+      "region": "unknown",
+      "role_type": "software_engineer",
+      "date": "4d",
+      "posted_at": "",
+      "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/OFallon-Missouri/Lead-Software-Engineer--Architect-_R-293394-1",
+      "source": "workday:mastercard",
+      "source_url": "https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs"
     },
     {
       "id": "d7a63f2bfddabc6d",
@@ -7879,6 +8059,66 @@
         "currency": "USD",
         "period": "year"
       }
+    },
+    {
+      "id": "f4a7bf8501422359",
+      "kind": "job",
+      "company": "Mastercard",
+      "title": "Lead Software Engineer",
+      "location": "Pune, India",
+      "level": "mid_level",
+      "region": "apac",
+      "role_type": "software_engineer",
+      "date": "5d",
+      "posted_at": "",
+      "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Software-Engineer_R-294363",
+      "source": "workday:mastercard",
+      "source_url": "https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs"
+    },
+    {
+      "id": "b2064cf7169c9144",
+      "kind": "job",
+      "company": "Mastercard",
+      "title": "Manager, Software Engineering (Golang, gRPC) R-276612",
+      "location": "Pune, India",
+      "level": "mid_level",
+      "region": "apac",
+      "role_type": "software_engineer",
+      "date": "5d",
+      "posted_at": "",
+      "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Manager--Software-Engineering--Golang--gRPC--R-276612_R-295933",
+      "source": "workday:mastercard",
+      "source_url": "https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs"
+    },
+    {
+      "id": "843e70307c0f92fc",
+      "kind": "job",
+      "company": "Mastercard",
+      "title": "Senior Principal, AI Platform Engineering",
+      "location": "<details><summary><strong>2 locations</strong></summary>Hyderabad, India<br>Pune, India</details>",
+      "level": "mid_level",
+      "region": "apac",
+      "role_type": "platform",
+      "date": "5d",
+      "posted_at": "",
+      "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Hyderabad-India/Senior-Principal--AI-Platform-Engineering_R-296878",
+      "source": "workday:mastercard",
+      "source_url": "https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs"
+    },
+    {
+      "id": "df46ef43e31d0d6b",
+      "kind": "job",
+      "company": "Mastercard",
+      "title": "Software Engineer II",
+      "location": "O'Fallon, Missouri",
+      "level": "mid_level",
+      "region": "unknown",
+      "role_type": "software_engineer",
+      "date": "5d",
+      "posted_at": "",
+      "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/OFallon-Missouri/Software-Engineer-II_R-274079-1",
+      "source": "workday:mastercard",
+      "source_url": "https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs"
     },
     {
       "id": "b6c518a785115b07",
@@ -14757,30 +14997,6 @@
       ]
     },
     {
-      "id": "902543626b880452",
-      "kind": "job",
-      "company": "Monzo",
-      "title": "Staff Backend Engineer",
-      "location": "Barcelona",
-      "level": "mid_level",
-      "region": "europe",
-      "role_type": "backend",
-      "date": "9d",
-      "posted_at": "2026-12-17",
-      "url": "https://job-boards.greenhouse.io/monzo/jobs/6656228",
-      "source": "greenhouse:monzo",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/monzo/jobs?content=true",
-      "tech_tags": [
-        "React",
-        "Java",
-        "Scala",
-        "Kubernetes",
-        "Docker",
-        "AWS",
-        "Kafka"
-      ]
-    },
-    {
       "id": "7a47c583e8b34a2e",
       "kind": "job",
       "company": "Monzo",
@@ -14810,6 +15026,30 @@
         "currency": "GBP",
         "period": "year"
       }
+    },
+    {
+      "id": "902543626b880452",
+      "kind": "job",
+      "company": "Monzo",
+      "title": "Staff Backend Engineer",
+      "location": "Barcelona",
+      "level": "mid_level",
+      "region": "europe",
+      "role_type": "backend",
+      "date": "9d",
+      "posted_at": "2026-12-17",
+      "url": "https://job-boards.greenhouse.io/monzo/jobs/6656228",
+      "source": "greenhouse:monzo",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/monzo/jobs?content=true",
+      "tech_tags": [
+        "React",
+        "Java",
+        "Scala",
+        "Kubernetes",
+        "Docker",
+        "AWS",
+        "Kafka"
+      ]
     },
     {
       "id": "9256736118885356",
@@ -19628,6 +19868,29 @@
       ]
     },
     {
+      "id": "e912b5ff5037c54b",
+      "kind": "job",
+      "company": "Okta",
+      "title": "Senior Site Reliability Engineer",
+      "location": "Dublin, Ireland",
+      "level": "mid_level",
+      "region": "europe",
+      "role_type": "infrastructure",
+      "date": "11d",
+      "posted_at": "2026-12-15",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8184826",
+      "source": "greenhouse:okta",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
+      "tech_tags": [
+        "Kubernetes",
+        "Terraform",
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "min_years_experience": 5
+    },
+    {
       "id": "5793988b6407f2e0",
       "kind": "job",
       "company": "Okta",
@@ -19659,29 +19922,6 @@
         "currency": "USD",
         "period": "year"
       }
-    },
-    {
-      "id": "e912b5ff5037c54b",
-      "kind": "job",
-      "company": "Okta",
-      "title": "Senior Site Reliability Engineer",
-      "location": "Dublin, Ireland",
-      "level": "mid_level",
-      "region": "europe",
-      "role_type": "infrastructure",
-      "date": "11d",
-      "posted_at": "2026-12-15",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8184826",
-      "source": "greenhouse:okta",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
-      "tech_tags": [
-        "Kubernetes",
-        "Terraform",
-        "AWS",
-        "GCP",
-        "Azure"
-      ],
-      "min_years_experience": 5
     },
     {
       "id": "c79a808da9d8c0b9",
@@ -19879,6 +20119,36 @@
       }
     },
     {
+      "id": "4f72b19a08650d34",
+      "kind": "job",
+      "company": "Okta",
+      "title": "Staff Software Engineer",
+      "location": "Toronto, ON, Canada",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "11d",
+      "posted_at": "2026-12-15",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8384022",
+      "source": "greenhouse:okta",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "Kotlin",
+        "Go",
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "min_years_experience": 8,
+      "salary": {
+        "min": 160000,
+        "max": 220000,
+        "currency": "USD",
+        "period": "year"
+      }
+    },
+    {
       "id": "374daa328b15e54c",
       "kind": "job",
       "company": "Okta",
@@ -19933,36 +20203,6 @@
       "salary": {
         "min": 164000,
         "max": 225500,
-        "currency": "USD",
-        "period": "year"
-      }
-    },
-    {
-      "id": "4f72b19a08650d34",
-      "kind": "job",
-      "company": "Okta",
-      "title": "Staff Software Engineer",
-      "location": "Toronto, ON, Canada",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "11d",
-      "posted_at": "2026-12-15",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8384022",
-      "source": "greenhouse:okta",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "Kotlin",
-        "Go",
-        "AWS",
-        "GCP",
-        "Azure"
-      ],
-      "min_years_experience": 8,
-      "salary": {
-        "min": 160000,
-        "max": 220000,
         "currency": "USD",
         "period": "year"
       }
@@ -38175,28 +38415,7 @@
       }
     },
     {
-      "id": "e7314a2b5245c4b3",
-      "kind": "job",
-      "company": "Okta",
-      "title": "Senior Software Engineer",
-      "location": "Bengaluru, India",
-      "level": "mid_level",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "15d",
-      "posted_at": "2026-12-11",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8039085",
-      "source": "greenhouse:okta",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
-      "tech_tags": [
-        "TypeScript",
-        "JavaScript",
-        "Python"
-      ],
-      "min_years_experience": 4
-    },
-    {
-      "id": "ff640c433b1b0cc2",
+      "id": "ff58ec60a43e5b0e",
       "kind": "job",
       "company": "Okta",
       "title": "Senior Software Engineer",
@@ -38206,21 +38425,26 @@
       "role_type": "software_engineer",
       "date": "15d",
       "posted_at": "2026-12-11",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8396761",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8401257",
       "source": "greenhouse:okta",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
       "tech_tags": [
+        "Python",
         "Java",
-        "Kotlin",
         "Go",
+        "Kubernetes",
+        "Docker",
+        "Terraform",
         "AWS",
         "GCP",
-        "Azure"
+        "MySQL",
+        "MongoDB"
       ],
-      "min_years_experience": 5,
+      "degree_required": false,
+      "min_years_experience": 2,
       "salary": {
         "min": 140000,
-        "max": 192500,
+        "max": 192000,
         "currency": "USD",
         "period": "year"
       }
@@ -38279,41 +38503,6 @@
       }
     },
     {
-      "id": "ff58ec60a43e5b0e",
-      "kind": "job",
-      "company": "Okta",
-      "title": "Senior Software Engineer",
-      "location": "Toronto, ON, Canada",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "15d",
-      "posted_at": "2026-12-11",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8401257",
-      "source": "greenhouse:okta",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
-      "tech_tags": [
-        "Python",
-        "Java",
-        "Go",
-        "Kubernetes",
-        "Docker",
-        "Terraform",
-        "AWS",
-        "GCP",
-        "MySQL",
-        "MongoDB"
-      ],
-      "degree_required": false,
-      "min_years_experience": 2,
-      "salary": {
-        "min": 140000,
-        "max": 192000,
-        "currency": "USD",
-        "period": "year"
-      }
-    },
-    {
       "id": "f288ea3ff6b71459",
       "kind": "job",
       "company": "Okta",
@@ -38344,6 +38533,57 @@
       "salary": {
         "min": 137000,
         "max": 234000,
+        "currency": "USD",
+        "period": "year"
+      }
+    },
+    {
+      "id": "e7314a2b5245c4b3",
+      "kind": "job",
+      "company": "Okta",
+      "title": "Senior Software Engineer",
+      "location": "Bengaluru, India",
+      "level": "mid_level",
+      "region": "apac",
+      "role_type": "software_engineer",
+      "date": "15d",
+      "posted_at": "2026-12-11",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8039085",
+      "source": "greenhouse:okta",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
+      "tech_tags": [
+        "TypeScript",
+        "JavaScript",
+        "Python"
+      ],
+      "min_years_experience": 4
+    },
+    {
+      "id": "ff640c433b1b0cc2",
+      "kind": "job",
+      "company": "Okta",
+      "title": "Senior Software Engineer",
+      "location": "Toronto, ON, Canada",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "15d",
+      "posted_at": "2026-12-11",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8396761",
+      "source": "greenhouse:okta",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "Kotlin",
+        "Go",
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "min_years_experience": 5,
+      "salary": {
+        "min": 140000,
+        "max": 192500,
         "currency": "USD",
         "period": "year"
       }
@@ -38540,66 +38780,6 @@
       "min_years_experience": 4
     },
     {
-      "id": "16fa363a8da89fbb",
-      "kind": "job",
-      "company": "Okta",
-      "title": "Senior Software Engineer in Test",
-      "location": "Toronto, ON, Canada",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "15d",
-      "posted_at": "2026-12-11",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359861",
-      "source": "greenhouse:okta",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
-      "tech_tags": [
-        "TypeScript",
-        "Python",
-        "Java",
-        "gRPC",
-        "Kubernetes",
-        "Docker",
-        "AWS"
-      ],
-      "salary": {
-        "min": 120000,
-        "max": 165000,
-        "currency": "USD",
-        "period": "year"
-      }
-    },
-    {
-      "id": "b8137943a5267af3",
-      "kind": "job",
-      "company": "Okta",
-      "title": "Senior Software Engineer in Test",
-      "location": "Toronto, ON, Canada",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "15d",
-      "posted_at": "2026-12-11",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8240685",
-      "source": "greenhouse:okta",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
-      "tech_tags": [
-        "TypeScript",
-        "Python",
-        "Java",
-        "gRPC",
-        "Kubernetes",
-        "Docker",
-        "AWS"
-      ],
-      "salary": {
-        "min": 120000,
-        "max": 165000,
-        "currency": "USD",
-        "period": "year"
-      }
-    },
-    {
       "id": "d192f16ca8f2bee2",
       "kind": "job",
       "company": "Okta",
@@ -38622,6 +38802,36 @@
       ],
       "degree_required": true,
       "min_years_experience": 4,
+      "salary": {
+        "min": 120000,
+        "max": 165000,
+        "currency": "USD",
+        "period": "year"
+      }
+    },
+    {
+      "id": "16fa363a8da89fbb",
+      "kind": "job",
+      "company": "Okta",
+      "title": "Senior Software Engineer in Test",
+      "location": "Toronto, ON, Canada",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "15d",
+      "posted_at": "2026-12-11",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359861",
+      "source": "greenhouse:okta",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
+      "tech_tags": [
+        "TypeScript",
+        "Python",
+        "Java",
+        "gRPC",
+        "Kubernetes",
+        "Docker",
+        "AWS"
+      ],
       "salary": {
         "min": 120000,
         "max": 165000,
@@ -38653,6 +38863,36 @@
       ],
       "degree_required": true,
       "min_years_experience": 4,
+      "salary": {
+        "min": 120000,
+        "max": 165000,
+        "currency": "USD",
+        "period": "year"
+      }
+    },
+    {
+      "id": "b8137943a5267af3",
+      "kind": "job",
+      "company": "Okta",
+      "title": "Senior Software Engineer in Test",
+      "location": "Toronto, ON, Canada",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "15d",
+      "posted_at": "2026-12-11",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8240685",
+      "source": "greenhouse:okta",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
+      "tech_tags": [
+        "TypeScript",
+        "Python",
+        "Java",
+        "gRPC",
+        "Kubernetes",
+        "Docker",
+        "AWS"
+      ],
       "salary": {
         "min": 120000,
         "max": 165000,
@@ -39011,17 +39251,17 @@
       }
     },
     {
-      "id": "d6383bc742996e6f",
+      "id": "d3f963931f165218",
       "kind": "job",
       "company": "Okta",
       "title": "Senior Software Engineer, OIG",
-      "location": "Toronto, Ontario, Canada",
+      "location": "San Francisco, CA, United States",
       "level": "mid_level",
       "region": "north_america",
       "role_type": "software_engineer",
       "date": "15d",
       "posted_at": "2026-12-11",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8264443",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8243128",
       "source": "greenhouse:okta",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
       "tech_tags": [
@@ -39034,8 +39274,8 @@
       ],
       "min_years_experience": 5,
       "salary": {
-        "min": 136000,
-        "max": 187000,
+        "min": 170000,
+        "max": 234300,
         "currency": "USD",
         "period": "year"
       }
@@ -39071,17 +39311,17 @@
       }
     },
     {
-      "id": "d3f963931f165218",
+      "id": "d6383bc742996e6f",
       "kind": "job",
       "company": "Okta",
       "title": "Senior Software Engineer, OIG",
-      "location": "San Francisco, CA, United States",
+      "location": "Toronto, Ontario, Canada",
       "level": "mid_level",
       "region": "north_america",
       "role_type": "software_engineer",
       "date": "15d",
       "posted_at": "2026-12-11",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8243128",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8264443",
       "source": "greenhouse:okta",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
       "tech_tags": [
@@ -39094,8 +39334,8 @@
       ],
       "min_years_experience": 5,
       "salary": {
-        "min": 170000,
-        "max": 234300,
+        "min": 136000,
+        "max": 187000,
         "currency": "USD",
         "period": "year"
       }
@@ -39492,17 +39732,17 @@
       }
     },
     {
-      "id": "36b5745efa1f3d07",
+      "id": "c9471dc8637ba9e1",
       "kind": "job",
       "company": "Okta",
       "title": "Staff Site Reliability Engineer",
-      "location": "Washington D.C.",
+      "location": "Maryland Remote",
       "level": "mid_level",
-      "region": "north_america",
+      "region": "remote",
       "role_type": "infrastructure",
       "date": "15d",
       "posted_at": "2026-12-11",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8464418",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8458121",
       "source": "greenhouse:okta",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
       "tech_tags": [
@@ -39520,17 +39760,17 @@
       }
     },
     {
-      "id": "c9471dc8637ba9e1",
+      "id": "36b5745efa1f3d07",
       "kind": "job",
       "company": "Okta",
       "title": "Staff Site Reliability Engineer",
-      "location": "Maryland Remote",
+      "location": "Washington D.C.",
       "level": "mid_level",
-      "region": "remote",
+      "region": "north_america",
       "role_type": "infrastructure",
       "date": "15d",
       "posted_at": "2026-12-11",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8458121",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8464418",
       "source": "greenhouse:okta",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
       "tech_tags": [
@@ -39605,6 +39845,70 @@
       }
     },
     {
+      "id": "02c24c4f51bb3b42",
+      "kind": "job",
+      "company": "Okta",
+      "title": "Staff Software Engineer",
+      "location": "Washington D.C.",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "15d",
+      "posted_at": "2026-12-11",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8385710",
+      "source": "greenhouse:okta",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "Spring",
+        "Go",
+        "Kubernetes",
+        "Docker",
+        "AWS",
+        "GCP",
+        "Azure",
+        "PostgreSQL",
+        "SQL"
+      ],
+      "min_years_experience": 3,
+      "salary": {
+        "min": 180000,
+        "max": 247500,
+        "currency": "USD",
+        "period": "year"
+      }
+    },
+    {
+      "id": "9ec4e95f66bcaca7",
+      "kind": "job",
+      "company": "Okta",
+      "title": "Staff Software Engineer",
+      "location": "San Francisco, CA, United States",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "15d",
+      "posted_at": "2026-12-11",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8243997",
+      "source": "greenhouse:okta",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "Kotlin",
+        "Go",
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "min_years_experience": 8,
+      "salary": {
+        "min": 202000,
+        "max": 277200,
+        "currency": "USD",
+        "period": "year"
+      }
+    },
+    {
       "id": "dba0c75b61827163",
       "kind": "job",
       "company": "Okta",
@@ -39635,145 +39939,6 @@
       "salary": {
         "min": 180000,
         "max": 247000,
-        "currency": "USD",
-        "period": "year"
-      }
-    },
-    {
-      "id": "2dcbe50eed08e750",
-      "kind": "job",
-      "company": "Okta",
-      "title": "Staff Software Engineer",
-      "location": "Toronto, ON, Canada",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "15d",
-      "posted_at": "2026-12-11",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359831",
-      "source": "greenhouse:okta",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
-      "tech_tags": [
-        "React",
-        "Java",
-        "gRPC",
-        "PostgreSQL",
-        "MySQL"
-      ],
-      "salary": {
-        "min": 164000,
-        "max": 225000,
-        "currency": "USD",
-        "period": "year"
-      }
-    },
-    {
-      "id": "7f5d83325b9155be",
-      "kind": "job",
-      "company": "Okta",
-      "title": "Staff Software Engineer",
-      "location": "Bengaluru",
-      "level": "mid_level",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "15d",
-      "posted_at": "2026-12-11",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7599312",
-      "source": "greenhouse:okta",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
-      "tech_tags": [
-        "Go",
-        "Kubernetes",
-        "Terraform",
-        "AWS",
-        "Azure",
-        "PostgreSQL",
-        "MongoDB",
-        "Redis"
-      ]
-    },
-    {
-      "id": "dde885dac30dc3af",
-      "kind": "job",
-      "company": "Okta",
-      "title": "Staff Software Engineer",
-      "location": "Bengaluru",
-      "level": "mid_level",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "15d",
-      "posted_at": "2026-12-11",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8450541",
-      "source": "greenhouse:okta",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
-      "tech_tags": [
-        "JavaScript",
-        "Java",
-        "Spring",
-        "AWS",
-        "GCP",
-        "Azure",
-        "PostgreSQL",
-        "MySQL"
-      ],
-      "min_years_experience": 2
-    },
-    {
-      "id": "cd8ce6953122f895",
-      "kind": "job",
-      "company": "Okta",
-      "title": "Staff Software Engineer",
-      "location": "Bengaluru",
-      "level": "mid_level",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "date": "15d",
-      "posted_at": "2026-12-11",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8161278",
-      "source": "greenhouse:okta",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "Spring",
-        "Kubernetes",
-        "Docker",
-        "Terraform",
-        "AWS",
-        "MySQL",
-        "Redis",
-        "Elasticsearch"
-      ]
-    },
-    {
-      "id": "02c24c4f51bb3b42",
-      "kind": "job",
-      "company": "Okta",
-      "title": "Staff Software Engineer",
-      "location": "Washington D.C.",
-      "level": "mid_level",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "date": "15d",
-      "posted_at": "2026-12-11",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8385710",
-      "source": "greenhouse:okta",
-      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
-      "tech_tags": [
-        "Java",
-        "Spring",
-        "Go",
-        "Kubernetes",
-        "Docker",
-        "AWS",
-        "GCP",
-        "Azure",
-        "PostgreSQL",
-        "SQL"
-      ],
-      "min_years_experience": 3,
-      "salary": {
-        "min": 180000,
-        "max": 247500,
         "currency": "USD",
         "period": "year"
       }
@@ -39810,34 +39975,30 @@
       "min_years_experience": 7
     },
     {
-      "id": "9ec4e95f66bcaca7",
+      "id": "dde885dac30dc3af",
       "kind": "job",
       "company": "Okta",
       "title": "Staff Software Engineer",
-      "location": "San Francisco, CA, United States",
+      "location": "Bengaluru",
       "level": "mid_level",
-      "region": "north_america",
+      "region": "apac",
       "role_type": "software_engineer",
       "date": "15d",
       "posted_at": "2026-12-11",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8243997",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8450541",
       "source": "greenhouse:okta",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
       "tech_tags": [
+        "JavaScript",
         "Java",
-        "Kotlin",
-        "Go",
+        "Spring",
         "AWS",
         "GCP",
-        "Azure"
+        "Azure",
+        "PostgreSQL",
+        "MySQL"
       ],
-      "min_years_experience": 8,
-      "salary": {
-        "min": 202000,
-        "max": 277200,
-        "currency": "USD",
-        "period": "year"
-      }
+      "min_years_experience": 2
     },
     {
       "id": "b9046213395b6e6d",
@@ -39863,32 +40024,83 @@
       "min_years_experience": 8
     },
     {
-      "id": "3070beda132680aa",
+      "id": "7f5d83325b9155be",
       "kind": "job",
       "company": "Okta",
       "title": "Staff Software Engineer",
-      "location": "Bengaluru, India",
+      "location": "Bengaluru",
       "level": "mid_level",
       "region": "apac",
       "role_type": "software_engineer",
       "date": "15d",
       "posted_at": "2026-12-11",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8081016",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7599312",
       "source": "greenhouse:okta",
       "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
       "tech_tags": [
-        "Python",
-        "Java",
         "Go",
+        "Kubernetes",
+        "Terraform",
+        "AWS",
+        "Azure",
+        "PostgreSQL",
+        "MongoDB",
+        "Redis"
+      ]
+    },
+    {
+      "id": "cd8ce6953122f895",
+      "kind": "job",
+      "company": "Okta",
+      "title": "Staff Software Engineer",
+      "location": "Bengaluru",
+      "level": "mid_level",
+      "region": "apac",
+      "role_type": "software_engineer",
+      "date": "15d",
+      "posted_at": "2026-12-11",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8161278",
+      "source": "greenhouse:okta",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
+      "tech_tags": [
+        "Java",
+        "Spring",
         "Kubernetes",
         "Docker",
         "Terraform",
         "AWS",
-        "GCP",
         "MySQL",
-        "MongoDB"
+        "Redis",
+        "Elasticsearch"
+      ]
+    },
+    {
+      "id": "2dcbe50eed08e750",
+      "kind": "job",
+      "company": "Okta",
+      "title": "Staff Software Engineer",
+      "location": "Toronto, ON, Canada",
+      "level": "mid_level",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "date": "15d",
+      "posted_at": "2026-12-11",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359831",
+      "source": "greenhouse:okta",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
+      "tech_tags": [
+        "React",
+        "Java",
+        "gRPC",
+        "PostgreSQL",
+        "MySQL"
       ],
-      "min_years_experience": 5
+      "salary": {
+        "min": 164000,
+        "max": 225000,
+        "currency": "USD",
+        "period": "year"
+      }
     },
     {
       "id": "94f8b556c4ae0e37",
@@ -39922,6 +40134,34 @@
         "currency": "USD",
         "period": "year"
       }
+    },
+    {
+      "id": "3070beda132680aa",
+      "kind": "job",
+      "company": "Okta",
+      "title": "Staff Software Engineer",
+      "location": "Bengaluru, India",
+      "level": "mid_level",
+      "region": "apac",
+      "role_type": "software_engineer",
+      "date": "15d",
+      "posted_at": "2026-12-11",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8081016",
+      "source": "greenhouse:okta",
+      "source_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true",
+      "tech_tags": [
+        "Python",
+        "Java",
+        "Go",
+        "Kubernetes",
+        "Docker",
+        "Terraform",
+        "AWS",
+        "GCP",
+        "MySQL",
+        "MongoDB"
+      ],
+      "min_years_experience": 5
     },
     {
       "id": "fa3d4f512c00e24a",
@@ -71151,24 +71391,12 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "478f46fd65cd7f9c",
-      "kind": "hackathon",
-      "company": "GlobalInnovationLeague",
-      "title": "BioDiscovery: Exploring the Science of Life",
-      "location": "Online",
-      "date": "about 4 hours left",
-      "posted_at": "2026-12-26",
-      "url": "https://biodiscovery.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
       "id": "f4f9e5cad28774db",
       "kind": "hackathon",
       "company": "Hackspire AI",
       "title": "Dev Winter of Creativity",
       "location": "Online",
-      "date": "about 6 hours left",
+      "date": "about 1 hour left",
       "posted_at": "2026-12-26",
       "url": "https://devwoc.devpost.com/",
       "source": "devpost",
@@ -71180,7 +71408,7 @@
       "company": "Shail & Sharaf",
       "title": "GenHacks",
       "location": "Online",
-      "date": "about 6 hours left",
+      "date": "about 1 hour left",
       "posted_at": "2026-12-26",
       "url": "https://genhacks-open.devpost.com/",
       "source": "devpost",
@@ -71192,7 +71420,7 @@
       "company": "CiV",
       "title": "CiV Advent Mini-CTF Week",
       "location": "Online",
-      "date": "about 8 hours left",
+      "date": "about 2 hours left",
       "posted_at": "2026-12-26",
       "url": "https://civ-advent-mini-ctf-week.devpost.com/",
       "source": "devpost",
@@ -71204,21 +71432,9 @@
       "company": "MLH",
       "title": "CodeStorm Karachi - Hack Day 2026",
       "location": "Saylani IT Training",
-      "date": "about 8 hours left",
+      "date": "about 4 hours left",
       "posted_at": "2026-12-26",
       "url": "https://codestorm-karachi-hack-day.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
-      "id": "4aee64e6eb0c2e8d",
-      "kind": "hackathon",
-      "company": "GlobalInnovationLeague",
-      "title": "Global FinTech Innovation Challenge 2026",
-      "location": "Online",
-      "date": "about 15 hours left",
-      "posted_at": "2026-12-26",
-      "url": "https://global-fintech-2026.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
     },
@@ -71228,9 +71444,21 @@
       "company": "GlobalInnovationLeague",
       "title": "AI for Humanity",
       "location": "Online",
-      "date": "about 16 hours left",
+      "date": "about 11 hours left",
       "posted_at": "2026-12-26",
       "url": "https://ai-for-humanity.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "4aee64e6eb0c2e8d",
+      "kind": "hackathon",
+      "company": "GlobalInnovationLeague",
+      "title": "Global FinTech Innovation Challenge 2026",
+      "location": "Online",
+      "date": "about 11 hours left",
+      "posted_at": "2026-12-26",
+      "url": "https://global-fintech-2026.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
     },
@@ -71240,7 +71468,7 @@
       "company": "Checkpoint",
       "title": "checkpoint x lineage — unfinished business",
       "location": "Online",
-      "date": "about 20 hours left",
+      "date": "about 15 hours left",
       "posted_at": "2026-12-26",
       "url": "https://checkpoint-x-lineage.devpost.com/",
       "source": "devpost",
@@ -71252,7 +71480,7 @@
       "company": "ForgeHacks",
       "title": "ForgeHacks December 2026",
       "location": "Online",
-      "date": "1 day left",
+      "date": "about 20 hours left",
       "posted_at": "2026-12-26",
       "url": "https://forgehacks-december-2026.devpost.com/",
       "source": "devpost",
@@ -71264,11 +71492,23 @@
       "company": "GlobalInnovationLeague",
       "title": "Global Mathematical Modeling & Innovation Challenge",
       "location": "Online",
-      "date": "1 day left",
+      "date": "about 20 hours left",
       "posted_at": "2026-12-26",
       "url": "https://gil-math-modeling.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "f425ecc9a59389b3",
+      "kind": "hackathon",
+      "company": "Centre of Excellence on Biologically inspired Robots and Drones (CoE-BIRD), IIT Delhi",
+      "title": "BuildOff 2026: Autonomous Garbage-Collecting Robot Challenge",
+      "location": "Online",
+      "date": "1 days left",
+      "posted_at": "2026-12-26",
+      "url": "https://unstop.com/hackathons/buildoff-2026-autonomous-garbage-collecting-robot-challenge-centre-of-excellence-on-biologically-inspired-rob-1869836",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
     },
     {
       "id": "16b250545cb2e8e5",
@@ -71283,18 +71523,6 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
-      "id": "f425ecc9a59389b3",
-      "kind": "hackathon",
-      "company": "Centre of Excellence on Biologically inspired Robots and Drones (CoE-BIRD), IIT Delhi",
-      "title": "BuildOff 2026: Autonomous Garbage-Collecting Robot Challenge",
-      "location": "Online",
-      "date": "2 days left",
-      "posted_at": "2026-12-26",
-      "url": "https://unstop.com/hackathons/buildoff-2026-autonomous-garbage-collecting-robot-challenge-centre-of-excellence-on-biologically-inspired-rob-1869836",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
       "id": "80af3094a0f9ccf8",
       "kind": "hackathon",
       "company": "GlobalInnovationLeague",
@@ -71303,6 +71531,30 @@
       "date": "2 days left",
       "posted_at": "2026-12-26",
       "url": "https://urbanforge.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "68345b1b7ee3bdd2",
+      "kind": "hackathon",
+      "company": "LeapOn",
+      "title": "ConstructEd 2026",
+      "location": "Online",
+      "date": "2 days left",
+      "posted_at": "2026-12-26",
+      "url": "https://constructed-2026.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "6a1bf6ec91501f8e",
+      "kind": "hackathon",
+      "company": "Silicon Hacks Team",
+      "title": "Silicon Valley Buildathon",
+      "location": "Online",
+      "date": "2 days left",
+      "posted_at": "2026-12-26",
+      "url": "https://silicon-valley-buildathon.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
     },
@@ -71331,40 +71583,40 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "68345b1b7ee3bdd2",
-      "kind": "hackathon",
-      "company": "LeapOn",
-      "title": "ConstructEd 2026",
-      "location": "Online",
-      "date": "3 days left",
-      "posted_at": "2026-12-26",
-      "url": "https://constructed-2026.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
-      "id": "6a1bf6ec91501f8e",
-      "kind": "hackathon",
-      "company": "Silicon Hacks Team",
-      "title": "Silicon Valley Buildathon",
-      "location": "Online",
-      "date": "3 days left",
-      "posted_at": "2026-12-26",
-      "url": "https://silicon-valley-buildathon.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
       "id": "7988dafb2992c169",
       "kind": "hackathon",
       "company": "GlobalInnovationLeague",
       "title": "NeuroQuest - Exploring the Science of the Mind",
       "location": "Online",
-      "date": "4 days left",
+      "date": "3 days left",
       "posted_at": "2026-12-26",
       "url": "https://neuro-quest.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "14e5597e5f1ccd28",
+      "kind": "hackathon",
+      "company": "HackerEarth",
+      "title": "Developer Specialist (Front-End)",
+      "location": "Online",
+      "date": "4 days left",
+      "posted_at": "2026-12-26",
+      "url": "https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-front-end-developer-specialist/",
+      "source": "hackerearth",
+      "source_url": "https://www.hackerearth.com/challenges/"
+    },
+    {
+      "id": "c3935d3fd6235ebb",
+      "kind": "hackathon",
+      "company": "HackerEarth",
+      "title": "Full Stack Developer Specialist – Applied AI and Engineering",
+      "location": "Online",
+      "date": "4 days left",
+      "posted_at": "2026-12-26",
+      "url": "https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-full-stack-developer-specialist-2/",
+      "source": "hackerearth",
+      "source_url": "https://www.hackerearth.com/challenges/"
     },
     {
       "id": "35e95add4e42a039",
@@ -71379,6 +71631,30 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
+      "id": "cf197ad8d500716c",
+      "kind": "hackathon",
+      "company": "Indian Institute of Information Technology (IIIT), Allahabad",
+      "title": "Brand Rebrand 2026",
+      "location": "Online",
+      "date": "4 days left",
+      "posted_at": "2026-12-26",
+      "url": "https://unstop.com/hackathons/brand-rebrand-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1878816",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "c0330d49d5a859b3",
+      "kind": "hackathon",
+      "company": "VNIT Ventures Vault Foundation (V3F)",
+      "title": "Wellness Vault – National Health-Tech Hackathon | ₹1.5 Lakh Prize Pool + 18-Month Incubation Opportunity",
+      "location": "Offline",
+      "date": "4 days left",
+      "posted_at": "2026-12-26",
+      "url": "https://unstop.com/hackathons/wellness-vault-national-health-tech-hackathon-rs15-lakh-prize-pool-18-month-incubation-opportunity-vnit-ventu-1889657",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
       "id": "4e06b4903b5c4860",
       "kind": "hackathon",
       "company": "Cal Poly San Luis Obispo",
@@ -71389,6 +71665,18 @@
       "url": "https://csai-research-winter-26.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "d0679ea703f70d69",
+      "kind": "hackathon",
+      "company": "D.Y. Patil Ramrao Adik Institute of Technology (RAIT), Navi Mumbai",
+      "title": "Neural Vault: The Black-Box ML Challenge | Neural Nexus'27",
+      "location": "Hybrid",
+      "date": "5 days left",
+      "posted_at": "2026-12-26",
+      "url": "https://unstop.com/hackathons/neural-vault-the-black-box-ml-challenge-neural-nexus27-neural-nexus27-the-ai-bootcamp-dy-patil-ramrao-adik-in-1880095",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
     },
     {
       "id": "e6269f77b80bcb07",
@@ -71403,42 +71691,6 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
-      "id": "14e5597e5f1ccd28",
-      "kind": "hackathon",
-      "company": "HackerEarth",
-      "title": "Developer Specialist (Front-End)",
-      "location": "Online",
-      "date": "5 days left",
-      "posted_at": "2026-12-26",
-      "url": "https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-front-end-developer-specialist/",
-      "source": "hackerearth",
-      "source_url": "https://www.hackerearth.com/challenges/"
-    },
-    {
-      "id": "c3935d3fd6235ebb",
-      "kind": "hackathon",
-      "company": "HackerEarth",
-      "title": "Full Stack Developer Specialist – Applied AI and Engineering",
-      "location": "Online",
-      "date": "5 days left",
-      "posted_at": "2026-12-26",
-      "url": "https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-full-stack-developer-specialist-2/",
-      "source": "hackerearth",
-      "source_url": "https://www.hackerearth.com/challenges/"
-    },
-    {
-      "id": "cf197ad8d500716c",
-      "kind": "hackathon",
-      "company": "Indian Institute of Information Technology (IIIT), Allahabad",
-      "title": "Brand Rebrand 2026",
-      "location": "Online",
-      "date": "5 days left",
-      "posted_at": "2026-12-26",
-      "url": "https://unstop.com/hackathons/brand-rebrand-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1878816",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
       "id": "607b6da631f51eeb",
       "kind": "hackathon",
       "company": "LGTM",
@@ -71447,18 +71699,6 @@
       "date": "5 days left",
       "posted_at": "2026-12-26",
       "url": "https://unstop.com/hackathons/hack-the-new-year-2027-lgtm-1887611",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "c0330d49d5a859b3",
-      "kind": "hackathon",
-      "company": "VNIT Ventures Vault Foundation (V3F)",
-      "title": "Wellness Vault – National Health-Tech Hackathon | ₹1.5 Lakh Prize Pool + 18-Month Incubation Opportunity",
-      "location": "Offline",
-      "date": "5 days left",
-      "posted_at": "2026-12-26",
-      "url": "https://unstop.com/hackathons/wellness-vault-national-health-tech-hackathon-rs15-lakh-prize-pool-18-month-incubation-opportunity-vnit-ventu-1889657",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -71475,6 +71715,30 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
+      "id": "482840ba25ce6182",
+      "kind": "hackathon",
+      "company": "ABES Engineering College",
+      "title": "DV Python Debugging Test - Unit 5 Set A (Visualization Best Practices and Case Studies)",
+      "location": "Online",
+      "date": "6 days left",
+      "posted_at": "2026-12-26",
+      "url": "https://unstop.com/hackathons/dv-python-debugging-test-unit-5-set-a-visualization-best-practices-and-case-studies-abes-engineering-college-1875904",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "50484eab0b7d3970",
+      "kind": "hackathon",
+      "company": "ABES Engineering College",
+      "title": "DV Python Debugging Test - Unit 5 Set B (Visualization Best Practices and Case Studies)",
+      "location": "Online",
+      "date": "6 days left",
+      "posted_at": "2026-12-26",
+      "url": "https://unstop.com/hackathons/dv-python-debugging-test-unit-5-set-b-visualization-best-practices-and-case-studies-abes-engineering-college-1875971",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
       "id": "12b41f3bfea4ce19",
       "kind": "hackathon",
       "company": "COLORSTACKatFIU",
@@ -71487,38 +71751,26 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
-      "id": "d0679ea703f70d69",
+      "id": "6a43974241bf582c",
       "kind": "hackathon",
-      "company": "D.Y. Patil Ramrao Adik Institute of Technology (RAIT), Navi Mumbai",
-      "title": "Neural Vault: The Black-Box ML Challenge | Neural Nexus'27",
-      "location": "Hybrid",
-      "date": "6 days left",
+      "company": "ABES Engineering College",
+      "title": "DV Python Debugging Test - Unit 4 Set 1 (Interactive Visualization)",
+      "location": "Online",
+      "date": "7 days left",
       "posted_at": "2026-12-26",
-      "url": "https://unstop.com/hackathons/neural-vault-the-black-box-ml-challenge-neural-nexus27-neural-nexus27-the-ai-bootcamp-dy-patil-ramrao-adik-in-1880095",
+      "url": "https://unstop.com/hackathons/dv-python-debugging-test-unit-4-set-1-interactive-visualization-abes-engineering-college-1877348",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "482840ba25ce6182",
+      "id": "162d90be95f02319",
       "kind": "hackathon",
       "company": "ABES Engineering College",
-      "title": "DV Python Debugging Test - Unit 5 Set A (Visualization Best Practices and Case Studies)",
+      "title": "DV Python Debugging Test - Unit 4 Set 2 (Interactive Visualization)",
       "location": "Online",
       "date": "7 days left",
       "posted_at": "2026-12-26",
-      "url": "https://unstop.com/hackathons/dv-python-debugging-test-unit-5-set-a-visualization-best-practices-and-case-studies-abes-engineering-college-1875904",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "50484eab0b7d3970",
-      "kind": "hackathon",
-      "company": "ABES Engineering College",
-      "title": "DV Python Debugging Test - Unit 5 Set B (Visualization Best Practices and Case Studies)",
-      "location": "Online",
-      "date": "7 days left",
-      "posted_at": "2026-12-26",
-      "url": "https://unstop.com/hackathons/dv-python-debugging-test-unit-5-set-b-visualization-best-practices-and-case-studies-abes-engineering-college-1875971",
+      "url": "https://unstop.com/hackathons/dv-python-debugging-test-unit-4-set-2-interactive-visualization-abes-engineering-college-1877356",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -71559,6 +71811,30 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
+      "id": "11851526b26c3b89",
+      "kind": "hackathon",
+      "company": "Product Space",
+      "title": "Data Analytics Hackathon",
+      "location": "Online",
+      "date": "7 days left",
+      "posted_at": "2026-12-26",
+      "url": "https://unstop.com/hackathons/data-analytics-hackathon-product-space-1878413",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "c3b6221f3d68bcc8",
+      "kind": "hackathon",
+      "company": "Product Space",
+      "title": "Winter Data analytics Hackathon",
+      "location": "Online",
+      "date": "7 days left",
+      "posted_at": "2026-12-26",
+      "url": "https://unstop.com/hackathons/winter-data-analytics-hackathon-product-space-1881048",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
       "id": "8b4dda77da72c18a",
       "kind": "hackathon",
       "company": "VIT Bhopal University (VIT), Bhopal",
@@ -71571,26 +71847,14 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "6a43974241bf582c",
+      "id": "ea538ba532d31758",
       "kind": "hackathon",
-      "company": "ABES Engineering College",
-      "title": "DV Python Debugging Test - Unit 4 Set 1 (Interactive Visualization)",
+      "company": "YSecCyber Institute",
+      "title": "YSEC ARENA 2027 | International CTF | ₹1,05,000 Cash Prize Pool",
       "location": "Online",
-      "date": "8 days left",
+      "date": "7 days left",
       "posted_at": "2026-12-26",
-      "url": "https://unstop.com/hackathons/dv-python-debugging-test-unit-4-set-1-interactive-visualization-abes-engineering-college-1877348",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "162d90be95f02319",
-      "kind": "hackathon",
-      "company": "ABES Engineering College",
-      "title": "DV Python Debugging Test - Unit 4 Set 2 (Interactive Visualization)",
-      "location": "Online",
-      "date": "8 days left",
-      "posted_at": "2026-12-26",
-      "url": "https://unstop.com/hackathons/dv-python-debugging-test-unit-4-set-2-interactive-visualization-abes-engineering-college-1877356",
+      "url": "https://unstop.com/hackathons/yseccyber-beginner-ctf-20-challenges-one-night-yseccyber-institute-1874207",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -71607,40 +71871,40 @@
       "source_url": "https://devfolio.co/hackathons"
     },
     {
-      "id": "11851526b26c3b89",
+      "id": "0a62a0b8f81e2fbf",
       "kind": "hackathon",
-      "company": "Product Space",
-      "title": "Data Analytics Hackathon",
+      "company": "Anil Neerukonda Institute of Technology and Sciences",
+      "title": "kode kurio",
       "location": "Online",
-      "date": "8 days left",
+      "date": "9 days left",
       "posted_at": "2026-12-26",
-      "url": "https://unstop.com/hackathons/data-analytics-hackathon-product-space-1878413",
+      "url": "https://unstop.com/hackathons/kode-kurio-anil-neerukonda-institute-of-technology-and-sciences-1880128",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "c3b6221f3d68bcc8",
+      "id": "ddd36a8bdfd3a388",
       "kind": "hackathon",
-      "company": "Product Space",
-      "title": "Winter Data analytics Hackathon",
+      "company": "Jeppiaar Engineering College (JEC), Chennai",
+      "title": "INVERTIX'27",
       "location": "Online",
-      "date": "8 days left",
+      "date": "9 days left",
       "posted_at": "2026-12-26",
-      "url": "https://unstop.com/hackathons/winter-data-analytics-hackathon-product-space-1881048",
+      "url": "https://unstop.com/hackathons/invertix27-jeppiaar-engineering-college-jec-chennai-1883068",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "ea538ba532d31758",
+      "id": "99c4d5a41f21386d",
       "kind": "hackathon",
-      "company": "YSecCyber Institute",
-      "title": "YSEC ARENA 2027 | International CTF | ₹1,05,000 Cash Prize Pool",
+      "company": "CodeTheCure",
+      "title": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology",
       "location": "Online",
-      "date": "8 days left",
+      "date": "10 days left",
       "posted_at": "2026-12-26",
-      "url": "https://unstop.com/hackathons/yseccyber-beginner-ctf-20-challenges-one-night-yseccyber-institute-1874207",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
+      "url": "https://codethecure-winter-hackathon.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
     },
     {
       "id": "880c3ecbca42fef6",
@@ -71655,28 +71919,28 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
-      "id": "ddd36a8bdfd3a388",
+      "id": "e9f2d6d503ef1ccb",
       "kind": "hackathon",
-      "company": "Jeppiaar Engineering College (JEC), Chennai",
-      "title": "INVERTIX'27",
+      "company": "Indian Institute of Technology (IIT), Hyderabad",
+      "title": "Pulse Quest",
       "location": "Online",
       "date": "10 days left",
       "posted_at": "2026-12-26",
-      "url": "https://unstop.com/hackathons/invertix27-jeppiaar-engineering-college-jec-chennai-1883068",
+      "url": "https://unstop.com/hackathons/pulse-quest-elan-nvision-2027-iit-hyderabad-1845929",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "99c4d5a41f21386d",
+      "id": "1fe958641ec9edf0",
       "kind": "hackathon",
-      "company": "CodeTheCure",
-      "title": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology",
-      "location": "Online",
-      "date": "11 days left",
+      "company": "Rajalakshmi Engineering College (REC), Chennai",
+      "title": "CHEM-HACK ’27",
+      "location": "Offline",
+      "date": "10 days left",
       "posted_at": "2026-12-26",
-      "url": "https://codethecure-winter-hackathon.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
+      "url": "https://unstop.com/hackathons/chem-hack-27-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1888478",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
     },
     {
       "id": "9b2cbcafbfd959c3",
@@ -71691,18 +71955,6 @@
       "source_url": "https://devfolio.co/hackathons"
     },
     {
-      "id": "e9f2d6d503ef1ccb",
-      "kind": "hackathon",
-      "company": "Indian Institute of Technology (IIT), Hyderabad",
-      "title": "Pulse Quest",
-      "location": "Online",
-      "date": "11 days left",
-      "posted_at": "2026-12-26",
-      "url": "https://unstop.com/hackathons/pulse-quest-elan-nvision-2027-iit-hyderabad-1845929",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
       "id": "af8e55ae9279dcaa",
       "kind": "hackathon",
       "company": "JM VERTEX TECHNOLOGIES PVT LTD",
@@ -71715,24 +71967,12 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "1fe958641ec9edf0",
-      "kind": "hackathon",
-      "company": "Rajalakshmi Engineering College (REC), Chennai",
-      "title": "CHEM-HACK ’27",
-      "location": "Offline",
-      "date": "11 days left",
-      "posted_at": "2026-12-26",
-      "url": "https://unstop.com/hackathons/chem-hack-27-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1888478",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
       "id": "13337a301e49168b",
       "kind": "hackathon",
       "company": "Ujjain Engineering College (UEC), Ujjain",
       "title": "UEC BuildFest Hackathon 2027",
       "location": "Hybrid",
-      "date": "12 days left",
+      "date": "11 days left",
       "posted_at": "2026-12-26",
       "url": "https://unstop.com/hackathons/uec-buildfest-hackathon-2027-uec-buildfest-ujjain-engineering-college-uec-ujjain-1857225",
       "source": "unstop",
@@ -71744,7 +71984,7 @@
       "company": "Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai",
       "title": "CineSynth (🎬 AI Wizarding Film Challenge)",
       "location": "Offline",
-      "date": "14 days left",
+      "date": "13 days left",
       "posted_at": "2026-12-26",
       "url": "https://unstop.com/hackathons/cinesynth-ai-wizarding-film-challenge-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-a-1888850",
       "source": "unstop",
@@ -71756,7 +71996,7 @@
       "company": "Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai",
       "title": "Code Relay",
       "location": "Offline",
-      "date": "14 days left",
+      "date": "13 days left",
       "posted_at": "2026-12-26",
       "url": "https://unstop.com/hackathons/code-relay-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-and-technology-navi-mumbai-1882172",
       "source": "unstop",
@@ -71768,9 +72008,33 @@
       "company": "Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai",
       "title": "CTF – Capture The Flag",
       "location": "Online",
-      "date": "14 days left",
+      "date": "13 days left",
       "posted_at": "2026-12-26",
       "url": "https://unstop.com/hackathons/ctf-capture-the-flag-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-and-technology-nav-1888814",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "0aeca59f17add5fe",
+      "kind": "hackathon",
+      "company": "E-Cell, IIT Bombay",
+      "title": "FirstCheq's Build with AI challenge || Entrepreneurship Cel,",
+      "location": "Hybrid",
+      "date": "13 days left",
+      "posted_at": "2026-12-26",
+      "url": "https://unstop.com/hackathons/firstcheqs-build-with-ai-challenge-entrepreneurship-cel-e-cell-iit-bombay-1892683",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "0a37982707f61777",
+      "kind": "hackathon",
+      "company": "Honda Digital Innovation India Private Ltd",
+      "title": "SOZO",
+      "location": "Online",
+      "date": "13 days left",
+      "posted_at": "2026-12-26",
+      "url": "https://unstop.com/hackathons/crp-sozo-honda-digital-innovation-india-private-ltd-1883353",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -71787,16 +72051,16 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "0a37982707f61777",
+      "id": "8c5364e6223b9741",
       "kind": "hackathon",
-      "company": "Honda Digital Innovation India Private Ltd",
-      "title": "SOZO",
-      "location": "Online",
+      "company": "Devfolio",
+      "title": "Flat Hack",
+      "location": "Noida, India",
       "date": "14 days left",
       "posted_at": "2026-12-26",
-      "url": "https://unstop.com/hackathons/crp-sozo-honda-digital-innovation-india-private-ltd-1883353",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
+      "url": "https://flat-hack.devfolio.co",
+      "source": "devfolio",
+      "source_url": "https://devfolio.co/hackathons"
     },
     {
       "id": "ed5bfa5714b386fb",
@@ -71823,18 +72087,6 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "8c5364e6223b9741",
-      "kind": "hackathon",
-      "company": "Devfolio",
-      "title": "Flat Hack",
-      "location": "Noida, India",
-      "date": "15 days left",
-      "posted_at": "2026-12-26",
-      "url": "https://flat-hack.devfolio.co",
-      "source": "devfolio",
-      "source_url": "https://devfolio.co/hackathons"
-    },
-    {
       "id": "ce4c1f91de8e14eb",
       "kind": "hackathon",
       "company": "Invoqe",
@@ -71847,6 +72099,18 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
+      "id": "e3250a558e37205e",
+      "kind": "hackathon",
+      "company": "Open Health AI Collective",
+      "title": "AI in Finance: Investing & Financial Decisions",
+      "location": "Online",
+      "date": "15 days left",
+      "posted_at": "2026-12-26",
+      "url": "https://ai-in-finance-investing.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
       "id": "cb4c2cdb9455d8b0",
       "kind": "hackathon",
       "company": "Cognizant",
@@ -71855,18 +72119,6 @@
       "date": "16 days left",
       "posted_at": "2026-12-26",
       "url": "https://cognizant-agenticweb.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
-      "id": "e3250a558e37205e",
-      "kind": "hackathon",
-      "company": "Open Health AI Collective",
-      "title": "AI in Finance: Investing & Financial Decisions",
-      "location": "Online",
-      "date": "16 days left",
-      "posted_at": "2026-12-26",
-      "url": "https://ai-in-finance-investing.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
     },
@@ -71900,7 +72152,7 @@
       "company": "Xavier Institute of Engineering",
       "title": "TechNova 2027",
       "location": "Hybrid",
-      "date": "18 days left",
+      "date": "17 days left",
       "posted_at": "2026-12-26",
       "url": "https://unstop.com/hackathons/technova-2027-xavier-institute-of-engineering-1857150",
       "source": "unstop",
@@ -71912,9 +72164,45 @@
       "company": "Blinkpals",
       "title": "Blinkpals AI Hackathon",
       "location": "Online",
-      "date": "19 days left",
+      "date": "18 days left",
       "posted_at": "2026-12-26",
       "url": "https://unstop.com/hackathons/blinkpals-ai-hackathon-blinkpals-1886554",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "980ba802101ce7c9",
+      "kind": "hackathon",
+      "company": "Thakur Institute of Management Studies, Career Development and Research (TIMSCDR), Mumbai",
+      "title": "National Level Hackathon 2027",
+      "location": "Offline",
+      "date": "18 days left",
+      "posted_at": "2026-12-26",
+      "url": "https://unstop.com/hackathons/national-level-hackathon-2027-thakur-institute-of-management-studies-career-development-and-research-timscdr--1747444",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "b5e313f715338b1f",
+      "kind": "hackathon",
+      "company": "Westwood AI Club",
+      "title": "12 days of AI",
+      "location": "Online",
+      "date": "18 days left",
+      "posted_at": "2026-12-26",
+      "url": "https://12-days-of-ai.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "ee5255ac27bad25c",
+      "kind": "hackathon",
+      "company": "OWASP Student Chapter PCCoE",
+      "title": "QUESTCON CTF 27",
+      "location": "Offline",
+      "date": "19 days left",
+      "posted_at": "2026-12-26",
+      "url": "https://unstop.com/hackathons/questcon-ctf-27-owasp-student-chapter-pccoe-1879484",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -71931,30 +72219,6 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
-      "id": "980ba802101ce7c9",
-      "kind": "hackathon",
-      "company": "Thakur Institute of Management Studies, Career Development and Research (TIMSCDR), Mumbai",
-      "title": "National Level Hackathon 2027",
-      "location": "Offline",
-      "date": "19 days left",
-      "posted_at": "2026-12-26",
-      "url": "https://unstop.com/hackathons/national-level-hackathon-2027-thakur-institute-of-management-studies-career-development-and-research-timscdr--1747444",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "b5e313f715338b1f",
-      "kind": "hackathon",
-      "company": "Westwood AI Club",
-      "title": "12 days of AI",
-      "location": "Online",
-      "date": "19 days left",
-      "posted_at": "2026-12-26",
-      "url": "https://12-days-of-ai.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
       "id": "1796d74e92b38fcc",
       "kind": "hackathon",
       "company": "Devfolio",
@@ -71965,6 +72229,18 @@
       "url": "https://techacks05.devfolio.co",
       "source": "devfolio",
       "source_url": "https://devfolio.co/hackathons"
+    },
+    {
+      "id": "d3d89d8432593c81",
+      "kind": "hackathon",
+      "company": "Jadavpur University (JU), Kolkata",
+      "title": "BYTEBLITZ – INSTRONOVA 2K27",
+      "location": "Offline",
+      "date": "20 days left",
+      "posted_at": "2026-12-26",
+      "url": "https://unstop.com/hackathons/byteblitz-instronova-2k27-instronova-2k27-jadavpur-university-kolkata-1881640",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
     },
     {
       "id": "892853bbb8014d31",
@@ -72008,7 +72284,7 @@
       "company": "HackerEarth",
       "title": "ContextCon: Remember Everything",
       "location": "Online",
-      "date": "22 days left",
+      "date": "21 days left",
       "posted_at": "2026-12-26",
       "url": "https://www.hackerearth.com/challenges/hackathon/contextcon-remember-everything/",
       "source": "hackerearth",
@@ -72020,7 +72296,7 @@
       "company": "RANKUP",
       "title": "CodeStorm X – AI Cybersecurity Open Innovation Hackathon",
       "location": "Online",
-      "date": "22 days left",
+      "date": "21 days left",
       "posted_at": "2026-12-26",
       "url": "https://unstop.com/hackathons/codestorm-x-ai-cybersecurity-open-innovation-hackathon-rankup-1889876",
       "source": "unstop",
@@ -72039,6 +72315,18 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
+      "id": "3cd08341fa084221",
+      "kind": "hackathon",
+      "company": "Acharya Shrimannarayan Polytechnic, Pipri meghe ,Wardha",
+      "title": "Maharashtra Student Innovation Hackathon 2027",
+      "location": "Offline",
+      "date": "23 days left",
+      "posted_at": "2026-12-26",
+      "url": "https://unstop.com/hackathons/maharashtra-student-innovation-hackathon-2027-acharya-shrimannarayan-polytechnic-pipri-meghe-wardha-1862838",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
       "id": "bcf6e0e4c4c1780d",
       "kind": "hackathon",
       "company": "Cosmo Hacks",
@@ -72049,6 +72337,30 @@
       "url": "https://cosmohacks.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "65a3901a7b1b620d",
+      "kind": "hackathon",
+      "company": "Devfolio",
+      "title": "Winter of Code 6.0",
+      "location": "Various",
+      "date": "23 days left",
+      "posted_at": "2026-12-26",
+      "url": "https://woc6.devfolio.co",
+      "source": "devfolio",
+      "source_url": "https://devfolio.co/hackathons"
+    },
+    {
+      "id": "744dfe4527f174de",
+      "kind": "hackathon",
+      "company": "ITM Skills University",
+      "title": "Hack4Insights 2026–27: 24-Hour Data Analytics Hackathon | ITM DataMinds Club",
+      "location": "Hybrid",
+      "date": "23 days left",
+      "posted_at": "2026-12-26",
+      "url": "https://unstop.com/hackathons/hack4insights-2026-27-24-hour-data-analytics-hackathon-itm-dataminds-club-itm-skills-university-1879955",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
     },
     {
       "id": "81d82b35d25eacc3",
@@ -72063,42 +72375,6 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "34a46431c0518e0f",
-      "kind": "hackathon",
-      "company": "Vishwakarma Institute Of Information Technology (VIIT), Pune, Maharashtra",
-      "title": "Coderrr Hackathon 001 — ₹30,000 Cash Prize Pool",
-      "location": "Online",
-      "date": "23 days left",
-      "posted_at": "2026-12-26",
-      "url": "https://unstop.com/hackathons/coderrr-hackathon-001-rs30000-cash-prize-pool-vishwakarma-institute-of-information-technology-viit-pune-mahar-1874821",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "3cd08341fa084221",
-      "kind": "hackathon",
-      "company": "Acharya Shrimannarayan Polytechnic, Pipri meghe ,Wardha",
-      "title": "Maharashtra Student Innovation Hackathon 2027",
-      "location": "Offline",
-      "date": "24 days left",
-      "posted_at": "2026-12-26",
-      "url": "https://unstop.com/hackathons/maharashtra-student-innovation-hackathon-2027-acharya-shrimannarayan-polytechnic-pipri-meghe-wardha-1862838",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "65a3901a7b1b620d",
-      "kind": "hackathon",
-      "company": "Devfolio",
-      "title": "Winter of Code 6.0",
-      "location": "Various",
-      "date": "24 days left",
-      "posted_at": "2026-12-26",
-      "url": "https://woc6.devfolio.co",
-      "source": "devfolio",
-      "source_url": "https://devfolio.co/hackathons"
-    },
-    {
       "id": "bdeeb4c60cb2d87e",
       "kind": "hackathon",
       "company": "Indian Institute of Management (IIM), Sambalpur",
@@ -72107,18 +72383,6 @@
       "date": "24 days left",
       "posted_at": "2026-12-26",
       "url": "https://unstop.com/hackathons/hack-a-thon-70-iim-sambalpur-1888216",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "744dfe4527f174de",
-      "kind": "hackathon",
-      "company": "ITM Skills University",
-      "title": "Hack4Insights 2026–27: 24-Hour Data Analytics Hackathon | ITM DataMinds Club",
-      "location": "Hybrid",
-      "date": "24 days left",
-      "posted_at": "2026-12-26",
-      "url": "https://unstop.com/hackathons/hack4insights-2026-27-24-hour-data-analytics-hackathon-itm-dataminds-club-itm-skills-university-1879955",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -72135,24 +72399,12 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "bf519faa3f31c5ca",
-      "kind": "hackathon",
-      "company": "HackHire",
-      "title": "OpenGrid 1.0",
-      "location": "Online",
-      "date": "25 days left",
-      "posted_at": "2026-12-26",
-      "url": "https://unstop.com/hackathons/opengrid-10-hackhire-1879273",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
       "id": "a3259c71dc3966a4",
       "kind": "hackathon",
       "company": "Kalinga University, Raipur",
       "title": "KU Hackathon 2027 : A 24-Hour Non-Stop Innovation Challenge",
       "location": "Hybrid",
-      "date": "25 days left",
+      "date": "24 days left",
       "posted_at": "2026-12-26",
       "url": "https://unstop.com/hackathons/ku-hackathon-2027-a-24-hour-non-stop-innovation-challenge-kalinga-university-raipur-1878358",
       "source": "unstop",
@@ -72164,7 +72416,7 @@
       "company": "LNM Institute of Information Technology (LNMIIT), Jaipur",
       "title": "Alice, Bob, Go!",
       "location": "Offline",
-      "date": "25 days left",
+      "date": "24 days left",
       "posted_at": "2026-12-26",
       "url": "https://unstop.com/hackathons/alice-bob-go-lnm-institute-of-information-technology-lnmiit-jaipur-1883946",
       "source": "unstop",
@@ -72176,7 +72428,7 @@
       "company": "LNM Institute of Information Technology (LNMIIT), Jaipur",
       "title": "Coding Cascade",
       "location": "Offline",
-      "date": "25 days left",
+      "date": "24 days left",
       "posted_at": "2026-12-26",
       "url": "https://unstop.com/hackathons/coding-cascade-lnm-institute-of-information-technology-lnmiit-jaipur-1883942",
       "source": "unstop",
@@ -72188,7 +72440,7 @@
       "company": "LNM Institute of Information Technology (LNMIIT), Jaipur",
       "title": "LNMHacks 9.0: CTF 4.O",
       "location": "Online",
-      "date": "25 days left",
+      "date": "24 days left",
       "posted_at": "2026-12-26",
       "url": "https://unstop.com/hackathons/lnmhacks-90-ctf-4o-lnm-institute-of-information-technology-lnmiit-jaipur-1883952",
       "source": "unstop",
@@ -72200,7 +72452,7 @@
       "company": "LNM Institute of Information Technology (LNMIIT), Jaipur",
       "title": "LNMHacks 9.0: Hackathon",
       "location": "Offline",
-      "date": "25 days left",
+      "date": "24 days left",
       "posted_at": "2026-12-26",
       "url": "https://unstop.com/hackathons/lnmhacks-90-hackathon-lnm-institute-of-information-technology-lnmiit-jaipur-1883949",
       "source": "unstop",
@@ -72212,7 +72464,7 @@
       "company": "LNM Institute of Information Technology (LNMIIT), Jaipur",
       "title": "Product Management Hackathon",
       "location": "Hybrid",
-      "date": "25 days left",
+      "date": "24 days left",
       "posted_at": "2026-12-26",
       "url": "https://unstop.com/hackathons/product-management-hackathon-lnm-institute-of-information-technology-lnmiit-jaipur-1884677",
       "source": "unstop",
@@ -72224,9 +72476,33 @@
       "company": "LNM Institute of Information Technology (LNMIIT), Jaipur",
       "title": "QuantAI Hackathon",
       "location": "Hybrid",
-      "date": "25 days left",
+      "date": "24 days left",
       "posted_at": "2026-12-26",
       "url": "https://unstop.com/hackathons/quantai-hackathon-lnm-institute-of-information-technology-lnmiit-jaipur-1884813",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "5e28732761e3cdf2",
+      "kind": "hackathon",
+      "company": "Amazon",
+      "title": "AWS Partnerships re:Imagined - Agents and Automations Hackathon",
+      "location": "Online",
+      "date": "25 days left",
+      "posted_at": "2026-12-26",
+      "url": "https://awspartnerautomation.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "bf519faa3f31c5ca",
+      "kind": "hackathon",
+      "company": "HackHire",
+      "title": "OpenGrid 1.0",
+      "location": "Online",
+      "date": "25 days left",
+      "posted_at": "2026-12-26",
+      "url": "https://unstop.com/hackathons/opengrid-10-hackhire-1879273",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -72241,30 +72517,6 @@
       "url": "https://hackthefashion-global-26.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
-    },
-    {
-      "id": "5e28732761e3cdf2",
-      "kind": "hackathon",
-      "company": "Amazon",
-      "title": "AWS Partnerships re:Imagined - Agents and Automations Hackathon",
-      "location": "Online",
-      "date": "26 days left",
-      "posted_at": "2026-12-26",
-      "url": "https://awspartnerautomation.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
-      "id": "6778091e7711e9c7",
-      "kind": "hackathon",
-      "company": "HackWithPune",
-      "title": "HackTheThrone Hackathon",
-      "location": "Online",
-      "date": "26 days left",
-      "posted_at": "2026-12-26",
-      "url": "https://unstop.com/hackathons/hackthethrone-hackathon-hackwithpune-1874819",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
     },
     {
       "id": "b7e7721d18e7eac0",
@@ -72339,6 +72591,18 @@
       "source_url": "https://devfolio.co/hackathons"
     },
     {
+      "id": "3e65f0cdb81281a1",
+      "kind": "hackathon",
+      "company": "Indian Institute of Technology (IIT), Kharagpur",
+      "title": "DataQuest 2027",
+      "location": "Online",
+      "date": "28 days left",
+      "posted_at": "2026-12-26",
+      "url": "https://unstop.com/hackathons/dataquest-2027-iit-kharagpur-1883713",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
       "id": "4e5dedfcdc643592",
       "kind": "hackathon",
       "company": "DataNovathon",
@@ -72347,18 +72611,6 @@
       "date": "29 days left",
       "posted_at": "2026-12-26",
       "url": "https://unstop.com/hackathons/beyond-tomorrow-summit-chapter-2-datanovathon-1874525",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "3e65f0cdb81281a1",
-      "kind": "hackathon",
-      "company": "Indian Institute of Technology (IIT), Kharagpur",
-      "title": "DataQuest 2027",
-      "location": "Online",
-      "date": "29 days left",
-      "posted_at": "2026-12-26",
-      "url": "https://unstop.com/hackathons/dataquest-2027-iit-kharagpur-1883713",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -72387,14 +72639,14 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
-      "id": "d785f870717f4709",
+      "id": "86ebc19da24082ed",
       "kind": "hackathon",
-      "company": "GDGC ADGIPS",
-      "title": "Hack&Chill 4.0",
+      "company": "Evolvers Hyderabad",
+      "title": "Evolvers Hyderabad Season 2",
       "location": "Hybrid",
       "date": "30 days left",
       "posted_at": "2026-12-26",
-      "url": "https://unstop.com/hackathons/hackchill-40-gdgc-adgips-1874966",
+      "url": "https://unstop.com/hackathons/evolvers-hyderabad-season-2-evolvers-hyderabad-1858148",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -72409,6 +72661,18 @@
       "url": "https://hackrise-26.devpost.com/",
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons"
+    },
+    {
+      "id": "dfc08b8eb6557a74",
+      "kind": "hackathon",
+      "company": "Netaji Subhas University of Technology (NSUT), Delhi",
+      "title": "Capture The Flag",
+      "location": "Offline",
+      "date": "30 days left",
+      "posted_at": "2026-12-26",
+      "url": "https://unstop.com/hackathons/capture-the-flag-spacecon-2027-netaji-subhas-university-of-technology-nsut-delhi-1892665",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
     },
     {
       "id": "be5221bf6fb07424",
@@ -72447,38 +72711,26 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
-      "id": "86ebc19da24082ed",
-      "kind": "hackathon",
-      "company": "Evolvers Hyderabad",
-      "title": "Evolvers Hyderabad Season 2",
-      "location": "Hybrid",
-      "date": "31 days left",
-      "posted_at": "2026-12-26",
-      "url": "https://unstop.com/hackathons/evolvers-hyderabad-season-2-evolvers-hyderabad-1858148",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "dfc08b8eb6557a74",
-      "kind": "hackathon",
-      "company": "Netaji Subhas University of Technology (NSUT), Delhi",
-      "title": "Capture The Flag",
-      "location": "Offline",
-      "date": "31 days left",
-      "posted_at": "2026-12-26",
-      "url": "https://unstop.com/hackathons/capture-the-flag-spacecon-2027-netaji-subhas-university-of-technology-nsut-delhi-1892665",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
       "id": "14bf50e007b6e0d4",
       "kind": "hackathon",
       "company": "Xyron.one",
       "title": "XYRON FLAGFALL 2027",
       "location": "Online",
-      "date": "31 days left",
+      "date": "30 days left",
       "posted_at": "2026-12-26",
       "url": "https://unstop.com/hackathons/xyron-flagfall-2027-xyronone-1881178",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "efbe18b4d36df8bb",
+      "kind": "hackathon",
+      "company": "Anil Neerukonda Institute of Technology and Sciences",
+      "title": "CodeQuest",
+      "location": "Online",
+      "date": "33 days left",
+      "posted_at": "2026-12-26",
+      "url": "https://unstop.com/hackathons/codequest-anil-neerukonda-institute-of-technology-and-sciences-1892385",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -72495,6 +72747,18 @@
       "source_url": "https://devfolio.co/hackathons"
     },
     {
+      "id": "9d83f97d25778be5",
+      "kind": "hackathon",
+      "company": "Inderprastha Engineering College, Ghaziabad",
+      "title": "HACKWARTS: THE 24-HOUR HACKATHON",
+      "location": "Offline",
+      "date": "33 days left",
+      "posted_at": "2026-12-26",
+      "url": "https://unstop.com/hackathons/hackwarts-the-24-hour-hackathon-inderprastha-engineering-college-ghaziabad-1882531",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
       "id": "f21caf5bffa30354",
       "kind": "hackathon",
       "company": "Paavai Engineering College (PEC), Namakkal",
@@ -72503,18 +72767,6 @@
       "date": "33 days left",
       "posted_at": "2026-12-26",
       "url": "https://unstop.com/hackathons/vibex-20-gdg-on-campus-paavai-engineering-college-paavai-engineering-college-pec-namakkal-1887398",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "efbe18b4d36df8bb",
-      "kind": "hackathon",
-      "company": "Anil Neerukonda Institute of Technology and Sciences",
-      "title": "CodeQuest",
-      "location": "Online",
-      "date": "34 days left",
-      "posted_at": "2026-12-26",
-      "url": "https://unstop.com/hackathons/codequest-anil-neerukonda-institute-of-technology-and-sciences-1892385",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -72579,18 +72831,6 @@
       "source_url": "https://devfolio.co/hackathons"
     },
     {
-      "id": "9d83f97d25778be5",
-      "kind": "hackathon",
-      "company": "Inderprastha Engineering College, Ghaziabad",
-      "title": "HACKWARTS: THE 24-HOUR HACKATHON",
-      "location": "Offline",
-      "date": "34 days left",
-      "posted_at": "2026-12-26",
-      "url": "https://unstop.com/hackathons/hackwarts-the-24-hour-hackathon-inderprastha-engineering-college-ghaziabad-1882531",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
       "id": "a7c69aff5ed5ba55",
       "kind": "hackathon",
       "company": "JustCode",
@@ -72599,6 +72839,18 @@
       "date": "34 days left",
       "posted_at": "2026-12-26",
       "url": "https://unstop.com/hackathons/codeorcope-hackathon-justcode-1887116",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "f790f880b1ddeb40",
+      "kind": "hackathon",
+      "company": "MatruCare AI",
+      "title": "CUREX 2k27: 36-Hour National-Level Online Hackathon 2027",
+      "location": "Online",
+      "date": "34 days left",
+      "posted_at": "2026-12-26",
+      "url": "https://unstop.com/hackathons/matrucare-ai-36-hour-national-level-online-hackathon-2027-matrucare-ai-1886805",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -72647,18 +72899,6 @@
       "date": "35 days left",
       "posted_at": "2026-12-26",
       "url": "https://unstop.com/hackathons/dead-noctis-ctf-koneru-lakshmaiah-education-foundation-kl-university-guntur-1866684",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "f790f880b1ddeb40",
-      "kind": "hackathon",
-      "company": "MatruCare AI",
-      "title": "CUREX 2k27: 36-Hour National-Level Online Hackathon 2027",
-      "location": "Online",
-      "date": "35 days left",
-      "posted_at": "2026-12-26",
-      "url": "https://unstop.com/hackathons/matrucare-ai-36-hour-national-level-online-hackathon-2027-matrucare-ai-1886805",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -72944,7 +73184,7 @@
       "company": "ScaleFox Media Private Limited",
       "title": "BUILD2HIRE",
       "location": "Online",
-      "date": "46 days left",
+      "date": "45 days left",
       "posted_at": "2026-12-26",
       "url": "https://unstop.com/hackathons/build2hire-build-scalefox-media-private-limited-1846985",
       "source": "unstop",
@@ -72975,6 +73215,18 @@
       "source_url": "https://devfolio.co/hackathons"
     },
     {
+      "id": "325b96b16db7fe02",
+      "kind": "hackathon",
+      "company": "HackerEarth",
+      "title": "FORGE 2027",
+      "location": "Online",
+      "date": "49 days left",
+      "posted_at": "2026-12-26",
+      "url": "https://www.hackerearth.com/challenges/hackathon/forge-2027/",
+      "source": "hackerearth",
+      "source_url": "https://www.hackerearth.com/challenges/"
+    },
+    {
       "id": "7ac55094292bca09",
       "kind": "hackathon",
       "company": "SRM Institute of Science and Technology (SRMIST), Kattankulathur, Chennai",
@@ -72985,18 +73237,6 @@
       "url": "https://unstop.com/hackathons/neuramorphix-hackforge-20-srm-institute-of-science-and-technology-kattankulathur-chennai-1868404",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "325b96b16db7fe02",
-      "kind": "hackathon",
-      "company": "HackerEarth",
-      "title": "FORGE 2027",
-      "location": "Online",
-      "date": "50 days left",
-      "posted_at": "2026-12-26",
-      "url": "https://www.hackerearth.com/challenges/hackathon/forge-2027/",
-      "source": "hackerearth",
-      "source_url": "https://www.hackerearth.com/challenges/"
     },
     {
       "id": "f2a8f566ae0cca39",
@@ -73016,7 +73256,7 @@
       "company": "Zetheta Algorithms Pvt. Ltd",
       "title": "ZECKATHON | Mega-Hackathon 2027 – Win to Get Hired | ₹30 Lakhs Worth of Stipends",
       "location": "Online",
-      "date": "53 days left",
+      "date": "52 days left",
       "posted_at": "2026-12-26",
       "url": "https://unstop.com/hackathons/zeckathon-mega-hackathon-2027-win-to-get-hired-rs30-lakhs-worth-of-stipends-zetheta-algorithms-pvt-ltd-1877958",
       "source": "unstop",
@@ -73040,9 +73280,21 @@
       "company": "Indian Institute of Information Technology (IIIT), Bhagalpur",
       "title": "Bit By Bit | Enyugma '27-IIIT Bhagalpur",
       "location": "Offline",
-      "date": "55 days left",
+      "date": "54 days left",
       "posted_at": "2026-12-26",
       "url": "https://unstop.com/hackathons/bit-by-bit-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1884563",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "45c013f8f920bbf2",
+      "kind": "hackathon",
+      "company": "Indian Institute of Information Technology (IIIT), Bhagalpur",
+      "title": "OSINT Sprint | Enyugma '27-IIIT Bhagalpur",
+      "location": "Hybrid",
+      "date": "54 days left",
+      "posted_at": "2026-12-26",
+      "url": "https://unstop.com/hackathons/osint-sprint-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874967",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -73059,14 +73311,14 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "45c013f8f920bbf2",
+      "id": "bce174478ecbab31",
       "kind": "hackathon",
-      "company": "Indian Institute of Information Technology (IIIT), Bhagalpur",
-      "title": "OSINT Sprint | Enyugma '27-IIIT Bhagalpur",
-      "location": "Hybrid",
-      "date": "55 days left",
+      "company": "ACM NIT Surat",
+      "title": "DotSlash 10.0 – Beyond the Binary",
+      "location": "Offline",
+      "date": "56 days left",
       "posted_at": "2026-12-26",
-      "url": "https://unstop.com/hackathons/osint-sprint-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874967",
+      "url": "https://unstop.com/hackathons/dotslash-100-beyond-the-binary-acm-nit-surat-1873255",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -73079,18 +73331,6 @@
       "date": "56 days left",
       "posted_at": "2026-12-26",
       "url": "https://unstop.com/hackathons/codestorm-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874969",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
-      "id": "bce174478ecbab31",
-      "kind": "hackathon",
-      "company": "ACM NIT Surat",
-      "title": "DotSlash 10.0 – Beyond the Binary",
-      "location": "Offline",
-      "date": "57 days left",
-      "posted_at": "2026-12-26",
-      "url": "https://unstop.com/hackathons/dotslash-100-beyond-the-binary-acm-nit-surat-1873255",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
     },
@@ -73119,6 +73359,18 @@
       "source_url": "https://devpost.com/hackathons"
     },
     {
+      "id": "b92aa55341900b9e",
+      "kind": "hackathon",
+      "company": "nebius",
+      "title": "Nebius AI Builder Hackathon",
+      "location": "Online",
+      "date": "2 months left",
+      "posted_at": "2026-12-26",
+      "url": "https://nebiusaibuilderhackathon.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons"
+    },
+    {
       "id": "aaa24a3e64c22c22",
       "kind": "hackathon",
       "company": "Teens in AI",
@@ -73141,6 +73393,18 @@
       "url": "https://unstop.com/hackathons/algo15-24-hour-sdg-challenge-software-edition-kpr-institute-of-engineering-and-technology-kpriet-coimbatore-1882198",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons"
+    },
+    {
+      "id": "86609eca0f5e7863",
+      "kind": "hackathon",
+      "company": "Devfolio",
+      "title": "Hackpulse : The heist",
+      "location": "Jaipur, India",
+      "date": "62 days left",
+      "posted_at": "2026-12-26",
+      "url": "https://hackpulse-the-heist.devfolio.co",
+      "source": "devfolio",
+      "source_url": "https://devfolio.co/hackathons"
     },
     {
       "id": "0b40444d2836b315",
@@ -73167,18 +73431,6 @@
       "source_url": "https://devfolio.co/hackathons"
     },
     {
-      "id": "86609eca0f5e7863",
-      "kind": "hackathon",
-      "company": "Devfolio",
-      "title": "Hackpulse : The heist",
-      "location": "Jaipur, India",
-      "date": "63 days left",
-      "posted_at": "2026-12-26",
-      "url": "https://hackpulse-the-heist.devfolio.co",
-      "source": "devfolio",
-      "source_url": "https://devfolio.co/hackathons"
-    },
-    {
       "id": "520779f1e34987f5",
       "kind": "hackathon",
       "company": "Devfolio",
@@ -73196,7 +73448,7 @@
       "company": "DotRepo Corp.",
       "title": "Bengaluru Hacks 2027",
       "location": "Online",
-      "date": "64 days left",
+      "date": "63 days left",
       "posted_at": "2026-12-26",
       "url": "https://unstop.com/hackathons/bengaluru-hacks-2027-dotrepo-corp-1891199",
       "source": "unstop",
@@ -73208,7 +73460,7 @@
       "company": "SSOJET",
       "title": "SSOJet Hackathon India 2027: Build a B2B SaaS App",
       "location": "Online",
-      "date": "64 days left",
+      "date": "63 days left",
       "posted_at": "2026-12-26",
       "url": "https://unstop.com/hackathons/ssojet-hackathon-india-2027-build-a-b2b-saas-app-ssojet-1889873",
       "source": "unstop",
@@ -73263,18 +73515,6 @@
       "source_url": "https://devfolio.co/hackathons"
     },
     {
-      "id": "5df2eebe6d10a593",
-      "kind": "hackathon",
-      "company": "National Institute of Technology (NIT), Silchar",
-      "title": "Neurathon 2027",
-      "location": "Offline",
-      "date": "71 days left",
-      "posted_at": "2026-12-26",
-      "url": "https://unstop.com/hackathons/neurathon-2027-national-institute-of-technology-nit-silchar-1878995",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons"
-    },
-    {
       "id": "5efb034338fa60d1",
       "kind": "hackathon",
       "company": "Devfolio",
@@ -73311,18 +73551,6 @@
       "source_url": "https://unstop.com/hackathons"
     },
     {
-      "id": "b92aa55341900b9e",
-      "kind": "hackathon",
-      "company": "nebius",
-      "title": "Nebius AI Builder Hackathon",
-      "location": "Online",
-      "date": "3 months left",
-      "posted_at": "2026-12-26",
-      "url": "https://nebiusaibuilderhackathon.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons"
-    },
-    {
       "id": "480a3f027a92eda4",
       "kind": "hackathon",
       "company": "Devfolio",
@@ -73352,7 +73580,7 @@
       "company": "Devfolio",
       "title": "Touch Some Grass",
       "location": "Chennai, India",
-      "date": "94 days left",
+      "date": "93 days left",
       "posted_at": "2026-12-26",
       "url": "https://touch-some-grass.devfolio.co",
       "source": "devfolio",
@@ -73364,7 +73592,7 @@
       "company": "Devfolio",
       "title": "ECLIPSE 7.0",
       "location": "Patiala, India",
-      "date": "99 days left",
+      "date": "98 days left",
       "posted_at": "2026-12-26",
       "url": "https://eclipse.devfolio.co",
       "source": "devfolio",
@@ -73376,7 +73604,7 @@
       "company": "Devfolio",
       "title": "Off The Way",
       "location": "Mumbai, India",
-      "date": "126 days left",
+      "date": "125 days left",
       "posted_at": "2026-12-26",
       "url": "https://off-the-way.devfolio.co",
       "source": "devfolio",
@@ -73388,7 +73616,7 @@
       "company": "Devfolio",
       "title": "Susegad Sprint 2027",
       "location": "Online",
-      "date": "139 days left",
+      "date": "138 days left",
       "posted_at": "2026-12-26",
       "url": "https://susegad-sprint-1.devfolio.co",
       "source": "devfolio",
