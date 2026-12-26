@@ -6,15 +6,10 @@
       "failing_since": "2026-12-25T10:27:06Z"
     }
   },
-  "generated_at": "2026-12-26T09:56:50Z",
+  "generated_at": "2026-12-26T16:23:15Z",
   "public": {
-    "https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/accenturecareers/jobs": {
-      "carried_rows": 2,
-      "error": "HTTP Error 429: Too Many Requests",
-      "failing_since": "2026-12-26T03:00:00Z"
-    },
     "https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs": {
-      "carried_rows": 4,
+      "carried_rows": 6,
       "error": "HTTP Error 429: Too Many Requests",
       "failing_since": "2026-12-26T03:00:00Z"
     },
@@ -49,7 +44,7 @@
       "failing_since": "2026-12-25T10:29:13Z"
     },
     "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs": {
-      "carried_rows": 10,
+      "carried_rows": 5,
       "error": "HTTP Error 429: Too Many Requests",
       "failing_since": "2026-12-25T10:29:13Z"
     },
@@ -69,17 +64,17 @@
       "failing_since": "2026-12-25T10:29:13Z"
     },
     "https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/samsung_careers/jobs": {
-      "carried_rows": 3,
-      "error": "HTTP Error 429: Too Many Requests",
-      "failing_since": "2026-12-25T10:29:13Z"
-    },
-    "https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/sourced/jobs": {
       "carried_rows": 0,
       "error": "HTTP Error 429: Too Many Requests",
       "failing_since": "2026-12-25T10:29:13Z"
     },
+    "https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/sourced/jobs": {
+      "carried_rows": 4,
+      "error": "HTTP Error 429: Too Many Requests",
+      "failing_since": "2026-12-25T10:29:13Z"
+    },
     "https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs": {
-      "carried_rows": 19,
+      "carried_rows": 0,
       "error": "HTTP Error 429: Too Many Requests",
       "failing_since": "2026-12-25T10:29:13Z"
     },
@@ -87,6 +82,11 @@
       "carried_rows": 2,
       "error": "HTTP Error 429: Too Many Requests",
       "failing_since": "2026-12-25T10:29:13Z"
+    },
+    "https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa_Talent_Portal/jobs": {
+      "carried_rows": 0,
+      "error": "HTTP Error 429: Too Many Requests",
+      "failing_since": "2026-12-26T16:23:15Z"
     },
     "https://warnerbros.wd5.myworkdayjobs.com/wday/cxs/warnerbros/global/jobs": {
       "carried_rows": 0,
