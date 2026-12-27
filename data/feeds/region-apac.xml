@@ -4,7 +4,7 @@
     <title>tracker — Asia-Pacific Jobs</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>Software engineering jobs in Asia-Pacific tracker currently tracks.</description>
-    <lastBuildDate>Sun, 27 Dec 2026 19:50:48 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 23:56:57 GMT</lastBuildDate>
     <item>
       <title>Okta — Staff Software Engineer - Advanced Threat Protection</title>
       <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8242386</link>
@@ -2379,12 +2379,6 @@
       <pubDate>Thu, 09 Jul 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Mastercard — Vice President, Software Engineering</title>
-      <link>https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Vice-President--Software-Engineering_R-296630</link>
-      <guid isPermaLink="false">58e8a1838011e527</guid>
-      <description>Pune, India · mid_level · 2d</description>
-    </item>
-    <item>
       <title>PwC — Full Stack Developer Manager (Node.js and React/Next.js)</title>
       <link>https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Bangkok/Full-Stack-Developer-Manager--Nodejs-and-React-Nextjs-_782438WD</link>
       <guid isPermaLink="false">dd03d66a859303c8</guid>
@@ -2397,16 +2391,10 @@
       <description>Chennai, Tamil Nadu, India · other · 3d</description>
     </item>
     <item>
-      <title>PayPal — Software Engineer</title>
-      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer_R0139641-1</link>
-      <guid isPermaLink="false">4774ea9c1f6f83ed</guid>
-      <description>Bangalore, Karnataka, India +1 more · other · 3d</description>
-    </item>
-    <item>
-      <title>PayPal — Sr Software Engineer</title>
-      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0139717-1</link>
-      <guid isPermaLink="false">3bf24203f91d53f5</guid>
-      <description>Bangalore, Karnataka, India · mid_level · 3d</description>
+      <title>Mastercard — Vice President, Software Engineering</title>
+      <link>https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Vice-President--Software-Engineering_R-296630</link>
+      <guid isPermaLink="false">58e8a1838011e527</guid>
+      <description>Pune, India · mid_level · 3d</description>
     </item>
     <item>
       <title>PwC — Software and Product Innovation - Software Engineering - Specialist 3 - CS - G</title>
@@ -2415,10 +2403,10 @@
       <description>Hyderabad - Salarpuria · other · 3d</description>
     </item>
     <item>
-      <title>PayPal — Software Engineer</title>
-      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Software-Engineer_R0139731</link>
-      <guid isPermaLink="false">b4e055ddc563bf46</guid>
-      <description>Chennai, Tamil Nadu, India · other · 4d</description>
+      <title>PayPal — Sr Software Engineer</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0139717-1</link>
+      <guid isPermaLink="false">3bf24203f91d53f5</guid>
+      <description>Bangalore, Karnataka, India · mid_level · 4d</description>
     </item>
     <item>
       <title>Salesforce — Commerical Account Executive - Agent Infrastructure</title>
@@ -2461,6 +2449,12 @@
       <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Senior-Software-Engineer-FullStack_R0137267</link>
       <guid isPermaLink="false">621dff1fa979bb44</guid>
       <description>Bangalore, Karnataka, India · mid_level · 5d</description>
+    </item>
+    <item>
+      <title>PayPal — Software Engineer</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Software-Engineer_R0139731</link>
+      <guid isPermaLink="false">b4e055ddc563bf46</guid>
+      <description>Chennai, Tamil Nadu, India · other · 5d</description>
     </item>
     <item>
       <title>PayPal — Sr Software Engineer</title>

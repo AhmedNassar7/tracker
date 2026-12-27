@@ -4,7 +4,7 @@
     <title>tracker — Europe Jobs</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>Software engineering jobs in Europe tracker currently tracks.</description>
-    <lastBuildDate>Sun, 27 Dec 2026 19:50:48 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 23:56:57 GMT</lastBuildDate>
     <item>
       <title>Stripe — Software Engineer, New Grad</title>
       <link>https://www.linkedin.com/jobs/view/4461530764</link>
@@ -934,20 +934,6 @@
       <link>https://jobs.elastic.co/jobs?gh_jid=8487295&amp;gh_jid=8487295</link>
       <guid isPermaLink="false">b997ca6aaf3eccb0</guid>
       <description>Greece; Hungary; Ireland; Norway; Poland; Portugal; Romania; Spain; Switzerland; United Kingdom · mid_level · 12d</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>ElevenLabs — Full-Stack Engineer (Backend Leaning) - Poland</title>
-      <link>https://jobs.ashbyhq.com/ElevenLabs/777342d9-9256-4227-8aaa-8bd8e4b6a08b</link>
-      <guid isPermaLink="false">1a793cf41dc428d1</guid>
-      <description>Poland · other · 12d</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>ElevenLabs — Full-Stack Engineer (Front-End Leaning) - Poland</title>
-      <link>https://jobs.ashbyhq.com/ElevenLabs/ee02db36-19e1-4a0c-9b74-4cc8cda524df</link>
-      <guid isPermaLink="false">6352dfb40560f2d9</guid>
-      <description>Poland · other · 12d</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -3149,12 +3135,6 @@
       <pubDate>Wed, 08 Jul 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Mastercard — Senior Software Engineer</title>
-      <link>https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/London-England-Angel-Lane/Senior-Software-Engineer_R-292850</link>
-      <guid isPermaLink="false">b4b98bc58b47ecb5</guid>
-      <description>London, England (Angel Lane) · mid_level · 2d</description>
-    </item>
-    <item>
       <title>Visa — Software Engineer - Developer Platform &amp; SRE</title>
       <link>https://visa.wd5.myworkdayjobs.com/Visa/job/GB---Basingstoke-United-Kingdom/Software-Engineer---Developer-Platform---SRE--Open-_REF076349W</link>
       <guid isPermaLink="false">ab8a29ec004a901e</guid>
@@ -3165,6 +3145,12 @@
       <link>https://visa.wd5.myworkdayjobs.com/Visa/job/GB---Basingstoke-United-Kingdom/Software-Engineer_REF076350W</link>
       <guid isPermaLink="false">2ade371b35ddd8f0</guid>
       <description>GB - Basingstoke, United Kingdom · mid_level · 2d</description>
+    </item>
+    <item>
+      <title>Mastercard — Senior Software Engineer</title>
+      <link>https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/London-England-Angel-Lane/Senior-Software-Engineer_R-292850</link>
+      <guid isPermaLink="false">b4b98bc58b47ecb5</guid>
+      <description>London, England (Angel Lane) · mid_level · 3d</description>
     </item>
     <item>
       <title>PayPal — Senior Software Engineer, Scala – Ads Tech</title>

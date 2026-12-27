@@ -4,7 +4,7 @@
     <title>tracker — New Grad Roles</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>New-grad software engineering roles tracker currently tracks.</description>
-    <lastBuildDate>Sun, 27 Dec 2026 19:50:48 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 23:56:57 GMT</lastBuildDate>
     <item>
       <title>Google — Software Engineer, Systems Research, PhD, Early Career</title>
       <link>https://www.google.com/about/careers/applications/jobs/results/76908711519363782?utm_source=zapply</link>
@@ -31,6 +31,13 @@
       <link>https://joinbytedance.com/search/7669789046777940229?utm_source=zapply</link>
       <guid isPermaLink="false">d39f0fa81faab63e</guid>
       <description>San Jose, California · new_grad · 0d</description>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>ByteDance — Machine Learning Engineer Graduate (E-Commerce Risk Control)- 2027 Start (PhD)</title>
+      <link>https://joinbytedance.com/search/7675472998912051461?utm_source=zapply</link>
+      <guid isPermaLink="false">6d3c6d56dd322780</guid>
+      <description>Seattle, Washington · new_grad · 0d</description>
       <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -139,20 +146,6 @@
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Amazon — Software Engineer Early Career - AWS Data Services</title>
-      <link>https://amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us?utm_source=Simplify&amp;ref=Simplify</link>
-      <guid isPermaLink="false">17327113aab40e7b</guid>
-      <description>Boston, MA +4 more · new_grad · 4d</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Amazon — Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US)</title>
-      <link>https://www.indeed.com/viewjob?jk=27219274c5338180</link>
-      <guid isPermaLink="false">63be3bbf731b965d</guid>
-      <description>Arlington, VA, US · new_grad · 4d</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Apple — Machine Learning Engineer - LLM/Agentic AI (2027 New Grad)</title>
       <link>https://jobs.apple.com/en-us/details/200702747/machine-learning-engineer-llm-agentic-ai-2027-new-grad</link>
       <guid isPermaLink="false">9731421d364fd15d</guid>
@@ -164,6 +157,13 @@
       <link>https://www.amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us?utm_source=zapply</link>
       <guid isPermaLink="false">0b34794d1f070a9b</guid>
       <description>Seattle, WA · new_grad · 4d</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Amazon — Software Engineer Early Career - AWS Data Services</title>
+      <link>https://amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us?utm_source=Simplify&amp;ref=Simplify</link>
+      <guid isPermaLink="false">17327113aab40e7b</guid>
+      <description>Boston, MA +4 more · new_grad · 4d</description>
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -385,16 +385,16 @@
     </item>
     <item>
       <title>SpaceX — New Graduate Engineer, Software (Starship)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8743362002?gh_jid=8743362002</link>
-      <guid isPermaLink="false">9dd9ff0985350417</guid>
-      <description>Hawthorne, CA · new_grad · 15d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8729121002?gh_jid=8729121002</link>
+      <guid isPermaLink="false">2941817fa5d89dfd</guid>
+      <description>Starbase, TX · new_grad · 15d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>SpaceX — New Graduate Engineer, Software (Starship)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8729121002?gh_jid=8729121002</link>
-      <guid isPermaLink="false">2941817fa5d89dfd</guid>
-      <description>Starbase, TX · new_grad · 15d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8743362002?gh_jid=8743362002</link>
+      <guid isPermaLink="false">9dd9ff0985350417</guid>
+      <description>Hawthorne, CA · new_grad · 15d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -406,16 +406,16 @@
     </item>
     <item>
       <title>SpaceX — New Graduate Engineer, Software - '26/'27 (Starlink)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8696080002?gh_jid=8696080002</link>
-      <guid isPermaLink="false">fabdb8f412e86cee</guid>
-      <description>Palo Alto, CA · new_grad · 15d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8696058002?gh_jid=8696058002</link>
+      <guid isPermaLink="false">1c87f6a0fae87ba2</guid>
+      <description>Redmond, WA · new_grad · 15d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>SpaceX — New Graduate Engineer, Software - '26/'27 (Starlink)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8696058002?gh_jid=8696058002</link>
-      <guid isPermaLink="false">1c87f6a0fae87ba2</guid>
-      <description>Redmond, WA · new_grad · 15d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8696080002?gh_jid=8696080002</link>
+      <guid isPermaLink="false">fabdb8f412e86cee</guid>
+      <description>Palo Alto, CA · new_grad · 15d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
