@@ -4,7 +4,7 @@
     <title>tracker — Asia-Pacific Jobs</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>Software engineering jobs in Asia-Pacific tracker currently tracks.</description>
-    <lastBuildDate>Sun, 27 Dec 2026 14:41:15 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 19:50:48 GMT</lastBuildDate>
     <item>
       <title>Okta — Staff Software Engineer - Advanced Threat Protection</title>
       <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8242386</link>
@@ -217,15 +217,15 @@
     </item>
     <item>
       <title>MongoDB — Senior Software Engineer</title>
-      <link>https://www.mongodb.com/careers/job/?gh_jid=8415246</link>
-      <guid isPermaLink="false">0c2f5d24cc9f85bc</guid>
+      <link>https://www.mongodb.com/careers/job/?gh_jid=8323897</link>
+      <guid isPermaLink="false">98935599874b407c</guid>
       <description>Gurugram · mid_level · 5d</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>MongoDB — Senior Software Engineer</title>
-      <link>https://www.mongodb.com/careers/job/?gh_jid=8323897</link>
-      <guid isPermaLink="false">98935599874b407c</guid>
+      <link>https://www.mongodb.com/careers/job/?gh_jid=8415246</link>
+      <guid isPermaLink="false">0c2f5d24cc9f85bc</guid>
       <description>Gurugram · mid_level · 5d</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -300,13 +300,6 @@
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Amazon — Software Development Engineer II, Product and Offers Experience</title>
-      <link>https://www.amazon.jobs/en/jobs/10630589/software-development-engineer-ii-product-and-offers-experience</link>
-      <guid isPermaLink="false">dbf74101dac9069e</guid>
-      <description>Bengaluru, Karnataka, IND · mid_level · 6d</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Amazon — Software Development Engineer II, WWGST</title>
       <link>https://www.amazon.jobs/en/jobs/10630985/software-development-engineer-ii-wwgst</link>
       <guid isPermaLink="false">e041d52fd5aa9a6a</guid>
@@ -346,20 +339,6 @@
       <link>https://jobs.apple.com/en-us/details/200690088/software-development-engineer-test</link>
       <guid isPermaLink="false">f2fc412f66229c04</guid>
       <description>Hyderabad, India · unknown · 6d</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>JPMorgan Chase — Software Engineer I, Post Trade Technology</title>
-      <link>https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210817833</link>
-      <guid isPermaLink="false">827cc175622bd863</guid>
-      <description>Singapore, Singapore · entry_level · 6d</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>JPMorgan Chase — Software Engineer II – Full Stack (Java/Spring Boot, React &amp; AI/ML Integrations)</title>
-      <link>https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210817712</link>
-      <guid isPermaLink="false">4346437c6db70aa8</guid>
-      <description>Singapore · mid_level · 6d</description>
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -675,13 +654,6 @@
       <link>https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/354754</link>
       <guid isPermaLink="false">947e335ec084b118</guid>
       <description>BENGALURU, KARNATAKA, India · mid_level · 9d</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>JPMorgan Chase — Software Engineer II – Full Stack (Java, React &amp; AI-Enabled)</title>
-      <link>https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210817091</link>
-      <guid isPermaLink="false">f44fa77bfd1fb4a4</guid>
-      <description>Singapore, Singapore · mid_level · 9d</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1288,15 +1260,8 @@
     </item>
     <item>
       <title>Okta — Staff Software Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8147075</link>
-      <guid isPermaLink="false">a00fc1475816fb01</guid>
-      <description>Bengaluru, India · mid_level · 16d</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Staff Software Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8450541</link>
-      <guid isPermaLink="false">dde885dac30dc3af</guid>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=7599312</link>
+      <guid isPermaLink="false">7f5d83325b9155be</guid>
       <description>Bengaluru · mid_level · 16d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -1309,16 +1274,23 @@
     </item>
     <item>
       <title>Okta — Staff Software Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=7599312</link>
-      <guid isPermaLink="false">7f5d83325b9155be</guid>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8161278</link>
+      <guid isPermaLink="false">cd8ce6953122f895</guid>
       <description>Bengaluru · mid_level · 16d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Okta — Staff Software Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8161278</link>
-      <guid isPermaLink="false">cd8ce6953122f895</guid>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8450541</link>
+      <guid isPermaLink="false">dde885dac30dc3af</guid>
       <description>Bengaluru · mid_level · 16d</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Staff Software Engineer</title>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8147075</link>
+      <guid isPermaLink="false">a00fc1475816fb01</guid>
+      <description>Bengaluru, India · mid_level · 16d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1427,6 +1399,13 @@
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Amazon — Software Development Engineer II, Seller Fulfilment Tech (SFT)</title>
+      <link>https://www.amazon.jobs/en/jobs/10622945/software-development-engineer-ii-seller-fulfilment-tech-sft</link>
+      <guid isPermaLink="false">eea1698507f5ef31</guid>
+      <description>Bengaluru, Karnataka, IND · mid_level · 19d</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Amazon — Software Development Engineer III, Amazon</title>
       <link>https://www.amazon.jobs/en/jobs/10615121/software-development-engineer-iii-amazon</link>
       <guid isPermaLink="false">80a5ba41cabf84fc</guid>
@@ -1462,13 +1441,6 @@
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>JPMorgan Chase — Software Engineer II - Python</title>
-      <link>https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210812503</link>
-      <guid isPermaLink="false">dadc40f0643e731d</guid>
-      <description>Mumbai, Maharashtra, India · mid_level · 19d</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Celonis — Senior Software Engineer</title>
       <link>https://job-boards.greenhouse.io/celonis/jobs/7791303003?gh_jid=7791303003</link>
       <guid isPermaLink="false">35a32fdda7f31e69</guid>
@@ -1498,30 +1470,9 @@
     </item>
     <item>
       <title>Jane Street — Software Engineer</title>
-      <link>https://www.janestreet.com/join-jane-street/apply/4756741002?gh_jid=4756741002</link>
-      <guid isPermaLink="false">7271293dcb9d6a6c</guid>
-      <description>Hong Kong, Hong Kong · other · 19d</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Jane Street — Software Engineer</title>
       <link>https://www.janestreet.com/join-jane-street/apply/8632392002?gh_jid=8632392002</link>
       <guid isPermaLink="false">ca9336c1abf029de</guid>
       <description>Singapore · other · 19d</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Jane Street — Software Engineer</title>
-      <link>https://www.janestreet.com/join-jane-street/apply/5791948002?gh_jid=5791948002</link>
-      <guid isPermaLink="false">24a8cfb5be5007f9</guid>
-      <description>Singapore · other · 19d</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Jane Street — Software Engineer</title>
-      <link>https://www.janestreet.com/join-jane-street/apply/8617298002?gh_jid=8617298002</link>
-      <guid isPermaLink="false">114b12b84b6053b5</guid>
-      <description>Hong Kong, Hong Kong · other · 19d</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1535,6 +1486,27 @@
       <title>Jane Street — Software Engineer</title>
       <link>https://www.janestreet.com/join-jane-street/apply/8646746002?gh_jid=8646746002</link>
       <guid isPermaLink="false">b240a874233a5963</guid>
+      <description>Singapore · other · 19d</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Jane Street — Software Engineer</title>
+      <link>https://www.janestreet.com/join-jane-street/apply/8617298002?gh_jid=8617298002</link>
+      <guid isPermaLink="false">114b12b84b6053b5</guid>
+      <description>Hong Kong, Hong Kong · other · 19d</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Jane Street — Software Engineer</title>
+      <link>https://www.janestreet.com/join-jane-street/apply/4756741002?gh_jid=4756741002</link>
+      <guid isPermaLink="false">7271293dcb9d6a6c</guid>
+      <description>Hong Kong, Hong Kong · other · 19d</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Jane Street — Software Engineer</title>
+      <link>https://www.janestreet.com/join-jane-street/apply/5791948002?gh_jid=5791948002</link>
+      <guid isPermaLink="false">24a8cfb5be5007f9</guid>
       <description>Singapore · other · 19d</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -1714,13 +1686,6 @@
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>JPMorgan Chase — Data Scientist Associate - Payments Data &amp; Analytics</title>
-      <link>https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210790720</link>
-      <guid isPermaLink="false">ca0446d5458c38ff</guid>
-      <description>Mumbai, Maharashtra, India · entry_level · 27d</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Amazon — Software Development Engineer II, Prime Video Sports</title>
       <link>https://www.amazon.jobs/en/jobs/10607560/software-development-engineer-ii-prime-video-sports</link>
       <guid isPermaLink="false">69459d2659288812</guid>
@@ -1854,11 +1819,11 @@
       <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Amazon — Software Development Engineer, Customer Experience and Business Trends</title>
-      <link>https://www.amazon.jobs/en/jobs/10602542/software-development-engineer-customer-experience-and-business-trends</link>
-      <guid isPermaLink="false">5820fa333380803b</guid>
-      <description>Hyderabad, Telangana, IND · unknown · 46d</description>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+      <title>Amazon — Software Development Engineer II, Amazon Music International Tech</title>
+      <link>https://www.amazon.jobs/en/jobs/10603674/software-development-engineer-ii-amazon-music-international-tech</link>
+      <guid isPermaLink="false">14cf788f28c8ec71</guid>
+      <description>Bengaluru, Karnataka, IND · mid_level · 45d</description>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Careem — Software Engineer I - Backend | NextGen Engineering</title>
@@ -1925,15 +1890,15 @@
     </item>
     <item>
       <title>Amazon — Software Development Engineer II, Alexa Connectivity Devices</title>
-      <link>https://www.amazon.jobs/en/jobs/10596460/software-development-engineer-ii-alexa-connectivity-devices</link>
-      <guid isPermaLink="false">cff385cda9d8ee4c</guid>
+      <link>https://www.amazon.jobs/en/jobs/10596464/software-development-engineer-ii-alexa-connectivity-devices</link>
+      <guid isPermaLink="false">b7bc4500afa0c80e</guid>
       <description>Bengaluru, Karnataka, IND · mid_level · 53d</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer II, Alexa Connectivity Devices</title>
-      <link>https://www.amazon.jobs/en/jobs/10596464/software-development-engineer-ii-alexa-connectivity-devices</link>
-      <guid isPermaLink="false">b7bc4500afa0c80e</guid>
+      <link>https://www.amazon.jobs/en/jobs/10596460/software-development-engineer-ii-alexa-connectivity-devices</link>
+      <guid isPermaLink="false">cff385cda9d8ee4c</guid>
       <description>Bengaluru, Karnataka, IND · mid_level · 53d</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
     </item>
@@ -2223,6 +2188,13 @@
       <guid isPermaLink="false">730584b6685dfa86</guid>
       <description>India · mid_level · 87d</description>
       <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Amazon — Software Development Engineer II, Amazon FinAuto - Travel &amp; Events</title>
+      <link>https://www.amazon.jobs/en/jobs/10565718/software-development-engineer-ii-amazon-finauto-travel-events</link>
+      <guid isPermaLink="false">eb642fc08882be3a</guid>
+      <description>Hyderabad, Telangana, IND · mid_level · 88d</description>
+      <pubDate>Wed, 30 Sep 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer II, Books Purchase &amp; Payments Experience</title>
