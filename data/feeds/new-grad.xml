@@ -4,7 +4,7 @@
     <title>tracker — New Grad Roles</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>New-grad software engineering roles tracker currently tracks.</description>
-    <lastBuildDate>Sun, 27 Dec 2026 00:52:46 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 07:18:03 GMT</lastBuildDate>
     <item>
       <title>Google — Software Engineer, Systems Research, PhD, Early Career</title>
       <link>https://www.google.com/about/careers/applications/jobs/results/76908711519363782?utm_source=zapply</link>
@@ -17,6 +17,13 @@
       <link>https://stripe.com/jobs/search?gh_jid=8128744&amp;utm_source=zapply</link>
       <guid isPermaLink="false">ef7944d46c3d55d1</guid>
       <description>San Francisco, Seattle, New York · new_grad · 0d</description>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Stripe — Software Engineer, New Grad</title>
+      <link>https://www.linkedin.com/jobs/view/4461530764</link>
+      <guid isPermaLink="false">a99afa9811696910</guid>
+      <description>Bucharest, Bucharest, Romania · new_grad · 0d</description>
       <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -136,13 +143,6 @@
       <link>https://amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us?utm_source=Simplify&amp;ref=Simplify</link>
       <guid isPermaLink="false">17327113aab40e7b</guid>
       <description>Boston, MA +4 more · new_grad · 4d</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Amazon — Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US)</title>
-      <link>https://www.indeed.com/viewjob?jk=27219274c5338180</link>
-      <guid isPermaLink="false">63be3bbf731b965d</guid>
-      <description>Arlington, VA, US · new_grad · 4d</description>
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -455,16 +455,16 @@
     </item>
     <item>
       <title>Scale AI — Software Engineer - New Grad</title>
-      <link>https://job-boards.greenhouse.io/scaleai/jobs/4730851005</link>
-      <guid isPermaLink="false">13659721b3995c0d</guid>
-      <description>Doha, Qatar · new_grad · 39d</description>
+      <link>https://job-boards.greenhouse.io/scaleai/jobs/4730836005</link>
+      <guid isPermaLink="false">aa7703399fd7c449</guid>
+      <description>San Francisco, CA · new_grad · 39d</description>
       <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Scale AI — Software Engineer - New Grad</title>
-      <link>https://job-boards.greenhouse.io/scaleai/jobs/4730836005</link>
-      <guid isPermaLink="false">aa7703399fd7c449</guid>
-      <description>San Francisco, CA · new_grad · 39d</description>
+      <link>https://job-boards.greenhouse.io/scaleai/jobs/4730851005</link>
+      <guid isPermaLink="false">13659721b3995c0d</guid>
+      <description>Doha, Qatar · new_grad · 39d</description>
       <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>

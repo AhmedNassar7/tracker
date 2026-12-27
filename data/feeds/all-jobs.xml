@@ -4,7 +4,7 @@
     <title>tracker — All Jobs</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>Every open software engineering job tracker currently tracks, merged hourly from 15+ sources.</description>
-    <lastBuildDate>Sun, 27 Dec 2026 00:52:46 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 07:18:03 GMT</lastBuildDate>
     <item>
       <title>Google — Software Engineer, Systems Research, PhD, Early Career</title>
       <link>https://www.google.com/about/careers/applications/jobs/results/76908711519363782?utm_source=zapply</link>
@@ -17,6 +17,13 @@
       <link>https://stripe.com/jobs/search?gh_jid=8128744&amp;utm_source=zapply</link>
       <guid isPermaLink="false">ef7944d46c3d55d1</guid>
       <description>San Francisco, Seattle, New York · new_grad · 0d</description>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Stripe — Software Engineer, New Grad</title>
+      <link>https://www.linkedin.com/jobs/view/4461530764</link>
+      <guid isPermaLink="false">a99afa9811696910</guid>
+      <description>Bucharest, Bucharest, Romania · new_grad · 0d</description>
       <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -52,13 +59,6 @@
       <link>https://careers.roblox.com/jobs/8431693?gh_jid=8431693&amp;utm_source=zapply</link>
       <guid isPermaLink="false">78410691d53311d4</guid>
       <description>San Mateo, CA, United States · new_grad · 0d</description>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Notion — Software Engineer Intern - Frontend</title>
-      <link>https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413/application?embed=true&amp;utm_source=Simplify&amp;ref=Simplify</link>
-      <guid isPermaLink="false">e2d0865099dff5b5</guid>
-      <description>NYC · internship · 1mo</description>
       <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -538,17 +538,17 @@
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>ByteDance — Software Engineer Project Intern, AI Agent Security</title>
-      <link>https://go.vansh.nyc/28L?utm_source=github-vansh-ouckah</link>
-      <guid isPermaLink="false">cd11c9b35345b1cd</guid>
-      <description>San Jose, CA · internship · 3d</description>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Amazon — Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US)</title>
       <link>https://www.amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us?utm_source=zapply</link>
       <guid isPermaLink="false">35bc9cdd96beaf12</guid>
       <description>Seattle, WA · new_grad · 3d</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>ByteDance — Software Engineer Project Intern, AI Agent Security</title>
+      <link>https://go.vansh.nyc/28L?utm_source=github-vansh-ouckah</link>
+      <guid isPermaLink="false">cd11c9b35345b1cd</guid>
+      <description>San Jose, CA · internship · 3d</description>
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -734,13 +734,6 @@
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Amazon — Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US)</title>
-      <link>https://www.indeed.com/viewjob?jk=27219274c5338180</link>
-      <guid isPermaLink="false">63be3bbf731b965d</guid>
-      <description>Arlington, VA, US · new_grad · 4d</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Apple — Machine Learning Engineer - LLM/Agentic AI (2027 New Grad)</title>
       <link>https://jobs.apple.com/en-us/details/200702747/machine-learning-engineer-llm-agentic-ai-2027-new-grad</link>
       <guid isPermaLink="false">9731421d364fd15d</guid>
@@ -787,6 +780,13 @@
       <link>https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/354594</link>
       <guid isPermaLink="false">c52a65afa1c7f4e2</guid>
       <description>Nashville, TN, United States · mid_level · 4d</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>JPMorgan Chase — Software Engineer II - Observability Engineer</title>
+      <link>https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210815992</link>
+      <guid isPermaLink="false">a5f28e10653dd5bf</guid>
+      <description>Tampa, FL, United States · mid_level · 4d</description>
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1112,16 +1112,16 @@
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Tesla — Software Engineer Intern - Integration Tools</title>
-      <link>https://www.tesla.com/careers/search/job/293543?utm_source=Simplify&amp;ref=Simplify</link>
-      <guid isPermaLink="false">98021676e62f6ec4</guid>
+      <title>Tesla — Embedded Software Engineer Intern</title>
+      <link>https://www.tesla.com/careers/search/job/293546?utm_source=Simplify&amp;ref=Simplify</link>
+      <guid isPermaLink="false">523379d6f9447204</guid>
       <description>Palo Alto, CA · internship · 5d</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Tesla — Embedded Software Engineer Intern</title>
-      <link>https://www.tesla.com/careers/search/job/293546?utm_source=Simplify&amp;ref=Simplify</link>
-      <guid isPermaLink="false">523379d6f9447204</guid>
+      <title>Tesla — Software Engineer Intern - Integration Tools</title>
+      <link>https://www.tesla.com/careers/search/job/293543?utm_source=Simplify&amp;ref=Simplify</link>
+      <guid isPermaLink="false">98021676e62f6ec4</guid>
       <description>Palo Alto, CA · internship · 5d</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -1263,6 +1263,13 @@
       <link>https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/191621</link>
       <guid isPermaLink="false">7f2e1bf38a17290f</guid>
       <description>Warsaw, Mazowieckie, Poland · entry_level · 5d</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>JPMorgan Chase — Software Engineer II - Cloud and Application Security</title>
+      <link>https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210808309</link>
+      <guid isPermaLink="false">26f7b6cd264f3233</guid>
+      <description>Dublin, Ireland · mid_level · 5d</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2379,6 +2386,13 @@
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Salesforce — Software Engineer Junior — AI, Automation &amp; Data</title>
+      <link>https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Mexico---Mexico-City/Software-Engineer-Junior---Automation---Reliability_JR364628</link>
+      <guid isPermaLink="false">09d9e6bd460c288f</guid>
+      <description>Mexico - Mexico City · junior · 6d</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Amazon — Software Development Engineer II</title>
       <link>https://www.amazon.jobs/en/jobs/10634370/software-development-engineer-ii</link>
       <guid isPermaLink="false">24de64dc50c42ef8</guid>
@@ -2512,13 +2526,6 @@
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Salesforce — Software Engineer Junior — AI, Automation &amp; Data</title>
-      <link>https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Mexico---Mexico-City/Software-Engineer-Junior---Automation---Reliability_JR364628</link>
-      <guid isPermaLink="false">09d9e6bd460c288f</guid>
-      <description>Mexico - Mexico City · junior · 6d</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Goldman Sachs — Engineering - Cloud Refstack - Software Engineer - Associate - Seattle</title>
       <link>https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/191632</link>
       <guid isPermaLink="false">4d7bb91bd9e7efa3</guid>
@@ -2537,6 +2544,20 @@
       <link>https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/191617</link>
       <guid isPermaLink="false">1c7e296ffd7d36bd</guid>
       <description>Dallas, TX, United States · entry_level · 6d</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>JPMorgan Chase — Software Engineer I, Post Trade Technology</title>
+      <link>https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210817833</link>
+      <guid isPermaLink="false">827cc175622bd863</guid>
+      <description>Singapore, Singapore · entry_level · 6d</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>JPMorgan Chase — Software Engineer II – Full Stack (Java/Spring Boot, React &amp; AI/ML Integrations)</title>
+      <link>https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210817712</link>
+      <guid isPermaLink="false">4346437c6db70aa8</guid>
+      <description>Singapore · mid_level · 6d</description>
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -3164,9 +3185,9 @@
     </item>
     <item>
       <title>Amazon — Junior Software Development Engineer Intern</title>
-      <link>https://amazon.jobs/en/jobs/10633694/jr-software-development-engineer-san-diego-ca-jr-developer-program?utm_source=Simplify&amp;ref=Simplify</link>
-      <guid isPermaLink="false">eb1d0ddc7c64b084</guid>
-      <description>San Diego, CA · internship · 8d</description>
+      <link>https://amazon.jobs/en/jobs/10628392/jr-software-development-engineer-tempe-az-jr-developer-program?utm_source=Simplify&amp;ref=Simplify</link>
+      <guid isPermaLink="false">1c7008e0bdf398dc</guid>
+      <description>Tempe, AZ · internship · 8d</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -3178,9 +3199,9 @@
     </item>
     <item>
       <title>Amazon — Junior Software Development Engineer Intern</title>
-      <link>https://amazon.jobs/en/jobs/10628392/jr-software-development-engineer-tempe-az-jr-developer-program?utm_source=Simplify&amp;ref=Simplify</link>
-      <guid isPermaLink="false">1c7008e0bdf398dc</guid>
-      <description>Tempe, AZ · internship · 8d</description>
+      <link>https://amazon.jobs/en/jobs/10633694/jr-software-development-engineer-san-diego-ca-jr-developer-program?utm_source=Simplify&amp;ref=Simplify</link>
+      <guid isPermaLink="false">eb1d0ddc7c64b084</guid>
+      <description>San Diego, CA · internship · 8d</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -3206,9 +3227,23 @@
     </item>
     <item>
       <title>Amazon — Junior Software Development Engineer Intern - Jr. Developer Program</title>
-      <link>https://amazon.jobs/en/jobs/10629606/jr-software-development-engineer-arlington-herndon-va-jr-developer-program?utm_source=Simplify&amp;ref=Simplify</link>
-      <guid isPermaLink="false">daf5dff70c01b87a</guid>
-      <description>Arlington County, Arlington, VA Herndon, VA · internship · 8d</description>
+      <link>https://amazon.jobs/en/jobs/10628342/jr-software-development-engineer-santa-cruz-ca-jr-developer-program?utm_source=Simplify&amp;ref=Simplify</link>
+      <guid isPermaLink="false">cb2c23a921ab0623</guid>
+      <description>Santa Cruz, CA · internship · 8d</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Amazon — Junior Software Development Engineer Intern - Jr. Developer Program</title>
+      <link>https://amazon.jobs/en/jobs/10633697/jr-software-development-engineer-vancouver-bc-jr-developer-program?utm_source=Simplify&amp;ref=Simplify</link>
+      <guid isPermaLink="false">7c36e50aa93d6edb</guid>
+      <description>Vancouver, BC, Canada · internship · 8d</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Amazon — Junior Software Development Engineer Intern - Jr. Developer Program</title>
+      <link>https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program?utm_source=Simplify&amp;ref=Simplify</link>
+      <guid isPermaLink="false">1990cce71bbe9c3d</guid>
+      <description>Sunnyvale, CA · internship · 8d</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -3220,9 +3255,9 @@
     </item>
     <item>
       <title>Amazon — Junior Software Development Engineer Intern - Jr. Developer Program</title>
-      <link>https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program?utm_source=Simplify&amp;ref=Simplify</link>
-      <guid isPermaLink="false">1990cce71bbe9c3d</guid>
-      <description>Sunnyvale, CA · internship · 8d</description>
+      <link>https://amazon.jobs/en/jobs/10629606/jr-software-development-engineer-arlington-herndon-va-jr-developer-program?utm_source=Simplify&amp;ref=Simplify</link>
+      <guid isPermaLink="false">daf5dff70c01b87a</guid>
+      <description>Arlington County, Arlington, VA Herndon, VA · internship · 8d</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -3240,20 +3275,6 @@
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Amazon — Junior Software Development Engineer Intern - Jr. Developer Program</title>
-      <link>https://amazon.jobs/en/jobs/10633697/jr-software-development-engineer-vancouver-bc-jr-developer-program?utm_source=Simplify&amp;ref=Simplify</link>
-      <guid isPermaLink="false">7c36e50aa93d6edb</guid>
-      <description>Vancouver, BC, Canada · internship · 8d</description>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Amazon — Junior Software Development Engineer Intern - Jr. Developer Program</title>
-      <link>https://amazon.jobs/en/jobs/10628342/jr-software-development-engineer-santa-cruz-ca-jr-developer-program?utm_source=Simplify&amp;ref=Simplify</link>
-      <guid isPermaLink="false">cb2c23a921ab0623</guid>
-      <description>Santa Cruz, CA · internship · 8d</description>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Amazon — Junior Software Development Engineer Intern - Junior Developer Program</title>
       <link>https://amazon.jobs/en/jobs/10633686/jr-software-development-engineer-detroit-mi-jr-developer-program?utm_source=Simplify&amp;ref=Simplify</link>
       <guid isPermaLink="false">94855797d4f925e1</guid>
@@ -3262,9 +3283,16 @@
     </item>
     <item>
       <title>Amazon — Junior Software Development Engineer Intern, Junior Developer Program</title>
-      <link>https://go.vansh.nyc/25y?utm_source=github-vansh-ouckah</link>
-      <guid isPermaLink="false">830f21a79c6e2da7</guid>
-      <description>Portland, OR · internship · 8d</description>
+      <link>https://go.vansh.nyc/25D?utm_source=github-vansh-ouckah</link>
+      <guid isPermaLink="false">2e76bff0a3ce61ef</guid>
+      <description>Austin, TX · internship · 8d</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Amazon — Junior Software Development Engineer Intern, Junior Developer Program</title>
+      <link>https://go.vansh.nyc/25w?utm_source=github-vansh-ouckah</link>
+      <guid isPermaLink="false">689dd481885c7745</guid>
+      <description>Vancouver, Canada · internship · 8d</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -3276,9 +3304,9 @@
     </item>
     <item>
       <title>Amazon — Junior Software Development Engineer Intern, Junior Developer Program</title>
-      <link>https://go.vansh.nyc/25w?utm_source=github-vansh-ouckah</link>
-      <guid isPermaLink="false">689dd481885c7745</guid>
-      <description>Vancouver, Canada · internship · 8d</description>
+      <link>https://go.vansh.nyc/25y?utm_source=github-vansh-ouckah</link>
+      <guid isPermaLink="false">830f21a79c6e2da7</guid>
+      <description>Portland, OR · internship · 8d</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -3293,13 +3321,6 @@
       <link>https://go.vansh.nyc/25A?utm_source=github-vansh-ouckah</link>
       <guid isPermaLink="false">a31aeca3a3d18424</guid>
       <description>Sunnyvale, CA · internship · 8d</description>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Amazon — Junior Software Development Engineer Intern, Junior Developer Program</title>
-      <link>https://go.vansh.nyc/25D?utm_source=github-vansh-ouckah</link>
-      <guid isPermaLink="false">2e76bff0a3ce61ef</guid>
-      <description>Austin, TX · internship · 8d</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -4119,6 +4140,13 @@
       <link>https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/189088</link>
       <guid isPermaLink="false">23c8d08f7f297dc8</guid>
       <description>Athens, Attica, Greece · entry_level · 9d</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>JPMorgan Chase — Software Engineer II – Full Stack (Java, React &amp; AI-Enabled)</title>
+      <link>https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210817091</link>
+      <guid isPermaLink="false">f44fa77bfd1fb4a4</guid>
+      <description>Singapore, Singapore · mid_level · 9d</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -5218,6 +5246,13 @@
       <link>https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/189785</link>
       <guid isPermaLink="false">6b4984b8b0e45ef3</guid>
       <description>Dallas, TX, United States · entry_level · 10d</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>JPMorgan Chase — Software Engineer II – Associate - Applied AI/ML, Python, Cloud</title>
+      <link>https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210817442</link>
+      <guid isPermaLink="false">11a6feaa1b895e8d</guid>
+      <description>LONDON, United Kingdom · entry_level · 10d</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -15623,6 +15658,13 @@
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>JPMorgan Chase — Software Engineer II - Python</title>
+      <link>https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210812503</link>
+      <guid isPermaLink="false">dadc40f0643e731d</guid>
+      <description>Mumbai, Maharashtra, India · mid_level · 19d</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Microsoft — Software Engineer: Intern Opportunities for University Students - CoreAI - Redmond - WA</title>
       <link>https://apply.careers.microsoft.com/careers/job/1970393557114913</link>
       <guid isPermaLink="false">837900a2a778777a</guid>
@@ -16730,15 +16772,15 @@
     </item>
     <item>
       <title>Amazon — Software Engineer Intern</title>
-      <link>https://go.vansh.nyc/1T3?utm_source=github-vansh-ouckah</link>
-      <guid isPermaLink="false">a6c202484c236802</guid>
+      <link>https://go.vansh.nyc/1T1?utm_source=github-vansh-ouckah</link>
+      <guid isPermaLink="false">831bff04fc486fbc</guid>
       <description>San Francisco, CA · internship · 22d</description>
       <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Engineer Intern</title>
-      <link>https://go.vansh.nyc/1T1?utm_source=github-vansh-ouckah</link>
-      <guid isPermaLink="false">831bff04fc486fbc</guid>
+      <link>https://go.vansh.nyc/1T3?utm_source=github-vansh-ouckah</link>
+      <guid isPermaLink="false">a6c202484c236802</guid>
       <description>San Francisco, CA · internship · 22d</description>
       <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -16793,15 +16835,15 @@
     </item>
     <item>
       <title>Amazon — Software Development Engineer, Amazon Leo Network Services</title>
-      <link>https://www.amazon.jobs/en/jobs/10620657/software-development-engineer-amazon-leo-network-services</link>
-      <guid isPermaLink="false">1cbae340375379be</guid>
+      <link>https://www.amazon.jobs/en/jobs/10620655/software-development-engineer-amazon-leo-network-services</link>
+      <guid isPermaLink="false">0b71486774a0cc8c</guid>
       <description>Redmond, Washington, USA · unknown · 23d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer, Amazon Leo Network Services</title>
-      <link>https://www.amazon.jobs/en/jobs/10620655/software-development-engineer-amazon-leo-network-services</link>
-      <guid isPermaLink="false">0b71486774a0cc8c</guid>
+      <link>https://www.amazon.jobs/en/jobs/10620657/software-development-engineer-amazon-leo-network-services</link>
+      <guid isPermaLink="false">1cbae340375379be</guid>
       <description>Redmond, Washington, USA · unknown · 23d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -17276,16 +17318,16 @@
     </item>
     <item>
       <title>Databricks — Senior Software Engineer - Backend</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7477087002</link>
-      <guid isPermaLink="false">e1262f4b1afb16ec</guid>
-      <description>Berlin, Germany · mid_level · 23d</description>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8012803002</link>
+      <guid isPermaLink="false">4c3fca2b744fa4a7</guid>
+      <description>Belgrade, Serbia · mid_level · 23d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Databricks — Senior Software Engineer - Backend</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8012803002</link>
-      <guid isPermaLink="false">4c3fca2b744fa4a7</guid>
-      <description>Belgrade, Serbia · mid_level · 23d</description>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7477087002</link>
+      <guid isPermaLink="false">e1262f4b1afb16ec</guid>
+      <description>Berlin, Germany · mid_level · 23d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -17311,16 +17353,16 @@
     </item>
     <item>
       <title>Databricks — Senior Software Engineer - Distributed Data Systems</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=4513122002</link>
-      <guid isPermaLink="false">72e912f039a6d6b9</guid>
-      <description>San Francisco, California · mid_level · 23d</description>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8012800002</link>
+      <guid isPermaLink="false">70ceaf862c9a606b</guid>
+      <description>Belgrade, Serbia · mid_level · 23d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Databricks — Senior Software Engineer - Distributed Data Systems</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8012800002</link>
-      <guid isPermaLink="false">70ceaf862c9a606b</guid>
-      <description>Belgrade, Serbia · mid_level · 23d</description>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=4513122002</link>
+      <guid isPermaLink="false">72e912f039a6d6b9</guid>
+      <description>San Francisco, California · mid_level · 23d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -17353,6 +17395,13 @@
     </item>
     <item>
       <title>Databricks — Senior Staff Software Engineer - Delta</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8303014002</link>
+      <guid isPermaLink="false">11ccc4a3fa96e3bd</guid>
+      <description>Aarhus, Denmark · mid_level · 23d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Databricks — Senior Staff Software Engineer - Delta</title>
       <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8303015002</link>
       <guid isPermaLink="false">bcddd175f2cfb885</guid>
       <description>Amsterdam, Netherlands · mid_level · 23d</description>
@@ -17373,13 +17422,6 @@
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Databricks — Senior Staff Software Engineer - Delta</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8303014002</link>
-      <guid isPermaLink="false">11ccc4a3fa96e3bd</guid>
-      <description>Aarhus, Denmark · mid_level · 23d</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Databricks — Senior Staff Software Engineer - Enzyme</title>
       <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7934466002</link>
       <guid isPermaLink="false">f8094fee0baecd3e</guid>
@@ -17388,16 +17430,16 @@
     </item>
     <item>
       <title>Databricks — Senior Staff Software Engineer - IAM</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7274563002</link>
-      <guid isPermaLink="false">90e32f90d2b5d9e0</guid>
-      <description>Mountain View, California · mid_level · 23d</description>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7274557002</link>
+      <guid isPermaLink="false">a7e80bc154ad4ddc</guid>
+      <description>Seattle, Washington · mid_level · 23d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Databricks — Senior Staff Software Engineer - IAM</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7274557002</link>
-      <guid isPermaLink="false">a7e80bc154ad4ddc</guid>
-      <description>Seattle, Washington · mid_level · 23d</description>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7274563002</link>
+      <guid isPermaLink="false">90e32f90d2b5d9e0</guid>
+      <description>Mountain View, California · mid_level · 23d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -17423,16 +17465,16 @@
     </item>
     <item>
       <title>Databricks — Software Engineer - Backend</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8012650002</link>
-      <guid isPermaLink="false">08c6994d46264745</guid>
-      <description>Belgrade, Serbia · other · 23d</description>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7737233002</link>
+      <guid isPermaLink="false">5e9d6b027d5b47fc</guid>
+      <description>Aarhus, Denmark · other · 23d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Databricks — Software Engineer - Backend</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7737233002</link>
-      <guid isPermaLink="false">5e9d6b027d5b47fc</guid>
-      <description>Aarhus, Denmark · other · 23d</description>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8012650002</link>
+      <guid isPermaLink="false">08c6994d46264745</guid>
+      <description>Belgrade, Serbia · other · 23d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -17570,15 +17612,15 @@
     </item>
     <item>
       <title>Databricks — Staff Fullstack Engineer, Agentic Applications</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8220840002</link>
-      <guid isPermaLink="false">f277a2bd22190cf1</guid>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8220836002</link>
+      <guid isPermaLink="false">69bde1e52cc505e2</guid>
       <description>Mountain View, California · mid_level · 23d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Databricks — Staff Fullstack Engineer, Agentic Applications</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8220836002</link>
-      <guid isPermaLink="false">69bde1e52cc505e2</guid>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8220840002</link>
+      <guid isPermaLink="false">f277a2bd22190cf1</guid>
       <description>Mountain View, California · mid_level · 23d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -17591,9 +17633,9 @@
     </item>
     <item>
       <title>Databricks — Staff Software Engineer - Backend</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=6544443002</link>
-      <guid isPermaLink="false">f5fd51870e015b24</guid>
-      <description>Mountain View, California · mid_level · 23d</description>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=6779232002</link>
+      <guid isPermaLink="false">f51c9989663a679f</guid>
+      <description>Seattle, Washington · mid_level · 23d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -17605,16 +17647,9 @@
     </item>
     <item>
       <title>Databricks — Staff Software Engineer - Backend</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=6779232002</link>
-      <guid isPermaLink="false">f51c9989663a679f</guid>
-      <description>Seattle, Washington · mid_level · 23d</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Databricks — Staff Software Engineer - Backend</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=6779233002</link>
-      <guid isPermaLink="false">8dfe1193df322fd7</guid>
-      <description>Bellevue, Washington · mid_level · 23d</description>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8012814002</link>
+      <guid isPermaLink="false">cee270926d3d303b</guid>
+      <description>Belgrade, Serbia · mid_level · 23d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -17626,9 +17661,16 @@
     </item>
     <item>
       <title>Databricks — Staff Software Engineer - Backend</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8012814002</link>
-      <guid isPermaLink="false">cee270926d3d303b</guid>
-      <description>Belgrade, Serbia · mid_level · 23d</description>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=6544443002</link>
+      <guid isPermaLink="false">f5fd51870e015b24</guid>
+      <description>Mountain View, California · mid_level · 23d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Databricks — Staff Software Engineer - Backend</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=6779233002</link>
+      <guid isPermaLink="false">8dfe1193df322fd7</guid>
+      <description>Bellevue, Washington · mid_level · 23d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -17654,23 +17696,23 @@
     </item>
     <item>
       <title>Databricks — Staff Software Engineer - Database Engine Internals</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=5646866002</link>
-      <guid isPermaLink="false">48f46a7a19ddad19</guid>
-      <description>San Francisco, California · mid_level · 23d</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Databricks — Staff Software Engineer - Database Engine Internals</title>
       <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8012818002</link>
       <guid isPermaLink="false">84aaf8c3aead9571</guid>
       <description>Belgrade, Serbia · mid_level · 23d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Databricks — Staff Software Engineer - Database Engine Internals</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=5646866002</link>
+      <guid isPermaLink="false">48f46a7a19ddad19</guid>
+      <description>San Francisco, California · mid_level · 23d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Databricks — Staff Software Engineer - Distributed Data Systems</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=6544364002</link>
-      <guid isPermaLink="false">bfaca1ec851dd8b4</guid>
-      <description>Mountain View, California · mid_level · 23d</description>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8012831002</link>
+      <guid isPermaLink="false">f88ed55e40ffc257</guid>
+      <description>Belgrade, Serbia · mid_level · 23d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -17682,9 +17724,9 @@
     </item>
     <item>
       <title>Databricks — Staff Software Engineer - Distributed Data Systems</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8012831002</link>
-      <guid isPermaLink="false">f88ed55e40ffc257</guid>
-      <description>Belgrade, Serbia · mid_level · 23d</description>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=6544364002</link>
+      <guid isPermaLink="false">bfaca1ec851dd8b4</guid>
+      <description>Mountain View, California · mid_level · 23d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -17703,16 +17745,16 @@
     </item>
     <item>
       <title>Databricks — Staff Software Engineer - IAM</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7994790002</link>
-      <guid isPermaLink="false">898148f0d1b020df</guid>
-      <description>Bellevue, Washington · mid_level · 23d</description>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7994801002</link>
+      <guid isPermaLink="false">9ab4edc91423a494</guid>
+      <description>Mountain View, California · mid_level · 23d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Databricks — Staff Software Engineer - IAM</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7994801002</link>
-      <guid isPermaLink="false">9ab4edc91423a494</guid>
-      <description>Mountain View, California · mid_level · 23d</description>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7994790002</link>
+      <guid isPermaLink="false">898148f0d1b020df</guid>
+      <description>Bellevue, Washington · mid_level · 23d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -17951,6 +17993,13 @@
       <link>https://www.amazon.jobs/en/jobs/10619653/software-development-engineer-network-operations</link>
       <guid isPermaLink="false">7acc29b2d538ce31</guid>
       <description>Redmond, Washington, USA · unknown · 24d</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>JPMorgan Chase — Software Engineer II</title>
+      <link>https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210813478</link>
+      <guid isPermaLink="false">d1bc2089438643a9</guid>
+      <description>BOURNEMOUTH, DORSET, United Kingdom · mid_level · 24d</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -18381,6 +18430,13 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Visa — Associate Software Engineer, PWD</title>
+      <link>https://visa.wd5.myworkdayjobs.com/Visa/job/BR---Remote---Brazil/Associate-Software-Engineer--PWD_REF090491W</link>
+      <guid isPermaLink="false">87e0e41a89957348</guid>
+      <description>BR - Remote - Brazil · entry_level · 26d</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>ClickHouse — Senior Software Engineer - Cloud Operator</title>
       <link>https://jobs.ashbyhq.com/clickhouse/ae1fb5e8-3557-40c1-b850-681a679601c6</link>
       <guid isPermaLink="false">bfb98fdec9cb01cc</guid>
@@ -18493,20 +18549,6 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Netflix — Machine Learning/AI Engineer Intern (Master's or PhD), Summer 2027</title>
-      <link>https://explore.jobs.netflix.net/careers/job/790319819644</link>
-      <guid isPermaLink="false">af85c8701e522e40</guid>
-      <description>Los Gatos,California,United States of America · internship · 27d</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Netflix — Machine Learning/AI Scientist Intern (PhD), Summer 2027</title>
-      <link>https://explore.jobs.netflix.net/careers/job/790319819645</link>
-      <guid isPermaLink="false">b29f7fc776209089</guid>
-      <description>Los Gatos,California,United States of America · internship · 27d</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Cisco — Data Engineer I Intern</title>
       <link>https://go.vansh.nyc/1Mm?utm_source=github-vansh-ouckah</link>
       <guid isPermaLink="false">c3a0aa95133d10ea</guid>
@@ -18612,10 +18654,38 @@
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Netflix — Machine Learning/AI Engineer Intern (Master's or PhD), Summer 2027</title>
+      <link>https://explore.jobs.netflix.net/careers/job/790319819644</link>
+      <guid isPermaLink="false">af85c8701e522e40</guid>
+      <description>Los Gatos,California,United States of America · internship · 27d</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Netflix — Machine Learning/AI Scientist Intern (PhD), Summer 2027</title>
+      <link>https://explore.jobs.netflix.net/careers/job/790319819645</link>
+      <guid isPermaLink="false">b29f7fc776209089</guid>
+      <description>Los Gatos,California,United States of America · internship · 27d</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Oracle — Application Software Engineer 2</title>
       <link>https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349015</link>
       <guid isPermaLink="false">6036fdbc6afb0328</guid>
       <description>Kansas City, MO, United States · mid_level · 27d</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>JPMorgan Chase — Data Scientist Associate - Payments Data &amp; Analytics</title>
+      <link>https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210790720</link>
+      <guid isPermaLink="false">ca0446d5458c38ff</guid>
+      <description>Mumbai, Maharashtra, India · entry_level · 27d</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>JPMorgan Chase — Software Engineer II</title>
+      <link>https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210807118</link>
+      <guid isPermaLink="false">8d50c246034e7391</guid>
+      <description>LONDON, LONDON, United Kingdom · mid_level · 27d</description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -19635,16 +19705,16 @@
     </item>
     <item>
       <title>Scale AI — Software Engineer - New Grad</title>
-      <link>https://job-boards.greenhouse.io/scaleai/jobs/4730851005</link>
-      <guid isPermaLink="false">13659721b3995c0d</guid>
-      <description>Doha, Qatar · new_grad · 39d</description>
+      <link>https://job-boards.greenhouse.io/scaleai/jobs/4730836005</link>
+      <guid isPermaLink="false">aa7703399fd7c449</guid>
+      <description>San Francisco, CA · new_grad · 39d</description>
       <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Scale AI — Software Engineer - New Grad</title>
-      <link>https://job-boards.greenhouse.io/scaleai/jobs/4730836005</link>
-      <guid isPermaLink="false">aa7703399fd7c449</guid>
-      <description>San Francisco, CA · new_grad · 39d</description>
+      <link>https://job-boards.greenhouse.io/scaleai/jobs/4730851005</link>
+      <guid isPermaLink="false">13659721b3995c0d</guid>
+      <description>Doha, Qatar · new_grad · 39d</description>
       <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -26060,14 +26130,14 @@
       <pubDate>Tue, 30 Jun 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Cisco — Software Engineer</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Armenia/Software-Engineer_2034829</link>
-      <guid isPermaLink="false">8ddc192dd929ccd8</guid>
-      <description>Armenia · other · 1d</description>
+      <title>Workday — Software Development Engineer</title>
+      <link>https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-Pleasanton/P4-Sr-Software-Development-Engineer_JR-0110776</link>
+      <guid isPermaLink="false">62468f7721ab9a1b</guid>
+      <description>USA, CA, Pleasanton · other · 0d</description>
     </item>
     <item>
       <title>Cisco — Software Engineer</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Armenia/Software-Engineer_2034829</link>
+      <link>https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Armenia/Software-Engineer_2034829</link>
       <guid isPermaLink="false">8ddc192dd929ccd8</guid>
       <description>Armenia · other · 1d</description>
     </item>
@@ -26087,7 +26157,7 @@
       <title>NVIDIA — Senior Full-Stack Software Engineer, Storage Management Platform - DGX Cloud</title>
       <link>https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Software-Engineer--Kubernetes-and-Virtualization---DGX-Cloud_JR2007944</link>
       <guid isPermaLink="false">c44c66f7fa554bf5</guid>
-      <description>US, CA, Santa Clara +1 more · mid_level · 1d</description>
+      <description>2 Locations · mid_level · 1d</description>
     </item>
     <item>
       <title>NVIDIA — Senior HPC Storage Engineer - EDA Infrastructure</title>
@@ -26105,7 +26175,7 @@
       <title>NVIDIA — Senior Software Developer, NVIDIA Mission Control integration</title>
       <link>https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-Software-Developer--NVIDIA-Mission-Control---DGX-Cloud_JR2028682</link>
       <guid isPermaLink="false">48a80f500145f94e</guid>
-      <description>6 Locations · mid_level · 1d</description>
+      <description>US, CA, Remote +5 more · mid_level · 1d</description>
     </item>
     <item>
       <title>NVIDIA — Senior Software Engineer, Network Visibility Platform - DGX Cloud</title>
@@ -26126,6 +26196,12 @@
       <description>2 Locations · mid_level · 1d</description>
     </item>
     <item>
+      <title>Accenture — Senior Infrastructure AI Specialist</title>
+      <link>https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Brussels/Senior-Infrastructure-AI-Specialist_R00346205</link>
+      <guid isPermaLink="false">c8f625a0f58782d2</guid>
+      <description>mid_level · 2d</description>
+    </item>
+    <item>
       <title>Mastercard — Senior Software Engineer</title>
       <link>https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/London-England-Angel-Lane/Senior-Software-Engineer_R-292850</link>
       <guid isPermaLink="false">b4b98bc58b47ecb5</guid>
@@ -26144,6 +26220,36 @@
       <description>Israel, Yokneam · other · 2d</description>
     </item>
     <item>
+      <title>PayPal — Java Backend Engineer</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Guatemala-Virtual/Java-Backend-Engineer_R0139750</link>
+      <guid isPermaLink="false">5d2add4f0f2edc32</guid>
+      <description>Guatemala (Virtual) · other · 2d</description>
+    </item>
+    <item>
+      <title>PayPal — Java Backend Engineer</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Guatemala-Virtual/Java-Backend-Engineer_R0139756</link>
+      <guid isPermaLink="false">8bf02bec5c3f05f1</guid>
+      <description>Guatemala (Virtual) · other · 2d</description>
+    </item>
+    <item>
+      <title>PayPal — Java Backend Engineer</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Guatemala-Virtual/Java-Backend-Engineer_R0139746</link>
+      <guid isPermaLink="false">08e71a1dffb0932b</guid>
+      <description>Guatemala (Virtual) · other · 2d</description>
+    </item>
+    <item>
+      <title>PayPal — Java Backend Engineer</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Guatemala-Virtual/Java-Backend-Engineer_R0139753</link>
+      <guid isPermaLink="false">fd9787e3174d7dfb</guid>
+      <description>Guatemala (Virtual) · other · 2d</description>
+    </item>
+    <item>
+      <title>PayPal — Java Backend Engineer</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Guatemala-Virtual/Java-Backend-Engineer_R0139754</link>
+      <guid isPermaLink="false">40eb172ab2e49286</guid>
+      <description>Guatemala (Virtual) · other · 2d</description>
+    </item>
+    <item>
       <title>Visa — Software Engineer - Developer Platform &amp; SRE</title>
       <link>https://visa.wd5.myworkdayjobs.com/Visa/job/GB---Basingstoke-United-Kingdom/Software-Engineer---Developer-Platform---SRE--Open-_REF076349W</link>
       <guid isPermaLink="false">ab8a29ec004a901e</guid>
@@ -26156,20 +26262,14 @@
       <description>GB - Basingstoke, United Kingdom · mid_level · 2d</description>
     </item>
     <item>
-      <title>Accenture — Senior Infrastructure AI Specialist</title>
-      <link>https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Brussels/Senior-Infrastructure-AI-Specialist_R00346205</link>
-      <guid isPermaLink="false">c8f625a0f58782d2</guid>
-      <description>mid_level · 3d</description>
+      <title>Accenture — AI Native Software Engineer – Data &amp; AI</title>
+      <link>https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Kronberg/XMLNAME--Junior--AI-Native-Software-Engineer---all-genders-_R00359893-1</link>
+      <guid isPermaLink="false">1d91128a0254bcde</guid>
+      <description>other · 3d</description>
     </item>
     <item>
       <title>Cisco — Software Engineering Technical Leader</title>
       <link>https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Boulder-Colorado-US/Software-Engineering-Technical-Leader_2024745</link>
-      <guid isPermaLink="false">679cc9f30f0135f3</guid>
-      <description>Boulder, Colorado, US +1 more · other · 3d</description>
-    </item>
-    <item>
-      <title>Cisco — Software Engineering Technical Leader</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Boulder-Colorado-US/Software-Engineering-Technical-Leader_2024745</link>
       <guid isPermaLink="false">679cc9f30f0135f3</guid>
       <description>Boulder, Colorado, US +1 more · other · 3d</description>
     </item>
@@ -26210,34 +26310,28 @@
       <description>2 Locations · mid_level · 3d</description>
     </item>
     <item>
-      <title>PayPal — Java Backend Engineer</title>
-      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Guatemala-Virtual/Java-Backend-Engineer_R0139750</link>
-      <guid isPermaLink="false">5d2add4f0f2edc32</guid>
-      <description>Guatemala (Virtual) · other · 3d</description>
+      <title>PayPal — Software Engineer</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer_R0139641-1</link>
+      <guid isPermaLink="false">4774ea9c1f6f83ed</guid>
+      <description>Bangalore, Karnataka, India +1 more · other · 3d</description>
     </item>
     <item>
-      <title>PayPal — Java Backend Engineer</title>
-      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Guatemala-Virtual/Java-Backend-Engineer_R0139756</link>
-      <guid isPermaLink="false">8bf02bec5c3f05f1</guid>
-      <description>Guatemala (Virtual) · other · 3d</description>
+      <title>PayPal — Sr Software Engineer</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0139717-1</link>
+      <guid isPermaLink="false">3bf24203f91d53f5</guid>
+      <description>Bangalore, Karnataka, India · mid_level · 3d</description>
     </item>
     <item>
-      <title>PayPal — Java Backend Engineer</title>
-      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Guatemala-Virtual/Java-Backend-Engineer_R0139746</link>
-      <guid isPermaLink="false">08e71a1dffb0932b</guid>
-      <description>Guatemala (Virtual) · other · 3d</description>
+      <title>PayPal — Sr Software Engineer - Cloud Networking/Routing</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Austin-Texas-United-States-of-America/Sr-Software-Engineer---Cloud-Infrastructure-and-Devops_R0136772-1</link>
+      <guid isPermaLink="false">b49c763f5be0b810</guid>
+      <description>Austin, Texas, United States of America +2 more · mid_level · 3d</description>
     </item>
     <item>
-      <title>PayPal — Java Backend Engineer</title>
-      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Guatemala-Virtual/Java-Backend-Engineer_R0139753</link>
-      <guid isPermaLink="false">fd9787e3174d7dfb</guid>
-      <description>Guatemala (Virtual) · other · 3d</description>
-    </item>
-    <item>
-      <title>PayPal — Java Backend Engineer</title>
-      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Guatemala-Virtual/Java-Backend-Engineer_R0139754</link>
-      <guid isPermaLink="false">40eb172ab2e49286</guid>
-      <description>Guatemala (Virtual) · other · 3d</description>
+      <title>PayPal — Staff Software Engineer - Cloud Networking/Routing</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Staff-Software-Engineer_R0134048-1</link>
+      <guid isPermaLink="false">4329b70fb8170fa0</guid>
+      <description>San Jose, California, United States of America +2 more · mid_level · 3d</description>
     </item>
     <item>
       <title>PwC — Senior - Capital Projects &amp; Infrastructure</title>
@@ -26288,10 +26382,40 @@
       <description>4 Locations · other · 3d</description>
     </item>
     <item>
-      <title>Accenture — AI Native Software Engineer – Data &amp; AI</title>
-      <link>https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Kronberg/XMLNAME--Junior--AI-Native-Software-Engineer---all-genders-_R00359893-1</link>
-      <guid isPermaLink="false">1d91128a0254bcde</guid>
-      <description>other · 4d</description>
+      <title>Workday — Principal Software Engineer, Distributed Systems (Platform)</title>
+      <link>https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Principal-Software-Engineer--Distributed-Systems--Platform-_JR-0112750</link>
+      <guid isPermaLink="false">2e6b3140284dcd71</guid>
+      <description>Israel, Tel Aviv · mid_level · 3d</description>
+    </item>
+    <item>
+      <title>Workday — Principal Software Engineer, Distributed Systems (Semantic Compiler)</title>
+      <link>https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Principal-Software-Engineer--Distributed-Systems--Semantic-Compiler-_JR-0112754</link>
+      <guid isPermaLink="false">a961399d1e5663e4</guid>
+      <description>Israel, Tel Aviv · mid_level · 3d</description>
+    </item>
+    <item>
+      <title>Workday — Senior Software Engineer, Distributed Systems (Platform)</title>
+      <link>https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Senior-Software-Engineer--Distributed-Systems--Platform-_JR-0112749</link>
+      <guid isPermaLink="false">7b09340fedf307e5</guid>
+      <description>Israel, Tel Aviv · mid_level · 3d</description>
+    </item>
+    <item>
+      <title>Workday — Senior Software Engineer, Distributed Systems (Semantic Compiler)</title>
+      <link>https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Senior-Software-Engineer--Distributed-Systems--Semantic-Compiler-_JR-0112753</link>
+      <guid isPermaLink="false">f3aa590a76ed623b</guid>
+      <description>Israel, Tel Aviv · mid_level · 3d</description>
+    </item>
+    <item>
+      <title>Workday — Software Development Engineer, Full Stack</title>
+      <link>https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Software-Development-Engineer--Full-Stack_JR-0112755</link>
+      <guid isPermaLink="false">9c0bf9fdf1ed0285</guid>
+      <description>Israel, Tel Aviv · other · 3d</description>
+    </item>
+    <item>
+      <title>Workday — Software Development Engineer, Platform</title>
+      <link>https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Software-Development-Engineer--Platform_JR-0112748</link>
+      <guid isPermaLink="false">7afee93d5a67b3e9</guid>
+      <description>Israel, Tel Aviv · other · 3d</description>
     </item>
     <item>
       <title>Cisco — SDK Software Engineer</title>
@@ -26300,20 +26424,8 @@
       <description>San Jose, California, US · other · 4d</description>
     </item>
     <item>
-      <title>Cisco — SDK Software Engineer</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/San-Jose-California-US/Silicon-Validation-Engineer_2029023</link>
-      <guid isPermaLink="false">5b20f3c7f689861d</guid>
-      <description>San Jose, California, US · other · 4d</description>
-    </item>
-    <item>
       <title>Cisco — Software Engineer</title>
       <link>https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Milpitas-California-US/Software-Engineer_2028719</link>
-      <guid isPermaLink="false">d2240fbc4d72f2df</guid>
-      <description>Milpitas, California, US · other · 4d</description>
-    </item>
-    <item>
-      <title>Cisco — Software Engineer</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Milpitas-California-US/Software-Engineer_2028719</link>
       <guid isPermaLink="false">d2240fbc4d72f2df</guid>
       <description>Milpitas, California, US · other · 4d</description>
     </item>
@@ -26330,28 +26442,88 @@
       <description>Israel, Yokneam +1 more · other · 4d</description>
     </item>
     <item>
+      <title>PayPal — DevSecOps Backend Engineer</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Guatemala-Virtual/DevSecOps-Backend-Engineer_R0139747</link>
+      <guid isPermaLink="false">fee906feffae1cb7</guid>
+      <description>Guatemala (Virtual) · other · 4d</description>
+    </item>
+    <item>
+      <title>PayPal — DevSecOps Backend Engineer</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Guatemala-Virtual/DevSecOps-Backend-Engineer_R0139758</link>
+      <guid isPermaLink="false">b267211ca1f5e859</guid>
+      <description>Guatemala (Virtual) · other · 4d</description>
+    </item>
+    <item>
+      <title>PayPal — Java Backend Engineer</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Guatemala-Virtual/Java-Backend-Engineer_R0139744</link>
+      <guid isPermaLink="false">fe475f18897d59e4</guid>
+      <description>Guatemala (Virtual) · other · 4d</description>
+    </item>
+    <item>
+      <title>PayPal — Java Backend Engineer</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Guatemala-Virtual/Java-Backend-Engineer_R0139749</link>
+      <guid isPermaLink="false">1c88fe5d78113bb1</guid>
+      <description>Guatemala (Virtual) · other · 4d</description>
+    </item>
+    <item>
+      <title>PayPal — Java Backend Engineer</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Guatemala-Virtual/Java-Backend-Engineer_R0139757-1</link>
+      <guid isPermaLink="false">fa22ea79fe9bc70a</guid>
+      <description>Guatemala (Virtual) · other · 4d</description>
+    </item>
+    <item>
+      <title>PayPal — Java Backend Engineer</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Guatemala-Virtual/Java-Backend-Engineer_R0139745</link>
+      <guid isPermaLink="false">3b9780c3dc1cf7a6</guid>
+      <description>Guatemala (Virtual) · other · 4d</description>
+    </item>
+    <item>
+      <title>PayPal — Java Backend Engineer - Frameworks</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Guatemala-Virtual/Java-Backend-Engineer---Frameworks_R0139751</link>
+      <guid isPermaLink="false">a563ecfaa7f04cd2</guid>
+      <description>Guatemala (Virtual) · other · 4d</description>
+    </item>
+    <item>
+      <title>PayPal — Java Backend Engineer - Frameworks</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Guatemala-Virtual/Java-Backend-Engineer---Frameworks_R0139752-1</link>
+      <guid isPermaLink="false">6603442b4e731604</guid>
+      <description>Guatemala (Virtual) · other · 4d</description>
+    </item>
+    <item>
+      <title>PayPal — Node.js Backend Engineer</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Guatemala-Virtual/Nodejs-Backend-Engineer_R0139755</link>
+      <guid isPermaLink="false">2a2930dfec3a10a0</guid>
+      <description>Guatemala (Virtual) · other · 4d</description>
+    </item>
+    <item>
+      <title>PayPal — Node.js Backend Engineer</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Guatemala-Virtual/Nodejs-Backend-Engineer_R0139748</link>
+      <guid isPermaLink="false">3d9c73cf80bdb33a</guid>
+      <description>Guatemala (Virtual) · other · 4d</description>
+    </item>
+    <item>
+      <title>PayPal — Senior Software Engineer, Scala – Ads Tech</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/London-County-London-England-United-Kingdom/Sr-Software-Engineer_R0138325-1</link>
+      <guid isPermaLink="false">6b677f65d6e603cc</guid>
+      <description>London, County London, England, United Kingdom · mid_level · 4d</description>
+    </item>
+    <item>
       <title>PayPal — Software Engineer</title>
-      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer_R0139641-1</link>
-      <guid isPermaLink="false">4774ea9c1f6f83ed</guid>
-      <description>2 Locations · other · 4d</description>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Software-Engineer_R0139731</link>
+      <guid isPermaLink="false">b4e055ddc563bf46</guid>
+      <description>Chennai, Tamil Nadu, India · other · 4d</description>
     </item>
     <item>
-      <title>PayPal — Sr Software Engineer</title>
-      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0139717-1</link>
-      <guid isPermaLink="false">3bf24203f91d53f5</guid>
-      <description>Bangalore, Karnataka, India · mid_level · 4d</description>
+      <title>PayPal — Sr Software Engineer, Venmo Risk</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Sr-Software-Engineer--Venmo-Risk_R0139684</link>
+      <guid isPermaLink="false">8acf36f1b651a1aa</guid>
+      <description>San Jose, California, United States of America · mid_level · 4d</description>
     </item>
     <item>
-      <title>PayPal — Sr Software Engineer - Cloud Networking/Routing</title>
-      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Austin-Texas-United-States-of-America/Sr-Software-Engineer---Cloud-Infrastructure-and-Devops_R0136772-1</link>
-      <guid isPermaLink="false">b49c763f5be0b810</guid>
-      <description>3 Locations · mid_level · 4d</description>
-    </item>
-    <item>
-      <title>PayPal — Staff Software Engineer - Cloud Networking/Routing</title>
-      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Staff-Software-Engineer_R0134048-1</link>
-      <guid isPermaLink="false">4329b70fb8170fa0</guid>
-      <description>San Jose, California, United States of America +2 more · mid_level · 4d</description>
+      <title>PayPal — Staff Software Engineer, Payments Integrity and Resilience</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Staff-Software-Engineer--Payments-Integrity-and-Resilience_R0139324</link>
+      <guid isPermaLink="false">e40010e546010a94</guid>
+      <description>San Jose, California, United States of America · mid_level · 4d</description>
     </item>
     <item>
       <title>Salesforce — Software Engineer SMTS</title>
@@ -26390,40 +26562,16 @@
       <description>US - Austin, TX · mid_level · 4d</description>
     </item>
     <item>
-      <title>Workday — Principal Software Engineer, Distributed Systems (Platform)</title>
-      <link>https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Principal-Software-Engineer--Distributed-Systems--Platform-_JR-0112750</link>
-      <guid isPermaLink="false">2e6b3140284dcd71</guid>
-      <description>Israel, Tel Aviv · mid_level · 4d</description>
+      <title>Workday — Software Development Engineer - US Federal</title>
+      <link>https://workday.wd5.myworkdayjobs.com/Workday/job/USAVAReston/Software-Development-Engineer---US-Federal_JR-0111561</link>
+      <guid isPermaLink="false">d841398c4cf35959</guid>
+      <description>USA.VA.Reston · other · 4d</description>
     </item>
     <item>
-      <title>Workday — Principal Software Engineer, Distributed Systems (Semantic Compiler)</title>
-      <link>https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Principal-Software-Engineer--Distributed-Systems--Semantic-Compiler-_JR-0112754</link>
-      <guid isPermaLink="false">a961399d1e5663e4</guid>
-      <description>Israel, Tel Aviv · mid_level · 4d</description>
-    </item>
-    <item>
-      <title>Workday — Senior Software Engineer, Distributed Systems (Platform)</title>
-      <link>https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Senior-Software-Engineer--Distributed-Systems--Platform-_JR-0112749</link>
-      <guid isPermaLink="false">7b09340fedf307e5</guid>
-      <description>Israel, Tel Aviv · mid_level · 4d</description>
-    </item>
-    <item>
-      <title>Workday — Senior Software Engineer, Distributed Systems (Semantic Compiler)</title>
-      <link>https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Senior-Software-Engineer--Distributed-Systems--Semantic-Compiler-_JR-0112753</link>
-      <guid isPermaLink="false">f3aa590a76ed623b</guid>
-      <description>Israel, Tel Aviv · mid_level · 4d</description>
-    </item>
-    <item>
-      <title>Workday — Software Development Engineer, Full Stack</title>
-      <link>https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Software-Development-Engineer--Full-Stack_JR-0112755</link>
-      <guid isPermaLink="false">9c0bf9fdf1ed0285</guid>
-      <description>Israel, Tel Aviv · other · 4d</description>
-    </item>
-    <item>
-      <title>Workday — Software Development Engineer, Platform</title>
-      <link>https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Software-Development-Engineer--Platform_JR-0112748</link>
-      <guid isPermaLink="false">7afee93d5a67b3e9</guid>
-      <description>Israel, Tel Aviv · other · 4d</description>
+      <title>Adobe — Senior Software Development Engineer</title>
+      <link>https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/Senior-Software-Development-Engineer_R171470</link>
+      <guid isPermaLink="false">5f525ed690daaabd</guid>
+      <description>San Francisco · mid_level · 5d</description>
     </item>
     <item>
       <title>Hitachi — R&amp;D Software Engineer in HVDC</title>
@@ -26484,6 +26632,30 @@
       <link>https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Full-Stack---New-College-Grad-2027_JR2031572</link>
       <guid isPermaLink="false">c2be3a58b07bcff4</guid>
       <description>US, CA, Santa Clara · other · 5d</description>
+    </item>
+    <item>
+      <title>PayPal — Senior Software Engineer-FullStack</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Senior-Software-Engineer-FullStack_R0137267</link>
+      <guid isPermaLink="false">621dff1fa979bb44</guid>
+      <description>Bangalore, Karnataka, India · mid_level · 5d</description>
+    </item>
+    <item>
+      <title>PayPal — Sr Software Engineer</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139726-1</link>
+      <guid isPermaLink="false">71dbbac69ede31f1</guid>
+      <description>Chennai, Tamil Nadu, India · mid_level · 5d</description>
+    </item>
+    <item>
+      <title>PayPal — Sr Software Engineer</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0138431</link>
+      <guid isPermaLink="false">f75d3d830446f319</guid>
+      <description>Bangalore, Karnataka, India · mid_level · 5d</description>
+    </item>
+    <item>
+      <title>PayPal — Sr Software Engineer</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0139719</link>
+      <guid isPermaLink="false">30691c90172fa7e2</guid>
+      <description>Bangalore, Karnataka, India · mid_level · 5d</description>
     </item>
     <item>
       <title>Salesforce — Principal Software Engineer, Infrastructure &amp; Service Mesh</title>
@@ -26570,22 +26742,10 @@
       <description>IN - Bengaluru, India · other · 5d</description>
     </item>
     <item>
-      <title>Workday — Software Development Engineer - US Federal</title>
-      <link>https://workday.wd5.myworkdayjobs.com/Workday/job/USAVAReston/Software-Development-Engineer---US-Federal_JR-0111561</link>
-      <guid isPermaLink="false">d841398c4cf35959</guid>
-      <description>USA.VA.Reston · other · 5d</description>
-    </item>
-    <item>
       <title>Adobe — Senior SAP Platform Engineer</title>
       <link>https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Senior-SAP-Platform-Engineer_R172263</link>
       <guid isPermaLink="false">b6d18157b18b4262</guid>
       <description>San Jose · mid_level · 6d</description>
-    </item>
-    <item>
-      <title>Adobe — Senior Software Development Engineer</title>
-      <link>https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/Senior-Software-Development-Engineer_R171470</link>
-      <guid isPermaLink="false">5f525ed690daaabd</guid>
-      <description>San Francisco · mid_level · 6d</description>
     </item>
     <item>
       <title>Hitachi — Senior Software Architect – Detailed Design</title>
@@ -26738,32 +26898,14 @@
       <description>North Sydney, Australia · mid_level · 15d</description>
     </item>
     <item>
-      <title>Cisco — Senior Software Engineer - AI Platform</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/North-Sydney-Australia/Senior-Software-Engineer---AI-Platform_2031605-1</link>
-      <guid isPermaLink="false">c94f67c9c07f774c</guid>
-      <description>North Sydney, Australia · mid_level · 15d</description>
-    </item>
-    <item>
       <title>Cisco — Software Engineer - AI Platform</title>
       <link>https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/North-Sydney-Australia/Software-Engineer---AI-Platform_2031604-1</link>
       <guid isPermaLink="false">e4cae22756a38631</guid>
       <description>North Sydney, Australia · other · 15d</description>
     </item>
     <item>
-      <title>Cisco — Software Engineer - AI Platform</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/North-Sydney-Australia/Software-Engineer---AI-Platform_2031604-1</link>
-      <guid isPermaLink="false">e4cae22756a38631</guid>
-      <description>North Sydney, Australia · other · 15d</description>
-    </item>
-    <item>
       <title>Cisco — Software Engineer - Webex Native Client</title>
       <link>https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Bratislava-Slovakia/Software-Engineer---Webex-Native-Client_2032220-1</link>
-      <guid isPermaLink="false">fd8c21c826962cde</guid>
-      <description>Bratislava, Slovakia · other · 15d</description>
-    </item>
-    <item>
-      <title>Cisco — Software Engineer - Webex Native Client</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bratislava-Slovakia/Software-Engineer---Webex-Native-Client_2032220-1</link>
       <guid isPermaLink="false">fd8c21c826962cde</guid>
       <description>Bratislava, Slovakia · other · 15d</description>
     </item>
@@ -26810,32 +26952,14 @@
       <description>Krakow, Poland +1 more · mid_level · 16d</description>
     </item>
     <item>
-      <title>Cisco — Senior Software Engineer</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Krakow-Poland/Senior-Software-Engineer_2025806</link>
-      <guid isPermaLink="false">b3265efed7a3ce31</guid>
-      <description>2 Locations · mid_level · 16d</description>
-    </item>
-    <item>
       <title>Cisco — Senior Software Engineer - Mobile</title>
       <link>https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Bratislava-Slovakia/Senior-Software-Engineer---Mobile_2032077</link>
       <guid isPermaLink="false">1696b2b88ca7f245</guid>
       <description>Bratislava, Slovakia · mid_level · 16d</description>
     </item>
     <item>
-      <title>Cisco — Senior Software Engineer - Mobile</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bratislava-Slovakia/Senior-Software-Engineer---Mobile_2032077</link>
-      <guid isPermaLink="false">1696b2b88ca7f245</guid>
-      <description>Bratislava, Slovakia · mid_level · 16d</description>
-    </item>
-    <item>
       <title>Cisco — Software Engineer - Mobile</title>
       <link>https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Bratislava-Slovakia/Software-Engineer---Mobile_2032074</link>
-      <guid isPermaLink="false">ad232e2c77f5b5eb</guid>
-      <description>Bratislava, Slovakia · other · 16d</description>
-    </item>
-    <item>
-      <title>Cisco — Software Engineer - Mobile</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bratislava-Slovakia/Software-Engineer---Mobile_2032074</link>
       <guid isPermaLink="false">ad232e2c77f5b5eb</guid>
       <description>Bratislava, Slovakia · other · 16d</description>
     </item>
@@ -26848,12 +26972,6 @@
     <item>
       <title>Cisco — Full-stack Software Engineer</title>
       <link>https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Lysaker-Norway/Full-stack-Software-Engineer_2033102</link>
-      <guid isPermaLink="false">5c5c6ed762f30093</guid>
-      <description>Lysaker, Norway · other · 17d</description>
-    </item>
-    <item>
-      <title>Cisco — Full-stack Software Engineer</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Lysaker-Norway/Full-stack-Software-Engineer_2033102</link>
       <guid isPermaLink="false">5c5c6ed762f30093</guid>
       <description>Lysaker, Norway · other · 17d</description>
     </item>
@@ -26877,7 +26995,7 @@
     </item>
     <item>
       <title>Cisco — Embedded Software Engineer Wireless</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Lysaker-Norway/Embedded-Software-Engineer-Wireless_2031653</link>
+      <link>https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Lysaker-Norway/Embedded-Software-Engineer-Wireless_2031653</link>
       <guid isPermaLink="false">7fa4e8883b66032c</guid>
       <description>Lysaker, Norway · other · 18d</description>
     </item>
@@ -26888,20 +27006,8 @@
       <description>Galway, Ireland · other · 18d</description>
     </item>
     <item>
-      <title>Cisco — Leader - Software Engineering</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Galway-Ireland/Leader---Software-Engineering_2032160-1</link>
-      <guid isPermaLink="false">a8aaf0fa2dbed2a5</guid>
-      <description>Galway, Ireland · other · 18d</description>
-    </item>
-    <item>
       <title>Cisco — Senior Software Engineer</title>
       <link>https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Milpitas-California-US/Senior-Software-Engineer_2021200-1</link>
-      <guid isPermaLink="false">7ff7d245f31688e6</guid>
-      <description>Milpitas, California, US · mid_level · 18d</description>
-    </item>
-    <item>
-      <title>Cisco — Senior Software Engineer</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Milpitas-California-US/Senior-Software-Engineer_2021200-1</link>
       <guid isPermaLink="false">7ff7d245f31688e6</guid>
       <description>Milpitas, California, US · mid_level · 18d</description>
     </item>
@@ -26912,14 +27018,8 @@
       <description>Galway, Ireland · other · 18d</description>
     </item>
     <item>
-      <title>Cisco — Software Engineer (OpenStack)</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Galway-Ireland/Software-Engineer--OpenStack-_2026244</link>
-      <guid isPermaLink="false">a100875ecb6f528a</guid>
-      <description>Galway, Ireland · other · 18d</description>
-    </item>
-    <item>
       <title>Cisco — Software Engineer (Webex Backend Services)</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bratislava-Slovakia/Software-Engineer--Webex-Backend-Services-_2032645</link>
+      <link>https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Bratislava-Slovakia/Software-Engineer--Webex-Backend-Services-_2032645</link>
       <guid isPermaLink="false">a2666989d8f0d0d2</guid>
       <description>Bratislava, Slovakia · other · 19d</description>
     </item>
@@ -26949,7 +27049,7 @@
     </item>
     <item>
       <title>Cisco — Lead Backend Engineer, AI Defense (Hybrid)</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Milpitas-California-US/Lead-Backend-Engineer--AI-Defense--Hybrid-_2032802</link>
+      <link>https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Milpitas-California-US/Lead-Backend-Engineer--AI-Defense--Hybrid-_2032802</link>
       <guid isPermaLink="false">8650d618f3c95a0f</guid>
       <description>Milpitas, California, US · mid_level · 22d</description>
     </item>
@@ -27015,7 +27115,7 @@
     </item>
     <item>
       <title>Cisco — Software Engineering Technical Leader - Embedded Systems</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Milpitas-California-US/Software-Engineering-Technical-Leader---Embedded-Systems_2027138</link>
+      <link>https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Milpitas-California-US/Software-Engineering-Technical-Leader---Embedded-Systems_2027138</link>
       <guid isPermaLink="false">86bfba6fb272e06a</guid>
       <description>Milpitas, California, US · other · 25d</description>
     </item>
@@ -27045,13 +27145,13 @@
     </item>
     <item>
       <title>Cisco — Lead Backend Engineer, Studio (Hybrid)</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Milpitas-California-US/Lead-Backend-Engineer---Studio--Hybrid-_2029193-1</link>
+      <link>https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Milpitas-California-US/Lead-Backend-Engineer---Studio--Hybrid-_2029193-1</link>
       <guid isPermaLink="false">61b45ab9bbfbb762</guid>
       <description>Milpitas, California, US · mid_level · 26d</description>
     </item>
     <item>
       <title>Cisco — Senior Software Engineer in Test – Linux-based Devices</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Lysaker-Norway/Senior-Software-Engineer-in-Test---Linux-based-Devices_2028369</link>
+      <link>https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Lysaker-Norway/Senior-Software-Engineer-in-Test---Linux-based-Devices_2028369</link>
       <guid isPermaLink="false">8375fec118cc2754</guid>
       <description>Lysaker, Norway · mid_level · 26d</description>
     </item>
@@ -27071,19 +27171,49 @@
       <title>Adobe — Software Development Engineer 3</title>
       <link>https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Software-Development-Engineer-3_R173673</link>
       <guid isPermaLink="false">e324cb2d756337d7</guid>
-      <description>Noida · other · 30d</description>
+      <description>Noida · other · 29d</description>
+    </item>
+    <item>
+      <title>Cisco — Audio Software Developer</title>
+      <link>https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Lysaker-Norway/Audio-Software-Developer_2028560</link>
+      <guid isPermaLink="false">08d10b3a3fc53921</guid>
+      <description>Lysaker, Norway · other · 30d</description>
     </item>
     <item>
       <title>Cisco — Senior Software Engineer (Shared Components Library)</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Galway-Ireland/Senior-Software-Engineer--Shared-Components-Library-_2031883</link>
+      <link>https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Galway-Ireland/Senior-Software-Engineer--Shared-Components-Library-_2031883</link>
       <guid isPermaLink="false">b6e44994f5cbe263</guid>
       <description>Galway, Ireland · mid_level · 30d</description>
     </item>
     <item>
+      <title>Cisco — Senior Software Engineer C++ (Application Development)</title>
+      <link>https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Galway-Ireland/Senior-Software-Engineer---Application-Development_2028922-1</link>
+      <guid isPermaLink="false">3df60a120e9b52fd</guid>
+      <description>Galway, Ireland · mid_level · 30d</description>
+    </item>
+    <item>
       <title>Cisco — Software Engineer (SRE + AI)</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Galway-Ireland/Software-Engineer--SRE---AI-_2031885</link>
+      <link>https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Galway-Ireland/Software-Engineer--SRE---AI-_2031885</link>
       <guid isPermaLink="false">a43bd7ff620d1ec8</guid>
       <description>Galway, Ireland · other · 30d</description>
+    </item>
+    <item>
+      <title>Cisco — Software Engineer - Webex Native Client</title>
+      <link>https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Bratislava-Slovakia/Software-Engineer---Webex-Native-Client_2028677</link>
+      <guid isPermaLink="false">5f6a7e5eb1f5703c</guid>
+      <description>Bratislava, Slovakia · other · 30d</description>
+    </item>
+    <item>
+      <title>Cisco — Software Engineer C++ Application Engineer</title>
+      <link>https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Galway-Ireland/Software-Engineer---Application-Engineer_2028918</link>
+      <guid isPermaLink="false">610ce19e8168a939</guid>
+      <description>Galway, Ireland · other · 30d</description>
+    </item>
+    <item>
+      <title>Cisco — Software Engineering Technical Leader - Webex Native Client</title>
+      <link>https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Bratislava-Slovakia/Software-Engineering-Technical-Leader---Webex-Native-Client_2028675</link>
+      <guid isPermaLink="false">1eb75249d2fbe9c4</guid>
+      <description>Bratislava, Slovakia · other · 30d</description>
     </item>
     <item>
       <title>Expedia Group — iOS Engineer II - Search Entry</title>
@@ -27264,36 +27394,6 @@
       <link>https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Tokyo/VIE-Telematics-Software-Integrator-Engineer_REQ2025066395</link>
       <guid isPermaLink="false">e9b044e7b9c8c83e</guid>
       <description>Tokyo · other · 31d</description>
-    </item>
-    <item>
-      <title>Cisco — Audio Software Developer</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Lysaker-Norway/Audio-Software-Developer_2028560</link>
-      <guid isPermaLink="false">08d10b3a3fc53921</guid>
-      <description>Lysaker, Norway · other · 32d</description>
-    </item>
-    <item>
-      <title>Cisco — Senior Software Engineer C++ (Application Development)</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Galway-Ireland/Senior-Software-Engineer---Application-Development_2028922-1</link>
-      <guid isPermaLink="false">3df60a120e9b52fd</guid>
-      <description>Galway, Ireland · mid_level · 32d</description>
-    </item>
-    <item>
-      <title>Cisco — Software Engineer - Webex Native Client</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bratislava-Slovakia/Software-Engineer---Webex-Native-Client_2028677</link>
-      <guid isPermaLink="false">5f6a7e5eb1f5703c</guid>
-      <description>Bratislava, Slovakia · other · 32d</description>
-    </item>
-    <item>
-      <title>Cisco — Software Engineer C++ Application Engineer</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Galway-Ireland/Software-Engineer---Application-Engineer_2028918</link>
-      <guid isPermaLink="false">610ce19e8168a939</guid>
-      <description>Galway, Ireland · other · 32d</description>
-    </item>
-    <item>
-      <title>Cisco — Software Engineering Technical Leader - Webex Native Client</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bratislava-Slovakia/Software-Engineering-Technical-Leader---Webex-Native-Client_2028675</link>
-      <guid isPermaLink="false">1eb75249d2fbe9c4</guid>
-      <description>Bratislava, Slovakia · other · 32d</description>
     </item>
     <item>
       <title>Hitachi — Backend Developer (Node JS. ) -58420</title>

@@ -4,7 +4,7 @@
     <title>tracker — Asia-Pacific Jobs</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>Software engineering jobs in Asia-Pacific tracker currently tracks.</description>
-    <lastBuildDate>Sun, 27 Dec 2026 00:52:46 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 07:18:03 GMT</lastBuildDate>
     <item>
       <title>Okta — Staff Software Engineer - Advanced Threat Protection</title>
       <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8242386</link>
@@ -349,6 +349,20 @@
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>JPMorgan Chase — Software Engineer I, Post Trade Technology</title>
+      <link>https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210817833</link>
+      <guid isPermaLink="false">827cc175622bd863</guid>
+      <description>Singapore, Singapore · entry_level · 6d</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>JPMorgan Chase — Software Engineer II – Full Stack (Java/Spring Boot, React &amp; AI/ML Integrations)</title>
+      <link>https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210817712</link>
+      <guid isPermaLink="false">4346437c6db70aa8</guid>
+      <description>Singapore · mid_level · 6d</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Block — Software Engineer, Bank Rails</title>
       <link>http://block.xyz/careers/jobs/5505298008?gh_jid=5505298008</link>
       <guid isPermaLink="false">5ff3338bc9debcc7</guid>
@@ -661,6 +675,13 @@
       <link>https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/354754</link>
       <guid isPermaLink="false">947e335ec084b118</guid>
       <description>BENGALURU, KARNATAKA, India · mid_level · 9d</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>JPMorgan Chase — Software Engineer II – Full Stack (Java, React &amp; AI-Enabled)</title>
+      <link>https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210817091</link>
+      <guid isPermaLink="false">f44fa77bfd1fb4a4</guid>
+      <description>Singapore, Singapore · mid_level · 9d</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1441,6 +1462,13 @@
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>JPMorgan Chase — Software Engineer II - Python</title>
+      <link>https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210812503</link>
+      <guid isPermaLink="false">dadc40f0643e731d</guid>
+      <description>Mumbai, Maharashtra, India · mid_level · 19d</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Celonis — Senior Software Engineer</title>
       <link>https://job-boards.greenhouse.io/celonis/jobs/7791303003?gh_jid=7791303003</link>
       <guid isPermaLink="false">35a32fdda7f31e69</guid>
@@ -1683,6 +1711,13 @@
       <link>https://www.amazon.jobs/en/jobs/10614382/software-development-engineer-ii</link>
       <guid isPermaLink="false">d700fec533f3ffec</guid>
       <description>Chennai, Tamil Nadu, IND · mid_level · 27d</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>JPMorgan Chase — Data Scientist Associate - Payments Data &amp; Analytics</title>
+      <link>https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210790720</link>
+      <guid isPermaLink="false">ca0446d5458c38ff</guid>
+      <description>Mumbai, Maharashtra, India · entry_level · 27d</description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2391,6 +2426,18 @@
       <description>Chennai, Tamil Nadu, India · other · 3d</description>
     </item>
     <item>
+      <title>PayPal — Software Engineer</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer_R0139641-1</link>
+      <guid isPermaLink="false">4774ea9c1f6f83ed</guid>
+      <description>Bangalore, Karnataka, India +1 more · other · 3d</description>
+    </item>
+    <item>
+      <title>PayPal — Sr Software Engineer</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0139717-1</link>
+      <guid isPermaLink="false">3bf24203f91d53f5</guid>
+      <description>Bangalore, Karnataka, India · mid_level · 3d</description>
+    </item>
+    <item>
       <title>Salesforce — Commerical Account Executive - Agent Infrastructure</title>
       <link>https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Australia---Sydney/Commerical-Account-Executive---Data-Foundations--Mulesoft-Informatica-_JR366387</link>
       <guid isPermaLink="false">cd440b646b52ad80</guid>
@@ -2415,10 +2462,10 @@
       <description>India - Bangalore +1 more · other · 3d</description>
     </item>
     <item>
-      <title>PayPal — Sr Software Engineer</title>
-      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0139717-1</link>
-      <guid isPermaLink="false">3bf24203f91d53f5</guid>
-      <description>Bangalore, Karnataka, India · mid_level · 4d</description>
+      <title>PayPal — Software Engineer</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Software-Engineer_R0139731</link>
+      <guid isPermaLink="false">b4e055ddc563bf46</guid>
+      <description>Chennai, Tamil Nadu, India · other · 4d</description>
     </item>
     <item>
       <title>Mastercard — Lead Software Engineer</title>
@@ -2431,6 +2478,30 @@
       <link>https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Manager--Software-Engineering--Golang--gRPC--R-276612_R-295933</link>
       <guid isPermaLink="false">b2064cf7169c9144</guid>
       <description>Pune, India · mid_level · 5d</description>
+    </item>
+    <item>
+      <title>PayPal — Senior Software Engineer-FullStack</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Senior-Software-Engineer-FullStack_R0137267</link>
+      <guid isPermaLink="false">621dff1fa979bb44</guid>
+      <description>Bangalore, Karnataka, India · mid_level · 5d</description>
+    </item>
+    <item>
+      <title>PayPal — Sr Software Engineer</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139726-1</link>
+      <guid isPermaLink="false">71dbbac69ede31f1</guid>
+      <description>Chennai, Tamil Nadu, India · mid_level · 5d</description>
+    </item>
+    <item>
+      <title>PayPal — Sr Software Engineer</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0138431</link>
+      <guid isPermaLink="false">f75d3d830446f319</guid>
+      <description>Bangalore, Karnataka, India · mid_level · 5d</description>
+    </item>
+    <item>
+      <title>PayPal — Sr Software Engineer</title>
+      <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0139719</link>
+      <guid isPermaLink="false">30691c90172fa7e2</guid>
+      <description>Bangalore, Karnataka, India · mid_level · 5d</description>
     </item>
     <item>
       <title>Visa — SW Engineer (Python, Kafka, GenAI; Exp: 6 months-24 months only)</title>
@@ -2487,20 +2558,8 @@
       <description>North Sydney, Australia · mid_level · 15d</description>
     </item>
     <item>
-      <title>Cisco — Senior Software Engineer - AI Platform</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/North-Sydney-Australia/Senior-Software-Engineer---AI-Platform_2031605-1</link>
-      <guid isPermaLink="false">c94f67c9c07f774c</guid>
-      <description>North Sydney, Australia · mid_level · 15d</description>
-    </item>
-    <item>
       <title>Cisco — Software Engineer - AI Platform</title>
       <link>https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/North-Sydney-Australia/Software-Engineer---AI-Platform_2031604-1</link>
-      <guid isPermaLink="false">e4cae22756a38631</guid>
-      <description>North Sydney, Australia · other · 15d</description>
-    </item>
-    <item>
-      <title>Cisco — Software Engineer - AI Platform</title>
-      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/North-Sydney-Australia/Software-Engineer---AI-Platform_2031604-1</link>
       <guid isPermaLink="false">e4cae22756a38631</guid>
       <description>North Sydney, Australia · other · 15d</description>
     </item>
@@ -2538,7 +2597,7 @@
       <title>Adobe — Software Development Engineer 3</title>
       <link>https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Software-Development-Engineer-3_R173673</link>
       <guid isPermaLink="false">e324cb2d756337d7</guid>
-      <description>Noida · other · 30d</description>
+      <description>Noida · other · 29d</description>
     </item>
     <item>
       <title>Valeo — MBD Software Architect</title>
