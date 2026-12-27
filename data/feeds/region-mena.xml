@@ -4,7 +4,7 @@
     <title>tracker — Middle East &amp; Africa Jobs</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>Software engineering jobs in Middle East &amp; Africa tracker currently tracks.</description>
-    <lastBuildDate>Sun, 27 Dec 2026 07:18:03 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 14:41:15 GMT</lastBuildDate>
     <item>
       <title>Careers.naseej.com — Senior Full Stack Developer</title>
       <link>https://careers.naseej.com/jobs/8925097-senior-full-stack-developer</link>
@@ -67,6 +67,13 @@
       <guid isPermaLink="false">4f86a837b6bcc35c</guid>
       <description>Riyadh, Saudi Arabia · other · 20d</description>
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Cisco — Junior System QA Engineer- ETR- Israel</title>
+      <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/Junior-System-QA-Engineer--ETR--Israel_2032722</link>
+      <guid isPermaLink="false">96945b74ba147105</guid>
+      <description>Caesarea, Israel · junior · 30d</description>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer</title>
@@ -223,13 +230,6 @@
       <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Amazon — Software Development Engineer, System SW group</title>
-      <link>https://www.amazon.jobs/en/jobs/10590972/software-development-engineer-system-sw-group</link>
-      <guid isPermaLink="false">89b3fe3b3501c16c</guid>
-      <description>Haifa, Haifa, ISR · unknown · 60d</description>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Figma — Software Engineer - Figma Weave (Tel Aviv, Israel)</title>
       <link>https://boards.greenhouse.io/figma/jobs/6073106004?gh_jid=6073106004</link>
       <guid isPermaLink="false">0ba65bedba1e03e6</guid>
@@ -349,52 +349,58 @@
       <pubDate>Thu, 09 Jul 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>PwC — ETIC, Java Full Stack developer - Senior Associate</title>
+      <link>https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo/ETIC--Java-Full-Stack-developer---Senior-Associate_781468WD</link>
+      <guid isPermaLink="false">3eda4f71e80f0e2c</guid>
+      <description>Cairo · mid_level · 0d</description>
+    </item>
+    <item>
       <title>NVIDIA — System Software Engineer</title>
       <link>https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/System-Software-Engineer_JR2032141-1</link>
       <guid isPermaLink="false">a6df1b1eb2d44154</guid>
       <description>Israel, Yokneam · other · 2d</description>
     </item>
     <item>
+      <title>NVIDIA — Software Developer - Networking</title>
+      <link>https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Software-Developer---Networking_JR2024804</link>
+      <guid isPermaLink="false">6a5513d27aea61b2</guid>
+      <description>Israel, Yokneam +1 more · other · 4d</description>
+    </item>
+    <item>
       <title>Workday — Principal Software Engineer, Distributed Systems (Platform)</title>
       <link>https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Principal-Software-Engineer--Distributed-Systems--Platform-_JR-0112750</link>
       <guid isPermaLink="false">2e6b3140284dcd71</guid>
-      <description>Israel, Tel Aviv · mid_level · 3d</description>
+      <description>Israel, Tel Aviv · mid_level · 4d</description>
     </item>
     <item>
       <title>Workday — Principal Software Engineer, Distributed Systems (Semantic Compiler)</title>
       <link>https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Principal-Software-Engineer--Distributed-Systems--Semantic-Compiler-_JR-0112754</link>
       <guid isPermaLink="false">a961399d1e5663e4</guid>
-      <description>Israel, Tel Aviv · mid_level · 3d</description>
+      <description>Israel, Tel Aviv · mid_level · 4d</description>
     </item>
     <item>
       <title>Workday — Senior Software Engineer, Distributed Systems (Platform)</title>
       <link>https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Senior-Software-Engineer--Distributed-Systems--Platform-_JR-0112749</link>
       <guid isPermaLink="false">7b09340fedf307e5</guid>
-      <description>Israel, Tel Aviv · mid_level · 3d</description>
+      <description>Israel, Tel Aviv · mid_level · 4d</description>
     </item>
     <item>
       <title>Workday — Senior Software Engineer, Distributed Systems (Semantic Compiler)</title>
       <link>https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Senior-Software-Engineer--Distributed-Systems--Semantic-Compiler-_JR-0112753</link>
       <guid isPermaLink="false">f3aa590a76ed623b</guid>
-      <description>Israel, Tel Aviv · mid_level · 3d</description>
+      <description>Israel, Tel Aviv · mid_level · 4d</description>
     </item>
     <item>
       <title>Workday — Software Development Engineer, Full Stack</title>
       <link>https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Software-Development-Engineer--Full-Stack_JR-0112755</link>
       <guid isPermaLink="false">9c0bf9fdf1ed0285</guid>
-      <description>Israel, Tel Aviv · other · 3d</description>
+      <description>Israel, Tel Aviv · other · 4d</description>
     </item>
     <item>
       <title>Workday — Software Development Engineer, Platform</title>
       <link>https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Software-Development-Engineer--Platform_JR-0112748</link>
       <guid isPermaLink="false">7afee93d5a67b3e9</guid>
-      <description>Israel, Tel Aviv · other · 3d</description>
-    </item>
-    <item>
-      <title>NVIDIA — Software Developer - Networking</title>
-      <link>https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Software-Developer---Networking_JR2024804</link>
-      <guid isPermaLink="false">6a5513d27aea61b2</guid>
-      <description>Israel, Yokneam +1 more · other · 4d</description>
+      <description>Israel, Tel Aviv · other · 4d</description>
     </item>
     <item>
       <title>Hitachi — Java Software Engineer</title>
