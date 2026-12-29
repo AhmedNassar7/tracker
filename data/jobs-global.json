@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T09:30:49Z",
-  "total": 1523,
+  "generated_at": "2026-12-29T17:58:07Z",
+  "total": 1525,
   "jobs": [
     {
       "id": "35e18e53e719acd0",
@@ -118,6 +118,52 @@
       ]
     },
     {
+      "id": "d8a1b8c8ff52e231",
+      "company": "Amazon",
+      "title": "Software Development Engineer II",
+      "level": "mid_level",
+      "category": "faang",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "country": "United States",
+      "location": "Sunnyvale, California, USA",
+      "remote_type": "onsite",
+      "url": "https://www.amazon.jobs/en/jobs/10623535/software-development-engineer-ii",
+      "source": "amazon",
+      "source_url": "https://www.amazon.jobs/",
+      "posted_at": "2026-12-29",
+      "age": "0d",
+      "collected_at": "2026-12-29T17:58:07Z",
+      "tags": [
+        "software",
+        "programming",
+        "global-tech-roles"
+      ]
+    },
+    {
+      "id": "7456ff2cc0077c77",
+      "company": "Amazon",
+      "title": "Software Development Engineer II, Project Dawn",
+      "level": "mid_level",
+      "category": "faang",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "country": "United States",
+      "location": "Seattle, Washington, USA",
+      "remote_type": "onsite",
+      "url": "https://www.amazon.jobs/en/jobs/10638620/software-development-engineer-ii-project-dawn",
+      "source": "amazon",
+      "source_url": "https://www.amazon.jobs/",
+      "posted_at": "2026-12-29",
+      "age": "0d",
+      "collected_at": "2026-12-29T17:58:07Z",
+      "tags": [
+        "software",
+        "programming",
+        "global-tech-roles"
+      ]
+    },
+    {
       "id": "67fdd5431b892263",
       "company": "Amazon",
       "title": "Software Development Engineer Intern",
@@ -134,6 +180,29 @@
       "posted_at": "2026-12-25",
       "age": "0d",
       "collected_at": "2026-12-25T10:27:06Z",
+      "tags": [
+        "software",
+        "programming",
+        "global-tech-roles"
+      ]
+    },
+    {
+      "id": "4ab0d096c5aad763",
+      "company": "Apple",
+      "title": "CAD Software Developer Engineer",
+      "level": "unknown",
+      "category": "faang",
+      "region": "mena",
+      "role_type": "software_engineer",
+      "country": "Israel",
+      "location": "Israel",
+      "remote_type": "onsite",
+      "url": "https://jobs.apple.com/en-us/details/200687900/cad-software-developer-engineer",
+      "source": "apple",
+      "source_url": "https://jobs.apple.com/en-us/search",
+      "posted_at": "2026-12-29",
+      "age": "0d",
+      "collected_at": "2026-12-29T17:58:07Z",
       "tags": [
         "software",
         "programming",
@@ -693,6 +762,29 @@
       ]
     },
     {
+      "id": "eaedadef602f0b5e",
+      "company": "Stripe",
+      "title": "Master's Machine Learning Engineer, Intern",
+      "level": "internship",
+      "category": "fintech",
+      "region": "north_america",
+      "role_type": "machine_learning",
+      "country": "Canada",
+      "location": "Toronto",
+      "remote_type": "onsite",
+      "url": "https://stripe.com/jobs/search?gh_jid=8333122&utm_source=zapply",
+      "source": "zapplyjobs_canada",
+      "source_url": "https://github.com/zapplyjobs/Canada-Jobs-2027",
+      "posted_at": "2026-12-14",
+      "age": "1mo",
+      "collected_at": "2026-12-14T07:49:51Z",
+      "tags": [
+        "software",
+        "programming",
+        "global-tech-roles"
+      ]
+    },
+    {
       "id": "16a7ea4063f4da43",
       "company": "Stripe",
       "title": "PhD Machine Learning Engineer Intern (Summer 2027)",
@@ -709,6 +801,29 @@
       "posted_at": "2026-12-25",
       "age": "0d",
       "collected_at": "2026-12-25T10:27:06Z",
+      "tags": [
+        "software",
+        "programming",
+        "global-tech-roles"
+      ]
+    },
+    {
+      "id": "5bb837f3aa42df4e",
+      "company": "Stripe",
+      "title": "PhD Machine Learning Engineer, Intern",
+      "level": "internship",
+      "category": "fintech",
+      "region": "north_america",
+      "role_type": "machine_learning",
+      "country": "Canada",
+      "location": "Toronto",
+      "remote_type": "onsite",
+      "url": "https://stripe.com/jobs/search?gh_jid=8328664&utm_source=zapply",
+      "source": "zapplyjobs_canada",
+      "source_url": "https://github.com/zapplyjobs/Canada-Jobs-2027",
+      "posted_at": "2026-12-14",
+      "age": "1mo",
+      "collected_at": "2026-12-14T07:49:51Z",
       "tags": [
         "software",
         "programming",
@@ -1028,29 +1143,6 @@
       "url": "https://joinbytedance.com/search/7668862426676775173?utm_source=zapply",
       "source": "zapplyjobs_newgrad",
       "source_url": "https://github.com/zapplyjobs/New-Grad-Software-Engineering-Jobs-2027",
-      "posted_at": "2026-12-24",
-      "age": "0d",
-      "collected_at": "2026-12-24T10:17:26Z",
-      "tags": [
-        "software",
-        "programming",
-        "global-tech-roles"
-      ]
-    },
-    {
-      "id": "f79aae661b63b816",
-      "company": "ByteDance",
-      "title": "Backend Development Engineer Intern (Infrastructure Platform Delivery) - 2027 Summer",
-      "level": "internship",
-      "category": "apac_tech",
-      "region": "north_america",
-      "role_type": "backend",
-      "country": "United States",
-      "location": "San Jose, California",
-      "remote_type": "onsite",
-      "url": "https://joinbytedance.com/search/7668489218234157365?utm_source=zapply",
-      "source": "zapplyjobs_internships",
-      "source_url": "https://github.com/zapplyjobs/Internships-2027",
       "posted_at": "2026-12-24",
       "age": "0d",
       "collected_at": "2026-12-24T10:17:26Z",
@@ -1762,29 +1854,6 @@
       "location": "Jersey City, NJ, United States",
       "remote_type": "onsite",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210819477",
-      "source": "ambicuity",
-      "source_url": "https://github.com/ambicuity/New-Grad-Jobs",
-      "posted_at": "2026-12-28",
-      "age": "0d",
-      "collected_at": "2026-12-28T17:45:13Z",
-      "tags": [
-        "software",
-        "programming",
-        "global-tech-roles"
-      ]
-    },
-    {
-      "id": "d489df06c9efb470",
-      "company": "JPMorgan Chase",
-      "title": "Associate - Data Scientist",
-      "level": "entry_level",
-      "category": "consulting_finance",
-      "region": "apac",
-      "role_type": "machine_learning",
-      "country": "India",
-      "location": "Mumbai, Maharashtra, India",
-      "remote_type": "onsite",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210819436",
       "source": "ambicuity",
       "source_url": "https://github.com/ambicuity/New-Grad-Jobs",
       "posted_at": "2026-12-28",
@@ -2866,8 +2935,8 @@
       "location": "Kanata Ontario Canada +5 more",
       "remote_type": "onsite",
       "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Kanata-Ontario-Canada/Software-Developer-Embedded-Systems-I--Co-op----Canada_2024111?utm_source=zapply",
-      "source": "zapplyjobs_canada_internships",
-      "source_url": "https://github.com/zapplyjobs/Canada-Internships-2027",
+      "source": "zapplyjobs_canada",
+      "source_url": "https://github.com/zapplyjobs/Canada-Jobs-2027",
       "posted_at": "2026-12-25",
       "age": "1w",
       "collected_at": "2026-12-25T10:27:06Z",
@@ -2894,6 +2963,29 @@
       "posted_at": "2026-12-18",
       "age": "1w",
       "collected_at": "2026-12-18T06:32:42Z",
+      "tags": [
+        "software",
+        "programming",
+        "global-tech-roles"
+      ]
+    },
+    {
+      "id": "aad606ce3c67781e",
+      "company": "MongoDB",
+      "title": "Software Engineer 2, Atlas Growth Partner Integrations",
+      "level": "mid_level",
+      "category": "cloud_infra",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "country": "United States",
+      "location": "New York City",
+      "remote_type": "onsite",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8383896&utm_source=zapply",
+      "source": "zapplyjobs_newgrad",
+      "source_url": "https://github.com/zapplyjobs/New-Grad-Software-Engineering-Jobs-2027",
+      "posted_at": "2026-12-29",
+      "age": "1w",
+      "collected_at": "2026-12-29T17:58:07Z",
       "tags": [
         "software",
         "programming",
@@ -3032,29 +3124,6 @@
       "posted_at": "2026-12-18",
       "age": "6d",
       "collected_at": "2026-12-18T06:32:42Z",
-      "tags": [
-        "software",
-        "programming",
-        "global-tech-roles"
-      ]
-    },
-    {
-      "id": "78410691d53311d4",
-      "company": "Roblox",
-      "title": "\\[2027\\] Security Software Engineer, Early Career",
-      "level": "new_grad",
-      "category": "more_global_tech",
-      "region": "north_america",
-      "role_type": "security",
-      "country": "United States",
-      "location": "San Mateo, CA, United States",
-      "remote_type": "onsite",
-      "url": "https://careers.roblox.com/jobs/8431693?gh_jid=8431693&utm_source=zapply",
-      "source": "zapplyjobs_newgrad",
-      "source_url": "https://github.com/zapplyjobs/New-Grad-Software-Engineering-Jobs-2027",
-      "posted_at": "2026-12-27",
-      "age": "1w",
-      "collected_at": "2026-12-27T00:43:55Z",
       "tags": [
         "software",
         "programming",
@@ -3560,29 +3629,6 @@
       "source_url": "https://github.com/ambicuity/New-Grad-Jobs",
       "posted_at": "2026-12-22",
       "age": "1d",
-      "collected_at": "2026-12-23T02:16:36Z",
-      "tags": [
-        "software",
-        "programming",
-        "global-tech-roles"
-      ]
-    },
-    {
-      "id": "09d9e6bd460c288f",
-      "company": "Salesforce",
-      "title": "Software Engineer Junior — AI, Automation & Data",
-      "level": "junior",
-      "category": "big_tech",
-      "region": "latam",
-      "role_type": "software_engineer",
-      "country": "Mexico",
-      "location": "Mexico - Mexico City",
-      "remote_type": "onsite",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Mexico---Mexico-City/Software-Engineer-Junior---Automation---Reliability_JR364628",
-      "source": "ambicuity",
-      "source_url": "https://github.com/ambicuity/New-Grad-Jobs",
-      "posted_at": "2026-12-21",
-      "age": "2d",
       "collected_at": "2026-12-23T02:16:36Z",
       "tags": [
         "software",
@@ -4143,6 +4189,29 @@
       ]
     },
     {
+      "id": "09d9e6bd460c288f",
+      "company": "Salesforce",
+      "title": "Software Engineer Junior — AI, Automation & Data",
+      "level": "junior",
+      "category": "big_tech",
+      "region": "latam",
+      "role_type": "software_engineer",
+      "country": "Mexico",
+      "location": "Mexico - Mexico City",
+      "remote_type": "onsite",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Mexico---Mexico-City/Software-Engineer-Junior---Automation---Reliability_JR364628",
+      "source": "ambicuity",
+      "source_url": "https://github.com/ambicuity/New-Grad-Jobs",
+      "posted_at": "2026-12-21",
+      "age": "2d",
+      "collected_at": "2026-12-23T02:16:36Z",
+      "tags": [
+        "software",
+        "programming",
+        "global-tech-roles"
+      ]
+    },
+    {
       "id": "273c8ab888200cd5",
       "company": "Mastercard",
       "title": "Software Engineer II",
@@ -4281,22 +4350,22 @@
       ]
     },
     {
-      "id": "18b74607727fb9e4",
-      "company": "Tesla",
-      "title": "Data Engineer Intern - Fleet Data, Self-Driving",
+      "id": "eb1d0ddc7c64b084",
+      "company": "Amazon",
+      "title": "Junior Software Development Engineer Intern",
       "level": "internship",
-      "category": "more_global_tech",
-      "region": "north_america",
-      "role_type": "machine_learning",
+      "category": "faang",
+      "region": "unknown",
+      "role_type": "software_engineer",
       "country": "Unknown",
-      "location": "Palo Alto, CA",
+      "location": "San Diego, CA",
       "remote_type": "onsite",
-      "url": "https://www.tesla.com/careers/search/job/293527?utm_source=Simplify&ref=Simplify",
-      "source": "simplify_internships",
-      "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
+      "url": "https://amazon.jobs/en/jobs/10633694/jr-software-development-engineer-san-diego-ca-jr-developer-program?utm_source=Simplify&ref=Simplify",
+      "source": "derec4_newgrad",
+      "source_url": "https://github.com/DereC4/internships-and-newgrad",
       "posted_at": "2026-12-19",
       "age": "0d",
-      "collected_at": "2026-12-19T14:07:36Z",
+      "collected_at": "2026-12-19T02:07:10Z",
       "tags": [
         "software",
         "programming",
@@ -4338,29 +4407,6 @@
       "location": "Tempe, AZ",
       "remote_type": "onsite",
       "url": "https://amazon.jobs/en/jobs/10628392/jr-software-development-engineer-tempe-az-jr-developer-program?utm_source=Simplify&ref=Simplify",
-      "source": "derec4_newgrad",
-      "source_url": "https://github.com/DereC4/internships-and-newgrad",
-      "posted_at": "2026-12-19",
-      "age": "0d",
-      "collected_at": "2026-12-19T02:07:10Z",
-      "tags": [
-        "software",
-        "programming",
-        "global-tech-roles"
-      ]
-    },
-    {
-      "id": "eb1d0ddc7c64b084",
-      "company": "Amazon",
-      "title": "Junior Software Development Engineer Intern",
-      "level": "internship",
-      "category": "faang",
-      "region": "unknown",
-      "role_type": "software_engineer",
-      "country": "Unknown",
-      "location": "San Diego, CA",
-      "remote_type": "onsite",
-      "url": "https://amazon.jobs/en/jobs/10633694/jr-software-development-engineer-san-diego-ca-jr-developer-program?utm_source=Simplify&ref=Simplify",
       "source": "derec4_newgrad",
       "source_url": "https://github.com/DereC4/internships-and-newgrad",
       "posted_at": "2026-12-19",
@@ -4465,29 +4511,6 @@
       ]
     },
     {
-      "id": "b2f81a75a92ddcf8",
-      "company": "Amazon",
-      "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
-      "level": "internship",
-      "category": "faang",
-      "region": "unknown",
-      "role_type": "software_engineer",
-      "country": "Unknown",
-      "location": "Portland, OR",
-      "remote_type": "onsite",
-      "url": "https://amazon.jobs/en/jobs/10633691/jr-software-development-engineer-portland-or-jr-developer-program?utm_source=Simplify&ref=Simplify",
-      "source": "derec4_newgrad",
-      "source_url": "https://github.com/DereC4/internships-and-newgrad",
-      "posted_at": "2026-12-19",
-      "age": "0d",
-      "collected_at": "2026-12-19T02:07:10Z",
-      "tags": [
-        "software",
-        "programming",
-        "global-tech-roles"
-      ]
-    },
-    {
       "id": "daf5dff70c01b87a",
       "company": "Amazon",
       "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
@@ -4499,52 +4522,6 @@
       "location": "Arlington County, Arlington, VA Herndon, VA",
       "remote_type": "onsite",
       "url": "https://amazon.jobs/en/jobs/10629606/jr-software-development-engineer-arlington-herndon-va-jr-developer-program?utm_source=Simplify&ref=Simplify",
-      "source": "derec4_newgrad",
-      "source_url": "https://github.com/DereC4/internships-and-newgrad",
-      "posted_at": "2026-12-19",
-      "age": "0d",
-      "collected_at": "2026-12-19T02:07:10Z",
-      "tags": [
-        "software",
-        "programming",
-        "global-tech-roles"
-      ]
-    },
-    {
-      "id": "a7c9355da94a2f06",
-      "company": "Amazon",
-      "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
-      "level": "internship",
-      "category": "faang",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "country": "United States",
-      "location": "Austin, TX",
-      "remote_type": "onsite",
-      "url": "https://amazon.jobs/en/jobs/10628277/jr-software-development-engineer-austin-tx-jr-developer-program?utm_source=Simplify&ref=Simplify",
-      "source": "derec4_newgrad",
-      "source_url": "https://github.com/DereC4/internships-and-newgrad",
-      "posted_at": "2026-12-19",
-      "age": "0d",
-      "collected_at": "2026-12-19T02:07:10Z",
-      "tags": [
-        "software",
-        "programming",
-        "global-tech-roles"
-      ]
-    },
-    {
-      "id": "cb2c23a921ab0623",
-      "company": "Amazon",
-      "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
-      "level": "internship",
-      "category": "faang",
-      "region": "unknown",
-      "role_type": "software_engineer",
-      "country": "Unknown",
-      "location": "Santa Cruz, CA",
-      "remote_type": "onsite",
-      "url": "https://amazon.jobs/en/jobs/10628342/jr-software-development-engineer-santa-cruz-ca-jr-developer-program?utm_source=Simplify&ref=Simplify",
       "source": "derec4_newgrad",
       "source_url": "https://github.com/DereC4/internships-and-newgrad",
       "posted_at": "2026-12-19",
@@ -4580,6 +4557,29 @@
       ]
     },
     {
+      "id": "a7c9355da94a2f06",
+      "company": "Amazon",
+      "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
+      "level": "internship",
+      "category": "faang",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "country": "United States",
+      "location": "Austin, TX",
+      "remote_type": "onsite",
+      "url": "https://amazon.jobs/en/jobs/10628277/jr-software-development-engineer-austin-tx-jr-developer-program?utm_source=Simplify&ref=Simplify",
+      "source": "derec4_newgrad",
+      "source_url": "https://github.com/DereC4/internships-and-newgrad",
+      "posted_at": "2026-12-19",
+      "age": "0d",
+      "collected_at": "2026-12-19T02:07:10Z",
+      "tags": [
+        "software",
+        "programming",
+        "global-tech-roles"
+      ]
+    },
+    {
       "id": "1990cce71bbe9c3d",
       "company": "Amazon",
       "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
@@ -4591,6 +4591,52 @@
       "location": "Sunnyvale, CA",
       "remote_type": "onsite",
       "url": "https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program?utm_source=Simplify&ref=Simplify",
+      "source": "derec4_newgrad",
+      "source_url": "https://github.com/DereC4/internships-and-newgrad",
+      "posted_at": "2026-12-19",
+      "age": "0d",
+      "collected_at": "2026-12-19T02:07:10Z",
+      "tags": [
+        "software",
+        "programming",
+        "global-tech-roles"
+      ]
+    },
+    {
+      "id": "cb2c23a921ab0623",
+      "company": "Amazon",
+      "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
+      "level": "internship",
+      "category": "faang",
+      "region": "unknown",
+      "role_type": "software_engineer",
+      "country": "Unknown",
+      "location": "Santa Cruz, CA",
+      "remote_type": "onsite",
+      "url": "https://amazon.jobs/en/jobs/10628342/jr-software-development-engineer-santa-cruz-ca-jr-developer-program?utm_source=Simplify&ref=Simplify",
+      "source": "derec4_newgrad",
+      "source_url": "https://github.com/DereC4/internships-and-newgrad",
+      "posted_at": "2026-12-19",
+      "age": "0d",
+      "collected_at": "2026-12-19T02:07:10Z",
+      "tags": [
+        "software",
+        "programming",
+        "global-tech-roles"
+      ]
+    },
+    {
+      "id": "b2f81a75a92ddcf8",
+      "company": "Amazon",
+      "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
+      "level": "internship",
+      "category": "faang",
+      "region": "unknown",
+      "role_type": "software_engineer",
+      "country": "Unknown",
+      "location": "Portland, OR",
+      "remote_type": "onsite",
+      "url": "https://amazon.jobs/en/jobs/10633691/jr-software-development-engineer-portland-or-jr-developer-program?utm_source=Simplify&ref=Simplify",
       "source": "derec4_newgrad",
       "source_url": "https://github.com/DereC4/internships-and-newgrad",
       "posted_at": "2026-12-19",
@@ -4626,29 +4672,6 @@
       ]
     },
     {
-      "id": "689dd481885c7745",
-      "company": "Amazon",
-      "title": "Junior Software Development Engineer Intern, Junior Developer Program",
-      "level": "internship",
-      "category": "faang",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "country": "Canada",
-      "location": "Vancouver, Canada",
-      "remote_type": "onsite",
-      "url": "https://go.vansh.nyc/25w?utm_source=github-vansh-ouckah",
-      "source": "derec4_newgrad",
-      "source_url": "https://github.com/DereC4/internships-and-newgrad",
-      "posted_at": "2026-12-19",
-      "age": "0d",
-      "collected_at": "2026-12-19T02:07:10Z",
-      "tags": [
-        "software",
-        "programming",
-        "global-tech-roles"
-      ]
-    },
-    {
       "id": "ac18a259c49d61ae",
       "company": "Amazon",
       "title": "Junior Software Development Engineer Intern, Junior Developer Program",
@@ -4672,17 +4695,17 @@
       ]
     },
     {
-      "id": "830f21a79c6e2da7",
+      "id": "689dd481885c7745",
       "company": "Amazon",
       "title": "Junior Software Development Engineer Intern, Junior Developer Program",
       "level": "internship",
       "category": "faang",
-      "region": "unknown",
+      "region": "north_america",
       "role_type": "software_engineer",
-      "country": "Unknown",
-      "location": "Portland, OR",
+      "country": "Canada",
+      "location": "Vancouver, Canada",
       "remote_type": "onsite",
-      "url": "https://go.vansh.nyc/25y?utm_source=github-vansh-ouckah",
+      "url": "https://go.vansh.nyc/25w?utm_source=github-vansh-ouckah",
       "source": "derec4_newgrad",
       "source_url": "https://github.com/DereC4/internships-and-newgrad",
       "posted_at": "2026-12-19",
@@ -4695,17 +4718,17 @@
       ]
     },
     {
-      "id": "2e76bff0a3ce61ef",
+      "id": "830f21a79c6e2da7",
       "company": "Amazon",
       "title": "Junior Software Development Engineer Intern, Junior Developer Program",
       "level": "internship",
       "category": "faang",
-      "region": "north_america",
+      "region": "unknown",
       "role_type": "software_engineer",
-      "country": "United States",
-      "location": "Austin, TX",
+      "country": "Unknown",
+      "location": "Portland, OR",
       "remote_type": "onsite",
-      "url": "https://go.vansh.nyc/25D?utm_source=github-vansh-ouckah",
+      "url": "https://go.vansh.nyc/25y?utm_source=github-vansh-ouckah",
       "source": "derec4_newgrad",
       "source_url": "https://github.com/DereC4/internships-and-newgrad",
       "posted_at": "2026-12-19",
@@ -4764,6 +4787,29 @@
       ]
     },
     {
+      "id": "2e76bff0a3ce61ef",
+      "company": "Amazon",
+      "title": "Junior Software Development Engineer Intern, Junior Developer Program",
+      "level": "internship",
+      "category": "faang",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "country": "United States",
+      "location": "Austin, TX",
+      "remote_type": "onsite",
+      "url": "https://go.vansh.nyc/25D?utm_source=github-vansh-ouckah",
+      "source": "derec4_newgrad",
+      "source_url": "https://github.com/DereC4/internships-and-newgrad",
+      "posted_at": "2026-12-19",
+      "age": "0d",
+      "collected_at": "2026-12-19T02:07:10Z",
+      "tags": [
+        "software",
+        "programming",
+        "global-tech-roles"
+      ]
+    },
+    {
       "id": "62e9a69037b3d8f2",
       "company": "Amazon",
       "title": "Software Development Engineer New Grad - Product Knowledge Store",
@@ -4780,6 +4826,29 @@
       "posted_at": "2026-12-19",
       "age": "0d",
       "collected_at": "2026-12-19T02:07:10Z",
+      "tags": [
+        "software",
+        "programming",
+        "global-tech-roles"
+      ]
+    },
+    {
+      "id": "18b74607727fb9e4",
+      "company": "Tesla",
+      "title": "Data Engineer Intern - Fleet Data, Self-Driving",
+      "level": "internship",
+      "category": "more_global_tech",
+      "region": "north_america",
+      "role_type": "machine_learning",
+      "country": "Unknown",
+      "location": "Palo Alto, CA",
+      "remote_type": "onsite",
+      "url": "https://www.tesla.com/careers/search/job/293527?utm_source=Simplify&ref=Simplify",
+      "source": "simplify_internships",
+      "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
+      "posted_at": "2026-12-19",
+      "age": "0d",
+      "collected_at": "2026-12-19T14:07:36Z",
       "tags": [
         "software",
         "programming",
@@ -9709,6 +9778,29 @@
       ]
     },
     {
+      "id": "3153edfa99181209",
+      "company": "Amazon",
+      "title": "Software Development Engineer II, Timehub Experience",
+      "level": "mid_level",
+      "category": "faang",
+      "region": "apac",
+      "role_type": "software_engineer",
+      "country": "India",
+      "location": "Hyderabad, Telangana, IND",
+      "remote_type": "onsite",
+      "url": "https://www.amazon.jobs/en/jobs/10627464/software-development-engineer-ii-timehub-experience",
+      "source": "amazon",
+      "source_url": "https://www.amazon.jobs/",
+      "posted_at": "2026-12-13",
+      "age": "0d",
+      "collected_at": "2026-12-13T17:35:11Z",
+      "tags": [
+        "software",
+        "programming",
+        "global-tech-roles"
+      ]
+    },
+    {
       "id": "346644eb003a95e8",
       "company": "Oracle",
       "title": "Application Software Engineer New Grad Intern",
@@ -9748,29 +9840,6 @@
       "posted_at": "2026-12-14",
       "age": "1d",
       "collected_at": "2026-12-14T07:49:51Z",
-      "tags": [
-        "software",
-        "programming",
-        "global-tech-roles"
-      ]
-    },
-    {
-      "id": "3153edfa99181209",
-      "company": "Amazon",
-      "title": "Software Development Engineer II, Timehub Experience",
-      "level": "mid_level",
-      "category": "faang",
-      "region": "apac",
-      "role_type": "software_engineer",
-      "country": "India",
-      "location": "Hyderabad, Telangana, IND",
-      "remote_type": "onsite",
-      "url": "https://www.amazon.jobs/en/jobs/10627464/software-development-engineer-ii-timehub-experience",
-      "source": "amazon",
-      "source_url": "https://www.amazon.jobs/",
-      "posted_at": "2026-12-13",
-      "age": "0d",
-      "collected_at": "2026-12-13T17:35:11Z",
       "tags": [
         "software",
         "programming",
@@ -11365,29 +11434,6 @@
       ]
     },
     {
-      "id": "9b99ab03f3eb544a",
-      "company": "Microsoft",
-      "title": "Software Engineer Intern - CoreAI",
-      "level": "internship",
-      "category": "microsoft_group",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "country": "United States",
-      "location": "SF Redmond, WA NYC",
-      "remote_type": "onsite",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913?utm_source=Simplify&ref=Simplify",
-      "source": "simplify_internships",
-      "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
-      "posted_at": "2026-12-07",
-      "age": "0d",
-      "collected_at": "2026-12-07T21:50:43Z",
-      "tags": [
-        "software",
-        "programming",
-        "global-tech-roles"
-      ]
-    },
-    {
       "id": "d8495928fac1523d",
       "company": "Pinterest",
       "title": "Software Engineer Intern",
@@ -11427,29 +11473,6 @@
       "posted_at": "2026-12-09",
       "age": "1d",
       "collected_at": "2026-12-09T05:41:27Z",
-      "tags": [
-        "software",
-        "programming",
-        "global-tech-roles"
-      ]
-    },
-    {
-      "id": "92c98541478c2a5d",
-      "company": "Pinterest",
-      "title": "Software Engineer Intern, AI Enablement",
-      "level": "internship",
-      "category": "more_global_tech",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "country": "United States",
-      "location": "San Francisco, CA, Seattle, WA",
-      "remote_type": "onsite",
-      "url": "https://go.vansh.nyc/1U7?utm_source=github-vansh-ouckah",
-      "source": "derec4_newgrad",
-      "source_url": "https://github.com/DereC4/internships-and-newgrad",
-      "posted_at": "2026-12-07",
-      "age": "0d",
-      "collected_at": "2026-12-07T21:50:43Z",
       "tags": [
         "software",
         "programming",
@@ -12101,6 +12124,52 @@
       ]
     },
     {
+      "id": "9b99ab03f3eb544a",
+      "company": "Microsoft",
+      "title": "Software Engineer Intern - CoreAI",
+      "level": "internship",
+      "category": "microsoft_group",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "country": "United States",
+      "location": "SF Redmond, WA NYC",
+      "remote_type": "onsite",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913?utm_source=Simplify&ref=Simplify",
+      "source": "simplify_internships",
+      "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
+      "posted_at": "2026-12-07",
+      "age": "0d",
+      "collected_at": "2026-12-07T21:50:43Z",
+      "tags": [
+        "software",
+        "programming",
+        "global-tech-roles"
+      ]
+    },
+    {
+      "id": "92c98541478c2a5d",
+      "company": "Pinterest",
+      "title": "Software Engineer Intern, AI Enablement",
+      "level": "internship",
+      "category": "more_global_tech",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "country": "United States",
+      "location": "San Francisco, CA, Seattle, WA",
+      "remote_type": "onsite",
+      "url": "https://go.vansh.nyc/1U7?utm_source=github-vansh-ouckah",
+      "source": "derec4_newgrad",
+      "source_url": "https://github.com/DereC4/internships-and-newgrad",
+      "posted_at": "2026-12-07",
+      "age": "0d",
+      "collected_at": "2026-12-07T21:50:43Z",
+      "tags": [
+        "software",
+        "programming",
+        "global-tech-roles"
+      ]
+    },
+    {
       "id": "1ee16a3f6e5a39f4",
       "company": "Amazon",
       "title": "Software Development Engineer Intern - 2027, Shanghai",
@@ -12469,7 +12538,7 @@
       ]
     },
     {
-      "id": "831bff04fc486fbc",
+      "id": "a6c202484c236802",
       "company": "Amazon",
       "title": "Software Engineer Intern",
       "level": "internship",
@@ -12479,7 +12548,7 @@
       "country": "United States",
       "location": "San Francisco, CA",
       "remote_type": "onsite",
-      "url": "https://go.vansh.nyc/1T1?utm_source=github-vansh-ouckah",
+      "url": "https://go.vansh.nyc/1T3?utm_source=github-vansh-ouckah",
       "source": "derec4_newgrad",
       "source_url": "https://github.com/DereC4/internships-and-newgrad",
       "posted_at": "2026-12-05",
@@ -12492,7 +12561,7 @@
       ]
     },
     {
-      "id": "a6c202484c236802",
+      "id": "831bff04fc486fbc",
       "company": "Amazon",
       "title": "Software Engineer Intern",
       "level": "internship",
@@ -12502,7 +12571,7 @@
       "country": "United States",
       "location": "San Francisco, CA",
       "remote_type": "onsite",
-      "url": "https://go.vansh.nyc/1T3?utm_source=github-vansh-ouckah",
+      "url": "https://go.vansh.nyc/1T1?utm_source=github-vansh-ouckah",
       "source": "derec4_newgrad",
       "source_url": "https://github.com/DereC4/internships-and-newgrad",
       "posted_at": "2026-12-05",
@@ -13872,29 +13941,6 @@
       ]
     },
     {
-      "id": "c3a0aa95133d10ea",
-      "company": "Cisco",
-      "title": "Data Engineer I Intern",
-      "level": "internship",
-      "category": "big_tech",
-      "region": "unknown",
-      "role_type": "machine_learning",
-      "country": "Unknown",
-      "location": "Research Triangle Park, NC",
-      "remote_type": "onsite",
-      "url": "https://go.vansh.nyc/1Mm?utm_source=github-vansh-ouckah",
-      "source": "derec4_newgrad",
-      "source_url": "https://github.com/DereC4/internships-and-newgrad",
-      "posted_at": "2026-11-30",
-      "age": "0d",
-      "collected_at": "2026-11-30T22:30:06Z",
-      "tags": [
-        "software",
-        "programming",
-        "global-tech-roles"
-      ]
-    },
-    {
       "id": "b436a3b9999d4716",
       "company": "NVIDIA",
       "title": "Deep Learning Software Engineer Intern",
@@ -14371,6 +14417,29 @@
       "posted_at": "2026-12-01",
       "age": "26d",
       "collected_at": "2026-12-27T19:43:58Z",
+      "tags": [
+        "software",
+        "programming",
+        "global-tech-roles"
+      ]
+    },
+    {
+      "id": "c3a0aa95133d10ea",
+      "company": "Cisco",
+      "title": "Data Engineer I Intern",
+      "level": "internship",
+      "category": "big_tech",
+      "region": "unknown",
+      "role_type": "machine_learning",
+      "country": "Unknown",
+      "location": "Research Triangle Park, NC",
+      "remote_type": "onsite",
+      "url": "https://go.vansh.nyc/1Mm?utm_source=github-vansh-ouckah",
+      "source": "derec4_newgrad",
+      "source_url": "https://github.com/DereC4/internships-and-newgrad",
+      "posted_at": "2026-11-30",
+      "age": "0d",
+      "collected_at": "2026-11-30T22:30:06Z",
       "tags": [
         "software",
         "programming",
@@ -15505,52 +15574,6 @@
       ]
     },
     {
-      "id": "eaedadef602f0b5e",
-      "company": "Stripe",
-      "title": "Master's Machine Learning Engineer, Intern",
-      "level": "internship",
-      "category": "fintech",
-      "region": "north_america",
-      "role_type": "machine_learning",
-      "country": "Canada",
-      "location": "Toronto",
-      "remote_type": "onsite",
-      "url": "https://stripe.com/jobs/search?gh_jid=8333122&utm_source=zapply",
-      "source": "zapplyjobs_canada",
-      "source_url": "https://github.com/zapplyjobs/Canada-Jobs-2027",
-      "posted_at": "2026-12-14",
-      "age": "1mo",
-      "collected_at": "2026-12-14T07:49:51Z",
-      "tags": [
-        "software",
-        "programming",
-        "global-tech-roles"
-      ]
-    },
-    {
-      "id": "5bb837f3aa42df4e",
-      "company": "Stripe",
-      "title": "PhD Machine Learning Engineer, Intern",
-      "level": "internship",
-      "category": "fintech",
-      "region": "north_america",
-      "role_type": "machine_learning",
-      "country": "Canada",
-      "location": "Toronto",
-      "remote_type": "onsite",
-      "url": "https://stripe.com/jobs/search?gh_jid=8328664&utm_source=zapply",
-      "source": "zapplyjobs_canada",
-      "source_url": "https://github.com/zapplyjobs/Canada-Jobs-2027",
-      "posted_at": "2026-12-14",
-      "age": "1mo",
-      "collected_at": "2026-12-14T07:49:51Z",
-      "tags": [
-        "software",
-        "programming",
-        "global-tech-roles"
-      ]
-    },
-    {
       "id": "4b1866cbcb3ce7c3",
       "company": "Visa",
       "title": "Software Engineer Intern",
@@ -15942,7 +15965,7 @@
       ]
     },
     {
-      "id": "e479daa67c4cf145",
+      "id": "8151b2bf5a6aaff9",
       "company": "ByteDance",
       "title": "Site Reliability Engineer Intern, Data Infra",
       "level": "internship",
@@ -15952,7 +15975,7 @@
       "country": "United States",
       "location": "Seattle, WA",
       "remote_type": "onsite",
-      "url": "https://go.vansh.nyc/14p?utm_source=github-vansh-ouckah",
+      "url": "https://go.vansh.nyc/145?utm_source=github-vansh-ouckah",
       "source": "derec4_newgrad",
       "source_url": "https://github.com/DereC4/internships-and-newgrad",
       "posted_at": "2026-11-01",
@@ -15965,7 +15988,7 @@
       ]
     },
     {
-      "id": "8151b2bf5a6aaff9",
+      "id": "e479daa67c4cf145",
       "company": "ByteDance",
       "title": "Site Reliability Engineer Intern, Data Infra",
       "level": "internship",
@@ -15975,7 +15998,7 @@
       "country": "United States",
       "location": "Seattle, WA",
       "remote_type": "onsite",
-      "url": "https://go.vansh.nyc/145?utm_source=github-vansh-ouckah",
+      "url": "https://go.vansh.nyc/14p?utm_source=github-vansh-ouckah",
       "source": "derec4_newgrad",
       "source_url": "https://github.com/DereC4/internships-and-newgrad",
       "posted_at": "2026-11-01",
@@ -17529,17 +17552,17 @@
       ]
     },
     {
-      "id": "349e4cda8b3229a5",
+      "id": "d6304c1610ac24ce",
       "company": "Amazon",
       "title": "Software Development Engineer",
       "level": "unknown",
       "category": "faang",
       "region": "north_america",
       "role_type": "software_engineer",
-      "country": "United States",
-      "location": "New York, New York, USA",
+      "country": "Canada",
+      "location": "Vancouver, British Columbia, CAN",
       "remote_type": "onsite",
-      "url": "https://www.amazon.jobs/en/jobs/10614341/software-development-engineer",
+      "url": "https://www.amazon.jobs/en/jobs/10614210/software-development-engineer",
       "source": "amazon",
       "source_url": "https://www.amazon.jobs/",
       "posted_at": "2026-11-25",
@@ -17552,17 +17575,17 @@
       ]
     },
     {
-      "id": "d6304c1610ac24ce",
+      "id": "349e4cda8b3229a5",
       "company": "Amazon",
       "title": "Software Development Engineer",
       "level": "unknown",
       "category": "faang",
       "region": "north_america",
       "role_type": "software_engineer",
-      "country": "Canada",
-      "location": "Vancouver, British Columbia, CAN",
+      "country": "United States",
+      "location": "New York, New York, USA",
       "remote_type": "onsite",
-      "url": "https://www.amazon.jobs/en/jobs/10614210/software-development-engineer",
+      "url": "https://www.amazon.jobs/en/jobs/10614341/software-development-engineer",
       "source": "amazon",
       "source_url": "https://www.amazon.jobs/",
       "posted_at": "2026-11-25",
@@ -18051,6 +18074,29 @@
       "posted_at": "2026-11-24",
       "age": "1d",
       "collected_at": "2026-11-25T02:24:24Z",
+      "tags": [
+        "software",
+        "programming",
+        "global-tech-roles"
+      ]
+    },
+    {
+      "id": "3167183a27285ce8",
+      "company": "Amazon.com",
+      "title": "Data Engineer I, Workplace Health and Safety (WHS)",
+      "level": "entry_level",
+      "category": "faang",
+      "region": "unknown",
+      "role_type": "machine_learning",
+      "country": "United States",
+      "location": "Nashville, TN, US",
+      "remote_type": "onsite",
+      "url": "https://www.indeed.com/viewjob?jk=9286ec14e83b661d",
+      "source": "ambicuity",
+      "source_url": "https://github.com/ambicuity/New-Grad-Jobs",
+      "posted_at": "2026-11-24",
+      "age": "35d",
+      "collected_at": "2026-12-29T17:58:07Z",
       "tags": [
         "software",
         "programming",
@@ -18966,29 +19012,6 @@
       "location": "Bengaluru, Karnataka, IND",
       "remote_type": "onsite",
       "url": "https://www.amazon.jobs/en/jobs/10608163/software-development-engineer-ii-account-compliance-tech",
-      "source": "amazon",
-      "source_url": "https://www.amazon.jobs/",
-      "posted_at": "2026-11-18",
-      "age": "0d",
-      "collected_at": "2026-11-18T21:54:52Z",
-      "tags": [
-        "software",
-        "programming",
-        "global-tech-roles"
-      ]
-    },
-    {
-      "id": "741d5b5c5eb04fa4",
-      "company": "Amazon",
-      "title": "Software Development Engineer II, Amazon Fuse",
-      "level": "mid_level",
-      "category": "faang",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "country": "United States",
-      "location": "Seattle, Washington, USA",
-      "remote_type": "onsite",
-      "url": "https://www.amazon.jobs/en/jobs/10608631/software-development-engineer-ii-amazon-fuse",
       "source": "amazon",
       "source_url": "https://www.amazon.jobs/",
       "posted_at": "2026-11-18",
@@ -20013,7 +20036,7 @@
       ]
     },
     {
-      "id": "683740019e6baa00",
+      "id": "579e78196fce1212",
       "company": "Amazon",
       "title": "Software Development Engineer, EC2 UltraServer Delivery Team",
       "level": "unknown",
@@ -20023,7 +20046,7 @@
       "country": "United States",
       "location": "Seattle, Washington, USA",
       "remote_type": "onsite",
-      "url": "https://www.amazon.jobs/en/jobs/10602901/software-development-engineer-ec2-ultraserver-delivery-team",
+      "url": "https://www.amazon.jobs/en/jobs/10602907/software-development-engineer-ec2-ultraserver-delivery-team",
       "source": "amazon",
       "source_url": "https://www.amazon.jobs/",
       "posted_at": "2026-11-12",
@@ -20036,7 +20059,7 @@
       ]
     },
     {
-      "id": "579e78196fce1212",
+      "id": "683740019e6baa00",
       "company": "Amazon",
       "title": "Software Development Engineer, EC2 UltraServer Delivery Team",
       "level": "unknown",
@@ -20046,7 +20069,7 @@
       "country": "United States",
       "location": "Seattle, Washington, USA",
       "remote_type": "onsite",
-      "url": "https://www.amazon.jobs/en/jobs/10602907/software-development-engineer-ec2-ultraserver-delivery-team",
+      "url": "https://www.amazon.jobs/en/jobs/10602901/software-development-engineer-ec2-ultraserver-delivery-team",
       "source": "amazon",
       "source_url": "https://www.amazon.jobs/",
       "posted_at": "2026-11-12",
@@ -21416,7 +21439,7 @@
       ]
     },
     {
-      "id": "cff385cda9d8ee4c",
+      "id": "b7bc4500afa0c80e",
       "company": "Amazon",
       "title": "Software Development Engineer II, Alexa Connectivity Devices",
       "level": "mid_level",
@@ -21426,7 +21449,7 @@
       "country": "India",
       "location": "Bengaluru, Karnataka, IND",
       "remote_type": "onsite",
-      "url": "https://www.amazon.jobs/en/jobs/10596460/software-development-engineer-ii-alexa-connectivity-devices",
+      "url": "https://www.amazon.jobs/en/jobs/10596464/software-development-engineer-ii-alexa-connectivity-devices",
       "source": "amazon",
       "source_url": "https://www.amazon.jobs/",
       "posted_at": "2026-11-04",
@@ -21439,7 +21462,7 @@
       ]
     },
     {
-      "id": "b7bc4500afa0c80e",
+      "id": "cff385cda9d8ee4c",
       "company": "Amazon",
       "title": "Software Development Engineer II, Alexa Connectivity Devices",
       "level": "mid_level",
@@ -21449,7 +21472,7 @@
       "country": "India",
       "location": "Bengaluru, Karnataka, IND",
       "remote_type": "onsite",
-      "url": "https://www.amazon.jobs/en/jobs/10596464/software-development-engineer-ii-alexa-connectivity-devices",
+      "url": "https://www.amazon.jobs/en/jobs/10596460/software-development-engineer-ii-alexa-connectivity-devices",
       "source": "amazon",
       "source_url": "https://www.amazon.jobs/",
       "posted_at": "2026-11-04",
@@ -23624,6 +23647,29 @@
       ]
     },
     {
+      "id": "41f86f26818da5cb",
+      "company": "Amazon",
+      "title": "Software Development Engineer - Security Automation, AWS Security Epoxy",
+      "level": "unknown",
+      "category": "faang",
+      "region": "north_america",
+      "role_type": "security",
+      "country": "United States",
+      "location": "Arlington, Virginia, USA",
+      "remote_type": "onsite",
+      "url": "https://www.amazon.jobs/en/jobs/10588650/software-development-engineer-security-automation-aws-security-epoxy",
+      "source": "amazon",
+      "source_url": "https://www.amazon.jobs/",
+      "posted_at": "2026-10-26",
+      "age": "64d",
+      "collected_at": "2026-12-29T17:58:07Z",
+      "tags": [
+        "software",
+        "programming",
+        "global-tech-roles"
+      ]
+    },
+    {
       "id": "7d0c1631535613b1",
       "company": "Amazon",
       "title": "Software Development Engineer II, Amazon Manufacturing Services (AMS)",
@@ -23663,29 +23709,6 @@
       "posted_at": "2026-10-26",
       "age": "57d",
       "collected_at": "2026-12-22T21:56:16Z",
-      "tags": [
-        "software",
-        "programming",
-        "global-tech-roles"
-      ]
-    },
-    {
-      "id": "2225bac4b2d0f284",
-      "company": "Amazon",
-      "title": "Software Development Engineer, Ads Campaign Management",
-      "level": "unknown",
-      "category": "faang",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "country": "United States",
-      "location": "New York, New York, USA",
-      "remote_type": "onsite",
-      "url": "https://www.amazon.jobs/en/jobs/10588994/software-development-engineer-ads-campaign-management",
-      "source": "amazon",
-      "source_url": "https://www.amazon.jobs/",
-      "posted_at": "2026-10-26",
-      "age": "0d",
-      "collected_at": "2026-10-26T19:17:21Z",
       "tags": [
         "software",
         "programming",
@@ -27143,29 +27166,6 @@
       ]
     },
     {
-      "id": "f56d2fb048ad8a5e",
-      "company": "Amazon",
-      "title": "Software Development Engineer Intern",
-      "level": "internship",
-      "category": "faang",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "country": "Canada",
-      "location": "Vancouver, Canada",
-      "remote_type": "onsite",
-      "url": "https://go.vansh.nyc/IN?utm_source=github-vansh-ouckah",
-      "source": "derec4_newgrad",
-      "source_url": "https://github.com/DereC4/internships-and-newgrad",
-      "posted_at": "2026-12-17",
-      "age": "2mo",
-      "collected_at": "2026-12-17T21:11:08Z",
-      "tags": [
-        "software",
-        "programming",
-        "global-tech-roles"
-      ]
-    },
-    {
       "id": "32e8a3e560a4da95",
       "company": "Amazon",
       "title": "Software Development Engineer Intern",
@@ -27182,6 +27182,29 @@
       "posted_at": "2026-10-26",
       "age": "1mo",
       "collected_at": "2026-10-26T19:17:21Z",
+      "tags": [
+        "software",
+        "programming",
+        "global-tech-roles"
+      ]
+    },
+    {
+      "id": "f56d2fb048ad8a5e",
+      "company": "Amazon",
+      "title": "Software Development Engineer Intern",
+      "level": "internship",
+      "category": "faang",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "country": "Canada",
+      "location": "Vancouver, Canada",
+      "remote_type": "onsite",
+      "url": "https://go.vansh.nyc/IN?utm_source=github-vansh-ouckah",
+      "source": "derec4_newgrad",
+      "source_url": "https://github.com/DereC4/internships-and-newgrad",
+      "posted_at": "2026-12-17",
+      "age": "2mo",
+      "collected_at": "2026-12-17T21:11:08Z",
       "tags": [
         "software",
         "programming",
@@ -27373,6 +27396,29 @@
       ]
     },
     {
+      "id": "4b3c7070738854d7",
+      "company": "Lyft",
+      "title": "Software Engineer Intern, Backend",
+      "level": "internship",
+      "category": "ride_delivery",
+      "region": "north_america",
+      "role_type": "backend",
+      "country": "Canada",
+      "location": "Toronto, Canada",
+      "remote_type": "onsite",
+      "url": "https://go.vansh.nyc/Qp?utm_source=github-vansh-ouckah",
+      "source": "derec4_newgrad",
+      "source_url": "https://github.com/DereC4/internships-and-newgrad",
+      "posted_at": "2026-10-26",
+      "age": "1mo",
+      "collected_at": "2026-10-26T19:17:21Z",
+      "tags": [
+        "software",
+        "programming",
+        "global-tech-roles"
+      ]
+    },
+    {
       "id": "662e79542446b8bd",
       "company": "Lyft",
       "title": "Software Engineer Intern, Backend",
@@ -27407,29 +27453,6 @@
       "location": "San Francisco, CA",
       "remote_type": "onsite",
       "url": "https://go.vansh.nyc/Qm?utm_source=github-vansh-ouckah",
-      "source": "derec4_newgrad",
-      "source_url": "https://github.com/DereC4/internships-and-newgrad",
-      "posted_at": "2026-10-26",
-      "age": "1mo",
-      "collected_at": "2026-10-26T19:17:21Z",
-      "tags": [
-        "software",
-        "programming",
-        "global-tech-roles"
-      ]
-    },
-    {
-      "id": "4b3c7070738854d7",
-      "company": "Lyft",
-      "title": "Software Engineer Intern, Backend",
-      "level": "internship",
-      "category": "ride_delivery",
-      "region": "north_america",
-      "role_type": "backend",
-      "country": "Canada",
-      "location": "Toronto, Canada",
-      "remote_type": "onsite",
-      "url": "https://go.vansh.nyc/Qp?utm_source=github-vansh-ouckah",
       "source": "derec4_newgrad",
       "source_url": "https://github.com/DereC4/internships-and-newgrad",
       "posted_at": "2026-10-26",
@@ -30363,7 +30386,7 @@
       ]
     },
     {
-      "id": "8904267248e68d34",
+      "id": "b0ff05b740f90e89",
       "company": "ByteDance",
       "title": "Software Engineer Intern, Distributed NoSQL Database Systems",
       "level": "internship",
@@ -30371,9 +30394,9 @@
       "region": "north_america",
       "role_type": "software_engineer",
       "country": "United States",
-      "location": "San Jose, CA",
+      "location": "Seattle, WA",
       "remote_type": "onsite",
-      "url": "https://go.vansh.nyc/5X?utm_source=github-vansh-ouckah",
+      "url": "https://go.vansh.nyc/5W?utm_source=github-vansh-ouckah",
       "source": "derec4_newgrad",
       "source_url": "https://github.com/DereC4/internships-and-newgrad",
       "posted_at": "2026-10-25",
@@ -30386,7 +30409,7 @@
       ]
     },
     {
-      "id": "b0ff05b740f90e89",
+      "id": "8904267248e68d34",
       "company": "ByteDance",
       "title": "Software Engineer Intern, Distributed NoSQL Database Systems",
       "level": "internship",
@@ -30394,9 +30417,9 @@
       "region": "north_america",
       "role_type": "software_engineer",
       "country": "United States",
-      "location": "Seattle, WA",
+      "location": "San Jose, CA",
       "remote_type": "onsite",
-      "url": "https://go.vansh.nyc/5W?utm_source=github-vansh-ouckah",
+      "url": "https://go.vansh.nyc/5X?utm_source=github-vansh-ouckah",
       "source": "derec4_newgrad",
       "source_url": "https://github.com/DereC4/internships-and-newgrad",
       "posted_at": "2026-10-25",
@@ -32295,29 +32318,6 @@
       ]
     },
     {
-      "id": "0f1249eea8abab23",
-      "company": "Palantir Technologies",
-      "title": "Software Engineer Intern",
-      "level": "internship",
-      "category": "product_saas",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "country": "United States",
-      "location": "Denver, CO",
-      "remote_type": "onsite",
-      "url": "https://go.vansh.nyc/4m?utm_source=github-vansh-ouckah",
-      "source": "derec4_newgrad",
-      "source_url": "https://github.com/DereC4/internships-and-newgrad",
-      "posted_at": "2026-10-25",
-      "age": "3mo",
-      "collected_at": "2026-10-25T11:24:36Z",
-      "tags": [
-        "software",
-        "programming",
-        "global-tech-roles"
-      ]
-    },
-    {
       "id": "30b8bbff7fc42cbc",
       "company": "Palantir Technologies",
       "title": "Software Engineer Intern",
@@ -32364,6 +32364,29 @@
       ]
     },
     {
+      "id": "0f1249eea8abab23",
+      "company": "Palantir Technologies",
+      "title": "Software Engineer Intern",
+      "level": "internship",
+      "category": "product_saas",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "country": "United States",
+      "location": "Denver, CO",
+      "remote_type": "onsite",
+      "url": "https://go.vansh.nyc/4m?utm_source=github-vansh-ouckah",
+      "source": "derec4_newgrad",
+      "source_url": "https://github.com/DereC4/internships-and-newgrad",
+      "posted_at": "2026-10-25",
+      "age": "3mo",
+      "collected_at": "2026-10-25T11:24:36Z",
+      "tags": [
+        "software",
+        "programming",
+        "global-tech-roles"
+      ]
+    },
+    {
       "id": "c8b265d79d057137",
       "company": "Palantir Technologies",
       "title": "Software Engineer Intern, Defense Tech",
@@ -32387,17 +32410,17 @@
       ]
     },
     {
-      "id": "50498e44da42bd16",
+      "id": "28fbd01d7b610910",
       "company": "Palantir Technologies",
       "title": "Software Engineer Intern, Defense Tech",
       "level": "internship",
       "category": "product_saas",
       "region": "north_america",
       "role_type": "software_engineer",
-      "country": "Unknown",
-      "location": "Palo Alto, CA",
+      "country": "United States",
+      "location": "Washington, D.C.",
       "remote_type": "onsite",
-      "url": "https://go.vansh.nyc/4o?utm_source=github-vansh-ouckah",
+      "url": "https://go.vansh.nyc/4n?utm_source=github-vansh-ouckah",
       "source": "derec4_newgrad",
       "source_url": "https://github.com/DereC4/internships-and-newgrad",
       "posted_at": "2026-10-25",
@@ -32410,17 +32433,17 @@
       ]
     },
     {
-      "id": "28fbd01d7b610910",
+      "id": "50498e44da42bd16",
       "company": "Palantir Technologies",
       "title": "Software Engineer Intern, Defense Tech",
       "level": "internship",
       "category": "product_saas",
       "region": "north_america",
       "role_type": "software_engineer",
-      "country": "United States",
-      "location": "Washington, D.C.",
+      "country": "Unknown",
+      "location": "Palo Alto, CA",
       "remote_type": "onsite",
-      "url": "https://go.vansh.nyc/4n?utm_source=github-vansh-ouckah",
+      "url": "https://go.vansh.nyc/4o?utm_source=github-vansh-ouckah",
       "source": "derec4_newgrad",
       "source_url": "https://github.com/DereC4/internships-and-newgrad",
       "posted_at": "2026-10-25",
@@ -33560,6 +33583,29 @@
       ]
     },
     {
+      "id": "d1341c3f49bf0fde",
+      "company": "Palantir",
+      "title": "Software Engineer New Grad",
+      "level": "new_grad",
+      "category": "product_saas",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "country": "United States",
+      "location": "NYC",
+      "remote_type": "onsite",
+      "url": "https://jobs.lever.co/palantir/94984771-0704-446c-88c6-91ce748f6d92/apply?utm_source=Simplify&ref=Simplify",
+      "source": "simplify_newgrad",
+      "source_url": "https://github.com/SimplifyJobs/New-Grad-Positions",
+      "posted_at": "2026-12-29",
+      "age": "6mo",
+      "collected_at": "2026-12-29T17:58:07Z",
+      "tags": [
+        "software",
+        "programming",
+        "global-tech-roles"
+      ]
+    },
+    {
       "id": "42a29ac7dc47c068",
       "company": "Palantir",
       "title": "Software Engineer New Grad - Defense",
@@ -33928,29 +33974,6 @@
       ]
     },
     {
-      "id": "7d85eac446a35b16",
-      "company": "Amazon",
-      "title": "Software Development Engineer, AWS",
-      "level": "unknown",
-      "category": "faang",
-      "region": "north_america",
-      "role_type": "software_engineer",
-      "country": "United States",
-      "location": "Seattle, Washington, USA",
-      "remote_type": "onsite",
-      "url": "https://www.amazon.jobs/en/jobs/10442986/software-development-engineer-aws",
-      "source": "amazon",
-      "source_url": "https://www.amazon.jobs/",
-      "posted_at": "2026-06-08",
-      "age": "94d",
-      "collected_at": "2026-09-05T17:24:04Z",
-      "tags": [
-        "software",
-        "programming",
-        "global-tech-roles"
-      ]
-    },
-    {
       "id": "d28953f0732c16ea",
       "company": "Amazon",
       "title": "Software Development Engineer, AWS IAM Distributed Database System",
@@ -33967,6 +33990,29 @@
       "posted_at": "2026-06-05",
       "age": "166d",
       "collected_at": "2026-11-18T21:54:52Z",
+      "tags": [
+        "software",
+        "programming",
+        "global-tech-roles"
+      ]
+    },
+    {
+      "id": "5ad25fdec237842a",
+      "company": "Amazon",
+      "title": "Software Development Engineer, AWS IAM Distributed Database System",
+      "level": "unknown",
+      "category": "faang",
+      "region": "north_america",
+      "role_type": "software_engineer",
+      "country": "United States",
+      "location": "Seattle, Washington, USA",
+      "remote_type": "onsite",
+      "url": "https://www.amazon.jobs/en/jobs/10441311/software-development-engineer-aws-iam-distributed-database-system",
+      "source": "amazon",
+      "source_url": "https://www.amazon.jobs/",
+      "posted_at": "2026-06-05",
+      "age": "207d",
+      "collected_at": "2026-12-29T17:58:07Z",
       "tags": [
         "software",
         "programming",
