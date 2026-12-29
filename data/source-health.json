@@ -6,7 +6,7 @@
       "failing_since": "2026-12-25T10:27:06Z"
     }
   },
-  "generated_at": "2026-12-29T18:00:55Z",
+  "generated_at": "2026-12-29T23:36:45Z",
   "public": {
     "https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/accenturecareers/jobs": {
       "carried_rows": 2,
@@ -28,11 +28,6 @@
       "error": "HTTP Error 429: Too Many Requests",
       "failing_since": "2026-12-25T17:46:03Z"
     },
-    "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/cisco_careers/jobs": {
-      "carried_rows": 22,
-      "error": "HTTP Error 429: Too Many Requests",
-      "failing_since": "2026-12-29T09:32:57Z"
-    },
     "https://crowdstrike.wd5.myworkdayjobs.com/wday/cxs/crowdstrike/CrowdStrikeCareers/jobs": {
       "carried_rows": 0,
       "error": "HTTP Error 429: Too Many Requests",
@@ -43,28 +38,13 @@
       "error": "HTTP Error 429: Too Many Requests",
       "failing_since": "2026-12-25T10:29:13Z"
     },
-    "https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/external/jobs": {
-      "carried_rows": 0,
-      "error": "HTTP Error 429: Too Many Requests",
-      "failing_since": "2026-12-29T01:54:20Z"
-    },
-    "https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/Campus/jobs": {
-      "carried_rows": 0,
-      "error": "HTTP Error 429: Too Many Requests",
-      "failing_since": "2026-12-29T09:32:57Z"
-    },
-    "https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs": {
-      "carried_rows": 9,
-      "error": "HTTP Error 429: Too Many Requests",
-      "failing_since": "2026-12-29T09:32:57Z"
-    },
     "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs": {
       "carried_rows": 0,
       "error": "HTTP Error 429: Too Many Requests",
       "failing_since": "2026-12-25T10:29:13Z"
     },
     "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs": {
-      "carried_rows": 37,
+      "carried_rows": 34,
       "error": "HTTP Error 429: Too Many Requests",
       "failing_since": "2026-12-29T18:00:55Z"
     },

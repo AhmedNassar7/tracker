@@ -4,12 +4,19 @@
     <title>tracker — Middle East &amp; Africa Jobs</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>Software engineering jobs in Middle East &amp; Africa tracker currently tracks.</description>
-    <lastBuildDate>Tue, 29 Dec 2026 18:06:44 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 23:41:33 GMT</lastBuildDate>
     <item>
       <title>Apple — CAD Software Developer Engineer</title>
       <link>https://jobs.apple.com/en-us/details/200687900/cad-software-developer-engineer</link>
       <guid isPermaLink="false">4ab0d096c5aad763</guid>
       <description>Israel · unknown · 0d</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Thndr — Senior DevOps/Infrastructure Engineer</title>
+      <link>https://jobs.ashbyhq.com/thndr/190780e9-489b-4a3b-9d1b-c5076aeabacc</link>
+      <guid isPermaLink="false">629ea182c6d21155</guid>
+      <description>Cairo Office · mid_level · 0d</description>
       <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -108,13 +115,6 @@
       <link>https://www.amazon.jobs/en/jobs/10609851/software-development-engineer-ec2</link>
       <guid isPermaLink="false">89bda3ab1fcf99fc</guid>
       <description>Cape Town, Western Cape, ZAF · unknown · 39d</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Thndr — Senior DevOps/Infrastructure Engineer</title>
-      <link>https://jobs.ashbyhq.com/thndr/4f9738fc-892b-466f-99db-ac8fcd95dc82</link>
-      <guid isPermaLink="false">6b8dfcb03b7c0119</guid>
-      <description>Cairo Office · mid_level · 39d</description>
       <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -349,10 +349,10 @@
       <pubDate>Thu, 09 Jul 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>PwC — ETIC, Java Full Stack developer - Senior Associate</title>
-      <link>https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo/ETIC--Java-Full-Stack-developer---Senior-Associate_781468WD</link>
-      <guid isPermaLink="false">3eda4f71e80f0e2c</guid>
-      <description>Cairo · mid_level · 2d</description>
+      <title>NVIDIA — Senior Software Engineer - Kubernetes AI Scheduler</title>
+      <link>https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Senior-Software-Engineer---Kubernetes-AI-Scheduler_JR2032514</link>
+      <guid isPermaLink="false">1fd9c1c11d42c8d4</guid>
+      <description>Israel, Tel Aviv · mid_level · 0d</description>
     </item>
   </channel>
 </rss>
