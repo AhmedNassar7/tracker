@@ -6,8 +6,13 @@
       "failing_since": "2026-12-25T10:27:06Z"
     }
   },
-  "generated_at": "2026-12-29T09:32:57Z",
+  "generated_at": "2026-12-29T18:00:55Z",
   "public": {
+    "https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/accenturecareers/jobs": {
+      "carried_rows": 2,
+      "error": "HTTP Error 429: Too Many Requests",
+      "failing_since": "2026-12-29T18:00:55Z"
+    },
     "https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs": {
       "carried_rows": 0,
       "error": "HTTP Error 429: Too Many Requests",
@@ -24,7 +29,7 @@
       "failing_since": "2026-12-25T17:46:03Z"
     },
     "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/cisco_careers/jobs": {
-      "carried_rows": 26,
+      "carried_rows": 22,
       "error": "HTTP Error 429: Too Many Requests",
       "failing_since": "2026-12-29T09:32:57Z"
     },
@@ -58,6 +63,11 @@
       "error": "HTTP Error 429: Too Many Requests",
       "failing_since": "2026-12-25T10:29:13Z"
     },
+    "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs": {
+      "carried_rows": 37,
+      "error": "HTTP Error 429: Too Many Requests",
+      "failing_since": "2026-12-29T18:00:55Z"
+    },
     "https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Campus_Careers/jobs": {
       "carried_rows": 0,
       "error": "HTTP Error 429: Too Many Requests",
@@ -89,7 +99,7 @@
       "failing_since": "2026-12-25T10:29:13Z"
     },
     "https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa_Talent_Portal/jobs": {
-      "carried_rows": 4,
+      "carried_rows": 0,
       "error": "HTTP Error 429: Too Many Requests",
       "failing_since": "2026-12-26T16:23:15Z"
     },
