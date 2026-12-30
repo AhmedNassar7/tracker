@@ -4,7 +4,7 @@
     <title>tracker — Middle East &amp; Africa Jobs</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>Software engineering jobs in Middle East &amp; Africa tracker currently tracks.</description>
-    <lastBuildDate>Wed, 30 Dec 2026 15:11:12 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:28:04 GMT</lastBuildDate>
     <item>
       <title>Axis — Frontend Developer</title>
       <link>https://careers.axisapp.com/jobs/8955584-frontend-developer</link>
@@ -91,13 +91,6 @@
     </item>
     <item>
       <title>Amazon — Software Development Engineer</title>
-      <link>https://www.amazon.jobs/en/jobs/10609864/software-development-engineer</link>
-      <guid isPermaLink="false">a8906b5e0a78c4af</guid>
-      <description>Cape Town, Western Cape, ZAF · unknown · 37d</description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Amazon — Software Development Engineer</title>
       <link>https://www.amazon.jobs/en/jobs/10609850/software-development-engineer</link>
       <guid isPermaLink="false">b7c690daded2f246</guid>
       <description>Cape Town, Western Cape, ZAF · unknown · 37d</description>
@@ -107,6 +100,13 @@
       <title>Amazon — Software Development Engineer</title>
       <link>https://www.amazon.jobs/en/jobs/10609865/software-development-engineer</link>
       <guid isPermaLink="false">b7b721b568ee0c48</guid>
+      <description>Cape Town, Western Cape, ZAF · unknown · 37d</description>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Amazon — Software Development Engineer</title>
+      <link>https://www.amazon.jobs/en/jobs/10609864/software-development-engineer</link>
+      <guid isPermaLink="false">a8906b5e0a78c4af</guid>
       <description>Cape Town, Western Cape, ZAF · unknown · 37d</description>
       <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
     </item>
@@ -360,6 +360,30 @@
       <link>https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Software-Networking-Engineer_JR2031321</link>
       <guid isPermaLink="false">57f105040e1bfb98</guid>
       <description>Israel, Yokneam +1 more · other · 0d</description>
+    </item>
+    <item>
+      <title>PwC — ETIC, Java Full Stack developer - Senior Associate</title>
+      <link>https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo/ETIC--Java-Full-Stack-developer---Senior-Associate_781468WD</link>
+      <guid isPermaLink="false">3eda4f71e80f0e2c</guid>
+      <description>Cairo · mid_level · 3d</description>
+    </item>
+    <item>
+      <title>PwC — ETIC, Platform &amp; Cloud DevOps - Senior Associate</title>
+      <link>https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--Platform---Cloud-DevOps---Senior-Associate_780984WD</link>
+      <guid isPermaLink="false">fb973f414e223e15</guid>
+      <description>Cairo - ETIC · mid_level · 9d</description>
+    </item>
+    <item>
+      <title>Hitachi — Java Software Engineer</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Cairo-Cairo-Egypt/Java-Software-Engineer_R0142049</link>
+      <guid isPermaLink="false">1347b63756b75f61</guid>
+      <description>Cairo, Cairo, Egypt · other · 30d</description>
+    </item>
+    <item>
+      <title>Hitachi — Software Validation &amp; Test Engineer</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Cairo-Cairo-Egypt/Software-Validation---Test-Engineer_R0140070</link>
+      <guid isPermaLink="false">6ea987dba402a281</guid>
+      <description>Cairo, Cairo, Egypt · other · 30d</description>
     </item>
   </channel>
 </rss>
