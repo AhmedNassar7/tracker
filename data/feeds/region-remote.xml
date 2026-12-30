@@ -4,7 +4,42 @@
     <title>tracker — Remote Jobs</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>Software engineering jobs in Remote tracker currently tracks.</description>
-    <lastBuildDate>Wed, 30 Dec 2026 15:11:12 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:28:04 GMT</lastBuildDate>
+    <item>
+      <title>Twilio — DevOps Engineer (Observability)</title>
+      <link>https://job-boards.greenhouse.io/twilio/jobs/8507111</link>
+      <guid isPermaLink="false">72b687573d2cec1d</guid>
+      <description>Remote - United Kingdom · other · 0d</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Twilio — Software Engineer (DevOps Observability)</title>
+      <link>https://job-boards.greenhouse.io/twilio/jobs/8108771</link>
+      <guid isPermaLink="false">919d04d7462d5773</guid>
+      <description>Remote - Ireland · other · 0d</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Twilio — Software Engineer (L2) Supernetwork</title>
+      <link>https://job-boards.greenhouse.io/twilio/jobs/8494651</link>
+      <guid isPermaLink="false">a1dff3f4d0a879c4</guid>
+      <description>Remote - Estonia · other · 0d</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Twilio — Software Engineer Supernetwork</title>
+      <link>https://job-boards.greenhouse.io/twilio/jobs/8494647</link>
+      <guid isPermaLink="false">1a62560605f826e3</guid>
+      <description>Remote - Ireland · other · 0d</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Twilio — Staff Software Engineer (L4)</title>
+      <link>https://job-boards.greenhouse.io/twilio/jobs/8240288</link>
+      <guid isPermaLink="false">f779bf46f629ed16</guid>
+      <description>Remote - Ireland · mid_level · 0d</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Dropbox — Senior Full Stack Product Software Engineer</title>
       <link>https://jobs.dropbox.com/listing/7172905?gh_jid=7172905</link>
@@ -46,41 +81,6 @@
       <guid isPermaLink="false">99bb0f25a946ff56</guid>
       <description>Remote - United States · mid_level · 1d</description>
       <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Twilio — DevOps Engineer (Observability)</title>
-      <link>https://job-boards.greenhouse.io/twilio/jobs/8507111</link>
-      <guid isPermaLink="false">72b687573d2cec1d</guid>
-      <description>Remote - United Kingdom · other · 1d</description>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Twilio — Software Engineer (DevOps Observability)</title>
-      <link>https://job-boards.greenhouse.io/twilio/jobs/8108771</link>
-      <guid isPermaLink="false">919d04d7462d5773</guid>
-      <description>Remote - Ireland · other · 2d</description>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Twilio — Software Engineer (L2) Supernetwork</title>
-      <link>https://job-boards.greenhouse.io/twilio/jobs/8494651</link>
-      <guid isPermaLink="false">a1dff3f4d0a879c4</guid>
-      <description>Remote - Estonia · other · 2d</description>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Twilio — Software Engineer Supernetwork</title>
-      <link>https://job-boards.greenhouse.io/twilio/jobs/8494647</link>
-      <guid isPermaLink="false">1a62560605f826e3</guid>
-      <description>Remote - Ireland · other · 2d</description>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Twilio — Staff Software Engineer (L4)</title>
-      <link>https://job-boards.greenhouse.io/twilio/jobs/8240288</link>
-      <guid isPermaLink="false">f779bf46f629ed16</guid>
-      <description>Remote - Ireland · mid_level · 2d</description>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>NVIDIA — Software Engineer Intern, AI Inference Systems (Summer 2027)</title>
@@ -504,9 +504,9 @@
     </item>
     <item>
       <title>Dropbox — FDE &amp; AI Platform Engineering Manager, Corp IT</title>
-      <link>https://jobs.dropbox.com/listing/8328489?gh_jid=8328489</link>
-      <guid isPermaLink="false">b33ad69971f6c170</guid>
-      <description>Remote - Mexico · mid_level · 12d</description>
+      <link>https://jobs.dropbox.com/listing/8328492?gh_jid=8328492</link>
+      <guid isPermaLink="false">47450c25a09d0cc2</guid>
+      <description>Remote - Canada: Select locations · mid_level · 12d</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -518,9 +518,9 @@
     </item>
     <item>
       <title>Dropbox — FDE &amp; AI Platform Engineering Manager, Corp IT</title>
-      <link>https://jobs.dropbox.com/listing/8328492?gh_jid=8328492</link>
-      <guid isPermaLink="false">47450c25a09d0cc2</guid>
-      <description>Remote - Canada: Select locations · mid_level · 12d</description>
+      <link>https://jobs.dropbox.com/listing/8328489?gh_jid=8328489</link>
+      <guid isPermaLink="false">b33ad69971f6c170</guid>
+      <description>Remote - Mexico · mid_level · 12d</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -546,16 +546,16 @@
     </item>
     <item>
       <title>Dropbox — Senior Atlassian Cloud Engineer, Jira Service Management</title>
-      <link>https://jobs.dropbox.com/listing/8328520?gh_jid=8328520</link>
-      <guid isPermaLink="false">acd158fb5c15aec2</guid>
-      <description>Remote - Poland · mid_level · 12d</description>
+      <link>https://jobs.dropbox.com/listing/8328519?gh_jid=8328519</link>
+      <guid isPermaLink="false">a04a305821c389ec</guid>
+      <description>Remote - Mexico · mid_level · 12d</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Dropbox — Senior Atlassian Cloud Engineer, Jira Service Management</title>
-      <link>https://jobs.dropbox.com/listing/8328519?gh_jid=8328519</link>
-      <guid isPermaLink="false">a04a305821c389ec</guid>
-      <description>Remote - Mexico · mid_level · 12d</description>
+      <link>https://jobs.dropbox.com/listing/8328520?gh_jid=8328520</link>
+      <guid isPermaLink="false">acd158fb5c15aec2</guid>
+      <description>Remote - Poland · mid_level · 12d</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -574,6 +574,13 @@
     </item>
     <item>
       <title>Dropbox — Senior Client Platform Engineer, Endpoint Platform &amp; Automation</title>
+      <link>https://jobs.dropbox.com/listing/8356942?gh_jid=8356942</link>
+      <guid isPermaLink="false">ac26aba710240644</guid>
+      <description>Remote - Canada: Select locations · mid_level · 12d</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Dropbox — Senior Client Platform Engineer, Endpoint Platform &amp; Automation</title>
       <link>https://jobs.dropbox.com/listing/8356939?gh_jid=8356939</link>
       <guid isPermaLink="false">1e2e41345f12f234</guid>
       <description>Remote - Ireland · mid_level · 12d</description>
@@ -584,13 +591,6 @@
       <link>https://jobs.dropbox.com/listing/8356941?gh_jid=8356941</link>
       <guid isPermaLink="false">7272e5d11c21642a</guid>
       <description>Remote - US: Select locations · mid_level · 12d</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Dropbox — Senior Client Platform Engineer, Endpoint Platform &amp; Automation</title>
-      <link>https://jobs.dropbox.com/listing/8356942?gh_jid=8356942</link>
-      <guid isPermaLink="false">ac26aba710240644</guid>
-      <description>Remote - Canada: Select locations · mid_level · 12d</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -609,16 +609,16 @@
     </item>
     <item>
       <title>Dropbox — Staff Infrastructure Software Engineer, Tigris Agent Cloud</title>
-      <link>https://jobs.dropbox.com/listing/8469714?gh_jid=8469714</link>
-      <guid isPermaLink="false">a855ba12d295062f</guid>
-      <description>Remote - US: All locations · mid_level · 12d</description>
+      <link>https://jobs.dropbox.com/listing/8469718?gh_jid=8469718</link>
+      <guid isPermaLink="false">7efe9eab731e17be</guid>
+      <description>Remote - Canada: Select locations · mid_level · 12d</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Dropbox — Staff Infrastructure Software Engineer, Tigris Agent Cloud</title>
-      <link>https://jobs.dropbox.com/listing/8469718?gh_jid=8469718</link>
-      <guid isPermaLink="false">7efe9eab731e17be</guid>
-      <description>Remote - Canada: Select locations · mid_level · 12d</description>
+      <link>https://jobs.dropbox.com/listing/8469714?gh_jid=8469714</link>
+      <guid isPermaLink="false">a855ba12d295062f</guid>
+      <description>Remote - US: All locations · mid_level · 12d</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1162,16 +1162,16 @@
     </item>
     <item>
       <title>Instacart — Senior AI Applications Engineer, Finance</title>
-      <link>https://instacart.careers/job/?gh_jid=8474576</link>
-      <guid isPermaLink="false">967f3b6f1023aa3a</guid>
-      <description>United States - Remote · mid_level · 20d</description>
+      <link>https://instacart.careers/job/?gh_jid=8474578</link>
+      <guid isPermaLink="false">1c4c203697316024</guid>
+      <description>Canada - Remote (ON, AB, BC, or NS Only) · mid_level · 20d</description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Instacart — Senior AI Applications Engineer, Finance</title>
-      <link>https://instacart.careers/job/?gh_jid=8474578</link>
-      <guid isPermaLink="false">1c4c203697316024</guid>
-      <description>Canada - Remote (ON, AB, BC, or NS Only) · mid_level · 20d</description>
+      <link>https://instacart.careers/job/?gh_jid=8474576</link>
+      <guid isPermaLink="false">967f3b6f1023aa3a</guid>
+      <description>United States - Remote · mid_level · 20d</description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1330,16 +1330,16 @@
     </item>
     <item>
       <title>Instacart — Senior Software Engineer II, Marketing Enablement &amp; Technology</title>
-      <link>https://instacart.careers/job/?gh_jid=8141535</link>
-      <guid isPermaLink="false">06c2375b00c498c9</guid>
-      <description>Canada - Remote (ON, AB, BC, or NS Only) · mid_level · 28d</description>
+      <link>https://instacart.careers/job/?gh_jid=8141533</link>
+      <guid isPermaLink="false">c3901b8afcb8ae0f</guid>
+      <description>United States - Remote · mid_level · 28d</description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Instacart — Senior Software Engineer II, Marketing Enablement &amp; Technology</title>
-      <link>https://instacart.careers/job/?gh_jid=8141533</link>
-      <guid isPermaLink="false">c3901b8afcb8ae0f</guid>
-      <description>United States - Remote · mid_level · 28d</description>
+      <link>https://instacart.careers/job/?gh_jid=8141535</link>
+      <guid isPermaLink="false">06c2375b00c498c9</guid>
+      <description>Canada - Remote (ON, AB, BC, or NS Only) · mid_level · 28d</description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1477,16 +1477,16 @@
     </item>
     <item>
       <title>Instacart — Staff Software Engineer, Ads Data Platform</title>
-      <link>https://instacart.careers/job/?gh_jid=8372846</link>
-      <guid isPermaLink="false">f5203acdaca9ad4b</guid>
-      <description>United States - Remote · mid_level · 50d</description>
+      <link>https://instacart.careers/job/?gh_jid=8372848</link>
+      <guid isPermaLink="false">ad22e3ed04a28b28</guid>
+      <description>Canada - Remote (ON, AB, BC, or NS Only) · mid_level · 50d</description>
       <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Instacart — Staff Software Engineer, Ads Data Platform</title>
-      <link>https://instacart.careers/job/?gh_jid=8372848</link>
-      <guid isPermaLink="false">ad22e3ed04a28b28</guid>
-      <description>Canada - Remote (ON, AB, BC, or NS Only) · mid_level · 50d</description>
+      <link>https://instacart.careers/job/?gh_jid=8372846</link>
+      <guid isPermaLink="false">f5203acdaca9ad4b</guid>
+      <description>United States - Remote · mid_level · 50d</description>
       <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1554,16 +1554,16 @@
     </item>
     <item>
       <title>Instacart — Senior Software Engineer, Enterprise AI</title>
-      <link>https://instacart.careers/job/?gh_jid=8240350</link>
-      <guid isPermaLink="false">49c54bad926964a1</guid>
-      <description>United States - Remote · mid_level · 61d</description>
+      <link>https://instacart.careers/job/?gh_jid=8240352</link>
+      <guid isPermaLink="false">afb7d3911637e745</guid>
+      <description>Canada - Remote (ON, AB, BC, or NS Only) · mid_level · 61d</description>
       <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Instacart — Senior Software Engineer, Enterprise AI</title>
-      <link>https://instacart.careers/job/?gh_jid=8240352</link>
-      <guid isPermaLink="false">afb7d3911637e745</guid>
-      <description>Canada - Remote (ON, AB, BC, or NS Only) · mid_level · 61d</description>
+      <link>https://instacart.careers/job/?gh_jid=8240350</link>
+      <guid isPermaLink="false">49c54bad926964a1</guid>
+      <description>United States - Remote · mid_level · 61d</description>
       <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1669,6 +1669,36 @@
       <link>https://crowdstrike.wd5.myworkdayjobs.com/CrowdStrikeCareers/job/Canada---Remote-ON/Sr-Backend-Engineer---Charlotte-AI--Hybrid--Toronto-_R31360-1</link>
       <guid isPermaLink="false">b5f2293888e49268</guid>
       <description>Canada - Remote ON · mid_level · 0d</description>
+    </item>
+    <item>
+      <title>NVIDIA — Cybersecurity AI Product Engineer, Software Enterprise Products</title>
+      <link>https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Cybersecurity-AI-Product-Engineer--Software-Enterprise-Products_JR2032392</link>
+      <guid isPermaLink="false">364ab4b0bc7e20c1</guid>
+      <description>US, CA, Santa Clara +1 more · other · 0d</description>
+    </item>
+    <item>
+      <title>NVIDIA — Senior Automation Infrastructure Engineer</title>
+      <link>https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-Automation-Infrastructure-Engineer_JR2025805</link>
+      <guid isPermaLink="false">f53b29ca1d6b38c6</guid>
+      <description>US, CA, Remote +5 more · mid_level · 0d</description>
+    </item>
+    <item>
+      <title>NVIDIA — Senior DevOps Engineer - Robotics Simulation</title>
+      <link>https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Senior-DevOps-Engineer---Robotics-Simulation_JR2027642</link>
+      <guid isPermaLink="false">c92f04067350f3e9</guid>
+      <description>Canada, Toronto +1 more · mid_level · 0d</description>
+    </item>
+    <item>
+      <title>NVIDIA — Senior Infrastructure Engineer, Kubernetes Platform – EDA</title>
+      <link>https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-Infrastructure-Engineer--Kubernetes-Platform---EDA_JR2032596</link>
+      <guid isPermaLink="false">affcd05274c72a6d</guid>
+      <description>US, CA, Remote +5 more · mid_level · 0d</description>
+    </item>
+    <item>
+      <title>NVIDIA — Senior System Software Engineer - LInux Kernel and OS</title>
+      <link>https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-System-Software-Engineer_JR2032382</link>
+      <guid isPermaLink="false">8e7c2fe93d544c28</guid>
+      <description>US, CA, Remote · mid_level · 0d</description>
     </item>
     <item>
       <title>Salesforce — Staff iOS Developer Experience Engineer - Slack</title>
