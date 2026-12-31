@@ -28,18 +28,18 @@ Extra signals pulled straight from a posting's own text (only the ATS sources th
 
 | Section | Count |
 |---|---:|
-| Jobs | 4010 |
-| Hackathons | 168 |
-| Events | 117 |
-| Total | 4295 |
+| Jobs | 4040 |
+| Hackathons | 176 |
+| Events | 119 |
+| Total | 4335 |
 
 ## Jobs
 
-[![Jobs 4010](https://img.shields.io/badge/Jobs-4010-brightgreen.svg)](#jobs) [![Levels 3](https://img.shields.io/badge/Levels-3-blue.svg)](#jobs) [![Internship 261](https://img.shields.io/badge/Internship-261-22c55e.svg)](#internship) [![Early Career 108](https://img.shields.io/badge/Early%20Career-108-0ea5e9.svg)](#early-career) [![Mid-Level and Above 3641](https://img.shields.io/badge/Mid--Level%20and%20Above-3641-dc2626.svg)](#mid-level-and-above)
+[![Jobs 4040](https://img.shields.io/badge/Jobs-4040-brightgreen.svg)](#jobs) [![Levels 3](https://img.shields.io/badge/Levels-3-blue.svg)](#jobs) [![Internship 259](https://img.shields.io/badge/Internship-259-22c55e.svg)](#internship) [![Early Career 106](https://img.shields.io/badge/Early%20Career-106-0ea5e9.svg)](#early-career) [![Mid-Level and Above 3675](https://img.shields.io/badge/Mid--Level%20and%20Above-3675-dc2626.svg)](#mid-level-and-above)
 
 ### Internship
 
-Total roles: 261
+Total roles: 259
 
 | Company | Title | Location | Age |
 |---|---|---|---|
@@ -53,16 +53,16 @@ Total roles: 261
 | Amazon | [Junior Software Development Engineer Intern](https://amazon.jobs/en/jobs/10628427/jr-software-development-engineer-san-luis-obispo-ca-jr-developer-program?utm_source=Simplify&ref=Simplify) | San Luis Obispo, CA | 12d |
 | Amazon | [Junior Software Development Engineer Intern](https://go.vansh.nyc/25E?utm_source=github-vansh-ouckah) | San Luis Obispo, CA | 12d |
 | Amazon | [Junior Software Development Engineer Intern](https://go.vansh.nyc/25v?utm_source=github-vansh-ouckah) | San Diego, CA | 12d |
-| Amazon | [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10628277/jr-software-development-engineer-austin-tx-jr-developer-program?utm_source=Simplify&ref=Simplify) | Austin, TX | 12d |
-| Amazon | [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10629606/jr-software-development-engineer-arlington-herndon-va-jr-developer-program?utm_source=Simplify&ref=Simplify) | Arlington County, Arlington, VA Herndon, VA | 12d |
 | Amazon | [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10628342/jr-software-development-engineer-santa-cruz-ca-jr-developer-program?utm_source=Simplify&ref=Simplify) | Santa Cruz, CA | 12d |
 | Amazon | [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10633691/jr-software-development-engineer-portland-or-jr-developer-program?utm_source=Simplify&ref=Simplify) | Portland, OR | 12d |
-| Amazon | [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program?utm_source=Simplify&ref=Simplify) | Sunnyvale, CA | 12d |
+| Amazon | [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10629606/jr-software-development-engineer-arlington-herndon-va-jr-developer-program?utm_source=Simplify&ref=Simplify) | Arlington County, Arlington, VA Herndon, VA | 12d |
 | Amazon | [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10629546/jr-software-development-engineer-seattle-bellevue-wa-jr-developer-program?utm_source=Simplify&ref=Simplify) | Seattle, WA Bellevue, WA | 12d |
+| Amazon | [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10628277/jr-software-development-engineer-austin-tx-jr-developer-program?utm_source=Simplify&ref=Simplify) | Austin, TX | 12d |
+| Amazon | [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program?utm_source=Simplify&ref=Simplify) | Sunnyvale, CA | 12d |
 | Amazon | [Junior Software Development Engineer Intern - Junior Developer Program](https://amazon.jobs/en/jobs/10633686/jr-software-development-engineer-detroit-mi-jr-developer-program?utm_source=Simplify&ref=Simplify) | Detroit, MI | 12d |
 | Amazon | [Junior Software Development Engineer Intern, Junior Developer Program](https://go.vansh.nyc/25z?utm_source=github-vansh-ouckah) | Arlington, VA, Herndon, VA | 12d |
-| Amazon | [Junior Software Development Engineer Intern, Junior Developer Program](https://go.vansh.nyc/25D?utm_source=github-vansh-ouckah) | Austin, TX | 12d |
 | Amazon | [Junior Software Development Engineer Intern, Junior Developer Program](https://go.vansh.nyc/25A?utm_source=github-vansh-ouckah) | Sunnyvale, CA | 12d |
+| Amazon | [Junior Software Development Engineer Intern, Junior Developer Program](https://go.vansh.nyc/25D?utm_source=github-vansh-ouckah) | Austin, TX | 12d |
 | Amazon | [Junior Software Development Engineer Intern, Junior Developer Program](https://go.vansh.nyc/25y?utm_source=github-vansh-ouckah) | Portland, OR | 12d |
 | Amazon | [Junior Software Development Engineer Intern, Junior Developer Program](https://go.vansh.nyc/25x?utm_source=github-vansh-ouckah) | Detroit, MI | 12d |
 | Amazon | [Junior Software Development Engineer Intern, Junior Developer Program](https://go.vansh.nyc/25w?utm_source=github-vansh-ouckah) | Vancouver, Canada | 12d |
@@ -108,10 +108,7 @@ Total roles: 261
 | Microsoft | [Software Engineer Intern - CoreAI](https://apply.careers.microsoft.com/careers/job/1970393557114913?utm_source=Simplify&ref=Simplify) | SF Redmond, WA NYC | 23d |
 | Microsoft | [Software Engineer: Intern Opportunities for University Students - CoreAI - Redmond - WA](https://apply.careers.microsoft.com/careers/job/1970393557114913) | Redmond, WA | 23d |
 | Microsoft | [Software Engineer Intern - CoreAI](https://apply.careers.microsoft.com/careers/job/1970393557114913?utm_source=Simplify&ref=Simplify) | SF Redmond, WA NYC | 24d |
-| IBM | [AI & Automation Data Scientist Intern (Summer 2027)](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149509) | Toronto, ON | 2d |
-| IBM | [Applied AI Specialist Intern, Front-End Development (Winter 2027)](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148056) | Bedford, NS | 2d |
-| IBM | [Intern Applied AI Specialist, Cloud Full Stack Development (Summer 2027)](https://careers.ibm.com/en_US/careers/JobDetail?jobId=146960) | Bedford, NS | 2d |
-| IBM | [Software Engineer Intern (Summer 2027)](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148558) | Ottawa, ON | 2d |
+| Qualcomm | [FY27 Intern - Firmware/Embedded Software Engineering Internship - Canada (12 or 16 months)](https://careers.qualcomm.com/careers/job/446721141411?utm_source=zapply) | Toronto | 0d |
 | Qualcomm | [Government Technologies Machine Learning / AI Engineer Intern - Multiple Teams](https://qualcomm.eightfold.ai/careers/job/446723037891?utm_source=Simplify&ref=Simplify) | Boulder, CO San Diego, CA | 2d |
 | Qualcomm | [Machine Learning / AI Engineer Intern, Government Technologies](https://go.vansh.nyc/2cC?utm_source=github-vansh-ouckah) | Boulder, CO, San Diego, CA | 2d |
 | Qualcomm | [AI/Machine Learning Internship Internship (Summer 2027)](https://qualcomm.eightfold.ai/careers/job/446722176432) | Markham, ON | 6d |
@@ -120,7 +117,10 @@ Total roles: 261
 | Qualcomm | [FY27 Intern - AI/Machine Learning Internship Internship - Canada (16 months)](https://careers.qualcomm.com/careers/job/446722176432?utm_source=zapply) | Markham | 17d |
 | Qualcomm | [FY27 Intern - Embedded Software Engineering Intern - Canada (16 months)](https://careers.qualcomm.com/careers/job/446722433802?utm_source=zapply) | Markham | 17d |
 | Qualcomm | [Embedded Software Engineering Intern - Interim Engineering Intern - Systems](https://qualcomm.eightfold.ai/careers/job/446722433802?utm_source=Simplify&ref=Simplify) | Markham, ON, Canada | 1mo |
-| Cisco | [Site Reliability Engineer I (Intern) - United States](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Site-Reliability-Engineer-I--Intern----United-States_2029867?utm_source=zapply) | RTP, North Carolina, US | 6d |
+| IBM | [AI & Automation Data Scientist Intern (Summer 2027)](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149509) | Toronto, ON | 2d |
+| IBM | [Applied AI Specialist Intern, Front-End Development (Winter 2027)](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148056) | Bedford, NS | 2d |
+| IBM | [Intern Applied AI Specialist, Cloud Full Stack Development (Summer 2027)](https://careers.ibm.com/en_US/careers/JobDetail?jobId=146960) | Bedford, NS | 2d |
+| IBM | [Software Engineer Intern (Summer 2027)](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148558) | Ottawa, ON | 2d |
 | Cisco | [Site Reliability Engineer I - Intern - United States](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/RTP-North-Carolina-US/Site-Reliability-Engineer-I--Intern----United-States_2029867) | North Carolina, USA | 6d |
 | Cisco | [Software Developer Embedded Systems I (Co-op) - Canada](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Kanata-Ontario-Canada/Software-Developer-Embedded-Systems-I--Co-op----Canada_2024111?utm_source=zapply) | Kanata Ontario Canada +5 more | 6d |
 | Cisco | [Site Reliability Engineer I Intern](https://go.vansh.nyc/27g?utm_source=github-vansh-ouckah) | Research Triangle Park, NC | 9d |
@@ -160,7 +160,6 @@ Total roles: 261
 | Notion | [Software Engineering Intern, iOS](https://go.vansh.nyc/1kQ?utm_source=github-vansh-ouckah) | New York, NY | 27d |
 | Notion | [Software Engineer Intern - Frontend](https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413/application?embed=true&utm_source=Simplify&ref=Simplify) | NYC | 1mo |
 | Notion | [Software Engineer Intern - iOS](https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947/application?embed=true&utm_source=Simplify&ref=Simplify) | NYC | 1mo |
-| Cohere | [Machine Learning Intern/co-Op (winter 2027)](https://www.linkedin.com/jobs/view/4414175997) | United Kingdom | 9d |
 | Mastercard | [Software Engineer Intern (Summer 2027)](https://mastercard.wd1.myworkdayjobs.com/Campus/job/Vancouver-Canada/Software-Engineer-Intern--Summer-2027---Vancouver--Canada_R-287620) | Vancouver, BC | 6d |
 | Mastercard | [Software Engineer Intern](https://go.vansh.nyc/20d?utm_source=github-vansh-ouckah) | Vancouver, Canada | 16d |
 | Stripe | [Machine Learning Engineer Intern (Summer 2027)](https://stripe.com/jobs/search?gh_jid=8333122) | Toronto, ON | 6d |
@@ -216,23 +215,21 @@ Total roles: 261
 | Tesla | [Software Engineer Intern - Robotaxi](https://www.tesla.com/careers/search/job/291830?utm_source=Simplify&ref=Simplify) | Austin, TX | 26d |
 | Roblox | [Software Engineer Intern, Engine (Summer 2027)](https://careers.roblox.com/jobs/8386080?gh_jid=8386080) | Vancouver, BC | 6d |
 | Roblox | [\[Summer 2027 Canada\] Software Engineer Intern, Engine](https://careers.roblox.com/jobs/8386080?gh_jid=8386080&utm_source=zapply) | Vancouver, BC | 1mo |
-| Epic Games | [Machine Learning Intern](https://www.linkedin.com/jobs/view/4450376410) | Greater London, England, United Kingdom | 9d |
-| Epic Games | [Machine Learning Intern](https://epicgames.com/careers/jobs/6138140004?gh_jid=6138140004&utm_source=zapply) | Montreal, QC | 17d |
 | Instacart | [Machine Learning Engineer, PhD Intern](https://instacart.careers/job/?gh_jid=8487902&utm_source=zapply) | United States - Remote | 13d |
 | Instacart | [Machine Learning PhD Intern, Economics](https://instacart.careers/job/?gh_jid=8487972&utm_source=zapply) | United States - Remote | 13d |
 | Instacart | [Machine Learning Engineer - PhD Intern](https://instacart.careers/job/?gh_jid=8487902) | Remote - USA | 15d |
 | Instacart | [Machine Learning PhD Intern - Economics](https://instacart.careers/job/?gh_jid=8487972) | Remote - USA | 15d |
-| Pinterest | [Machine Learning Intern 2027 (dublin)](https://www.linkedin.com/jobs/view/4475832754) | Dublin, County Dublin, Ireland | 13d |
-| Pinterest | [Software Engineer Intern - AI Enablement - USA](https://www.pinterestcareers.com/jobs/?gh_jid=8443043) | San Francisco, CA +1 | 22d |
-| Pinterest | [Software Engineer Intern](https://www.pinterestcareers.com/jobs/?gh_jid=8443043&utm_source=Simplify&ref=Simplify) | Remote in USA | 23d |
-| Pinterest | [Software Engineer Intern](https://www.pinterestcareers.com/jobs/?gh_jid=8443043&utm_source=Simplify&ref=Simplify) | Remote in USA | 23d |
-| Pinterest | [Software Engineer Intern, AI Enablement](https://go.vansh.nyc/1U7?utm_source=github-vansh-ouckah) | San Francisco, CA, Seattle, WA | 24d |
 | Snap | [Machine Learning Engineer Intern](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Machine-Learning-Engineer-Intern--Summer-2027_H127SWEMLEI?utm_source=Simplify&ref=Simplify) | LA Bellevue, WA Sunnyvale, CA | 15d |
 | Snap | [Machine Learning Engineer Intern - Summer 2027](https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/Los-Angeles-California/Machine-Learning-Engineer-Intern--Summer-2027_H127SWEMLEI) | Los Angeles, CA +2 | 15d |
 | Snap | [Software Engineer Intern - Summer 2027](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI?utm_source=Simplify&ref=Simplify) | <details><summary>4 locations</summary>LA<br>NYC<br>Bellevue, WA<br>Sunnyvale, CA</details> | 15d |
 | Snap | [Software Engineer Intern - Summer 2027](https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI) | Los Angeles, CA +3 | 15d |
 | Snap | [Software Engineer Intern - Summer 2027](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI?utm_source=Simplify&ref=Simplify) | 4 locationsLA NYC Bellevue, WA Sunnyvale, CA | 17d |
 | Workday | [Data Scientist Intern](https://go.vansh.nyc/20K?utm_source=github-vansh-ouckah) | Pleasanton, CA | 16d |
+| Epic Games | [Machine Learning Intern](https://epicgames.com/careers/jobs/6138140004?gh_jid=6138140004&utm_source=zapply) | Montreal, QC | 17d |
+| Pinterest | [Software Engineer Intern - AI Enablement - USA](https://www.pinterestcareers.com/jobs/?gh_jid=8443043) | San Francisco, CA +1 | 22d |
+| Pinterest | [Software Engineer Intern](https://www.pinterestcareers.com/jobs/?gh_jid=8443043&utm_source=Simplify&ref=Simplify) | Remote in USA | 23d |
+| Pinterest | [Software Engineer Intern](https://www.pinterestcareers.com/jobs/?gh_jid=8443043&utm_source=Simplify&ref=Simplify) | Remote in USA | 23d |
+| Pinterest | [Software Engineer Intern, AI Enablement](https://go.vansh.nyc/1U7?utm_source=github-vansh-ouckah) | San Francisco, CA, Seattle, WA | 24d |
 | Robinhood | [Software Engineering Intern - iOS - Summer 2027](https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735) | Menlo Park, CA | 29d |
 | Robinhood | [Software Engineer Intern - iOS](https://boards.greenhouse.io/robinhood/jobs/8417735?utm_source=Simplify&ref=Simplify) | Menlo Park, CA | 1mo |
 | Robinhood | [Software Engineer Intern - iOS](https://boards.greenhouse.io/robinhood/jobs/8417735?utm_source=Simplify&ref=Simplify) | Menlo Park, CA | 1mo |
@@ -243,6 +240,9 @@ Total roles: 261
 | PayPal | [PaaS AI Infrastructure & Agents Intern](https://paypal.wd1.myworkdayjobs.com/jobs/job/Beijing-China/PaaS-AI-Infrastructure---Agents-Intern_R0138820) | Beijing, China | 1d |
 | PayPal | [Software Engineer Intern](https://paypal.wd1.myworkdayjobs.com/jobs/job/Shanghai-China/Software-Engineer-Intern_R0138873) | Shanghai, China | 1d |
 | PayPal | [Software Engineer Intern - Backend](https://paypal.wd1.myworkdayjobs.com/jobs/job/Central-Singapore-Singapore/Software-Engineer-Intern---Backend_R0138931) | Central Singapore, Singapore | 1d |
+| Hitachi | [AI-Driven Full Stack Intern](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/DEAI-DS-VN-Ho-Chi-Minh-City---Helios-Building/AI-Driven-Full-Stack-Intern_R0148655) | (DEAI DS) VN Ho Chi Minh City - Helios Building | 2d |
+| Hitachi | [Software Engineer Intern (Cross Project Tools)](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Singapore-Central-Singapore-Singapore/Software-Engineer-Intern--Cross-Project-Tools-_R0151682) | Singapore, Central Singapore, Singapore | 1mo |
+| Hitachi | [Software Engineer Intern (Simulation & Validator Systems)](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Singapore-Central-Singapore-Singapore/Software-Engineer-Intern--Simulation---Validator-Systems-_R0151696) | Singapore, Central Singapore, Singapore | 1mo |
 | Samsung Semiconductor | [Intern, Compiler Engineer](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8202902003) _$28–$68/hr_ | San Jose, California, United States | 2d |
 | Samsung Semiconductor | [Intern, Generative AI Software Engineer](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003) _$28–$68/hr_ | San Diego, California, United States (9868 Scranton) | 2d |
 | DoorDash | [Software Engineer, Intern - Labs (Summer 2027)](https://job-boards.greenhouse.io/doordashusa/jobs/8263774) _$107k–$158k/yr_ | San Francisco, CA | 8d |
@@ -279,8 +279,6 @@ Total roles: 261
 | Expedia Group | [Mobile Engineering Intern - 2027 - Austin, San Jose, Seattle](https://expedia.wd108.myworkdayjobs.com/private/job/Austin-Domain-11---HomeAway/Mobile-Engineering-Intern---2027---Austin--San-Jose--Seattle_R-110306) | <details><summary>3 locations</summary>Austin Domain 11 - HomeAway<br>USA - California - San Jose<br>Washington - Seattle Campus</details> | 1mo |
 | Expedia Group | [Mobile Engineering Intern - 2027 - London](https://expedia.wd108.myworkdayjobs.com/private/job/UK---London/Mobile-Engineering-Intern---2027---London_R-110545) | UK - London | 1mo |
 | Expedia Group | [Software Development Engineering Intern - 2027 - Austin, San Jose, Seattle](https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Software-Development-Engineering-Intern---2027---Austin--San-Jose--Seattle_R-110311) | <details><summary>3 locations</summary>Washington - Seattle Campus<br>Austin Domain 11 - HomeAway<br>USA - California - San Jose</details> | 1mo |
-| Hitachi | [Software Engineer Intern (Cross Project Tools)](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Singapore-Central-Singapore-Singapore/Software-Engineer-Intern--Cross-Project-Tools-_R0151682) | Singapore, Central Singapore, Singapore | 1mo |
-| Hitachi | [Software Engineer Intern (Simulation & Validator Systems)](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Singapore-Central-Singapore-Singapore/Software-Engineer-Intern--Simulation---Validator-Systems-_R0151696) | Singapore, Central Singapore, Singapore | 1mo |
 | Robinhood | [Software Engineering Intern, iOS (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735) _$60–$60/hr_ | Menlo Park, CA | 1mo |
 | Roblox | 🛂 [[Summer 2027 Canada] Software Engineer Intern, Engine](https://careers.roblox.com/jobs/8386080?gh_jid=8386080) _$52–$52/hr_ | Vancouver, British Columbia, Canada | 1mo |
 | Scale AI | [Software Engineering Intern (Summer 2027)](https://job-boards.greenhouse.io/scaleai/jobs/4730834005) | Doha, Qatar | 1mo |
@@ -307,7 +305,7 @@ Total roles: 261
 
 ### Early Career
 
-Total roles: 108
+Total roles: 106
 
 | Company | Title | Location | Age |
 |---|---|---|---|
@@ -337,18 +335,16 @@ Total roles: 108
 | Capgemini | [Junior Cloud Platform Engineer](https://careers.capgemini.com/job/Lisboa-Junior-Cloud-Platform-Engineer/1431013233/) | Lisboa, PT | 10d |
 | Capgemini | [Junior AI-Native Software Engineer](https://careers.capgemini.com/job/New-York-Junior-AI-Native-Software-Engineer/1466031033/?ats=successfactors&utm_source=Simplify&ref=Simplify) | NYC Atlanta, GA | 16d |
 | Capgemini | [Junior Java Developer](https://careers.capgemini.com/job/Iasi-Junior-Java-Developer/1387960133/) | Iasi, RO | 16d |
-| Capgemini | [Junior AI-Native Software Engineer](https://careers.capgemini.com/job/New-York-Junior-AI-Native-Software-Engineer/1466031033/) | Atlanta, GA, GA, United States | 17d |
-| Capgemini | [Junior Site Reliability Engineer](https://careers.capgemini.com/job/Vila-Nova-de-Gaia-Junior-Site-Reliability-Engineer/1438343533/) | Vila Nova de Gaia, PT | 17d |
 | Capgemini | [Software Engineer New Grad](https://careers.capgemini.com/job/Telford-Graduate-Software-Engineering-Programme-2027-1/1443172033/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Telford, UK Hove, Brighton and Hove, UK | 1mo |
 | Cisco | [Junior Software Engineer - Slovakia](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bratislava-Slovakia/Junior-Software-Engineer---Slovakia_2035546) | Bratislava, Slovakia | 7d |
 | Salesforce | [Software Engineer Junior — AI, Automation & Data](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Mexico---Mexico-City/Software-Engineer-Junior---Automation---Reliability_JR364628) | Mexico - Mexico City | 10d |
 | Oracle | [Junior Application Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/353649) | BRNO, Czech Republic | 20d |
 | Oracle | [Junior Application Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/353648) | BRNO, Czech Republic | 20d |
 | Adobe | [2027 University Graduate - Machine Learning Engineer](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173575) | San Jose | 29d |
+| NVIDIA | [AI Computing Software Developer - New College Graduate 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/AI-Computing-Software-Developer---New-College-Graduate-2027_JR2029372) | Taiwan, Taipei | 1mo |
 | Palantir | [Forward Deployed Software Engineer, New Grad - Commercial](https://jobs.lever.co/palantir/f10a06c2-0589-4b4b-8a4d-04deac23c82d) | Warsaw, Poland | 13d |
 | Visa | [Client Care Associate, Acceptance Support (Authorize.net)](https://visa.wd5.myworkdayjobs.com/Visa/job/PH---Pasay-Philippines---Manila/Client-Care-Associate--Acceptance-Support--Authorizenet-_REF092104W) | PH - Pasay, Philippines - Manila | 3d |
 | Visa | [Associate Software Engineer, PWD](https://visa.wd5.myworkdayjobs.com/Visa/job/BR---Remote---Brazil/Associate-Software-Engineer--PWD_REF090491W) | BR - Remote - Brazil | 1mo |
-| Stripe | [Software Engineer, New Grad](https://www.linkedin.com/jobs/view/4461530764) | Bucharest, Bucharest, Romania | 4d |
 | Goldman Sachs | [Engineering - Cloud Refstack - Software Engineer - Associate - Seattle](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191632?utm_source=zapply) | Seattle, WA, United States | 1d |
 | Goldman Sachs | [Asset & Wealth Management-Cloud Engineer - Software Engineer -Associate-Dallas](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/191876) | Dallas, TX, United States | 9d |
 | Goldman Sachs | [Identity & Access Management Engineering - Software Engineer - Associate](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/191621) | Warsaw, Mazowieckie, Poland | 9d |
@@ -367,7 +363,6 @@ Total roles: 108
 | ByteDance | [AI/LLM Network Software Development Engineer Graduate (High Speed Network) - 2027 Start (PhD)](https://joinbytedance.com/search/7668862426676775173?utm_source=zapply) | San Jose, California | 7d |
 | ByteDance | [GPU Application Platform Engineer Graduate (Server Research and Development) - 2027 Start (PhD)](https://joinbytedance.com/search/7668473918173284661?utm_source=zapply) | San Jose, California | 7d |
 | ByteDance | [Large Language Model Inference System Engineer Graduate (Applied Machine Learning) - 2027 Start](https://joinbytedance.com/search/7667726338627356933?utm_source=zapply) | San Jose, California | 7d |
-| ByteDance | [Large Language Model Training System Engineer Graduate (Applied Machine Learning) - 2027 Start](https://joinbytedance.com/search/7667685712993650997?utm_source=zapply) | San Jose, California | 7d |
 | ByteDance | [Machine Learning Backend Engineer Graduate (AML MLDev) - 2027 Start](https://joinbytedance.com/search/7669791940490168629?utm_source=zapply) | San Jose, California | 7d |
 | ByteDance | [Product Security Engineer Graduate (Security BP) - 2027 Start](https://joinbytedance.com/search/7668636404159858997?utm_source=zapply) | San Jose, California | 7d |
 | Roblox | [\[2027\] Data Scientist - PhD Early Career - Economy](https://careers.roblox.com/jobs/8379556?gh_jid=8379556&utm_source=zapply) | San Mateo, CA, United States | 13d |
@@ -399,17 +394,18 @@ Total roles: 108
 | Palantir | [Forward Deployed Software Engineer, New Grad - Commercial](https://jobs.lever.co/palantir/341d5cae-a473-4813-9a6c-0f67fcc1b253) | Seoul, South Korea | 4mo |
 | DoorDash | [Software Engineer, Entry-Level (Graduation Date Winter 2026 - Spring/Summer 2027)](https://job-boards.greenhouse.io/doordashcanada/jobs/8176003) _$94k–$118k/yr_ | Toronto, ON | 14d |
 | DoorDash | [Software Engineer I, Entry-Level (Graduation Date: Fall 2026-Summer 2027) - US](https://job-boards.greenhouse.io/doordashusa/jobs/8163709) _$107k–$158k/yr_ | Los Angeles, CA; New York, NY; San Francisco, CA; Sunnyvale, CA; Seattle, WA | 15d |
-| Hitachi | [Junior Automation Software Engineer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Genoa-Ligura-Italy/Junior-Automation-Software-Engineer_R0139444) | Genoa, Ligura, Italy | 14d |
+| Hitachi | [Junior Automation Software Engineer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Genoa-Ligura-Italy/Junior-Automation-Software-Engineer_R0139444) | Genoa, Ligura, Italy | 15d |
+| Hitachi | [Junior AWS Cloud Engineer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Lisbon-Lisbon-Portugal/Junior-AWS-Cloud-Engineer_R0130098) | Lisbon, Lisbon, Portugal | 1mo |
 | Roblox | 🛂 [[2027] Software Engineer, Early Career](https://careers.roblox.com/jobs/8072244?gh_jid=8072244) _$153k–$153k/yr_ | San Mateo, CA, United States | 15d |
 | Roblox | 🛂 [[2027] Engine Software Engineer, Early Career](https://careers.roblox.com/jobs/8435831?gh_jid=8435831) _$153k–$153k/yr_ | San Mateo, CA, United States | 16d |
 | Roblox | 🛂 [[2027] Frontend Software Engineer, Early Career](https://careers.roblox.com/jobs/8430269?gh_jid=8430269) _$153k–$153k/yr_ | San Mateo, CA, United States | 16d |
 | Roblox | 🛂 [[2027] Software Engineer, Rendering - Early Career](https://careers.roblox.com/jobs/8435829?gh_jid=8435829) _$145k–$145k/yr_ | Vancouver, British Columbia, Canada | 16d |
 | Stripe | [Software Engineer, Early Career — Immediate Start](https://stripe.com/jobs/search?gh_jid=8212517) | Toronto | 16d |
 | Stripe | [Software Engineer, New Grad](https://stripe.com/jobs/search?gh_jid=8128744) | San Francisco, Seattle, New York | 16d |
-| Stripe | [Software Engineer, New Grad](https://stripe.com/jobs/search?gh_jid=8157838) | Toronto | 16d |
-| Stripe | [Software Engineer, New Grad](https://stripe.com/jobs/search?gh_jid=8130881) | Dublin | 16d |
 | Stripe | [Software Engineer, New Grad](https://stripe.com/jobs/search?gh_jid=8202299) | Taiwan | 16d |
 | Stripe | [Software Engineer, New Grad](https://stripe.com/jobs/search?gh_jid=8130922) | Bucharest | 16d |
+| Stripe | [Software Engineer, New Grad](https://stripe.com/jobs/search?gh_jid=8130881) | Dublin | 16d |
+| Stripe | [Software Engineer, New Grad](https://stripe.com/jobs/search?gh_jid=8157838) | Toronto | 16d |
 | Stripe | [Software Engineer, New Grad - Frontend](https://stripe.com/jobs/search?gh_jid=8130927) | Barcelona | 16d |
 | Databricks | [Software Engineer - New Grad (2027 Start) - Aarhus](https://databricks.com/company/careers/open-positions/job?gh_jid=8133691002) | Aarhus, Denmark | 27d |
 | Databricks | [Software Engineer - New Grad (2027 Start) - London](https://databricks.com/company/careers/open-positions/job?gh_jid=8847747002) | London, United Kingdom | 27d |
@@ -422,10 +418,12 @@ Total roles: 108
 
 ### Mid-Level and Above
 
-Total roles: 3641
+Total roles: 3675
 
 | Company | Title | Location | Age |
 |---|---|---|---|
+| Amazon | [Software Development Engineer, AWS ElastiCache, ElastiCache](https://www.amazon.jobs/en/jobs/10640152/software-development-engineer-aws-elasticache-elasticache) | Tel Aviv-Yafo, Tel Aviv, ISR | 0d |
+| Amazon | [Software Development Engineer, RBS Tech](https://www.amazon.jobs/en/jobs/10619095/software-development-engineer-rbs-tech) | Bengaluru, Karnataka, IND | 0d |
 | Amazon | [Data Engineer II, TMAT Data Engineering](https://www.amazon.jobs/en/jobs/10639546/data-engineer-ii-tmat-data-engineering?utm_source=zapply) | Toronto, ON | 1d |
 | Amazon | [Software Development Engineer II, AFX](https://www.amazon.jobs/en/jobs/10639342/software-development-engineer-ii-afx) | Dallas, Texas, USA | 1d |
 | Amazon | [Software Development Engineer II, AFX](https://www.amazon.jobs/en/jobs/10639340/software-development-engineer-ii-afx) | Dallas, Texas, USA | 1d |
@@ -437,13 +435,12 @@ Total roles: 3641
 | Amazon | [Software Development Engineer II](https://www.amazon.jobs/en/jobs/10623535/software-development-engineer-ii) | Sunnyvale, California, USA | 2d |
 | Amazon | [Software Development Engineer II, Controllership Engineering, Stores FinTech](https://www.amazon.jobs/en/jobs/10638885/software-development-engineer-ii-controllership-engineering-stores-fintech) | Seattle, Washington, USA | 2d |
 | Amazon | [Software Development Engineer II, Project Dawn](https://www.amazon.jobs/en/jobs/10638620/software-development-engineer-ii-project-dawn) | Seattle, Washington, USA | 2d |
-| Amazon | [Software Development Engineer - II](https://www.amazon.jobs/en/jobs/10637688/software-development-engineer-ii) | Hyderabad, Telangana, IND | 3d |
 | Amazon | [Software Development Engineer - II](https://www.amazon.jobs/en/jobs/10635016/software-development-engineer-ii) | Hyderabad, Telangana, IND | 3d |
+| Amazon | [Software Development Engineer - II](https://www.amazon.jobs/en/jobs/10637688/software-development-engineer-ii) | Hyderabad, Telangana, IND | 3d |
 | Amazon | [Software Development Engineer - II](https://www.amazon.jobs/en/jobs/10635017/software-development-engineer-ii) | Hyderabad, Telangana, IND | 3d |
 | Amazon | [Software Development Engineer II, Prime Air](https://www.amazon.jobs/en/jobs/10638100/software-development-engineer-ii-prime-air) | Seattle, Washington, USA | 3d |
 | Amazon | [Software Development Engineer, Alexa International](https://www.amazon.jobs/en/jobs/10633775/software-development-engineer-alexa-international) | Bellevue, Washington, USA | 3d |
 | Amazon | [Software Development Engineer, Fleet Telematics and Traceability](https://www.amazon.jobs/en/jobs/10637849/software-development-engineer-fleet-telematics-and-traceability) | Bellevue, Washington, USA | 3d |
-| Amazon | [Software Development Engineer II, EC2, EC2 Capacity Blocks](https://www.amazon.jobs/en/jobs/10636896/software-development-engineer-ii-ec2-ec2-capacity-blocks) | Seattle, Washington, USA | 7d |
 | Amazon | [Software Development Engineer II, Featured Merchant Algorithm](https://www.amazon.jobs/en/jobs/10636714/software-development-engineer-ii-featured-merchant-algorithm) | Bengaluru, Karnataka, IND | 7d |
 | Amazon | [Software Development Engineer, Leo Telemetry Platform](https://www.amazon.jobs/en/jobs/10637150/software-development-engineer-leo-telemetry-platform) | Redmond, Washington, USA | 7d |
 | Amazon | [Software Development Engineer, Leo Telemetry Platform](https://www.amazon.jobs/en/jobs/10637151/software-development-engineer-leo-telemetry-platform) | Redmond, Washington, USA | 7d |
@@ -460,6 +457,7 @@ Total roles: 3641
 | Amazon | [Software Development Engineer (ML Inference), RIVR](https://www.amazon.jobs/en/jobs/10635284/software-development-engineer-ml-inference-rivr) | Zurich, Zurich, CHE | 9d |
 | Amazon | [Software Development Engineer II, Amazon Compensation Technology](https://www.amazon.jobs/en/jobs/10635999/software-development-engineer-ii-amazon-compensation-technology) | Seattle, Washington, USA | 9d |
 | Amazon | [Software Development Engineer II, EC2 UltraServer Availability](https://www.amazon.jobs/en/jobs/10623996/software-development-engineer-ii-ec2-ultraserver-availability) | Seattle, Washington, USA | 9d |
+| Amazon | [Software Development Engineer II, SBS Specialized Detections Team](https://www.amazon.jobs/en/jobs/10635312/software-development-engineer-ii-sbs-specialized-detections-team) | New York, New York, USA | 9d |
 | Amazon | [Software Development Engineer III, Customer Experience Infrastructure (CXI)](https://www.amazon.jobs/en/jobs/10629235/software-development-engineer-iii-customer-experience-infrastructure-cxi) | Bengaluru, Karnataka, IND | 9d |
 | Amazon | [Software Development Engineer, Alexa Kids Experience](https://www.amazon.jobs/en/jobs/10635427/software-development-engineer-alexa-kids-experience) | Hyderabad, Telangana, IND | 9d |
 | Amazon | [Software Development Engineer, Alexa Kids Experience](https://www.amazon.jobs/en/jobs/10635429/software-development-engineer-alexa-kids-experience) | Hyderabad, Telangana, IND | 9d |
@@ -469,7 +467,6 @@ Total roles: 3641
 | Amazon | [Software Development Engineer II, GroceryX](https://www.amazon.jobs/en/jobs/10630984/software-development-engineer-ii-groceryx) | Bengaluru, Karnataka, IND | 10d |
 | Amazon | [Software Development Engineer II, PowerGrid](https://www.amazon.jobs/en/jobs/10634677/software-development-engineer-ii-powergrid) | Seattle, Washington, USA | 10d |
 | Amazon | [Software Development Engineer II, Prime Benefits](https://www.amazon.jobs/en/jobs/10634086/software-development-engineer-ii-prime-benefits) | Bengaluru, Karnataka, IND | 10d |
-| Amazon | [Software Development Engineer II, Product and Offers Experience](https://www.amazon.jobs/en/jobs/10630589/software-development-engineer-ii-product-and-offers-experience) | Bengaluru, Karnataka, IND | 10d |
 | Amazon | [Software Development Engineer II, RIVR](https://www.amazon.jobs/en/jobs/10634384/software-development-engineer-ii-rivr) | Zurich, Zurich, CHE | 10d |
 | Amazon | [Software Development Engineer II, WWGST](https://www.amazon.jobs/en/jobs/10630985/software-development-engineer-ii-wwgst) | Bengaluru, Karnataka, IND | 10d |
 | Amazon | [Software Development Engineer, Ads AI Core Infra](https://www.amazon.jobs/en/jobs/10634297/software-development-engineer-ads-ai-core-infra) | Seattle, Washington, USA | 10d |
@@ -496,7 +493,6 @@ Total roles: 3641
 | Amazon | [Software Development Engineer, Alexa Endpoint Experiences](https://www.amazon.jobs/en/jobs/10633418/software-development-engineer-alexa-endpoint-experiences) | Pune, Maharashtra, IND | 13d |
 | Amazon | [Software Development Engineer, Amazon Cloud Management Foundations](https://www.amazon.jobs/en/jobs/10632736/software-development-engineer-amazon-cloud-management-foundations) | Seattle, Washington, USA | 13d |
 | Amazon | [Software Development Engineer, Amazon Leo Embedded Platform SW](https://www.amazon.jobs/en/jobs/10629328/software-development-engineer-amazon-leo-embedded-platform-sw) | Redmond, Washington, USA | 13d |
-| Amazon | [Software Development Engineer, Amazon Leo Embedded Platform SW](https://www.amazon.jobs/en/jobs/10629329/software-development-engineer-amazon-leo-embedded-platform-sw) | Redmond, Washington, USA | 13d |
 | Amazon | [Software Development Engineer, CLOS Fabric Engineering](https://www.amazon.jobs/en/jobs/10633790/software-development-engineer-clos-fabric-engineering) | Santa Clara, California, USA | 13d |
 | Amazon | [Software Development Engineer, ESI](https://www.amazon.jobs/en/jobs/10632079/software-development-engineer-esi) | Hyderabad, Telangana, IND | 13d |
 | Amazon | [Software Development Engineer, Global Connectivity Infrastructure Development, DevLabs](https://www.amazon.jobs/en/jobs/10633494/software-development-engineer-global-connectivity-infrastructure-development-devlabs) | Denver, Colorado, USA | 13d |
@@ -512,6 +508,7 @@ Total roles: 3641
 | Amazon | [Software Development Engineer II, Auth Platform](https://www.amazon.jobs/en/jobs/10630351/software-development-engineer-ii-auth-platform) | Seattle, Washington, USA | 14d |
 | Amazon | [Software Development Engineer II, EBS Snapshots](https://www.amazon.jobs/en/jobs/10630424/software-development-engineer-ii-ebs-snapshots) | Seattle, Washington, USA | 14d |
 | Amazon | [Software Development Engineer II, Embedded Networking, Amazon Leo](https://www.amazon.jobs/en/jobs/10631984/software-development-engineer-ii-embedded-networking-amazon-leo) | Sunnyvale, California, USA | 14d |
+| Amazon | [Software Development Engineer II, Embedded Networking, Amazon Leo](https://www.amazon.jobs/en/jobs/10631985/software-development-engineer-ii-embedded-networking-amazon-leo) | Sunnyvale, California, USA | 14d |
 | Amazon | [Software Development Engineer II, Fintelligence Agentic](https://www.amazon.jobs/en/jobs/10632646/software-development-engineer-ii-fintelligence-agentic) | Hyderabad, Telangana, IND | 14d |
 | Amazon | [Software Development Engineer III, Price Perception and Evaluation](https://www.amazon.jobs/en/jobs/10632433/software-development-engineer-iii-price-perception-and-evaluation) | Seattle, Washington, USA | 14d |
 | Amazon | [Software Development Engineer, ADC2S](https://www.amazon.jobs/en/jobs/10632127/software-development-engineer-adc2s) | Denver, Colorado, USA | 14d |
@@ -530,7 +527,6 @@ Total roles: 3641
 | Amazon | [Software Development Engineer II, On Road Execution](https://www.amazon.jobs/en/jobs/10631074/software-development-engineer-ii-on-road-execution) | Bellevue, Washington, USA | 15d |
 | Amazon | [Software Development Engineer II, Timehub Pay Extract](https://www.amazon.jobs/en/jobs/10629799/software-development-engineer-ii-timehub-pay-extract) | Hyderabad, Telangana, IND | 15d |
 | Amazon | [Software Development Engineer III, FireTV](https://www.amazon.jobs/en/jobs/10630588/software-development-engineer-iii-firetv) | Bengaluru, Karnataka, IND | 15d |
-| Amazon | [Software Development Engineer, Advertising Trust, Advertising Trust Tech](https://www.amazon.jobs/en/jobs/10631343/software-development-engineer-advertising-trust-advertising-trust-tech) | Bengaluru, Karnataka, IND | 15d |
 | Amazon | [Software Development Engineer, Alexa Connections, Sync Communications](https://www.amazon.jobs/en/jobs/10630633/software-development-engineer-alexa-connections-sync-communications) | Toronto, Ontario, CAN | 15d |
 | Amazon | [Software Development Engineer, Amazon Leo](https://www.amazon.jobs/en/jobs/10631549/software-development-engineer-amazon-leo) | Redmond, Washington, USA | 15d |
 | Amazon | [Software Development Engineer, Amazon Leo e-commerce](https://www.amazon.jobs/en/jobs/10630498/software-development-engineer-amazon-leo-e-commerce) | Redmond, Washington, USA | 15d |
@@ -548,8 +544,8 @@ Total roles: 3641
 | Amazon | [Software Development Engineer II, AWS Invoicing](https://www.amazon.jobs/en/jobs/10630402/software-development-engineer-ii-aws-invoicing) | Seattle, Washington, USA | 16d |
 | Amazon | [Software Development Engineer II, Data Nexus](https://www.amazon.jobs/en/jobs/10630065/software-development-engineer-ii-data-nexus) | Seattle, Washington, USA | 16d |
 | Amazon | [Software Development Engineer II, Data Nexus](https://www.amazon.jobs/en/jobs/10629034/software-development-engineer-ii-data-nexus) | Seattle, Washington, USA | 16d |
-| Amazon | [Software Development Engineer II, Datapath](https://www.amazon.jobs/en/jobs/10630067/software-development-engineer-ii-datapath) | Seattle, Washington, USA | 16d |
 | Amazon | [Software Development Engineer II, Datapath](https://www.amazon.jobs/en/jobs/10630068/software-development-engineer-ii-datapath) | Seattle, Washington, USA | 16d |
+| Amazon | [Software Development Engineer II, Datapath](https://www.amazon.jobs/en/jobs/10630067/software-development-engineer-ii-datapath) | Seattle, Washington, USA | 16d |
 | Amazon | [Software Development Engineer II, Tax Services](https://www.amazon.jobs/en/jobs/10629933/software-development-engineer-ii-tax-services) | Hyderabad, Telangana, IND | 16d |
 | Amazon | [Software Development Engineer II, Tax Services](https://www.amazon.jobs/en/jobs/10629931/software-development-engineer-ii-tax-services) | Hyderabad, Telangana, IND | 16d |
 | Amazon | [Software Development Engineer III, Data Nexus](https://www.amazon.jobs/en/jobs/10629031/software-development-engineer-iii-data-nexus) | Seattle, Washington, USA | 16d |
@@ -563,6 +559,7 @@ Total roles: 3641
 | Amazon | [Software Development Engineer, Veeqo](https://www.amazon.jobs/en/jobs/10629422/software-development-engineer-veeqo) | Swansea, Wales, GBR | 16d |
 | Amazon | [Software Development Engineer , Finance Techonology](https://www.amazon.jobs/en/jobs/10628060/software-development-engineer-finance-techonology) | Bellevue, Washington, USA | 17d |
 | Amazon | [Software Development Engineer - Lambda, AWS Lambda Control Plane](https://www.amazon.jobs/en/jobs/10627782/software-development-engineer-lambda-aws-lambda-control-plane) | Dublin, IRL | 17d |
+| Amazon | [Software Development Engineer - Lambda, AWS Lambda Control Plane](https://www.amazon.jobs/en/jobs/10627787/software-development-engineer-lambda-aws-lambda-control-plane) | Dublin, IRL | 17d |
 | Amazon | [Software Development Engineer II](https://www.amazon.jobs/en/jobs/10628058/software-development-engineer-ii) | Bengaluru, Karnataka, IND | 17d |
 | Amazon | [Software Development Engineer II, Amazon Foundational Security Services](https://www.amazon.jobs/en/jobs/10628821/software-development-engineer-ii-amazon-foundational-security-services) | Seattle, Washington, USA | 17d |
 | Amazon | [Software Development Engineer II, AWS GuardDuty](https://www.amazon.jobs/en/jobs/10628219/software-development-engineer-ii-aws-guardduty) | New York, New York, USA | 17d |
@@ -610,6 +607,7 @@ Total roles: 3641
 | Amazon | [Software Development Engineer II, Account Compliance Tech](https://www.amazon.jobs/en/jobs/10623197/software-development-engineer-ii-account-compliance-tech) | Bengaluru, Karnataka, IND | 23d |
 | Amazon | [Software Development Engineer II, AGI Security](https://www.amazon.jobs/en/jobs/10623387/software-development-engineer-ii-agi-security) | London, England, GBR | 23d |
 | Amazon | [Software Development Engineer II, Prime Benefits](https://www.amazon.jobs/en/jobs/10615106/software-development-engineer-ii-prime-benefits) | Bengaluru, Karnataka, IND | 23d |
+| Amazon | [Software Development Engineer II, Seller Fulfilment Tech (SFT)](https://www.amazon.jobs/en/jobs/10622945/software-development-engineer-ii-seller-fulfilment-tech-sft) | Bengaluru, Karnataka, IND | 23d |
 | Amazon | [Software Development Engineer II, WW Sustainability](https://www.amazon.jobs/en/jobs/10623398/software-development-engineer-ii-ww-sustainability) | Seattle, Washington, USA | 23d |
 | Amazon | [Software Development Engineer III, Amazon](https://www.amazon.jobs/en/jobs/10615121/software-development-engineer-iii-amazon) | Hyderabad, Telangana, IND | 23d |
 | Amazon | [Software Development Engineer, Ads Experience Framework](https://www.amazon.jobs/en/jobs/10610058/software-development-engineer-ads-experience-framework) | New York, New York, USA | 23d |
@@ -641,6 +639,7 @@ Total roles: 3641
 | Amazon | [Software Development Engineer, Enterprise Productivity](https://www.amazon.jobs/en/jobs/10620707/software-development-engineer-enterprise-productivity) | Seattle, Washington, USA | 27d |
 | Amazon | [Software Development Engineer, Region Reliability](https://www.amazon.jobs/en/jobs/10620608/software-development-engineer-region-reliability) | Denver, Colorado, USA | 27d |
 | Amazon | [Software Development Engineer](https://www.amazon.jobs/en/jobs/10620496/software-development-engineer) | Seattle, Washington, USA | 28d |
+| Amazon | [Software Development Engineer - Lambda, AWS Lambda Control Plane](https://www.amazon.jobs/en/jobs/10619951/software-development-engineer-lambda-aws-lambda-control-plane) | Dublin, IRL | 28d |
 | Amazon | [Software Development Engineer II, Amazon 1P Lending](https://www.amazon.jobs/en/jobs/10620436/software-development-engineer-ii-amazon-1p-lending) | Sao Paulo, Sao Paulo, BRA | 28d |
 | Amazon | [Software Development Engineer II, Prime Benefits](https://www.amazon.jobs/en/jobs/10615108/software-development-engineer-ii-prime-benefits) | Bengaluru, Karnataka, IND | 28d |
 | Amazon | [Software Development Engineer, ADC2S](https://www.amazon.jobs/en/jobs/10620164/software-development-engineer-adc2s) | Herndon, Virginia, USA | 28d |
@@ -694,8 +693,8 @@ Total roles: 3641
 | Amazon | [Software Development Engineer, Finance Technology](https://www.amazon.jobs/en/jobs/10615646/software-development-engineer-finance-technology) | Hyderabad, Telangana, IND | 1mo |
 | Amazon | [Software Development Engineer, US ADC Security](https://www.amazon.jobs/en/jobs/10615132/software-development-engineer-us-adc-security) | Herndon, Virginia, USA | 1mo |
 | Amazon | [Software Development Engineer, US ADC Security](https://www.amazon.jobs/en/jobs/10615130/software-development-engineer-us-adc-security) | Herndon, Virginia, USA | 1mo |
-| Amazon | [Software Development Engineer](https://www.amazon.jobs/en/jobs/10613775/software-development-engineer) | Hyderabad, Telangana, IND | 1mo |
 | Amazon | [Software Development Engineer](https://www.amazon.jobs/en/jobs/10614210/software-development-engineer) | Vancouver, British Columbia, CAN | 1mo |
+| Amazon | [Software Development Engineer](https://www.amazon.jobs/en/jobs/10613775/software-development-engineer) | Hyderabad, Telangana, IND | 1mo |
 | Amazon | [Software Development Engineer](https://www.amazon.jobs/en/jobs/10614341/software-development-engineer) | New York, New York, USA | 1mo |
 | Amazon | [Software Development Engineer III, Optimization Data](https://www.amazon.jobs/en/jobs/10614362/software-development-engineer-iii-optimization-data) | Seattle, Washington, USA | 1mo |
 | Amazon | [Software Development Engineer, Amazon Quick](https://www.amazon.jobs/en/jobs/10614480/software-development-engineer-amazon-quick) | Seattle, Washington, USA | 1mo |
@@ -714,9 +713,9 @@ Total roles: 3641
 | Amazon | [Software Development Engineer, Device Software, Vega OS](https://www.amazon.jobs/en/jobs/10611485/software-development-engineer-device-software-vega-os) | Irvine, California, USA | 1mo |
 | Amazon | [Software Development Engineer, ElastiCache](https://www.amazon.jobs/en/jobs/10612878/software-development-engineer-elasticache) | Seattle, Washington, USA | 1mo |
 | Amazon | [Software Development Engineer, VirtSat Team](https://www.amazon.jobs/en/jobs/10612974/software-development-engineer-virtsat-team) | Redmond, Washington, USA | 1mo |
-| Amazon | [Software Development Engineer](https://www.amazon.jobs/en/jobs/10609864/software-development-engineer) | Cape Town, Western Cape, ZAF | 1mo |
 | Amazon | [Software Development Engineer](https://www.amazon.jobs/en/jobs/10609850/software-development-engineer) | Cape Town, Western Cape, ZAF | 1mo |
 | Amazon | [Software Development Engineer](https://www.amazon.jobs/en/jobs/10609865/software-development-engineer) | Cape Town, Western Cape, ZAF | 1mo |
+| Amazon | [Software Development Engineer](https://www.amazon.jobs/en/jobs/10609864/software-development-engineer) | Cape Town, Western Cape, ZAF | 1mo |
 | Amazon | [Software Development Engineer , PaySec, StoreSec](https://www.amazon.jobs/en/jobs/10610382/software-development-engineer-paysec-storesec) | Bengaluru, Karnataka, IND | 1mo |
 | Amazon | [Software Development Engineer - Data](https://www.amazon.jobs/en/jobs/10611635/software-development-engineer-data) | Newark, New Jersey, USA | 1mo |
 | Amazon | [Software Development Engineer II, AWS Invoicing](https://www.amazon.jobs/en/jobs/10612239/software-development-engineer-ii-aws-invoicing) | Seattle, Washington, USA | 1mo |
@@ -886,7 +885,6 @@ Total roles: 3641
 | Amazon | [Software Development Engineer, Leo Autopilot](https://www.amazon.jobs/en/jobs/10586756/software-development-engineer-leo-autopilot) | Redmond, Washington, USA | 2mo |
 | Amazon | [Software Development Engineer, US ADC Security](https://www.amazon.jobs/en/jobs/10589836/software-development-engineer-us-adc-security) | Herndon, Virginia, USA | 2mo |
 | Amazon | [Software Development Engineer - Security Automation, AWS Security Epoxy](https://www.amazon.jobs/en/jobs/10588649/software-development-engineer-security-automation-aws-security-epoxy) | Arlington, Virginia, USA | 2mo |
-| Amazon | [Software Development Engineer - Security Automation, AWS Security Epoxy](https://www.amazon.jobs/en/jobs/10588650/software-development-engineer-security-automation-aws-security-epoxy) | Arlington, Virginia, USA | 2mo |
 | Amazon | [Software Development Engineer II, Amazon Manufacturing Services (AMS)](https://www.amazon.jobs/en/jobs/10589245/software-development-engineer-ii-amazon-manufacturing-services-ams) | Bellevue, Washington, USA | 2mo |
 | Amazon | [Software Development Engineer II, FinTech Entity Data Service](https://www.amazon.jobs/en/jobs/10588989/software-development-engineer-ii-fintech-entity-data-service) | Bellevue, Washington, USA | 2mo |
 | Amazon | [Software Development Engineer, AFT External Fulfillment](https://www.amazon.jobs/en/jobs/10589197/software-development-engineer-aft-external-fulfillment) | Bengaluru, Karnataka, IND | 2mo |
@@ -940,7 +938,6 @@ Total roles: 3641
 | Amazon | [Software Development Engineer](https://www.amazon.jobs/en/jobs/10581425/software-development-engineer) | Cape Town, Western Cape, ZAF | 2mo |
 | Amazon | [Software Development Engineer II](https://www.amazon.jobs/en/jobs/10581088/software-development-engineer-ii) | Chennai, Tamil Nadu, IND | 2mo |
 | Amazon | [Software Development Engineer II, AWS Catalog](https://www.amazon.jobs/en/jobs/10581017/software-development-engineer-ii-aws-catalog) | Bellevue, Washington, USA | 2mo |
-| Amazon | [Software Development Engineer, Network Monitoring and Remediation (NMR)](https://www.amazon.jobs/en/jobs/10581625/software-development-engineer-network-monitoring-and-remediation-nmr) | Seattle, Washington, USA | 2mo |
 | Amazon | [Software Development Engineer, Your Orders & Federation Platform](https://www.amazon.jobs/en/jobs/10581433/software-development-engineer-your-orders-federation-platform) | Hyderabad, Telangana, IND | 2mo |
 | Amazon | [Software Development Engineer](https://www.amazon.jobs/en/jobs/10579435/software-development-engineer) | Seattle, Washington, USA | 2mo |
 | Amazon | [Software Development Engineer, AlfBus Journal](https://www.amazon.jobs/en/jobs/10580330/software-development-engineer-alfbus-journal) | Seattle, Washington, USA | 2mo |
@@ -1008,6 +1005,7 @@ Total roles: 3641
 | Amazon | [Software Development Engineer II , Network Lifecycle Management](https://www.amazon.jobs/en/jobs/10566948/software-development-engineer-ii-network-lifecycle-management) | Santa Clara, California, USA | 3mo |
 | Amazon | [Software Development Engineer, ADC2S](https://www.amazon.jobs/en/jobs/10567368/software-development-engineer-adc2s) | Herndon, Virginia, USA | 3mo |
 | Amazon | [Software Development Engineer, AWS Transactional Services](https://www.amazon.jobs/en/jobs/10566956/software-development-engineer-aws-transactional-services) | Seattle, Washington, USA | 3mo |
+| Amazon | [Software Development Engineer II, Amazon FinAuto - Travel & Events](https://www.amazon.jobs/en/jobs/10565718/software-development-engineer-ii-amazon-finauto-travel-events) | Hyderabad, Telangana, IND | 3mo |
 | Amazon | [Software Development Engineer II, Books Purchase & Payments Experience](https://www.amazon.jobs/en/jobs/10565065/software-development-engineer-ii-books-purchase-payments-experience) | Chennai, Tamil Nadu, IND | 3mo |
 | Amazon | [Software Development Engineer II](https://www.amazon.jobs/en/jobs/10564265/software-development-engineer-ii) | Seattle, Washington, USA | 3mo |
 | Amazon | [Software Development Engineer II , Amazon Fulfillment Technologies - Inbound](https://www.amazon.jobs/en/jobs/10564128/software-development-engineer-ii-amazon-fulfillment-technologies-inbound) | Bellevue, Washington, USA | 3mo |
@@ -1040,7 +1038,6 @@ Total roles: 3641
 | Amazon | [Software Development Engineer, Amazon QuickSuite](https://www.amazon.jobs/en/jobs/10557545/software-development-engineer-amazon-quicksuite) | Seattle, Washington, USA | 3mo |
 | Amazon | [WiFi Software Development Engineer, eero](https://www.amazon.jobs/en/jobs/10558338/wifi-software-development-engineer-eero) | Chennai, Tamil Nadu, IND | 3mo |
 | Amazon | [Software Development Engineer II](https://www.amazon.jobs/en/jobs/10555786/software-development-engineer-ii) | Bengaluru, Karnataka, IND | 3mo |
-| Amazon | [Software Development Engineer, AWS Athena and Glue ETL](https://www.amazon.jobs/en/jobs/10557046/software-development-engineer-aws-athena-and-glue-etl) | East Palo Alto, California, USA | 3mo |
 | Amazon | [Software Development Engineer, AWS Networks](https://www.amazon.jobs/en/jobs/10556153/software-development-engineer-aws-networks) | Seattle, Washington, USA | 3mo |
 | Amazon | [Software Development Engineer, CloudFront Media & Entertainment](https://www.amazon.jobs/en/jobs/10556563/software-development-engineer-cloudfront-media-entertainment) | Dublin, IRL | 3mo |
 | Amazon | [Software Development Engineer, CloudFront Media & Entertainment](https://www.amazon.jobs/en/jobs/10556562/software-development-engineer-cloudfront-media-entertainment) | Dublin, IRL | 3mo |
@@ -1089,6 +1086,7 @@ Total roles: 3641
 | Amazon | [Software Development Engineer, AWS Neuron, Annapurna Labs](https://www.amazon.jobs/en/jobs/10528817/software-development-engineer-aws-neuron-annapurna-labs) | Cupertino, California, USA | 3mo |
 | Amazon | [Software Development Engineer, Identity Services](https://www.amazon.jobs/en/jobs/10528576/software-development-engineer-identity-services) | Seattle, Washington, USA | 3mo |
 | Amazon | [Software Development Engineer (SDE), SDN, Amazon LEO](https://www.amazon.jobs/en/jobs/10526793/software-development-engineer-sde-sdn-amazon-leo) | Redmond, Washington, USA | 4mo |
+| Amazon | [Software Development Engineer II, Prime Video Ads Channels](https://www.amazon.jobs/en/jobs/10526828/software-development-engineer-ii-prime-video-ads-channels) | Seattle, Washington, USA | 4mo |
 | Amazon | [Software Development Engineer, AFT External Fulfillment](https://www.amazon.jobs/en/jobs/10525651/software-development-engineer-aft-external-fulfillment) | Luxembourg, LUX | 4mo |
 | Amazon | [Software Development Engineer, Amazon Vulnerability Management Services](https://www.amazon.jobs/en/jobs/10525157/software-development-engineer-amazon-vulnerability-management-services) | Austin, Texas, USA | 4mo |
 | Amazon | [Software Development Engineer, Leo Software](https://www.amazon.jobs/en/jobs/10526510/software-development-engineer-leo-software) | Redmond, Washington, USA | 4mo |
@@ -1117,6 +1115,7 @@ Total roles: 3641
 | Amazon | [Software Development Engineer, EC2 Networking (VPC Core)](https://www.amazon.jobs/en/jobs/10513880/software-development-engineer-ec2-networking-vpc-core) | Seattle, Washington, USA | 4mo |
 | Amazon | [Embedded Software Development Engineer - Sensor & Compute, Amazon Robotics](https://www.amazon.jobs/en/jobs/10512938/embedded-software-development-engineer-sensor-compute-amazon-robotics) | North Reading, Massachusetts, USA | 4mo |
 | Amazon | [Software Development Engineer (SDE), SDN Controller, Amazon LEO](https://www.amazon.jobs/en/jobs/10510860/software-development-engineer-sde-sdn-controller-amazon-leo) | Redmond, Washington, USA | 4mo |
+| Amazon | [Software Development Engineer, AWS Simple Queue Service (SQS)](https://www.amazon.jobs/en/jobs/10510497/software-development-engineer-aws-simple-queue-service-sqs) | Vancouver, British Columbia, CAN | 4mo |
 | Amazon | [Software Development Engineer, Integrated Vehicle Testing](https://www.amazon.jobs/en/jobs/10510229/software-development-engineer-integrated-vehicle-testing) | Redmond, Washington, USA | 4mo |
 | Amazon | [Software Development Engineer, Intent Driven Network](https://www.amazon.jobs/en/jobs/10510467/software-development-engineer-intent-driven-network) | Santa Clara, California, USA | 4mo |
 | Amazon | [Software Development Engineer, CloudFront Routing](https://www.amazon.jobs/en/jobs/10508328/software-development-engineer-cloudfront-routing) | Seattle, Washington, USA | 4mo |
@@ -1150,8 +1149,8 @@ Total roles: 3641
 | Amazon | [Software Development Engineer II, AWS SageMaker AI](https://www.amazon.jobs/en/jobs/10492391/software-development-engineer-ii-aws-sagemaker-ai) | Bellevue, Washington, USA | 4mo |
 | Amazon | [Software Development Engineer II, AWS SageMaker AI](https://www.amazon.jobs/en/jobs/10492392/software-development-engineer-ii-aws-sagemaker-ai) | Bellevue, Washington, USA | 4mo |
 | Amazon | [Software Development Engineer III, Annapurna Labs](https://www.amazon.jobs/en/jobs/10493477/software-development-engineer-iii-annapurna-labs) | New York, New York, USA | 4mo |
-| Amazon | [Software Development Engineer, Bottlerocket](https://www.amazon.jobs/en/jobs/10492048/software-development-engineer-bottlerocket) | Seattle, Washington, USA | 4mo |
 | Amazon | [Software Development Engineer, Bottlerocket](https://www.amazon.jobs/en/jobs/10492049/software-development-engineer-bottlerocket) | Seattle, Washington, USA | 4mo |
+| Amazon | [Software Development Engineer, Bottlerocket](https://www.amazon.jobs/en/jobs/10492048/software-development-engineer-bottlerocket) | Seattle, Washington, USA | 4mo |
 | Amazon | [Software Development Engineer II, AWS Healthcare AI](https://www.amazon.jobs/en/jobs/10490705/software-development-engineer-ii-aws-healthcare-ai) | Seattle, Washington, USA | 5mo |
 | Amazon | [Software Development Engineer III, Selection Economics Tech](https://www.amazon.jobs/en/jobs/10490900/software-development-engineer-iii-selection-economics-tech) | Seattle, Washington, USA | 5mo |
 | Amazon | [Software Development Engineer , OpenSearch AI Search Team](https://www.amazon.jobs/en/jobs/10488471/software-development-engineer-opensearch-ai-search-team) | Bellevue, Washington, USA | 5mo |
@@ -1188,6 +1187,7 @@ Total roles: 3641
 | Amazon | [Software Development Engineer, Kiro](https://www.amazon.jobs/en/jobs/10470159/software-development-engineer-kiro) | Seattle, Washington, USA | 5mo |
 | Amazon | [Software Development Engineer II, Programming Foundations (ASBX)](https://www.amazon.jobs/en/jobs/10467933/software-development-engineer-ii-programming-foundations-asbx) | Seattle, Washington, USA | 5mo |
 | Amazon | [Software Development Engineer II, Programming Foundations (ASBX)](https://www.amazon.jobs/en/jobs/10467931/software-development-engineer-ii-programming-foundations-asbx) | Seattle, Washington, USA | 5mo |
+| Apple | [Full Stack Java Engineer](https://jobs.apple.com/en-us/details/200703379/full-stack-java-engineer) | Singapore | 0d |
 | Apple | [CAD Software Developer Engineer](https://jobs.apple.com/en-us/details/200687900/cad-software-developer-engineer) | Israel | 2d |
 | Apple | [Software Engineer - Generative AI & ML](https://jobs.apple.com/en-us/details/200675445/software-engineer-generative-ai-ml) | Shanghai, China | 2d |
 | Apple | [Software Engineer — Search & Indexing Platform, Apple Ads](https://jobs.apple.com/en-us/details/200692400/software-engineer-search-indexing-platform-apple-ads) | Hyderabad, India | 7d |
@@ -1291,16 +1291,14 @@ Total roles: 3641
 | Apple | [OS Software Engineer, Evaluation](https://jobs.apple.com/en-us/details/200688625/os-software-engineer-evaluation) | Cupertino, United States of America | 2mo |
 | Apple | [Core OS Software Engineer - USB4/Thunderbolt](https://jobs.apple.com/en-us/details/200687151/core-os-software-engineer-usb4-thunderbolt) | Cupertino, United States of America | 2mo |
 | Google | [Software Engineer II, Full Stack, Google Core](https://www.google.com/about/careers/applications/jobs/results/112532942030283462) | Munich, Germany | 2d |
-| Sony Interactive Entertainment | [Front End Software Engineer II (Contract)](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6281691004?utm_source=zapply) | ON | 6d |
-| Sony Interactive Entertainment | [Site Reliability Engineer II](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6281693004) | United States, Aliso Viejo, CA | 24d |
+| Oracle | [SRE-Cloud Engineer II](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/347152) | ZAPOPAN, JALISCO, Mexico | 0d |
 | Oracle | [Oracle NetSuite Cash & Treasury - Application Software Engineer 2](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/354594) | Nashville, TN, United States | 8d |
 | Oracle | [Platform Software Engineer 2](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/349126) | Nashville, TN, United States | 9d |
-| Oracle | [Data Systems Software Engineer 2](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/354754) | BENGALURU, KARNATAKA, India | 13d |
 | Oracle | [Application Software Engineer 2](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/354203) | United States | 15d |
 | Oracle | [Platform Software Engineer 2](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/353839) | BRNO, Czech Republic | 17d |
-| Oracle | [Platform Software Engineer 2](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/353305) | BENGALURU, KARNATAKA, India | 23d |
-| Oracle | [Platform Software Engineer 2](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/341695) | BENGALURU, KARNATAKA, India | 23d |
 | Oracle | [Platform Software Engineer 2](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/352278) | BENGALURU, KARNATAKA, India | 29d |
+| Sony Interactive Entertainment | [Front End Software Engineer II (Contract)](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6281691004?utm_source=zapply) | ON | 6d |
+| Sony Interactive Entertainment | [Site Reliability Engineer II](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6281693004) | United States, Aliso Viejo, CA | 24d |
 | MongoDB | [Software Engineer 2, Atlas Growth Partner Integrations](https://www.mongodb.com/careers/job/?gh_jid=8383896&utm_source=zapply) | New York City | 2d |
 | MongoDB | [Software Engineer 2, Atlas Growth Partner Integrations](https://www.mongodb.com/careers/job/?gh_jid=8383896) | New York City | 16d |
 | Elastic | [Software Engineer II - Kibana Platform Security](https://jobs.elastic.co/jobs?gh_jid=8501891&gh_jid=8501891) | United Kingdom | 13d |
@@ -1326,6 +1324,7 @@ Total roles: 3641
 | JPMorgan Chase | [Software Engineer II - Observability Engineer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210815992) | Tampa, FL, United States | 8d |
 | JPMorgan Chase | [Software Engineer II - Cloud and Application Security](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210808309) | Dublin, Ireland | 9d |
 | JPMorgan Chase | [Software Engineer II – Full Stack (Java/Spring Boot, React & AI/ML Integrations)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210817712) | Singapore | 10d |
+| JPMorgan Chase | [Software Engineer II – Full Stack (Java, React & AI-Enabled)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210817091) | Singapore, Singapore | 13d |
 | JPMorgan Chase | [Software Engineer II - Python](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210812503) | Mumbai, Maharashtra, India | 23d |
 | JPMorgan Chase | [Software Engineer II](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210813478) | BOURNEMOUTH, DORSET, United Kingdom | 28d |
 | Pinterest | [Machine Learning Engineer II, Core Engineering](https://www.pinterestcareers.com/jobs/?gh_jid=7473497&utm_source=zapply) | Toronto, ON | 13d |
@@ -1335,39 +1334,227 @@ Total roles: 3641
 | Robinhood | [Android Engineer II, Social](https://boards.greenhouse.io/robinhood/jobs/8477801?t=gh_src=&gh_jid=8477801) | Menlo Park, CA; New York, NY | 17d |
 | Robinhood | [iOS Engineer II, Government Products](https://boards.greenhouse.io/robinhood/jobs/8477846?t=gh_src=&gh_jid=8477846) | Menlo Park, CA | 17d |
 | CrowdStrike | [Software Engineer II -SoM, Sensor Quality MatriX (Hybrid)](https://crowdstrike.wd5.myworkdayjobs.com/CrowdStrikeCareers/job/USA---Redmond-WA/Software-Engineer-II--SoM--Sensor-Quality-MatriX--Hybrid-_R30742) | USA - Redmond, WA; USA - Sunnyvale, CA | 28d |
-| Hitachi | [HVDC Control & Protection Software Engineer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Ludvika-Dalarna-County-Sweden/HVDC-Control---Protection--Software-Engineer_R0149878) | Ludvika, Dalarna County, Sweden | 0d |
-| Hitachi | [Software Engineer to Converter Control at HVDC Control & Protection](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Ludvika-Dalarna-County-Sweden/Software-Engineer-to-Converter-Control-at-HVDC-Control---Protection_R0147401) | Ludvika, Dalarna County, Sweden | 0d |
-| Hitachi | [Control & Protection Software Engineer - HVDC Services](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Chennai-Tamil-Nadu-India/Control---Protection-Warranty-Engineer---HVDC-Services_R0135786-1) | Chennai, Tamil Nadu, India | 6d |
-| Hitachi | [R&D Software Engineer in HVDC](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Krakow-Lesser-Poland-Poland/R-D-Software-Engineer-in-HVDC_R0155373) | Krakow, Lesser Poland, Poland | 8d |
-| Hitachi | [Senior Software Architect – Detailed Design](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Brisbane-Queensland-Australia/Senior-Software-Architect---Detailed-Design_R0154510) | Brisbane, Queensland, Australia | 10d |
-| Hitachi | [Software Engineer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/STSPhilippines/Software-Engineer_R0135603) | (STS)Philippines | 12d |
-| Hitachi | [Senior Software Developer - Golang](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Pune-Maharashtra-India/Senior-Software-Developer---Golang_R0152057) | Pune, Maharashtra, India | 14d |
-| Hitachi | [Senior .NET Software Developer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Lodz-Lodz-Poland/Senior-NET-Software-Developer-_R0148815) | Lodz, Lodz, Poland | 16d |
-| Hitachi | [Senior Bridge Software Engineer (in Tokyo)](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Tokyo-Tokyo-Japan/Senior-Bridge-Software-Engineer--in-Tokyo-_R0154974) | Tokyo, Tokyo, Japan | 20d |
-| Hitachi | [Japanese Speaking Software Engineer (in Tokyo)](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Tokyo-Tokyo-Japan/Japanese-Speaking-Software-Engineer--in-Tokyo-_R0154340) | Tokyo, Tokyo, Japan | 23d |
-| Hitachi | [AI Software Engineer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Vaesteras-Vastmanland-County-Sweden/AI-Software-Engineer_R0148953) | Vaesteras, Vastmanland County, Sweden | 26d |
-| Hitachi | [Japanese Speaking Software Engineer (in Tokyo)](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Tokyo-Tokyo-Japan/Japanese-Speaking-Software-Engineer--in-Tokyo-_R0154342) | Tokyo, Tokyo, Japan | 26d |
-| Hitachi | [Technical BrSE/Japanese Speaking Software Engineer (in Tokyo, Japan)](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Tokyo-Tokyo-Japan/Technical-BrSE-Japanese-Speaking-Software-Engineer--in-Tokyo--Japan-_R0148416) | Tokyo, Tokyo, Japan | 28d |
-| Hitachi | [Backend Software Development Engineer – Expert (Storage Domain Must)](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/DEAI-HV-IN-Bengaluru---Residency-Road/Software-Engineer-Expert_R0132295) | (DEAI HV) IN Bengaluru - Residency Road | 1mo |
-| Hitachi | [Developer - 61485](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Bangkok-Thailand/Developer---61485_R01034167) | Bangkok, Thailand | 1mo |
-| Hitachi | [Fullstack (FE/ BE) - 62895](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Bangkok-Thailand/Fullstack--FE--BE----62895_R01035067) | Bangkok, Thailand | 1mo |
-| Hitachi | [Inżynier ds. Rozwoju Oprogramowania (Software Engineer) (f/m/x)](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Warszawa-Masovian-Poland/Inynier-ds-Rozwoju-Oprogramowania--Software-Engineer---f-m-x-_R0150471) | <details><summary>4 locations</summary>Warszawa<br>Masovian<br>Poland<br>Cracow<br>Poland<br>(RSBU) Poznan<br>(RSBU) Katowice</details> | 1mo |
-| Hitachi | [Java Fullstack Developer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Bengaluru-Karnataka-India/Java-Fullstack-Developer_R0125502-3) | Bengaluru, Karnataka, India | 1mo |
-| Hitachi | [Java Software Engineer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Cairo-Cairo-Egypt/Java-Software-Engineer_R0142049) | Cairo, Cairo, Egypt | 1mo |
-| Hitachi | [Senior Automation Software Engineer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/STS-Brisbane---Office/Senior-Automation-Software-Engineer_R0150759) | (STS) Brisbane - Office | 1mo |
-| Hitachi | [Senior Software Developer - Golang](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Pune-Maharashtra-India/Senior-Software-Developer---Golang_R0152148) | Pune, Maharashtra, India | 1mo |
-| Hitachi | [Senior Software Development Engineer - C++](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Pune-Maharashtra-India/Senior-Software-Development-Engineer---C--_R0152143-1) | Pune, Maharashtra, India | 1mo |
-| Hitachi | [Senior Software Engineer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Kuala-Lumpur-Malaysia/Senior-Software-Engineer_R0012212) | Kuala Lumpur, Malaysia | 1mo |
-| Hitachi | [Senior Software Test Engineer - ETCS RBC Operation & Maintenance Server](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Bucharest-Ilfov-Romania/Senior-Software-Test-Engineer---ETCS-RBC-Operation---Maintenance-Server_R0151065) | Bucharest, Ilfov, Romania | 1mo |
-| Hitachi | [Senior/Software Engineer (PC based)](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Singapore-Singapore/Senior-Software-Engineer--PC-based-_R0039113) | Singapore, Singapore | 1mo |
-| Hitachi | [Software Developer - Cybersecurity (f/m/d)](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Vienna-Vienna-Austria/Software-Developer---Cybersecurity--f-m-d-_R0138225-1) | Vienna, Vienna, Austria | 1mo |
-| Hitachi | [Software Engineer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Singapore-Central-Singapore-Singapore/Software-Engineer_R1012313-1) | Singapore, Central Singapore, Singapore | 1mo |
-| Hitachi | [Software Engineer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Kuala-Lumpur-Malaysia/Software-Engineer_R0017061) | Kuala Lumpur, Malaysia | 1mo |
-| Hitachi | [Software Engineer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Potenza-Basilicata-Italy/Software-Engineer_R0015774) | Potenza, Basilicata, Italy | 1mo |
-| Hitachi | [Software Engineering Researcher](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Krakow-Lesser-Poland-Poland/Software-Engineering-Researcher_R0045250) | Krakow, Lesser Poland, Poland | 1mo |
-| Hitachi | [Software Staff Engineer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Farmington-Hills-Michigan-United-States/Software-Staff-Engineer_R0003286) | Farmington Hills, Michigan, United States | 1mo |
-| Hitachi | [Software Validation & Test Engineer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Cairo-Cairo-Egypt/Software-Validation---Test-Engineer_R0140070) | Cairo, Cairo, Egypt | 1mo |
-| Hitachi | [Solution Architect (Software Engineering)](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Lodz-Lodz-Poland/Solution-Architect--Software-Engineering-_R0123436) | Lodz, Lodz, Poland | 1mo |
+| Coupang | [Senior Backend Engineer (Video Codec and Media Transcoding) - Coupang Play](https://www.coupang.jobs/en/jobs/?gh_jid=8500057) | Seoul, South Korea | 0d |
+| Coupang | [Senior, Backend Engineer (Video Codec and Media Transcoding) - Coupang Play](https://www.coupang.jobs/en/jobs/?gh_jid=8500265) | Seoul, South Korea | 0d |
+| Coupang | [Sr. Staff Backend Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8275829) | Seattle, USA | 1d |
+| Coupang | [Sr. Staff Software Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8444589) | Seattle, USA | 2d |
+| Coupang | [Sr. Staff Software Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8445746) | Mountain View, USA | 2d |
+| Coupang | [[Opportunistic Hire] Staff Software Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8497227) | Mountain View, USA; Seattle, USA | 3d |
+| Coupang | [Staff Software Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8500133) | Mountain View, USA; Seattle, USA | 3d |
+| Coupang | [Staff Back-end Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8376987) | Singapore, Singapore | 8d |
+| Coupang | [[Coupang Pay] Staff Back-end Engineer (Payment Portal)](https://www.coupang.jobs/en/jobs/?gh_jid=8416351) | Seoul, South Korea | 9d |
+| Coupang | [Director, Back-end Engineering](https://www.coupang.jobs/en/jobs/?gh_jid=8364554) | Mountain View, USA; Seattle, USA | 9d |
+| Coupang | [Senior Manager - Backend Engineering](https://www.coupang.jobs/en/jobs/?gh_jid=8076295) | Bengaluru | 9d |
+| Coupang | [Senior Staff Backend Engineer - Cloud Infrastructure](https://www.coupang.jobs/en/jobs/?gh_jid=7962133) | Mountain View, USA | 9d |
+| Coupang | [Senior Staff Backend Engineer - Cloud Infrastructure](https://www.coupang.jobs/en/jobs/?gh_jid=7438944) | Seattle, USA | 9d |
+| Coupang | [Senior Staff Cloud Backend Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8205728) | Seattle, USA | 9d |
+| Coupang | [Senior Staff Cloud Backend Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8436646) | Seattle, USA | 9d |
+| Coupang | [Senior System Engineer - Fintech Cloud & Infrastructure](https://www.coupang.jobs/en/jobs/?gh_jid=8344977) | Seoul, South Korea | 9d |
+| Coupang | [Sr. Staff Back-end engineer [Promise Platform]](https://www.coupang.jobs/en/jobs/?gh_jid=8187816) | Seattle, USA | 9d |
+| Coupang | [Sr. Staff Observability Software Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8107448) | Mountain View, USA; Seattle, USA | 9d |
+| Coupang | [Sr. Staff Software Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8070738) | Mountain View, USA; Seattle, USA | 9d |
+| Coupang | [Staff Backend Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8302815) | Mountain View, USA | 9d |
+| Coupang | [Staff Front-end Engineer(Instant Commerce Web Engineering)](https://www.coupang.jobs/en/jobs/?gh_jid=8370373) | Shanghai, China | 9d |
+| Coupang | [Staff Software Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8376965) | Seattle, USA | 9d |
+| Coupang | [[Coupang Pay Tech] Staff Android Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8194393) | Seoul, South Korea | 10d |
+| Coupang | [[Coupang Pay] Staff Back-end Engineer (Fintech Developer Platform)](https://www.coupang.jobs/en/jobs/?gh_jid=8222485) | Seoul, South Korea | 10d |
+| Coupang | [[Coupang Pay] Staff Front-end Engineer (New Fintech Product)](https://www.coupang.jobs/en/jobs/?gh_jid=8054705) | Seoul, South Korea | 10d |
+| Coupang | [[쿠팡] Rocket Mobile 상담 지원 (계약직/재택병행/전환가능)](https://www.coupang.jobs/en/jobs/?gh_jid=8118772) | Seoul, South Korea | 10d |
+| Coupang | [[쿠팡페이] Senior Back-end Engineer (계약직)](https://www.coupang.jobs/en/jobs/?gh_jid=8127212) | Seoul, South Korea | 10d |
+| Coupang | [[쿠팡페이] Staff Front-end Engineer (Rocket Pay)](https://www.coupang.jobs/en/jobs/?gh_jid=8152191) | Seoul, South Korea | 10d |
+| Coupang | [[쿠팡페이] Staff iOS Engineer (Core Payment)](https://www.coupang.jobs/en/jobs/?gh_jid=8345064) | Seoul, South Korea | 10d |
+| Coupang | [[쿠팡풀필먼트서비스] Infra Policy 전문가](https://www.coupang.jobs/en/jobs/?gh_jid=8472789) | Seoul, South Korea | 10d |
+| Coupang | [Director of Back-end Engineering (Rocket Pay)](https://www.coupang.jobs/en/jobs/?gh_jid=8401523) | Seoul, South Korea | 10d |
+| Coupang | [Director, Backend Engineering (Rocket Pay)](https://www.coupang.jobs/en/jobs/?gh_jid=8420251) | Seoul, South Korea | 10d |
+| Coupang | [Manager, Back-end Engineering (Rocket Pay)](https://www.coupang.jobs/en/jobs/?gh_jid=8078891) | Seoul, South Korea | 10d |
+| Coupang | [Manager, iOS Engineer (CoupangEats)](https://www.coupang.jobs/en/jobs/?gh_jid=8333651) | Seoul, South Korea | 10d |
+| Coupang | [Senior Back-end Engineer (Cloud Infrastructure Automation)](https://www.coupang.jobs/en/jobs/?gh_jid=8107804) | Seoul, South Korea | 10d |
+| Coupang | [Senior Back-end Engineer (Developer Experience)](https://www.coupang.jobs/en/jobs/?gh_jid=8146685) | Seoul, South Korea | 10d |
+| Coupang | [Senior Staff Back-end Engineer (Core Member Architect)](https://www.coupang.jobs/en/jobs/?gh_jid=8500026) | Seoul, South Korea | 10d |
+| Coupang | [Senior Staff Back-end Engineer (eCommerce Engineering;Interstellar)](https://www.coupang.jobs/en/jobs/?gh_jid=8078707) | Seoul, South Korea | 10d |
+| Coupang | [Senior Staff Back-end Engineer (Rocket Pay)](https://www.coupang.jobs/en/jobs/?gh_jid=8155846) | Seoul, South Korea | 10d |
+| Coupang | [Senior Staff, Back-end Engineer (Rocket Pay)](https://www.coupang.jobs/en/jobs/?gh_jid=8420257) | Seoul, South Korea | 10d |
+| Coupang | [Staff Back-end Engineer (eCommerce Engineering; Interstellar)](https://www.coupang.jobs/en/jobs/?gh_jid=8076371) | Seoul, South Korea | 10d |
+| Coupang | [Staff Back-end Engineer (Rocket Pay)](https://www.coupang.jobs/en/jobs/?gh_jid=8236155) | Seoul, South Korea | 10d |
+| Coupang | [Staff Back-end Engineer (Rocket Pay)](https://www.coupang.jobs/en/jobs/?gh_jid=8345259) | Seoul, South Korea | 10d |
+| Coupang | [Staff Backend Engineer (Fintech Data Platform)](https://www.coupang.jobs/en/jobs/?gh_jid=8302736) | Seoul, South Korea | 10d |
+| Coupang | [Staff Backend Engineer (GST Product Engineering)](https://www.coupang.jobs/en/jobs/?gh_jid=8445107) | Seoul, South Korea | 10d |
+| Coupang | [Staff Front-end Engineer (Experimentation Platform)](https://www.coupang.jobs/en/jobs/?gh_jid=8460992) | Seoul, South Korea | 10d |
+| Coupang | [Staff Software Engineer, AI Platform (GenAI & Agent Infrastructure)](https://www.coupang.jobs/en/jobs/?gh_jid=8382373) | Seoul, South Korea | 10d |
+| Coupang | [Staff, Backend Engineer (Monetization) - Coupang Play](https://www.coupang.jobs/en/jobs/?gh_jid=8394940) | Seoul, South Korea | 10d |
+| Coupang | [Senior Manager, Back-End Engineering](https://www.coupang.jobs/en/jobs/?gh_jid=7923645) | Hyderabad | 16d |
+| Coupang | [Staff Engineer - Cloud Backend Engineering](https://www.coupang.jobs/en/jobs/?gh_jid=8338332) | Bengaluru | 16d |
+| Coupang | [Staff Mobile Engineer[Flutter](Instant Commerce Mobile Delivery and Merchant)](https://www.coupang.jobs/en/jobs/?gh_jid=8471898) | Shanghai, China | 16d |
+| Coupang | [Staff Back-end Engineer (GenAI Creative)](https://www.coupang.jobs/en/jobs/?gh_jid=8242187) | Shanghai, China | 24d |
+| Coupang | [[Instant Commerce] Senior Staff Back-end Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8143668) | Beijing, China | 25d |
+| Coupang | [[Growth Marketing] Sr. Staff Back-end Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8221841) | Shanghai, China | 28d |
+| Coupang | [[Tech Infra] Staff Database Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8405201) | Beijing, China | 28d |
+| Coupang | [Senior Staff Site Reliability Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8436644) | Bengaluru | 28d |
+| Coupang | [Tech Infra Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=7227610) | z-Test & Templates Only | 28d |
+| Coupang | [Data Governance Platform Engineer(Digital Trust)](https://www.coupang.jobs/en/jobs/?gh_jid=8416625) | Singapore; Singapore, Singapore | 1mo |
+| Coupang | [Staff, Backend Engineer (Monetization) - Coupang Play](https://www.coupang.jobs/en/jobs/?gh_jid=8401284) | Singapore | 1mo |
+| Coupang | [Senior Staff Backend Engineer - Fraud Detection](https://www.coupang.jobs/en/jobs/?gh_jid=8064140) | Bengaluru | 1mo |
+| Coupang | [Senior Android Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8275812) | Bengaluru | 1mo |
+| Coupang | [Staff Engineer - Cloud Backend Engineering](https://www.coupang.jobs/en/jobs/?gh_jid=8338330) | Bengaluru | 1mo |
+| Coupang | [Staff Engineer - Cloud Backend Engineering](https://www.coupang.jobs/en/jobs/?gh_jid=8338334) | Bengaluru | 1mo |
+| Coupang | [Senior Staff Backend Engineer - (K8)](https://www.coupang.jobs/en/jobs/?gh_jid=7912287) | Bengaluru | 2mo |
+| Coupang | [Sr.Staff Backend Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=7925105) | Hyderabad | 2mo |
+| Coupang | [Staff Backend Engineer - Intelligent Cloud](https://www.coupang.jobs/en/jobs/?gh_jid=7916740) | Bengaluru | 2mo |
+| Coupang | [Staff Backend Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8194727) | Singapore; Singapore, Singapore | 3mo |
+| Coupang | [Staff Backend Engineer(Infrastructure)](https://www.coupang.jobs/en/jobs/?gh_jid=8047677) | Singapore; Singapore, Singapore | 3mo |
+| Coupang | [Senior Staff Backend Engineer (Service Mesh)](https://www.coupang.jobs/en/jobs/?gh_jid=7496873) | India | 3mo |
+| DoorDash | [Embedded Software Engineer (Firmware) - DoorDash Air](https://job-boards.greenhouse.io/doordashusa/jobs/8122134) _$175k–$258k/yr_ | San Francisco, CA | 0d |
+| DoorDash | [Robotics Software Engineer - Labs, DoorDash Air](https://job-boards.greenhouse.io/doordashusa/jobs/6682078) _$131k–$192k/yr_ | San Francisco, CA | 0d |
+| DoorDash | [Software Engineer, Backend - DoorDash Air](https://job-boards.greenhouse.io/doordashusa/jobs/6599474) _$131k–$192k/yr_ | San Francisco, CA | 0d |
+| DoorDash | [Software Engineer, Visualization Tools](https://job-boards.greenhouse.io/doordashusa/jobs/8212984) _$154k–$230k/yr_ | San Francisco, CA | 3d |
+| DoorDash | [Senior Software Engineer, Deploy Platform](https://job-boards.greenhouse.io/doordashusa/jobs/8506755) _$160k–$235k/yr_ | New York City, NY | 9d |
+| DoorDash | [Associate Manager, Tax Technology — DoorDash Tax Platform & Business Projects (US East Coast)](https://job-boards.greenhouse.io/doordashusa/jobs/8257415) _$106k–$156k/yr_ | United States - Remote | 10d |
+| DoorDash | [Marketing Web Developer, Organic Search & AI Discovery (Senior Associate)](https://job-boards.greenhouse.io/doordashusa/jobs/8500235) _$83k–$122k/yr_ | Atlanta, GA; Austin, TX; Boston, MA; Chicago, IL; Denver, CO; Los Angeles, CA; Miami, FL; New York City, NY; San Francisco, CA; Seattle, WA; Sunnyvale, CA; United States - Remote; Washington D.C. | 13d |
+| DoorDash | [Senior Software Engineer, iOS (All Teams)](https://job-boards.greenhouse.io/doordashcanada/jobs/8148451) _$150k–$187k/yr_ | Toronto, ON, Canada | 14d |
+| DoorDash | [Software Engineer, iOS (Canada)](https://job-boards.greenhouse.io/doordashcanada/jobs/8149246) _$120k–$150k/yr_ | Toronto, ON | 14d |
+| DoorDash | [Staff Software Engineer, Backend](https://job-boards.greenhouse.io/doordashcanada/jobs/8072115) _$185k–$232k/yr_ | Toronto, ON | 14d |
+| DoorDash | [Staff Software Engineer, Notification Hub & Experience](https://job-boards.greenhouse.io/doordashcanada/jobs/8279052) _$185k–$232k/yr_ | Toronto, ON | 14d |
+| DoorDash | [Account Manager, Platform Innovation](https://job-boards.greenhouse.io/doordashusa/jobs/7958917) _$102k–$150k/yr_ | Los Angeles, CA; San Francisco, CA; New York, NY; Philadelphia, PA | 15d |
+| DoorDash | [Autonomy Platform Engineer](https://job-boards.greenhouse.io/doordashusa/jobs/8225722) _$137k–$202k/yr_ | San Francisco, CA | 15d |
+| DoorDash | [Corporate Infrastructure Engineer lll](https://job-boards.greenhouse.io/doordashusa/jobs/8494049) _$137k–$202k/yr_ | Austin, TX; Baltimore, MD; Chicago, IL; Denver, CO; Hartford, CT; New Haven, CT; Philadelphia, PA; Miami, FL; Atlanta, GA; Tempe, AZ | 15d |
+| DoorDash | [Manager, Strategic Account Development - Platform](https://job-boards.greenhouse.io/doordashusa/jobs/8485604) _$151k–$223k/yr_ | San Francisco, CA | 15d |
+| DoorDash | [Principal Engineer AI/ML Platform](https://job-boards.greenhouse.io/doordashusa/jobs/8417670) _$282k–$415k/yr_ | San Francisco, CA; Sunnyvale, CA; Seattle, WA | 15d |
+| DoorDash | [Senior Software Engineer, Build Systems & CI](https://job-boards.greenhouse.io/doordashusa/jobs/8208005) _$160k–$235k/yr_ | Bay Area, CA; Seattle, WA; Los Angeles, CA; New York, NY | 15d |
+| DoorDash | [Senior Software Engineer, iOS](https://job-boards.greenhouse.io/doordashusa/jobs/8139094) _$160k–$235k/yr_ | San Francisco, CA ; Sunnyvale, CA | 15d |
+| DoorDash | [Senior Software Engineer, ML Serving Platform](https://job-boards.greenhouse.io/doordashusa/jobs/8384127) _$168k–$247k/yr_ | San Francisco, CA; Sunnyvale, CA; Seattle, WA | 15d |
+| DoorDash | [Senior Software Engineer, Motion Planning – DOT](https://job-boards.greenhouse.io/doordashusa/jobs/7763162) _$168k–$247k/yr_ | San Francisco, CA | 15d |
+| DoorDash | [Senior Software Engineer, Spark Platform](https://job-boards.greenhouse.io/doordashusa/jobs/8193574) _$160k–$235k/yr_ | San Francisco, CA; Sunnyvale, CA; Seattle, WA; New York City, NY | 15d |
+| DoorDash | [Software Engineer, Cloud Infrastructure](https://job-boards.greenhouse.io/doordashusa/jobs/8180903) _$131k–$192k/yr_ | New York, NY | 15d |
+| DoorDash | [Software Engineer, Code Quality](https://job-boards.greenhouse.io/doordashusa/jobs/8202736) _$160k–$235k/yr_ | San Francisco, CA; Seattle, WA; New York, NY; Los Angeles, CA | 15d |
+| DoorDash | [Software Engineer, Compute](https://job-boards.greenhouse.io/doordashusa/jobs/8448683) _$131k–$192k/yr_ | San Francisco, CA; Seattle, WA | 15d |
+| DoorDash | [Software Engineer, Data and AI Platform](https://job-boards.greenhouse.io/doordashusa/jobs/8192187) _$131k–$192k/yr_ | San Francisco, CA; Sunnyvale, CA | 15d |
+| DoorDash | [Software Engineer, Data Platform](https://job-boards.greenhouse.io/doordashusa/jobs/8191886) _$131k–$192k/yr_ | San Francisco, CA; Sunnyvale, CA; Seattle, WA; New York City, NY | 15d |
+| DoorDash | [Software Engineer, iOS](https://job-boards.greenhouse.io/doordashusa/jobs/8141072) _$131k–$192k/yr_ | Sunnyvale, CA; San Francisco, CA; Seattle, WA; New York, NY | 15d |
+| DoorDash | [Software Engineer, ML Infrastructure (MDX)](https://job-boards.greenhouse.io/doordashusa/jobs/8283735) _$131k–$192k/yr_ | San Francisco, CA; Sunnyvale, CA; Seattle, WA | 15d |
+| DoorDash | [Software Engineer, Planning & Controls - Autonomy & Robotics, DoorDash Air](https://job-boards.greenhouse.io/doordashusa/jobs/8046982) _$199k–$292k/yr_ | San Francisco, CA | 15d |
+| DoorDash | [Software Engineer, Reliability Platform](https://job-boards.greenhouse.io/doordashusa/jobs/8304878) _$131k–$192k/yr_ | San Francisco, CA; Sunnyvale, CA; Seattle, WA; New York City, NY | 15d |
+| DoorDash | [Software Engineer, Robotics Infrastructure - Autonomy & Robotics, DoorDash Air](https://job-boards.greenhouse.io/doordashusa/jobs/8046909) _$168k–$247k/yr_ | San Francisco, CA | 15d |
+| DoorDash | [Software Engineer, Spark Platform](https://job-boards.greenhouse.io/doordashusa/jobs/8192190) _$131k–$192k/yr_ | San Francisco, CA; Sunnyvale, CA; Seattle, WA; New York City, NY | 15d |
+| DoorDash | [Software Engineer, Storage](https://job-boards.greenhouse.io/doordashusa/jobs/8024644) _$131k–$192k/yr_ | San Francisco, CA; Seattle, WA; New York, NY | 15d |
+| DoorDash | [Software Engineer, Storage - Distributed Caching](https://job-boards.greenhouse.io/doordashusa/jobs/8191134) _$160k–$235k/yr_ | San Francisco, CA; Seattle, WA; New York, NY | 15d |
+| DoorDash | [Software Engineering, Android (All Teams)](https://job-boards.greenhouse.io/doordashusa/jobs/8161616) _$131k–$192k/yr_ | San Francisco, CA; New York City, NY; Sunnyvale, CA; Seattle, WA | 15d |
+| DoorDash | [Staff Software Engineer, Event Streaming Systems](https://job-boards.greenhouse.io/doordashusa/jobs/8049133) _$194k–$285k/yr_ | New York, NY; Seattle, WA; San Francisco, CA; Sunnyvale, CA | 15d |
+| DoorDash | [Staff Software Engineer, Storage - Taulu](https://job-boards.greenhouse.io/doordashusa/jobs/8207891) _$194k–$285k/yr_ | New York, NY; Bay Area, CA; Seattle, WA | 15d |
+| DoorDash | [Staff Software Engineer, Traffic](https://job-boards.greenhouse.io/doordashusa/jobs/8333742) _$194k–$285k/yr_ | San Francisco, CA; Seattle, WA; New York, NY | 15d |
+| DoorDash | [Staff Software Engineering, Backend (All Teams)](https://job-boards.greenhouse.io/doordashusa/jobs/8084453) _$194k–$285k/yr_ | San Francisco, CA; New York, NY; Sunnyvale, CA; Seattle, WA | 15d |
+| DoorDash | [Strategic Account Development Executive - Platform Innovation](https://job-boards.greenhouse.io/doordashusa/jobs/8465245) _$99k–$145k/yr_ | Chicago, IL; New York, NY; San Diego, CA; Los Angeles, CA; San Francisco, CA; Sacramento, CA | 15d |
+| Elastic | [Senior Site Reliability Engineer - Platform Infrastructure (Networking)](https://jobs.elastic.co/jobs?gh_jid=8412096&gh_jid=8412096) _$133k–$211k/yr_ | United States | 0d |
+| Elastic | [Principal Software Engineer - Vector Search - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8407503&gh_jid=8407503) _$160k–$253k/yr_ | United States | 2d |
+| Elastic | [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8176967&gh_jid=8176967) | Spain | 2d |
+| Elastic | [Principal Software Developer - Search Infra - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8407549&gh_jid=8407549) _$154k–$244k/yr_ | Canada | 3d |
+| Elastic | [Principal Software Engineer - Search Infra - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8407578&gh_jid=8407578) _$160k–$253k/yr_ | United States | 3d |
+| Elastic | [Principal Software Engineer - Search Infra - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8487295&gh_jid=8487295) | Greece; Hungary; Ireland; Norway; Poland; Portugal; Romania; Spain; Switzerland; United Kingdom | 3d |
+| Elastic | [Senior Platform Engineer, RevTech Engineering](https://jobs.elastic.co/jobs?gh_jid=8486320&gh_jid=8486320) _$133k–$211k/yr_ | United States | 3d |
+| Elastic | [Software Engineering Manager - Global UX - Applications - Platform](https://jobs.elastic.co/jobs?gh_jid=8301334&gh_jid=8301334) | Greece; Portugal; Spain | 9d |
+| Elastic | [Backend Software Engineer - Response Ops (Application Experience)](https://jobs.elastic.co/jobs?gh_jid=8501881&gh_jid=8501881) | Greece | 13d |
+| Elastic | [Backend Software Engineer - Response Ops (Application Experience)](https://jobs.elastic.co/jobs?gh_jid=8493942&gh_jid=8493942) | Spain | 13d |
+| Elastic | [Backend Software Engineer - Response Ops (Application Experience)](https://jobs.elastic.co/jobs?gh_jid=8501880&gh_jid=8501880) | Portugal | 13d |
+| Elastic | [Senior Software Engineer - Agent Framework](https://jobs.elastic.co/jobs?gh_jid=8495042&gh_jid=8495042) | Greece | 13d |
+| Elastic | [Senior Software Engineer - Agent Framework](https://jobs.elastic.co/jobs?gh_jid=8468932&gh_jid=8468932) | Spain | 13d |
+| Elastic | [Senior Software Engineer - Agent Framework](https://jobs.elastic.co/jobs?gh_jid=8495038&gh_jid=8495038) | Portugal | 13d |
+| Elastic | [Senior Software Engineer, AI Observability](https://jobs.elastic.co/jobs?gh_jid=8468926&gh_jid=8468926) | Spain | 13d |
+| Elastic | [Senior Full Stack Engineer - Observability APM UI](https://jobs.elastic.co/jobs?gh_jid=8314141&gh_jid=8314141) | Spain | 14d |
+| Elastic | [Senior Java Developer - Core/Infra - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8074285&gh_jid=8074285) _$128k–$203k/yr_ | Canada | 15d |
+| Elastic | [Senior Java Engineer - Core/Infra - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8352180&gh_jid=8352180) _$133k–$211k/yr_ | United States | 15d |
+| Elastic | [Senior Software Engineer (TypeScript, Node) - SSC](https://jobs.elastic.co/jobs?gh_jid=8372378&gh_jid=8372378) | Spain | 15d |
+| Elastic | [Senior Software Engineer - Agent Framework](https://jobs.elastic.co/jobs?gh_jid=8495047&gh_jid=8495047) | United Kingdom | 15d |
+| Elastic | [Senior Software Engineer, AI Observability](https://jobs.elastic.co/jobs?gh_jid=8494028&gh_jid=8494028) | United Kingdom | 15d |
+| Elastic | [Software Engineer II - AI Observability](https://jobs.elastic.co/jobs?gh_jid=8446124&gh_jid=8446124) | Portugal | 15d |
+| Elastic | [Software Engineer II - AI Observability](https://jobs.elastic.co/jobs?gh_jid=8446123&gh_jid=8446123) | Greece | 15d |
+| Elastic | [Software Engineer II - AI Observability](https://jobs.elastic.co/jobs?gh_jid=8346198&gh_jid=8346198) | Spain | 15d |
+| Elastic | [Senior Software Engineer - Node - Search Inference - Platform](https://jobs.elastic.co/jobs?gh_jid=8412110&gh_jid=8412110) | Greece; Israel; Spain; United Kingdom | 16d |
+| Elastic | [Principal Infrastructure Architect, Curriculum (Platform Engineering)](https://jobs.elastic.co/jobs?gh_jid=8469190&gh_jid=8469190) | France; Germany; Italy; Spain; The Netherlands; United Kingdom | 20d |
+| Elastic | [Senior Software Engineer - Search Engineering - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8476465&gh_jid=8476465) | Greece; Ireland; Norway; Poland; Portugal; Romania; Spain; Switzerland; United Kingdom | 20d |
+| Elastic | [Senior Software Engineer (Java, Gradle, CI/CD) - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8352185&gh_jid=8352185) _$128k–$203k/yr_ | Canada | 21d |
+| Elastic | [Senior Software Engineer (Java, Gradle, CI/CD) - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8227060&gh_jid=8227060) _$133k–$211k/yr_ | United States | 21d |
+| Elastic | [Software Engineering Manager - Search Relevance - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8468827&gh_jid=8468827) | Greece; Ireland; Norway; Poland; Portugal; Romania; Spain; Switzerland; United Kingdom | 22d |
+| Elastic | [Principal Java Developer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8378130&gh_jid=8378130) _$128k–$203k/yr_ | Canada | 23d |
+| Elastic | [Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8352585&gh_jid=8352585) | Poland | 23d |
+| Elastic | [Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8378139&gh_jid=8378139) | Portugal | 23d |
+| Elastic | [Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8352581&gh_jid=8352581) | United Kingdom | 23d |
+| Elastic | [Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8352578&gh_jid=8352578) | Switzerland | 23d |
+| Elastic | [Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8378140&gh_jid=8378140) | Romania | 23d |
+| Elastic | [Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8378138&gh_jid=8378138) | Norway | 23d |
+| Elastic | [Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8378143&gh_jid=8378143) | Spain | 23d |
+| Elastic | [Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8378131&gh_jid=8378131) _$160k–$253k/yr_ | United States | 23d |
+| Elastic | [Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8378135&gh_jid=8378135) | Ireland | 23d |
+| Elastic | [Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8378132&gh_jid=8378132) | Greece | 23d |
+| Elastic | [Principal Software Developer - Query Engine, Database Internals - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8169102&gh_jid=8169102) _$154k–$244k/yr_ | Canada | 23d |
+| Elastic | [Principal Software Developer - Storage Engine - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8074820&gh_jid=8074820) _$154k–$244k/yr_ | Canada | 23d |
+| Elastic | [Principal Software Engineer - Global UX - Application - Platform](https://jobs.elastic.co/jobs?gh_jid=8075239&gh_jid=8075239) | Greece; Portugal; Spain | 23d |
+| Elastic | [Principal Software Engineer - Query Engine, Database Internals - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=7784606&gh_jid=7784606) _$160k–$253k/yr_ | United States | 23d |
+| Elastic | [Principal Software Engineer - Storage Engine - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8074819&gh_jid=8074819) _$160k–$253k/yr_ | United States | 23d |
+| Elastic | [Principal Software Engineer I - CI/CD - Platform Engineering Productivity](https://jobs.elastic.co/jobs?gh_jid=8240105&gh_jid=8240105) _$160k–$253k/yr_ | United States | 23d |
+| Elastic | [Senior Full Stack Engineer - Observability](https://jobs.elastic.co/jobs?gh_jid=8446448&gh_jid=8446448) | Greece | 23d |
+| Elastic | [Senior Full Stack Engineer - Observability](https://jobs.elastic.co/jobs?gh_jid=8245848&gh_jid=8245848) | Spain | 23d |
+| Elastic | [Senior Go/Kubernetes Engineer - Core/Infra - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8126357&gh_jid=8126357) _$133k–$211k/yr_ | United States | 23d |
+| Elastic | [Senior Go/Kubernetes Engineer - Core/Infra - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8352187&gh_jid=8352187) _$128k–$203k/yr_ | Canada | 23d |
+| Elastic | [Senior Java Developer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8378072&gh_jid=8378072) _$128k–$203k/yr_ | Canada | 23d |
+| Elastic | [Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8378081&gh_jid=8378081) | Portugal | 23d |
+| Elastic | [Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8378082&gh_jid=8378082) | Romania | 23d |
+| Elastic | [Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8378126&gh_jid=8378126) | United Kingdom | 23d |
+| Elastic | [Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8315564&gh_jid=8315564) | Switzerland | 23d |
+| Elastic | [Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8378070&gh_jid=8378070) _$133k–$211k/yr_ | United States | 23d |
+| Elastic | [Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8378074&gh_jid=8378074) | Spain | 23d |
+| Elastic | [Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8378076&gh_jid=8378076) | Greece | 23d |
+| Elastic | [Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8378079&gh_jid=8378079) | Ireland | 23d |
+| Elastic | [Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8378080&gh_jid=8378080) | Norway | 23d |
+| Elastic | [Senior Platform Engineer - Developer Productivity](https://jobs.elastic.co/jobs?gh_jid=8412060&gh_jid=8412060) _$133k–$211k/yr_ | United States | 23d |
+| Elastic | [Senior Site Reliability Engineer (Hosted Infra)](https://jobs.elastic.co/jobs?gh_jid=8166580&gh_jid=8166580) | Australia | 23d |
+| Elastic | [Senior Software Developer - Query Engine, Database Internals - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8174948&gh_jid=8174948) _$128k–$203k/yr_ | Canada | 23d |
+| Elastic | [Senior Software Developer - Storage Engine, Database Internals - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8418949&gh_jid=8418949) _$128k–$203k/yr_ | Canada | 23d |
+| Elastic | [Senior Software Developer - Vector Search - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8066493&gh_jid=8066493) _$128k–$203k/yr_ | Canada | 23d |
+| Elastic | [Senior Software Engineer - Query Engine, Database Internals - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=7723819&gh_jid=7723819) _$133k–$211k/yr_ | United States | 23d |
+| Elastic | [Senior Software Engineer - Serverless - Platform Control Plane](https://jobs.elastic.co/jobs?gh_jid=8423009&gh_jid=8423009) | Spain | 23d |
+| Elastic | [Senior Software Engineer - Serverless - Platform Control Plane](https://jobs.elastic.co/jobs?gh_jid=8423008&gh_jid=8423008) | Ireland | 23d |
+| Elastic | [Senior Software Engineer - Serverless - Platform Control Plane](https://jobs.elastic.co/jobs?gh_jid=8423011&gh_jid=8423011) | Greece | 23d |
+| Elastic | [Senior Software Engineer - Serverless - Platform Control Plane](https://jobs.elastic.co/jobs?gh_jid=8423010&gh_jid=8423010) | Portugal | 23d |
+| Elastic | [Senior Software Engineer - Serverless - Platform Control Plane](https://jobs.elastic.co/jobs?gh_jid=8274558&gh_jid=8274558) | United Kingdom | 23d |
+| Elastic | [Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8418955&gh_jid=8418955) | Portugal | 23d |
+| Elastic | [Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8418954&gh_jid=8418954) | Poland | 23d |
+| Elastic | [Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8418953&gh_jid=8418953) | Norway | 23d |
+| Elastic | [Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8418952&gh_jid=8418952) | Ireland | 23d |
+| Elastic | [Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8418951&gh_jid=8418951) | Hungary | 23d |
+| Elastic | [Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8418950&gh_jid=8418950) | Greece | 23d |
+| Elastic | [Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8418957&gh_jid=8418957) | Spain | 23d |
+| Elastic | [Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8418956&gh_jid=8418956) | Romania | 23d |
+| Elastic | [Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8066491&gh_jid=8066491) _$133k–$211k/yr_ | United States | 23d |
+| Elastic | [Senior Software Engineer - Streams - Observability](https://jobs.elastic.co/jobs?gh_jid=8229992&gh_jid=8229992) | Greece; Poland; Portugal; Spain | 23d |
+| Elastic | [Senior Software Engineer - Vector Search - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8406165&gh_jid=8406165) | Hungary | 23d |
+| Elastic | [Senior Software Engineer - Vector Search - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8406166&gh_jid=8406166) | Ireland | 23d |
+| Elastic | [Senior Software Engineer - Vector Search - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8406171&gh_jid=8406171) | Spain | 23d |
+| Elastic | [Senior Software Engineer - Vector Search - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8406170&gh_jid=8406170) | Romania | 23d |
+| Elastic | [Senior Software Engineer - Vector Search - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8406169&gh_jid=8406169) | Portugal | 23d |
+| Elastic | [Senior Software Engineer - Vector Search - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8406168&gh_jid=8406168) | Poland | 23d |
+| Elastic | [Senior Software Engineer - Vector Search - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8406167&gh_jid=8406167) | Norway | 23d |
+| Elastic | [Senior Software Engineer - Vector Search - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8406163&gh_jid=8406163) _$133k–$211k/yr_ | United States | 23d |
+| Elastic | [Senior Software Engineer - Vector Search - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8406164&gh_jid=8406164) | Greece | 23d |
+| Elastic | [Senior Software Engineer - Vector Search - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8406174&gh_jid=8406174) | United Kingdom | 23d |
+| Elastic | [Senior Software Engineer - Vector Search - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8406173&gh_jid=8406173) | Switzerland | 23d |
+| Elastic | [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232131&gh_jid=8232131) | Poland | 23d |
+| Elastic | [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232037&gh_jid=8232037) | Ireland | 23d |
+| Elastic | [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232033&gh_jid=8232033) | Greece | 23d |
+| Elastic | [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232039&gh_jid=8232039) | United Kingdom | 23d |
+| Elastic | [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232032&gh_jid=8232032) | Portugal | 23d |
+| Elastic | [Software Engineer II (Go) - Observability - Integrations](https://jobs.elastic.co/jobs?gh_jid=8412112&gh_jid=8412112) | Spain | 23d |
+| Elastic | [Software Engineer II (Go) - Observability - Integrations](https://jobs.elastic.co/jobs?gh_jid=8446116&gh_jid=8446116) | Portugal | 23d |
+| Elastic | [Software Engineer II (Go) - Observability - Integrations](https://jobs.elastic.co/jobs?gh_jid=8446115&gh_jid=8446115) | Greece | 23d |
+| Elastic | [Sr. Software Engineer - IT Software Engineering](https://jobs.elastic.co/jobs?gh_jid=8350342&gh_jid=8350342) _$133k–$211k/yr_ | United States | 23d |
+| Elastic | [Tech Lead, Web Development - Full Stack](https://jobs.elastic.co/jobs?gh_jid=8285465&gh_jid=8285465) _$160k–$253k/yr_ | United States | 23d |
+| Monzo | [Android Engineer](https://job-boards.greenhouse.io/monzo/jobs/7343996) | Barcelona | 0d |
+| Monzo | 🛂 [Backend Engineer III](https://job-boards.greenhouse.io/monzo/jobs/6635595) _£85k–£110k/yr_ | UK | 0d |
+| Monzo | [Senior Android Engineer](https://job-boards.greenhouse.io/monzo/jobs/6674282) | Barcelona | 0d |
+| Monzo | 🛂 [Senior Backend Engineer](https://job-boards.greenhouse.io/monzo/jobs/8392368) _£105k–£135k/yr_ | UK | 0d |
+| Monzo | [Senior Software Engineer](https://job-boards.greenhouse.io/monzo/jobs/8392754) | Barcelona | 0d |
+| Monzo | 🛂 [Senior Staff Backend Engineer](https://job-boards.greenhouse.io/monzo/jobs/6036797) _£155k–£200k/yr_ | UK | 0d |
+| Monzo | [Software Engineer III](https://job-boards.greenhouse.io/monzo/jobs/6758449) | Barcelona | 0d |
+| Monzo | [Staff Backend Engineer](https://job-boards.greenhouse.io/monzo/jobs/6656228) | Barcelona | 0d |
+| Monzo | 🛂 [Staff Backend Engineer](https://job-boards.greenhouse.io/monzo/jobs/8392560) _£130k–£170k/yr_ | London | 0d |
 | NVIDIA | [Cybersecurity AI Product Engineer, Software Enterprise Products](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Cybersecurity-AI-Product-Engineer--Software-Enterprise-Products_JR2032392) | 2 Locations | 0d |
 | NVIDIA | [Senior Automation Infrastructure Engineer](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-Automation-Infrastructure-Engineer_JR2025805) | 6 Locations | 0d |
 | NVIDIA | [Senior DevOps Engineer - Robotics Simulation](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Senior-DevOps-Engineer---Robotics-Simulation_JR2027642) | 2 Locations | 0d |
@@ -1392,65 +1579,31 @@ Total roles: 3641
 | NVIDIA | [Senior Software Engineer, JAX](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Software-Engineer--JAX_JR2032518) | 6 Locations | 2d |
 | NVIDIA | [Senior Systems Software Engineer- EDA Infrastructure](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-Systems-Software-Engineer--EDA-Infrastructure_JR2024972-1) | 6 Locations | 2d |
 | NVIDIA | [System Software Engineer](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Remote/System-Software-Engineer_JR2032388) | US, CA, Remote | 2d |
-| Salesforce | [Senior Software Engineer, Data Infrastructure](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Senior-Software-Engineer--Data-Infrastructure_JR365639-1) | <details><summary>4 locations</summary>California - San Francisco<br>Georgia - Atlanta<br>Washington - Seattle<br>Washington - Bellevue</details> | 0d |
-| Salesforce | [Senior Software Engineer, Data Infrastructure](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---San-Francisco/Senior-Software-Engineer--Data-Infrastructure_JR365639-1) | <details><summary>4 locations</summary>California - San Francisco<br>Georgia - Atlanta<br>Washington - Seattle<br>Washington - Bellevue</details> | 0d |
-| Salesforce | [Senior Software Engineer, Data Ingestion](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Georgia---Atlanta/Senior-Software-Engineer--Data-Ingestion_JR368008-1) | <details><summary>4 locations</summary>Georgia - Atlanta<br>Washington - Seattle<br>Washington - Bellevue<br>California - San Francisco</details> | 0d |
-| Salesforce | [Senior Software Engineer, Data Ingestion](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/Georgia---Atlanta/Senior-Software-Engineer--Data-Ingestion_JR368008-1) | <details><summary>4 locations</summary>Georgia - Atlanta<br>Washington - Seattle<br>Washington - Bellevue<br>California - San Francisco</details> | 0d |
-| Salesforce | [Software Engineer SMTS](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineer-SMTS_JR373274) | <details><summary>3 locations</summary>California - San Francisco<br>Washington - Seattle<br>Washington - Bellevue</details> | 0d |
-| Salesforce | [Software Engineer SMTS](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---San-Francisco/Software-Engineer-SMTS_JR373274) | <details><summary>3 locations</summary>California - San Francisco<br>Washington - Seattle<br>Washington - Bellevue</details> | 0d |
-| Salesforce | [Software Engineering SMTS](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-SMTS_JR357622) | California - San Francisco | 0d |
-| Salesforce | [Software Engineering SMTS](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---San-Francisco/Software-Engineering-SMTS_JR357622) | California - San Francisco | 0d |
-| Salesforce | [Software Engineering LMTS - Backend Distributed Systems](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-LMTS_JR338174) | <details><summary>2 locations</summary>India - Bangalore<br>India - Hyderabad</details> | 1d |
-| Salesforce | [Software Engineering LMTS - Backend Distributed Systems](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/India---Bangalore/Software-Engineering-LMTS_JR338174) | <details><summary>2 locations</summary>India - Bangalore<br>India - Hyderabad</details> | 1d |
-| Salesforce | [Sr. Staff Software Engineer, Client Backend - Slack](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Sr-Staff-Software-Engineer--Client-Backend---Slack_JR372278-1) | <details><summary>3 locations</summary>California - San Francisco<br>Washington - Seattle<br>New York - New York</details> | 2d |
-| Salesforce | [Sr. Staff Software Engineer, Client Backend - Slack](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---San-Francisco/Sr-Staff-Software-Engineer--Client-Backend---Slack_JR372278-1) | <details><summary>3 locations</summary>California - San Francisco<br>Washington - Seattle<br>New York - New York</details> | 2d |
-| Salesforce | [Staff iOS Developer Experience Engineer - Slack](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Staff-iOS-Developer-Experience-Engineer---Slack_JR362155-1) | <details><summary>4 locations</summary>California - San Francisco<br>Washington - Seattle<br>Mississippi - Remote<br>Washington - Bellevue</details> | 2d |
-| Salesforce | [Staff iOS Developer Experience Engineer - Slack](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---San-Francisco/Staff-iOS-Developer-Experience-Engineer---Slack_JR362155-1) | <details><summary>4 locations</summary>California - San Francisco<br>Washington - Seattle<br>Mississippi - Remote<br>Washington - Bellevue</details> | 2d |
-| Salesforce | [Commerical Account Executive - Agent Infrastructure](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Australia---Sydney/Commerical-Account-Executive---Data-Foundations--Mulesoft-Informatica-_JR366387) | <details><summary>3 locations</summary>Australia - Sydney<br>Australia - Perth<br>Australia - Melbourne</details> | 7d |
-| Salesforce | [Commerical Account Executive - Agent Infrastructure](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/Australia---Sydney/Commerical-Account-Executive---Data-Foundations--Mulesoft-Informatica-_JR366387) | <details><summary>3 locations</summary>Australia - Sydney<br>Australia - Perth<br>Australia - Melbourne</details> | 7d |
-| Salesforce | [Front-end / AI Developer, Lead](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Mexico---Mexico-City/Experimentation-Developer--Lead_JR370401) | Mexico - Mexico City | 7d |
-| Salesforce | [Front-end / AI Developer, Lead](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/Mexico---Mexico-City/Experimentation-Developer--Lead_JR370401) | Mexico - Mexico City | 7d |
-| Salesforce | [Software Engineering PMTS](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-PMTS_JR372718) | <details><summary>2 locations</summary>California - San Francisco<br>Washington - Bellevue</details> | 8d |
-| Salesforce | [Software Engineering PMTS](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---San-Francisco/Software-Engineering-PMTS_JR372718) | <details><summary>2 locations</summary>California - San Francisco<br>Washington - Bellevue</details> | 8d |
-| Salesforce | [Software Engineer](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Software-Engineering_JR373412) | New York - New York | 9d |
-| Salesforce | [Software Engineer](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/New-York---New-York/Software-Engineering_JR373412) | New York - New York | 9d |
+| Salesforce | [Senior Manager, Software Engineering](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Senior-Manager--Software-Engineering_JR373969) | Ireland - Dublin | 0d |
+| Salesforce | [Senior Manager, Software Engineering](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/Ireland---Dublin/Senior-Manager--Software-Engineering_JR373969) | Ireland - Dublin | 0d |
+| Salesforce | [Senior Software Engineer, Data Infrastructure](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Senior-Software-Engineer--Data-Infrastructure_JR365639-1) | <details><summary>4 locations</summary>California - San Francisco<br>Georgia - Atlanta<br>Washington - Seattle<br>Washington - Bellevue</details> | 1d |
+| Salesforce | [Senior Software Engineer, Data Infrastructure](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---San-Francisco/Senior-Software-Engineer--Data-Infrastructure_JR365639-1) | <details><summary>4 locations</summary>California - San Francisco<br>Georgia - Atlanta<br>Washington - Seattle<br>Washington - Bellevue</details> | 1d |
+| Salesforce | [Senior Software Engineer, Data Ingestion](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Georgia---Atlanta/Senior-Software-Engineer--Data-Ingestion_JR368008-1) | <details><summary>4 locations</summary>Georgia - Atlanta<br>Washington - Seattle<br>Washington - Bellevue<br>California - San Francisco</details> | 1d |
+| Salesforce | [Senior Software Engineer, Data Ingestion](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/Georgia---Atlanta/Senior-Software-Engineer--Data-Ingestion_JR368008-1) | <details><summary>4 locations</summary>Georgia - Atlanta<br>Washington - Seattle<br>Washington - Bellevue<br>California - San Francisco</details> | 1d |
+| Salesforce | [Software Engineer SMTS](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineer-SMTS_JR373274) | <details><summary>3 locations</summary>California - San Francisco<br>Washington - Seattle<br>Washington - Bellevue</details> | 1d |
+| Salesforce | [Software Engineer SMTS](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---San-Francisco/Software-Engineer-SMTS_JR373274) | <details><summary>3 locations</summary>California - San Francisco<br>Washington - Seattle<br>Washington - Bellevue</details> | 1d |
+| Salesforce | [Software Engineering SMTS](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-SMTS_JR357622) | California - San Francisco | 1d |
+| Salesforce | [Software Engineering SMTS](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---San-Francisco/Software-Engineering-SMTS_JR357622) | California - San Francisco | 1d |
+| Salesforce | [Sr. Infrastructure Engineer](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Sr-Infrastructure-Engineer_JR368921) | <details><summary>5 locations</summary>California - San Francisco<br>California - Palo Alto<br>Illinois - Chicago<br>Colorado - Denver<br>Indiana - Indianapolis</details> | 1d |
+| Salesforce | [Sr. Infrastructure Engineer](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---San-Francisco/Sr-Infrastructure-Engineer_JR368921) | <details><summary>5 locations</summary>California - San Francisco<br>California - Palo Alto<br>Illinois - Chicago<br>Colorado - Denver<br>Indiana - Indianapolis</details> | 1d |
+| Salesforce | [Software Engineering LMTS - Backend Distributed Systems](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-LMTS_JR338174) | <details><summary>2 locations</summary>India - Bangalore<br>India - Hyderabad</details> | 2d |
+| Salesforce | [Software Engineering LMTS - Backend Distributed Systems](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/India---Bangalore/Software-Engineering-LMTS_JR338174) | <details><summary>2 locations</summary>India - Bangalore<br>India - Hyderabad</details> | 2d |
+| Salesforce | [Sr. Staff Software Engineer, Client Backend - Slack](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Sr-Staff-Software-Engineer--Client-Backend---Slack_JR372278-1) | <details><summary>3 locations</summary>California - San Francisco<br>Washington - Seattle<br>New York - New York</details> | 3d |
+| Salesforce | [Sr. Staff Software Engineer, Client Backend - Slack](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---San-Francisco/Sr-Staff-Software-Engineer--Client-Backend---Slack_JR372278-1) | <details><summary>3 locations</summary>California - San Francisco<br>Washington - Seattle<br>New York - New York</details> | 3d |
+| Salesforce | [Staff iOS Developer Experience Engineer - Slack](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Staff-iOS-Developer-Experience-Engineer---Slack_JR362155-1) | <details><summary>4 locations</summary>California - San Francisco<br>Washington - Seattle<br>Mississippi - Remote<br>Washington - Bellevue</details> | 3d |
+| Salesforce | [Staff iOS Developer Experience Engineer - Slack](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---San-Francisco/Staff-iOS-Developer-Experience-Engineer---Slack_JR362155-1) | <details><summary>4 locations</summary>California - San Francisco<br>Washington - Seattle<br>Mississippi - Remote<br>Washington - Bellevue</details> | 3d |
+| Salesforce | [Commerical Account Executive - Agent Infrastructure](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Australia---Sydney/Commerical-Account-Executive---Data-Foundations--Mulesoft-Informatica-_JR366387) | <details><summary>3 locations</summary>Australia - Sydney<br>Australia - Perth<br>Australia - Melbourne</details> | 8d |
+| Salesforce | [Commerical Account Executive - Agent Infrastructure](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/Australia---Sydney/Commerical-Account-Executive---Data-Foundations--Mulesoft-Informatica-_JR366387) | <details><summary>3 locations</summary>Australia - Sydney<br>Australia - Perth<br>Australia - Melbourne</details> | 8d |
+| Salesforce | [Front-end / AI Developer, Lead](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Mexico---Mexico-City/Experimentation-Developer--Lead_JR370401) | Mexico - Mexico City | 8d |
+| Salesforce | [Front-end / AI Developer, Lead](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/Mexico---Mexico-City/Experimentation-Developer--Lead_JR370401) | Mexico - Mexico City | 8d |
+| Salesforce | [Software Engineering PMTS](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-PMTS_JR372718) | <details><summary>2 locations</summary>California - San Francisco<br>Washington - Bellevue</details> | 9d |
+| Salesforce | [Software Engineering PMTS](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---San-Francisco/Software-Engineering-PMTS_JR372718) | <details><summary>2 locations</summary>California - San Francisco<br>Washington - Bellevue</details> | 9d |
 | Salesforce | [Software Engineering AMTS (College Grad)](https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047) | <details><summary>7 locations</summary>California - San Francisco<br>California - Palo Alto<br>New York - New York<br>Washington - Seattle<br>Washington - Bellevue<br>Texas - Dallas<br>Indiana - Indianapolis</details> | 1mo |
-| Visa | [SW Engineer](https://visa.wd5.myworkdayjobs.com/Visa_Talent_Portal/job/US---Bellevue-WA/SW-Engineer_REF088996W-2) | US - Bellevue, WA | 0d |
-| Visa | [SW Engineer (Python, Kafka, GenAI; Exp: 6 months-24 months only)](https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/SW-Engineer--Python--Kafka--GenAI--Exp--6-months-24-months-only-_REF091418W-1) | IN - Bengaluru, India | 1d |
-| Visa | [Staff Software Engineer](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Staff-Software-Engineer_REF092044W-1) | US - Foster City, CA | 2d |
-| Visa | [Sr. Director (Java/Python, Cloud Platform Engineering, Reliability, GenAI - 18+ years ' experience)](https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-Director--Java-Python--Cloud-Platform-Engineering--Reliability--GenAI---18--years---experience-_REF092081W) | IN - Bengaluru, India | 3d |
-| Visa | [Sr. Software Engineer (3+ years, Golang, Event Driven)](https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-Software-Engineer--3--years--Golang--Event-Driven-_REF091962W) | IN - Bengaluru, India | 3d |
-| Visa | [Software Engineer - Developer Platform & SRE](https://visa.wd5.myworkdayjobs.com/Visa/job/GB---Basingstoke-United-Kingdom/Software-Engineer---Developer-Platform---SRE--Open-_REF076349W) | GB - Basingstoke, United Kingdom | 7d |
-| Visa | [Sr. Software Engineer - Developer Platform & SRE](https://visa.wd5.myworkdayjobs.com/Visa/job/GB---Basingstoke-United-Kingdom/Software-Engineer_REF076350W) | GB - Basingstoke, United Kingdom | 7d |
-| Visa | [Lead Software Engineer](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Bellevue-WA/Lead-Software-Engineer_REF084840W) | US - Bellevue, WA | 8d |
-| Visa | [Sr. Data SW Engineer](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Sr-Data-SW-Engineer_REF091859W) | US - Austin, TX | 8d |
-| Visa | [Sr. Director, Corporate Network & Infrastructure](https://visa.wd5.myworkdayjobs.com/Visa_Talent_Portal/job/US---Austin-TX/Sr-Director--Corporate-Network---Infrastructure_REF088251W-2) | US - Austin, TX | 8d |
-| Visa | [Sr. Director, Software Engineering](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Bellevue-WA/Sr-Director--Software-Engineering_REF091725W) | US - Bellevue, WA | 8d |
-| Visa | [Sr. SW Engineer](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Sr-SW-Engineer_REF092010W) | US - Austin, TX | 8d |
-| Visa | [Sr. SW Engineer - DevOps](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Sr-SW-Engineer---DevOps_REF091874W) | US - Austin, TX | 8d |
-| Visa | [Staff SW Engineer; Software Engineering- JAVA FULLSTACK](https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Staff-SW-Engineer--Software-Engineering--JAVA-FULLSTACK_REF092062W) | IN - Bengaluru, India | 9d |
-| Workday | [Account Executive, Platform](https://workday.wd5.myworkdayjobs.com/Workday/job/Canada-ON-Toronto/Account-Executive--Platform_JR-0111008) | <details><summary>2 locations</summary>Canada, ON<br>Toronto<br>Canada, QC<br>Montreal</details> | 0d |
-| Workday | [Large Enterprise Account Executive, Platform - Diversified Industries](https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-Home-Office/Account-Executive--Platform---Large-Enterprise-Diversified-Industries_JR-0111005) | <details><summary>12 locations</summary>USA, CA<br>Home Office<br>USA, TX<br>Frisco<br>USA, MA<br>Boston<br>USA, GA<br>Atlanta<br>USA, MN<br>Minneapolis<br>USA, CA<br>Santa Clara<br>USA, CA<br>San Francisco<br>USA, IL<br>Chicago<br>USA, NY<br>New York City<br>USA, CO<br>Denver<br>USA, TX<br>Austin<br>USA, TX<br>Home Office</details> | 0d |
-| Workday | [Site Reliability Engineer (US Federal)](https://workday.wd5.myworkdayjobs.com/Workday/job/USAVAReston/Senior-Site-Reliability-Engineer--US-Federal-_JR-0105507) | USA.VA.Reston | 0d |
-| Workday | [Senior Software Engineer - US Federal](https://workday.wd5.myworkdayjobs.com/Workday/job/USAVAReston/Senior-Software-Engineer--DBaas---US-Federal_JR-0111525) | USA.VA.Reston | 1d |
-| Workday | [Sr Software Development Engineer - Agent Factory](https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-Pleasanton/Senior-Software-Engineer--Agent-Factory_JR-0112046) | USA, CA, Pleasanton | 1d |
-| Workday | [Account Executive, Platform - Healthcare](https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-Pleasanton/Account-Executive--Platform---Healthcare_JR-0111004) | <details><summary>24 locations</summary>USA, CA<br>Pleasanton<br>USA, CO<br>Home Office<br>USA, CA<br>Home Office<br>USA.NJ.Home Office NY Metro Tri-State<br>USA, NY<br>Home Office<br>USA, CO<br>Denver<br>USA, NJ<br>Home Office<br>USA, TX<br>Frisco<br>USA, MA<br>Boston<br>USA, WA<br>Seattle<br>USA, UT<br>Salt Lake City<br>USA, MN<br>Home Office<br>USA, MA<br>Home Office<br>USA, GA<br>Atlanta<br>USA, MN<br>Minneapolis<br>USA, CA<br>San Francisco<br>USA, IL<br>Chicago<br>USA, NY<br>New York City<br>USA, WA<br>Home Office<br>USA, IL<br>Home Office<br>USA, UT<br>Home Office<br>USA.NY.Home Office NY Metro Tri-State<br>USA, TX<br>Home Office<br>USA, GA<br>Home Office</details> | 2d |
-| Workday | [Principal Software Development Engineer - Database Engineering](https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-Pleasanton/Principal-Software-Development-Engineer---Database-Engineering_JR-0111447) | USA, CA, Pleasanton | 2d |
-| Workday | [Software Development Engineer](https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CO-Boulder/Software-Development-Engineer_JR-0111958) | USA, CO, Boulder | 2d |
-| Workday | [Software Development Engineer in Test, Evisort AI](https://workday.wd5.myworkdayjobs.com/Workday/job/Canada-BC-Vancouver/Software-Development-Engineer-in-Test--Evisort-AI_JR-0111106) | Canada, BC, Vancouver | 2d |
-| Workday | [Principal Software Engineer, Distributed Systems (Platform)](https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Principal-Software-Engineer--Distributed-Systems--Platform-_JR-0112750) | Israel, Tel Aviv | 7d |
-| Workday | [Principal Software Engineer, Distributed Systems (Semantic Compiler)](https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Principal-Software-Engineer--Distributed-Systems--Semantic-Compiler-_JR-0112754) | Israel, Tel Aviv | 7d |
-| Workday | [Senior Software Engineer, Distributed Systems (Platform)](https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Senior-Software-Engineer--Distributed-Systems--Platform-_JR-0112749) | Israel, Tel Aviv | 7d |
-| Workday | [Senior Software Engineer, Distributed Systems (Semantic Compiler)](https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Senior-Software-Engineer--Distributed-Systems--Semantic-Compiler-_JR-0112753) | Israel, Tel Aviv | 7d |
-| Workday | [Software Development Engineer, Full Stack](https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Software-Development-Engineer--Full-Stack_JR-0112755) | Israel, Tel Aviv | 7d |
-| Workday | [Software Development Engineer, Platform](https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Software-Development-Engineer--Platform_JR-0112748) | Israel, Tel Aviv | 7d |
-| Workday | [Software Development Engineer - US Federal](https://workday.wd5.myworkdayjobs.com/Workday/job/USAVAReston/Software-Development-Engineer---US-Federal_JR-0111561) | USA.VA.Reston | 8d |
-| Workday | [P4 Senior Software Development Engineer](https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-Pleasanton/P4-Senior-Software-Development-Engineer_JR-0112528) | USA, CA, Pleasanton | 9d |
-| Workday | [Sr Platform Product Marketing Manager](https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CO-Boulder/Platform-Product-Marketing-Manager_JR-0109687) | <details><summary>2 locations</summary>USA, CO<br>Boulder<br>USA, CA<br>Pleasanton</details> | 9d |
-| Workday | [Senior/Principal Software Engineer - C1.ai](https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-San-Francisco-C1/Senior-Software-Development-Engineer---C1ai_JR-0112671) | 3 Locations | 12d |
-| Workday | [Senior DevOps Engineer - Developer Foundations](https://workday.wd5.myworkdayjobs.com/Workday/job/Ireland-Dublin/Senior-DevOps-Engineer---Developer-Foundations_JR-0111948) | 2 Locations | 13d |
-| Workday | [Senior Forward Deployed Engineer (FDE) - Developer Platform](https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-Pleasanton/Senior-Forward-Deployed-Engineer_JR-0111466) | 2 Locations | 13d |
-| Workday | [Senior Product Marketing Manager, Platform GTM](https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CO-Boulder/Senior-Product-Marketing-Manager--Platform-GTM_JR-0109782) | 2 Locations | 13d |
 | Axis | [Frontend Developer](https://careers.axisapp.com/jobs/8955584-frontend-developer) | Cairo, Egypt | 1d |
 | Axis | [Senior SDET (Software Development Engineer in Test)](https://careers.axisapp.com/jobs/8326179-senior-sdet-software-development-engineer-in-test) | Cairo, Egypt | 3mo |
 | Celonis | [Full stack AI Engineer](https://job-boards.greenhouse.io/celonis/jobs/7885808003?gh_jid=7885808003) | Bangalore, India | 1d |
@@ -1482,8 +1635,8 @@ Total roles: 3641
 | Cloudflare | [Principal Software Engineer, Enterprise Integrations](https://boards.greenhouse.io/cloudflare/jobs/8155495?gh_jid=8155495) _€79k–€109k/yr_ | Hybrid | 18d |
 | Cloudflare | [Senior Account Executive, Strategic Pursuits, Digital Platform APJC](https://boards.greenhouse.io/cloudflare/jobs/8466374?gh_jid=8466374) | Hybrid | 20d |
 | Cloudflare | [Distributed Systems Engineer - Data Platform (Delivery, Database, Retrieval)](https://boards.greenhouse.io/cloudflare/jobs/7462801?gh_jid=7462801) _€66k–€91k/yr_ | Hybrid | 27d |
-| Cloudflare | [Events Manager, Developer Platform](https://boards.greenhouse.io/cloudflare/jobs/8411710?gh_jid=8411710) | Hybrid | 27d |
 | Cloudflare | [Events Manager, Developer Platform](https://boards.greenhouse.io/cloudflare/jobs/8402416?gh_jid=8402416) _$100k–$130k/yr_ | Hybrid | 27d |
+| Cloudflare | [Events Manager, Developer Platform](https://boards.greenhouse.io/cloudflare/jobs/8411710?gh_jid=8411710) | Hybrid | 27d |
 | Cloudflare | [Global Vendor Manager, Data Center Infrastructure](https://boards.greenhouse.io/cloudflare/jobs/8328089?gh_jid=8328089) | Hybrid | 27d |
 | Cloudflare | [Principal Software Engineer - Fintech](https://boards.greenhouse.io/cloudflare/jobs/8105716?gh_jid=8105716) | Hybrid | 27d |
 | Cloudflare | [Principal Software Engineer, Workers Deploy & Config](https://boards.greenhouse.io/cloudflare/jobs/8055320?gh_jid=8055320) _$194k–$266k/yr_ | In-Office | 27d |
@@ -1527,75 +1680,6 @@ Total roles: 3641
 | Cloudflare | [Systems Engineer - iOS](https://boards.greenhouse.io/cloudflare/jobs/8398448?gh_jid=8398448) | In-Office | 27d |
 | Cloudflare | [Systems Engineer, Product Platform Tools](https://boards.greenhouse.io/cloudflare/jobs/8089031?gh_jid=8089031) | Hybrid | 27d |
 | Cloudflare | [Vulnerability Defense Software Engineer, Cloudforce One](https://boards.greenhouse.io/cloudflare/jobs/8245503?gh_jid=8245503) _$150k–$206k/yr_ | Hybrid | 27d |
-| Coupang | [Sr. Staff Backend Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8275829) | Seattle, USA | 1d |
-| Coupang | [Sr. Staff Software Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8444589) | Seattle, USA | 2d |
-| Coupang | [Sr. Staff Software Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8445746) | Mountain View, USA | 2d |
-| Coupang | [[Opportunistic Hire] Staff Software Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8497227) | Mountain View, USA; Seattle, USA | 3d |
-| Coupang | [Staff Software Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8500133) | Mountain View, USA; Seattle, USA | 3d |
-| Coupang | [Senior Backend Engineer (Video Codec and Media Transcoding) - Coupang Play](https://www.coupang.jobs/en/jobs/?gh_jid=8500057) | Seoul, South Korea | 8d |
-| Coupang | [Senior, Backend Engineer (Video Codec and Media Transcoding) - Coupang Play](https://www.coupang.jobs/en/jobs/?gh_jid=8500265) | Seoul, South Korea | 8d |
-| Coupang | [Staff Back-end Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8376987) | Singapore, Singapore | 8d |
-| Coupang | [[Coupang Pay] Staff Back-end Engineer (Payment Portal)](https://www.coupang.jobs/en/jobs/?gh_jid=8416351) | Seoul, South Korea | 9d |
-| Coupang | [Director, Back-end Engineering](https://www.coupang.jobs/en/jobs/?gh_jid=8364554) | Mountain View, USA; Seattle, USA | 9d |
-| Coupang | [Senior Manager - Backend Engineering](https://www.coupang.jobs/en/jobs/?gh_jid=8076295) | Bengaluru | 9d |
-| Coupang | [Senior Staff Backend Engineer - Cloud Infrastructure](https://www.coupang.jobs/en/jobs/?gh_jid=7962133) | Mountain View, USA | 9d |
-| Coupang | [Senior Staff Backend Engineer - Cloud Infrastructure](https://www.coupang.jobs/en/jobs/?gh_jid=7438944) | Seattle, USA | 9d |
-| Coupang | [Senior Staff Cloud Backend Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8205728) | Seattle, USA | 9d |
-| Coupang | [Senior Staff Cloud Backend Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8436646) | Seattle, USA | 9d |
-| Coupang | [Senior System Engineer - Fintech Cloud & Infrastructure](https://www.coupang.jobs/en/jobs/?gh_jid=8344977) | Seoul, South Korea | 9d |
-| Coupang | [Sr. Staff Back-end engineer [Promise Platform]](https://www.coupang.jobs/en/jobs/?gh_jid=8187816) | Seattle, USA | 9d |
-| Coupang | [Sr. Staff Observability Software Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8107448) | Mountain View, USA; Seattle, USA | 9d |
-| Coupang | [Sr. Staff Software Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8070738) | Mountain View, USA; Seattle, USA | 9d |
-| Coupang | [Staff Backend Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8302815) | Mountain View, USA | 9d |
-| Coupang | [Staff Front-end Engineer(Instant Commerce Web Engineering)](https://www.coupang.jobs/en/jobs/?gh_jid=8370373) | Shanghai, China | 9d |
-| Coupang | [Staff Software Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8376965) | Seattle, USA | 9d |
-| Coupang | [[Coupang Pay Tech] Staff Android Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8194393) | Seoul, South Korea | 10d |
-| Coupang | [[Coupang Pay] Staff Back-end Engineer (Fintech Developer Platform)](https://www.coupang.jobs/en/jobs/?gh_jid=8222485) | Seoul, South Korea | 10d |
-| Coupang | [[Coupang Pay] Staff Front-end Engineer (New Fintech Product)](https://www.coupang.jobs/en/jobs/?gh_jid=8054705) | Seoul, South Korea | 10d |
-| Coupang | [[쿠팡] Rocket Mobile 상담 지원 (계약직/재택병행/전환가능)](https://www.coupang.jobs/en/jobs/?gh_jid=8118772) | Seoul, South Korea | 10d |
-| Coupang | [[쿠팡페이] Senior Back-end Engineer (계약직)](https://www.coupang.jobs/en/jobs/?gh_jid=8127212) | Seoul, South Korea | 10d |
-| Coupang | [[쿠팡페이] Staff Front-end Engineer (Rocket Pay)](https://www.coupang.jobs/en/jobs/?gh_jid=8152191) | Seoul, South Korea | 10d |
-| Coupang | [[쿠팡페이] Staff iOS Engineer (Core Payment)](https://www.coupang.jobs/en/jobs/?gh_jid=8345064) | Seoul, South Korea | 10d |
-| Coupang | [[쿠팡풀필먼트서비스] Infra Policy 전문가](https://www.coupang.jobs/en/jobs/?gh_jid=8472789) | Seoul, South Korea | 10d |
-| Coupang | [Director of Back-end Engineering (Rocket Pay)](https://www.coupang.jobs/en/jobs/?gh_jid=8401523) | Seoul, South Korea | 10d |
-| Coupang | [Director, Backend Engineering (Rocket Pay)](https://www.coupang.jobs/en/jobs/?gh_jid=8420251) | Seoul, South Korea | 10d |
-| Coupang | [Manager, Back-end Engineering (Rocket Pay)](https://www.coupang.jobs/en/jobs/?gh_jid=8078891) | Seoul, South Korea | 10d |
-| Coupang | [Manager, iOS Engineer (CoupangEats)](https://www.coupang.jobs/en/jobs/?gh_jid=8333651) | Seoul, South Korea | 10d |
-| Coupang | [Senior Back-end Engineer (Cloud Infrastructure Automation)](https://www.coupang.jobs/en/jobs/?gh_jid=8107804) | Seoul, South Korea | 10d |
-| Coupang | [Senior Back-end Engineer (Developer Experience)](https://www.coupang.jobs/en/jobs/?gh_jid=8146685) | Seoul, South Korea | 10d |
-| Coupang | [Senior Staff Back-end Engineer (Core Member Architect)](https://www.coupang.jobs/en/jobs/?gh_jid=8500026) | Seoul, South Korea | 10d |
-| Coupang | [Senior Staff Back-end Engineer (eCommerce Engineering;Interstellar)](https://www.coupang.jobs/en/jobs/?gh_jid=8078707) | Seoul, South Korea | 10d |
-| Coupang | [Senior Staff Back-end Engineer (Rocket Pay)](https://www.coupang.jobs/en/jobs/?gh_jid=8155846) | Seoul, South Korea | 10d |
-| Coupang | [Senior Staff, Back-end Engineer (Rocket Pay)](https://www.coupang.jobs/en/jobs/?gh_jid=8420257) | Seoul, South Korea | 10d |
-| Coupang | [Staff Back-end Engineer (eCommerce Engineering; Interstellar)](https://www.coupang.jobs/en/jobs/?gh_jid=8076371) | Seoul, South Korea | 10d |
-| Coupang | [Staff Back-end Engineer (Rocket Pay)](https://www.coupang.jobs/en/jobs/?gh_jid=8345259) | Seoul, South Korea | 10d |
-| Coupang | [Staff Back-end Engineer (Rocket Pay)](https://www.coupang.jobs/en/jobs/?gh_jid=8236155) | Seoul, South Korea | 10d |
-| Coupang | [Staff Backend Engineer (Fintech Data Platform)](https://www.coupang.jobs/en/jobs/?gh_jid=8302736) | Seoul, South Korea | 10d |
-| Coupang | [Staff Backend Engineer (GST Product Engineering)](https://www.coupang.jobs/en/jobs/?gh_jid=8445107) | Seoul, South Korea | 10d |
-| Coupang | [Staff Front-end Engineer (Experimentation Platform)](https://www.coupang.jobs/en/jobs/?gh_jid=8460992) | Seoul, South Korea | 10d |
-| Coupang | [Staff Software Engineer, AI Platform (GenAI & Agent Infrastructure)](https://www.coupang.jobs/en/jobs/?gh_jid=8382373) | Seoul, South Korea | 10d |
-| Coupang | [Staff, Backend Engineer (Monetization) - Coupang Play](https://www.coupang.jobs/en/jobs/?gh_jid=8394940) | Seoul, South Korea | 10d |
-| Coupang | [Senior Manager, Back-End Engineering](https://www.coupang.jobs/en/jobs/?gh_jid=7923645) | Hyderabad | 16d |
-| Coupang | [Staff Engineer - Cloud Backend Engineering](https://www.coupang.jobs/en/jobs/?gh_jid=8338332) | Bengaluru | 16d |
-| Coupang | [Staff Mobile Engineer[Flutter](Instant Commerce Mobile Delivery and Merchant)](https://www.coupang.jobs/en/jobs/?gh_jid=8471898) | Shanghai, China | 16d |
-| Coupang | [Staff Back-end Engineer (GenAI Creative)](https://www.coupang.jobs/en/jobs/?gh_jid=8242187) | Shanghai, China | 24d |
-| Coupang | [[Instant Commerce] Senior Staff Back-end Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8143668) | Beijing, China | 25d |
-| Coupang | [[Growth Marketing] Sr. Staff Back-end Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8221841) | Shanghai, China | 28d |
-| Coupang | [[Tech Infra] Staff Database Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8405201) | Beijing, China | 28d |
-| Coupang | [Senior Staff Site Reliability Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8436644) | Bengaluru | 28d |
-| Coupang | [Tech Infra Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=7227610) | z-Test & Templates Only | 28d |
-| Coupang | [Data Governance Platform Engineer(Digital Trust)](https://www.coupang.jobs/en/jobs/?gh_jid=8416625) | Singapore; Singapore, Singapore | 1mo |
-| Coupang | [Staff, Backend Engineer (Monetization) - Coupang Play](https://www.coupang.jobs/en/jobs/?gh_jid=8401284) | Singapore | 1mo |
-| Coupang | [Senior Staff Backend Engineer - Fraud Detection](https://www.coupang.jobs/en/jobs/?gh_jid=8064140) | Bengaluru | 1mo |
-| Coupang | [Senior Android Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8275812) | Bengaluru | 1mo |
-| Coupang | [Staff Engineer - Cloud Backend Engineering](https://www.coupang.jobs/en/jobs/?gh_jid=8338330) | Bengaluru | 1mo |
-| Coupang | [Staff Engineer - Cloud Backend Engineering](https://www.coupang.jobs/en/jobs/?gh_jid=8338334) | Bengaluru | 1mo |
-| Coupang | [Senior Staff Backend Engineer - (K8)](https://www.coupang.jobs/en/jobs/?gh_jid=7912287) | Bengaluru | 2mo |
-| Coupang | [Sr.Staff Backend Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=7925105) | Hyderabad | 2mo |
-| Coupang | [Staff Backend Engineer - Intelligent Cloud](https://www.coupang.jobs/en/jobs/?gh_jid=7916740) | Bengaluru | 2mo |
-| Coupang | [Staff Backend Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8194727) | Singapore; Singapore, Singapore | 3mo |
-| Coupang | [Staff Backend Engineer(Infrastructure)](https://www.coupang.jobs/en/jobs/?gh_jid=8047677) | Singapore; Singapore, Singapore | 3mo |
-| Coupang | [Senior Staff Backend Engineer (Service Mesh)](https://www.coupang.jobs/en/jobs/?gh_jid=7496873) | India | 3mo |
 | CrowdStrike | [Sr. Backend Engineer - Charlotte AI (Hybrid, Toronto)](https://crowdstrike.wd5.myworkdayjobs.com/CrowdStrikeCareers/job/Canada---Remote-ON/Sr-Backend-Engineer---Charlotte-AI--Hybrid--Toronto-_R31360-1) | Canada - Remote ON | 1d |
 | CrowdStrike | [Sr. Backend Engineer, Falcon NG-SIEM, Global Serverless Platform (Hybrid)](https://crowdstrike.wd5.myworkdayjobs.com/CrowdStrikeCareers/job/USA---New-York-NY/Sr-Backend-Engineer--Falcon-NG-SIEM--Global-Serverless-Platform--Hybrid-_R31546) | USA - New York, NY | 1d |
 | CrowdStrike | [Sr. Software Engineer II, Sensor - Sensor Event Runtime (Hybrid)](https://crowdstrike.wd5.myworkdayjobs.com/CrowdStrikeCareers/job/USA---Redmond-WA/Sr-Software-Engineer-II--Sensor---Sensor-Event-Runtime--Hybrid-_R29236) | 3 Locations | 3d |
@@ -1614,6 +1698,68 @@ Total roles: 3641
 | HelloFresh | [Senior React Native Product Engineer](https://careers.hellofresh.com/global/en/job/8366055?gh_jid=8366055) | Warszawa, Masovian Voivodeship, Poland | 8d |
 | HelloFresh | [Staff Frontend Product Engineer, Consumer Alliance](https://careers.hellofresh.com/global/en/job/8324496?gh_jid=8324496) | Warszawa, Masovian Voivodeship, Poland | 8d |
 | HelloFresh | [Senior Data Platform Engineer, Intelligent Platforms](https://careers.hellofresh.com/global/en/job/8366501?gh_jid=8366501) | Warszawa, Masovian Voivodeship, Poland | 14d |
+| Hitachi | [HVDC Control & Protection Software Engineer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Ludvika-Dalarna-County-Sweden/HVDC-Control---Protection--Software-Engineer_R0149878) | Ludvika, Dalarna County, Sweden | 1d |
+| Hitachi | [Software Engineer to Converter Control at HVDC Control & Protection](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Ludvika-Dalarna-County-Sweden/Software-Engineer-to-Converter-Control-at-HVDC-Control---Protection_R0147401) | Ludvika, Dalarna County, Sweden | 1d |
+| Hitachi | [Control & Protection Software Engineer - HVDC Services](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Chennai-Tamil-Nadu-India/Control---Protection-Warranty-Engineer---HVDC-Services_R0135786-1) | Chennai, Tamil Nadu, India | 7d |
+| Hitachi | [C++ Developer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Krakow-Lesser-Poland-Poland/C---Developer_R0145087) | Krakow, Lesser Poland, Poland | 8d |
+| Hitachi | [R&D Software Engineer in HVDC](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Krakow-Lesser-Poland-Poland/R-D-Software-Engineer-in-HVDC_R0155373) | Krakow, Lesser Poland, Poland | 9d |
+| Hitachi | [Senior Software Architect – Detailed Design](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Brisbane-Queensland-Australia/Senior-Software-Architect---Detailed-Design_R0154510) | Brisbane, Queensland, Australia | 11d |
+| Hitachi | [R&D Senior SW developer engineer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Vaesteras-Vastmanland-County-Sweden/R-D-Senior-SW-developer-engineer_R0148242) | Vaesteras, Vastmanland County, Sweden | 13d |
+| Hitachi | [Software Engineer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/STSPhilippines/Software-Engineer_R0135603) | (STS)Philippines | 13d |
+| Hitachi | [Mid-Level Java Developer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Bucharest-Ilfov-Romania/Mid-Level-Java-Developer_R0155302) | Bucharest, Ilfov, Romania | 14d |
+| Hitachi | [Senior Software Developer - Golang](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Pune-Maharashtra-India/Senior-Software-Developer---Golang_R0152057) | Pune, Maharashtra, India | 15d |
+| Hitachi | [DevOps Engineer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Lodz-Lodz-Poland/DevOps-Engineer_R0147343) | Lodz, Lodz, Poland | 17d |
+| Hitachi | [Senior .NET Software Developer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Lodz-Lodz-Poland/Senior-NET-Software-Developer-_R0148815) | Lodz, Lodz, Poland | 17d |
+| Hitachi | [Senior Bridge Software Engineer (in Tokyo)](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Tokyo-Tokyo-Japan/Senior-Bridge-Software-Engineer--in-Tokyo-_R0154974) | Tokyo, Tokyo, Japan | 21d |
+| Hitachi | [Tester/ DevOps Engineer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Krakow-Lesser-Poland-Poland/Tester--DevOps-Engineer_R0153348) | Krakow, Lesser Poland, Poland | 22d |
+| Hitachi | [Japanese Speaking Software Engineer (in Tokyo)](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Tokyo-Tokyo-Japan/Japanese-Speaking-Software-Engineer--in-Tokyo-_R0154340) | Tokyo, Tokyo, Japan | 24d |
+| Hitachi | [AI Software Engineer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Vaesteras-Vastmanland-County-Sweden/AI-Software-Engineer_R0148953) | Vaesteras, Vastmanland County, Sweden | 27d |
+| Hitachi | [Japanese Speaking Software Engineer (in Tokyo)](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Tokyo-Tokyo-Japan/Japanese-Speaking-Software-Engineer--in-Tokyo-_R0154342) | Tokyo, Tokyo, Japan | 27d |
+| Hitachi | [Full-stack Developer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Madrid-Madrid-Spain/Full-stack-Developer_R0150687-1) | Madrid, Madrid, Spain | 29d |
+| Hitachi | [Technical BrSE/Japanese Speaking Software Engineer (in Tokyo, Japan)](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Tokyo-Tokyo-Japan/Technical-BrSE-Japanese-Speaking-Software-Engineer--in-Tokyo--Japan-_R0148416) | Tokyo, Tokyo, Japan | 29d |
+| Hitachi | [(staż) Inżynier ds. Przygotowania Danych Aplikacyjnych (Customer Application Engineer)](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Warszawa-Masovian-Poland/XMLNAME--sta--Inynier-ds-Przygotowania-Danych-Aplikacyjnych--Customer-Application-Engineer-_R0140806) | Warszawa, Masovian, Poland | 1mo |
+| Hitachi | [.Net Developer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Lodz-Lodz-Poland/XMLNAME-Net-Developer_R0123395) | Lodz, Lodz, Poland | 1mo |
+| Hitachi | [AI Platform FinOps Specialist - AICC](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Bengaluru-Karnataka-India/AI-Platform-FinOps-Specialist---AICC_R0153554) | Bengaluru, Karnataka, India | 1mo |
+| Hitachi | [AI Platform Observability & Reliability Engineer - AICC](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Bengaluru-Karnataka-India/AI-Platform-Observability-Engineer---AICC_R0153556) | Bengaluru, Karnataka, India | 1mo |
+| Hitachi | [AWS Cloud Engineer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Lisbon-Lisbon-Portugal/AWS-Cloud-Engineer_R0130102) | Lisbon, Lisbon, Portugal | 1mo |
+| Hitachi | [Backend Developer (Node JS. ) -58420](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Bangkok-Thailand/Backend-Developer--Node-JS----58420_R01032174) | Bangkok, Thailand | 1mo |
+| Hitachi | [Backend Software Development Engineer – Expert (Storage Domain Must)](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/DEAI-HV-IN-Bengaluru---Residency-Road/Software-Engineer-Expert_R0132295) | (DEAI HV) IN Bengaluru - Residency Road | 1mo |
+| Hitachi | [Developer - 61485](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Bangkok-Thailand/Developer---61485_R01034167) | Bangkok, Thailand | 1mo |
+| Hitachi | [Embedded Application Developer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Cairo-Cairo-Egypt/Embedded-Application-Developer_R0139897) | Cairo, Cairo, Egypt | 1mo |
+| Hitachi | [Full Stack Developer (Data Center Assessment & Analytics)](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Lisbon-Lisbon-Portugal/Full-Stack-Developer--Data-Center-Assessment---Analytics-_R0152751-1) | Lisbon, Lisbon, Portugal | 1mo |
+| Hitachi | [Fullstack (FE/ BE) - 62895](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Bangkok-Thailand/Fullstack--FE--BE----62895_R01035067) | Bangkok, Thailand | 1mo |
+| Hitachi | [Infrastructure as Code developer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Kolkata-West-Bengal-India/Infrastructure-as-Code-developer_R0136804) | Kolkata, West Bengal, India | 1mo |
+| Hitachi | [Inżynier ds. Rozwoju Oprogramowania (Software Engineer) (f/m/x)](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Warszawa-Masovian-Poland/Inynier-ds-Rozwoju-Oprogramowania--Software-Engineer---f-m-x-_R0150471) | <details><summary>4 locations</summary>Warszawa<br>Masovian<br>Poland<br>Cracow<br>Poland<br>(RSBU) Poznan<br>(RSBU) Katowice</details> | 1mo |
+| Hitachi | [Java Fullstack Developer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Bengaluru-Karnataka-India/Java-Fullstack-Developer_R0125502-3) | Bengaluru, Karnataka, India | 1mo |
+| Hitachi | [Java Software Engineer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Cairo-Cairo-Egypt/Java-Software-Engineer_R0142049) | Cairo, Cairo, Egypt | 1mo |
+| Hitachi | [Principal Site Reliability Engineer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Raleigh-North-Carolina-United-States/Principal-Site-Reliability-Engineer_R0149777-1) | <details><summary>4 locations</summary>Raleigh<br>North Carolina<br>United States<br>Atlanta<br>Georgia<br>United States<br>Houston<br>Texas<br>United States<br>Broomfield<br>Colorado<br>United States of America</details> | 1mo |
+| Hitachi | [Senior Automation Software Engineer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/STS-Brisbane---Office/Senior-Automation-Software-Engineer_R0150759) | (STS) Brisbane - Office | 1mo |
+| Hitachi | [Senior C++ developer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Krakow-Lesser-Poland-Poland/Senior-C---developer_R0125394) | Krakow, Lesser Poland, Poland | 1mo |
+| Hitachi | [Senior C++ Developer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Krakow-Lesser-Poland-Poland/Senior-C---developer_R0145082) | Krakow, Lesser Poland, Poland | 1mo |
+| Hitachi | [Senior C++ Developer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Krakow-Lesser-Poland-Poland/Senior-C---Developer_R0145081) | Krakow, Lesser Poland, Poland | 1mo |
+| Hitachi | [Senior Cloud & DevOps Engineer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Hyderabad-Telangana-India/Senior-Cloud---DevOps-Engineer_R0151080) | Hyderabad, Telangana, India | 1mo |
+| Hitachi | [Senior Developer EMS](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Houston-Texas-United-States/Senior-Developer-EMS_R0133477) | Houston, Texas, United States | 1mo |
+| Hitachi | [Senior Developer GMS](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Houston-Texas-United-States/Senior-Developer-GMS_R0133468) | Houston, Texas, United States | 1mo |
+| Hitachi | [Senior DevOps Integration Engineer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Bengaluru-Karnataka-India/Senior-DevOps-Integration-Engineer_R0121204-1) | Bengaluru, Karnataka, India | 1mo |
+| Hitachi | [Senior DevOps Integration Engineer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Bengaluru-Karnataka-India/Senior-DevOps-Integration-Engineer_R0121203) | Bengaluru, Karnataka, India | 1mo |
+| Hitachi | [Senior Engineer - SDET](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Pune-Maharashtra-India/Senior-Engineer---SDET_R0152164) | Pune, Maharashtra, India | 1mo |
+| Hitachi | [Senior Full Stack Developer (Go + React.js)](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Hyderabad-Telangana-India/Micro-Frontend-Engineer_R0134488) | Hyderabad, Telangana, India | 1mo |
+| Hitachi | [Senior Fullstack Developer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Krakow-Lesser-Poland-Poland/Senior-net-SW-developer_R0145084) | Krakow, Lesser Poland, Poland | 1mo |
+| Hitachi | [Senior Software Developer - Golang](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Pune-Maharashtra-India/Senior-Software-Developer---Golang_R0152148) | Pune, Maharashtra, India | 1mo |
+| Hitachi | [Senior Software Development Engineer - C++](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Pune-Maharashtra-India/Senior-Software-Development-Engineer---C--_R0152143-1) | Pune, Maharashtra, India | 1mo |
+| Hitachi | [Senior Software Engineer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Kuala-Lumpur-Malaysia/Senior-Software-Engineer_R0012212) | Kuala Lumpur, Malaysia | 1mo |
+| Hitachi | [Senior Software Test Engineer - ETCS RBC Operation & Maintenance Server](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Bucharest-Ilfov-Romania/Senior-Software-Test-Engineer---ETCS-RBC-Operation---Maintenance-Server_R0151065) | Bucharest, Ilfov, Romania | 1mo |
+| Hitachi | [Senior/Software Engineer (PC based)](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Singapore-Singapore/Senior-Software-Engineer--PC-based-_R0039113) | Singapore, Singapore | 1mo |
+| Hitachi | [Software Developer - Cybersecurity (f/m/d)](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Vienna-Vienna-Austria/Software-Developer---Cybersecurity--f-m-d-_R0138225-1) | Vienna, Vienna, Austria | 1mo |
+| Hitachi | [Software Engineer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Singapore-Central-Singapore-Singapore/Software-Engineer_R1012313-1) | Singapore, Central Singapore, Singapore | 1mo |
+| Hitachi | [Software Engineer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Kuala-Lumpur-Malaysia/Software-Engineer_R0017061) | Kuala Lumpur, Malaysia | 1mo |
+| Hitachi | [Software Engineer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Potenza-Basilicata-Italy/Software-Engineer_R0015774) | Potenza, Basilicata, Italy | 1mo |
+| Hitachi | [Software Engineering Researcher](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Krakow-Lesser-Poland-Poland/Software-Engineering-Researcher_R0045250) | Krakow, Lesser Poland, Poland | 1mo |
+| Hitachi | [Software Staff Engineer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Farmington-Hills-Michigan-United-States/Software-Staff-Engineer_R0003286) | Farmington Hills, Michigan, United States | 1mo |
+| Hitachi | [Software Validation & Test Engineer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Cairo-Cairo-Egypt/Software-Validation---Test-Engineer_R0140070) | Cairo, Cairo, Egypt | 1mo |
+| Hitachi | [Solution Architect (Software Engineering)](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Lodz-Lodz-Poland/Solution-Architect--Software-Engineering-_R0123436) | Lodz, Lodz, Poland | 1mo |
+| Hitachi | [SW Development and Tester Engineer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Madrid-Madrid-Spain/SW-Development-and-Tester-Engineer_R0147882) | Madrid, Madrid, Spain | 1mo |
+| Hitachi | [SW Engineer Full Stack](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Krakow-Lesser-Poland-Poland/SW-Engineer-Full-Stack_R0121069) | Krakow, Lesser Poland, Poland | 1mo |
 | Kraken | [Senior QA Automation Engineer - Consumer](https://jobs.ashbyhq.com/kraken.com/da9e1aff-3fda-4619-9e59-bbb11702de03) | Poland | 1d |
 | Kraken | [Engineering Manager - Frontend - Pro](https://jobs.ashbyhq.com/kraken.com/5e27005f-4b8e-4960-9d63-55a7fa1dd85e) | Poland | 13d |
 | Kraken | [Senior Software Engineer - Rust - Consumer Growth](https://jobs.ashbyhq.com/kraken.com/1684f021-2d66-43fb-ae49-30feb46bbdab) | Poland | 13d |
@@ -1629,8 +1775,8 @@ Total roles: 3641
 | Lyft | [Développeur(se) Logiciel Android, Lyft Solutions Urbaines](https://app.careerpuck.com/job-board/lyft/job/8950105002?gh_jid=8950105002) | Montreal, Canada | 1d |
 | Lyft | [Engineering Manager, Ad Infra (Lyft Ads)](https://app.careerpuck.com/job-board/lyft/job/8944658002?gh_jid=8944658002) | Toronto, Canada | 1d |
 | Lyft | [Ingénieur Logiciel Android, Lyft Solutions Urbaines](https://app.careerpuck.com/job-board/lyft/job/8743515002?gh_jid=8743515002) | Montreal, Canada | 1d |
-| Lyft | [Senior AI Software Engineer, Risk - Insurance Claims Management](https://app.careerpuck.com/job-board/lyft/job/8806969002?gh_jid=8806969002) _$136k–$170k/yr_ | Seattle, WA | 1d |
 | Lyft | [Senior AI Software Engineer, Risk - Insurance Claims Management](https://app.careerpuck.com/job-board/lyft/job/8806580002?gh_jid=8806580002) _$148k–$185k/yr_ | San Francisco, CA | 1d |
+| Lyft | [Senior AI Software Engineer, Risk - Insurance Claims Management](https://app.careerpuck.com/job-board/lyft/job/8806969002?gh_jid=8806969002) _$136k–$170k/yr_ | Seattle, WA | 1d |
 | Lyft | [Senior Backend Engineer, Road Safety & Telematics](https://app.careerpuck.com/job-board/lyft/job/9003729002?gh_jid=9003729002) | Toronto, Canada | 1d |
 | Lyft | [Senior Director, Infrastructure Engineering](https://app.careerpuck.com/job-board/lyft/job/8957597002?gh_jid=8957597002) _$247k–$308k/yr_ | San Francisco, CA | 1d |
 | Lyft | [Senior Director, Infrastructure Engineering](https://app.careerpuck.com/job-board/lyft/job/8957800002?gh_jid=8957800002) | Toronto, Canada | 1d |
@@ -1641,8 +1787,8 @@ Total roles: 3641
 | Lyft | [Senior Software Engineer, iOS](https://app.careerpuck.com/job-board/lyft/job/8982342002?gh_jid=8982342002) | Toronto, Canada | 1d |
 | Lyft | [Senior Software Engineer, Lyft Business](https://app.careerpuck.com/job-board/lyft/job/8445493002?gh_jid=8445493002) _$148k–$185k/yr_ | San Francisco, CA | 1d |
 | Lyft | [Senior Software Engineer, Places and Search](https://app.careerpuck.com/job-board/lyft/job/8693500002?gh_jid=8693500002) | Toronto, Canada | 1d |
-| Lyft | [Senior Software Engineer, Rider](https://app.careerpuck.com/job-board/lyft/job/8831430002?gh_jid=8831430002) | Toronto, Canada | 1d |
 | Lyft | [Senior Software Engineer, Rider](https://app.careerpuck.com/job-board/lyft/job/8979067002?gh_jid=8979067002) _$148k–$185k/yr_ | San Francisco, CA | 1d |
+| Lyft | [Senior Software Engineer, Rider](https://app.careerpuck.com/job-board/lyft/job/8831430002?gh_jid=8831430002) | Toronto, Canada | 1d |
 | Lyft | [Software Engineer](https://app.careerpuck.com/job-board/lyft/job/9003104002?gh_jid=9003104002) _$138k–$162k/yr_ | San Francisco, CA | 1d |
 | Lyft | [Software Engineer](https://app.careerpuck.com/job-board/lyft/job/9003112002?gh_jid=9003112002) _$138k–$160k/yr_ | New York, NY | 1d |
 | Lyft | [Software Engineer](https://app.careerpuck.com/job-board/lyft/job/9003091002?gh_jid=9003091002) _$194k–$210k/yr_ | San Francisco, CA | 1d |
@@ -1659,19 +1805,19 @@ Total roles: 3641
 | Mastercard | [Senior Principal, AI Platform Engineering](https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Hyderabad-India/Senior-Principal--AI-Platform-Engineering_R-296878) | <details><summary>2 locations</summary>Hyderabad<br>India<br>Pune<br>India</details> | 10d |
 | Mastercard | [Software Engineer II](https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/OFallon-Missouri/Software-Engineer-II_R-274079-1) | O'Fallon, Missouri | 10d |
 | MongoDB | [Software Engineer 3, Atlas Clusters Workload Management](https://www.mongodb.com/careers/job/?gh_jid=8367902) _$128k–$224k/yr_ | New York City | 1d |
-| MongoDB | [Software Engineer 3, Agentic Integrations](https://www.mongodb.com/careers/job/?gh_jid=8406812) _$128k–$224k/yr_ | United States | 2d |
 | MongoDB | [Software Engineer 3, Agentic Integrations](https://www.mongodb.com/careers/job/?gh_jid=8406857) _$128k–$224k/yr_ | Ontario | 2d |
 | MongoDB | [Software Engineer 3, Agentic Integrations](https://www.mongodb.com/careers/job/?gh_jid=8348102) _$128k–$224k/yr_ | New York City | 2d |
+| MongoDB | [Software Engineer 3, Agentic Integrations](https://www.mongodb.com/careers/job/?gh_jid=8406812) _$128k–$224k/yr_ | United States | 2d |
 | MongoDB | [Software Engineer 3, Enterprise Advanced](https://www.mongodb.com/careers/job/?gh_jid=8358109) | Gurugram | 3d |
 | MongoDB | [Software Engineer 3, Atlas Growth](https://www.mongodb.com/careers/job/?gh_jid=8487669) | Dublin, Ireland | 8d |
 | MongoDB | [Software Engineer 3, Search Developer and Agentic Experience](https://www.mongodb.com/careers/job/?gh_jid=8306658) | Dublin, Ireland | 8d |
 | MongoDB | [Application engineer](https://www.mongodb.com/careers/job/?gh_jid=8333589) | Bengaluru | 9d |
 | MongoDB | [Director, Platform Infrastructure (Foundations)](https://www.mongodb.com/careers/job/?gh_jid=8431398) _$223k–$390k/yr_ | United States | 9d |
-| MongoDB | [Manager, Client Platform Engineering](https://www.mongodb.com/careers/job/?gh_jid=8384766) _$165k–$288k/yr_ | Los Angeles; Phoenix; San Diego; Seattle | 9d |
 | MongoDB | [Manager, Client Platform Engineering](https://www.mongodb.com/careers/job/?gh_jid=8300746) _$165k–$288k/yr_ | Palo Alto; San Francisco | 9d |
-| MongoDB | [Manager, Site Reliability Engineering - Storage Layer Service](https://www.mongodb.com/careers/job/?gh_jid=7743304) _$157k–$270k/yr_ | New York City | 9d |
+| MongoDB | [Manager, Client Platform Engineering](https://www.mongodb.com/careers/job/?gh_jid=8384766) _$165k–$288k/yr_ | Los Angeles; Phoenix; San Diego; Seattle | 9d |
 | MongoDB | [Manager, Site Reliability Engineering - Storage Layer Service](https://www.mongodb.com/careers/job/?gh_jid=7957589) | Cork | 9d |
 | MongoDB | [Manager, Site Reliability Engineering - Storage Layer Service](https://www.mongodb.com/careers/job/?gh_jid=7818635) | Dublin | 9d |
+| MongoDB | [Manager, Site Reliability Engineering - Storage Layer Service](https://www.mongodb.com/careers/job/?gh_jid=7743304) _$157k–$270k/yr_ | New York City | 9d |
 | MongoDB | [Salesforce Developer III](https://www.mongodb.com/careers/job/?gh_jid=8122751) | Gurugram | 9d |
 | MongoDB | [Salesforce Engineer III, FedRAMP](https://www.mongodb.com/careers/job/?gh_jid=7948530) _$128k–$224k/yr_ | United States | 9d |
 | MongoDB | [Senior Platform Engineer](https://www.mongodb.com/careers/job/?gh_jid=8071475) | Gurugram | 9d |
@@ -1679,30 +1825,30 @@ Total roles: 3641
 | MongoDB | [Senior Salesforce Engineer](https://www.mongodb.com/careers/job/?gh_jid=7991447) _$151k–$265k/yr_ | Austin; Boston; Charlotte; Dallas; Miami; New York City; San Francisco; Washington DC | 9d |
 | MongoDB | [Senior Site Reliability Engineer, Agent Engine](https://www.mongodb.com/careers/job/?gh_jid=8366599) | Dublin | 9d |
 | MongoDB | [Senior Site Reliability Engineer, InfraSec](https://www.mongodb.com/careers/job/?gh_jid=8278897) | Dublin | 9d |
-| MongoDB | [Senior Software Engineer](https://www.mongodb.com/careers/job/?gh_jid=8323897) | Gurugram | 9d |
-| MongoDB | [Senior Software Engineer](https://www.mongodb.com/careers/job/?gh_jid=8349265) | Dublin; Dublin, Ireland | 9d |
-| MongoDB | [Senior Software Engineer](https://www.mongodb.com/careers/job/?gh_jid=8415246) | Gurugram | 9d |
 | MongoDB | [Senior Software Engineer](https://www.mongodb.com/careers/job/?gh_jid=8381944) | Dublin, Ireland | 9d |
-| MongoDB | [Senior Software Engineer](https://www.mongodb.com/careers/job/?gh_jid=8412394) | Dublin, Ireland | 9d |
-| MongoDB | [Senior Software Engineer](https://www.mongodb.com/careers/job/?gh_jid=7870848) _$151k–$265k/yr_ | New York City | 9d |
-| MongoDB | [Senior Software Engineer](https://www.mongodb.com/careers/job/?gh_jid=8429878) | Munich | 9d |
 | MongoDB | [Senior Software Engineer](https://www.mongodb.com/careers/job/?gh_jid=8438101) | Ireland | 9d |
+| MongoDB | [Senior Software Engineer](https://www.mongodb.com/careers/job/?gh_jid=8412394) | Dublin, Ireland | 9d |
+| MongoDB | [Senior Software Engineer](https://www.mongodb.com/careers/job/?gh_jid=8306655) | Dublin, Ireland | 9d |
+| MongoDB | [Senior Software Engineer](https://www.mongodb.com/careers/job/?gh_jid=8415246) | Gurugram | 9d |
+| MongoDB | [Senior Software Engineer](https://www.mongodb.com/careers/job/?gh_jid=8429878) | Munich | 9d |
+| MongoDB | [Senior Software Engineer](https://www.mongodb.com/careers/job/?gh_jid=8323897) | Gurugram | 9d |
+| MongoDB | [Senior Software Engineer](https://www.mongodb.com/careers/job/?gh_jid=7870848) _$151k–$265k/yr_ | New York City | 9d |
 | MongoDB | [Senior Software Engineer](https://www.mongodb.com/careers/job/?gh_jid=8326871) | Cork, Ireland; Dublin, Ireland | 9d |
 | MongoDB | [Senior Software Engineer](https://www.mongodb.com/careers/job/?gh_jid=8435738) | Dublin | 9d |
-| MongoDB | [Senior Software Engineer](https://www.mongodb.com/careers/job/?gh_jid=8306655) | Dublin, Ireland | 9d |
+| MongoDB | [Senior Software Engineer](https://www.mongodb.com/careers/job/?gh_jid=8349265) | Dublin; Dublin, Ireland | 9d |
 | MongoDB | [Senior Software Engineer, AI Framework Integrations](https://www.mongodb.com/careers/job/?gh_jid=8107301) | Gurugram | 9d |
-| MongoDB | [Senior Software Engineer, Atlas Agent Engine](https://www.mongodb.com/careers/job/?gh_jid=8360713) _$126k–$264k/yr_ | United States | 9d |
 | MongoDB | [Senior Software Engineer, Atlas Agent Engine](https://www.mongodb.com/careers/job/?gh_jid=8360715) _$158k–$264k/yr_ | Alberta; British Columbia; Manitoba; Quebec; Toronto | 9d |
-| MongoDB | [Senior Software Engineer, Atlas Clusters](https://www.mongodb.com/careers/job/?gh_jid=7588895) | Dublin | 9d |
+| MongoDB | [Senior Software Engineer, Atlas Agent Engine](https://www.mongodb.com/careers/job/?gh_jid=8360713) _$126k–$264k/yr_ | United States | 9d |
 | MongoDB | [Senior Software Engineer, Atlas Clusters](https://www.mongodb.com/careers/job/?gh_jid=8486016) | New York City; San Francisco | 9d |
+| MongoDB | [Senior Software Engineer, Atlas Clusters](https://www.mongodb.com/careers/job/?gh_jid=7588895) | Dublin | 9d |
 | MongoDB | [Senior Software Engineer, Atlas Clusters Platform](https://www.mongodb.com/careers/job/?gh_jid=8463005) _$151k–$265k/yr_ | New York City | 9d |
-| MongoDB | [Senior Software Engineer, Cloud Payments](https://www.mongodb.com/careers/job/?gh_jid=8397701) _$158k–$220k/yr_ | Toronto; Vancouver | 9d |
-| MongoDB | [Senior Software Engineer, Cloud Payments](https://www.mongodb.com/careers/job/?gh_jid=8403318) | Dublin | 9d |
 | MongoDB | [Senior Software Engineer, Cloud Payments](https://www.mongodb.com/careers/job/?gh_jid=8397699) _$151k–$265k/yr_ | Atlanta; Austin; Boston; Chicago; Dallas; Denver; Los Angeles; New York City; Palo Alto; Princeton; San Francisco; Seattle; United States; Washington DC | 9d |
+| MongoDB | [Senior Software Engineer, Cloud Payments](https://www.mongodb.com/careers/job/?gh_jid=8403318) | Dublin | 9d |
+| MongoDB | [Senior Software Engineer, Cloud Payments](https://www.mongodb.com/careers/job/?gh_jid=8397701) _$158k–$220k/yr_ | Toronto; Vancouver | 9d |
 | MongoDB | [Senior Software Engineer, Cluster to Cluster Synchronization, Migration Tooling](https://www.mongodb.com/careers/job/?gh_jid=8349239) | Dublin | 9d |
 | MongoDB | [Senior Software Engineer, Competitive Benchmarking](https://www.mongodb.com/careers/job/?gh_jid=8177031) | Mexico | 9d |
-| MongoDB | [Senior Software Engineer, Deployments](https://www.mongodb.com/careers/job/?gh_jid=7727910) _$127k–$249k/yr_ | Boston; Miami; New Jersey; New York City; Princeton; Raleigh; Washington DC | 9d |
 | MongoDB | [Senior Software Engineer, Deployments](https://www.mongodb.com/careers/job/?gh_jid=7727913) _$144k–$200k/yr_ | Toronto | 9d |
+| MongoDB | [Senior Software Engineer, Deployments](https://www.mongodb.com/careers/job/?gh_jid=7727910) _$127k–$249k/yr_ | Boston; Miami; New Jersey; New York City; Princeton; Raleigh; Washington DC | 9d |
 | MongoDB | [Senior Software Engineer, Enterprise Advanced](https://www.mongodb.com/careers/job/?gh_jid=8358101) | Gurugram | 9d |
 | MongoDB | [Senior Software Engineer, Query Execution](https://www.mongodb.com/careers/job/?gh_jid=8055471) | Ireland | 9d |
 | MongoDB | [Senior Software Engineer, Storage Layer Services](https://www.mongodb.com/careers/job/?gh_jid=7947560) _$151k–$265k/yr_ | New York City; United States | 9d |
@@ -1712,10 +1858,10 @@ Total roles: 3641
 | MongoDB | [Software Engineer 2, Atlas Growth Partner Integrations](https://www.mongodb.com/careers/job/?gh_jid=8383896) _$94k–$165k/yr_ | New York City | 9d |
 | MongoDB | [Software Engineer 3 , Cloud Payments](https://www.mongodb.com/careers/job/?gh_jid=8403312) | Cork, Ireland; Dublin, Ireland | 9d |
 | MongoDB | [Software Engineer 3, Atlas Agent Engine](https://www.mongodb.com/careers/job/?gh_jid=8366703) _$128k–$224k/yr_ | New York City | 9d |
-| MongoDB | [Software Engineer 3, Atlas Clusters Platform](https://www.mongodb.com/careers/job/?gh_jid=8089859) _$128k–$224k/yr_ | New York City | 9d |
 | MongoDB | [Software Engineer 3, Atlas Clusters Platform](https://www.mongodb.com/careers/job/?gh_jid=8351199) _$128k–$224k/yr_ | New York City | 9d |
-| MongoDB | [Software Engineer 3, Billing Platform](https://www.mongodb.com/careers/job/?gh_jid=8435741) | Dublin, Ireland | 9d |
+| MongoDB | [Software Engineer 3, Atlas Clusters Platform](https://www.mongodb.com/careers/job/?gh_jid=8089859) _$128k–$224k/yr_ | New York City | 9d |
 | MongoDB | [Software Engineer 3, Billing Platform](https://www.mongodb.com/careers/job/?gh_jid=8435729) _$128k–$224k/yr_ | New York City | 9d |
+| MongoDB | [Software Engineer 3, Billing Platform](https://www.mongodb.com/careers/job/?gh_jid=8435741) | Dublin, Ireland | 9d |
 | MongoDB | [Software Engineer 3, Database Integration and Observability](https://www.mongodb.com/careers/job/?gh_jid=8371679) | Cork, Ireland; Dublin, Ireland | 9d |
 | MongoDB | [Software Engineer 3, Enterprise Advanced](https://www.mongodb.com/careers/job/?gh_jid=8349256) | Dublin, Ireland | 9d |
 | MongoDB | [Software Engineer 3, Identity and Access Management](https://www.mongodb.com/careers/job/?gh_jid=8313374) _$122k–$170k/yr_ | Toronto | 9d |
@@ -1815,16 +1961,16 @@ Total roles: 3641
 | Robinhood | [Software Developer, Compute](https://boards.greenhouse.io/robinhood/jobs/8496628?t=gh_src=&gh_jid=8496628) _$136k–$160k/yr_ | Toronto, Canada | 13d |
 | Robinhood | [Software Engineer, Crypto Expansion](https://boards.greenhouse.io/robinhood/jobs/8207701?t=gh_src=&gh_jid=8207701) _$166k–$195k/yr_ | Toronto, Canada | 13d |
 | Robinhood | [Senior Software Engineer](https://boards.greenhouse.io/robinhood/jobs/8469593?t=gh_src=&gh_jid=8469593) _$165k–$190k/yr_ | Menlo Park, CA | 14d |
-| Robinhood | [Senior Software Engineer](https://boards.greenhouse.io/robinhood/jobs/8469647?t=gh_src=&gh_jid=8469647) _$221k–$254k/yr_ | Menlo Park, CA | 14d |
 | Robinhood | [Senior Software Engineer](https://boards.greenhouse.io/robinhood/jobs/8477118?t=gh_src=&gh_jid=8477118) _$222k–$255k/yr_ | Menlo Park, CA | 14d |
-| Robinhood | [Software Engineer](https://boards.greenhouse.io/robinhood/jobs/8477099?t=gh_src=&gh_jid=8477099) _$138k–$158k/yr_ | New York, NY | 14d |
-| Robinhood | [Software Engineer](https://boards.greenhouse.io/robinhood/jobs/8477132?t=gh_src=&gh_jid=8477132) _$137k–$158k/yr_ | Menlo Park, CA | 14d |
+| Robinhood | [Senior Software Engineer](https://boards.greenhouse.io/robinhood/jobs/8469647?t=gh_src=&gh_jid=8469647) _$221k–$254k/yr_ | Menlo Park, CA | 14d |
+| Robinhood | [Software Engineer](https://boards.greenhouse.io/robinhood/jobs/8477126?t=gh_src=&gh_jid=8477126) _$138k–$158k/yr_ | New York, NY | 14d |
 | Robinhood | [Software Engineer](https://boards.greenhouse.io/robinhood/jobs/8469412?t=gh_src=&gh_jid=8469412) | Bellevue, WA | 14d |
 | Robinhood | [Software Engineer](https://boards.greenhouse.io/robinhood/jobs/8477136?t=gh_src=&gh_jid=8477136) _$165k–$190k/yr_ | Menlo Park, CA | 14d |
-| Robinhood | [Software Engineer](https://boards.greenhouse.io/robinhood/jobs/8477126?t=gh_src=&gh_jid=8477126) _$138k–$158k/yr_ | New York, NY | 14d |
+| Robinhood | [Software Engineer](https://boards.greenhouse.io/robinhood/jobs/8477099?t=gh_src=&gh_jid=8477099) _$138k–$158k/yr_ | New York, NY | 14d |
+| Robinhood | [Software Engineer](https://boards.greenhouse.io/robinhood/jobs/8477132?t=gh_src=&gh_jid=8477132) _$137k–$158k/yr_ | Menlo Park, CA | 14d |
+| Robinhood | [Software Engineer](https://boards.greenhouse.io/robinhood/jobs/8469399?t=gh_src=&gh_jid=8469399) _$165k–$190k/yr_ | Menlo Park, CA | 14d |
 | Robinhood | [Software Engineer](https://boards.greenhouse.io/robinhood/jobs/8469139?t=gh_src=&gh_jid=8469139) _$165k–$190k/yr_ | Menlo Park, CA | 14d |
 | Robinhood | [Software Engineer](https://boards.greenhouse.io/robinhood/jobs/8469242?t=gh_src=&gh_jid=8469242) _$143k–$165k/yr_ | Bellevue, WA | 14d |
-| Robinhood | [Software Engineer](https://boards.greenhouse.io/robinhood/jobs/8469399?t=gh_src=&gh_jid=8469399) _$165k–$190k/yr_ | Menlo Park, CA | 14d |
 | Robinhood | [Software Engineer, Credit Cards & Banking Platform](https://boards.greenhouse.io/robinhood/jobs/8469448?t=gh_src=&gh_jid=8469448) _$137k–$158k/yr_ | Menlo Park, CA | 14d |
 | Robinhood | [Staff Software Engineer](https://boards.greenhouse.io/robinhood/jobs/8469740?t=gh_src=&gh_jid=8469740) | Menlo Park, CA | 14d |
 | Robinhood | [Staff Software Engineer Web, Crypto Transfers](https://boards.greenhouse.io/robinhood/jobs/8476404?t=gh_src=&gh_jid=8476404) _$166k–$195k/yr_ | Menlo Park, CA; New York, NY | 14d |
@@ -1857,8 +2003,8 @@ Total roles: 3641
 | Robinhood | [Senior Client Platform Engineer](https://boards.greenhouse.io/robinhood/jobs/8354333?t=gh_src=&gh_jid=8354333) _$162k–$190k/yr_ | Menlo Park, CA | 1mo |
 | Robinhood | [Senior Software Engineer, Government Products](https://boards.greenhouse.io/robinhood/jobs/8384669?t=gh_src=&gh_jid=8384669) _$196k–$230k/yr_ | Menlo Park, CA; New York, NY | 1mo |
 | Robinhood | [Web Engineer, International](https://boards.greenhouse.io/robinhood/jobs/8177444?t=gh_src=&gh_jid=8177444) _$136k–$160k/yr_ | Toronto, Canada | 1mo |
-| Robinhood | [Senior Software Engineer, Web3 Backend](https://boards.greenhouse.io/robinhood/jobs/8255842?t=gh_src=&gh_jid=8255842) _$166k–$195k/yr_ | Toronto, Canada | 1mo |
 | Robinhood | [Senior Software Engineer, Web3 Backend](https://boards.greenhouse.io/robinhood/jobs/8255840?t=gh_src=&gh_jid=8255840) _$196k–$230k/yr_ | Menlo Park, CA; New York, NY | 1mo |
+| Robinhood | [Senior Software Engineer, Web3 Backend](https://boards.greenhouse.io/robinhood/jobs/8255842?t=gh_src=&gh_jid=8255842) _$166k–$195k/yr_ | Toronto, Canada | 1mo |
 | Robinhood | [Software Engineer, Web3 Backend](https://boards.greenhouse.io/robinhood/jobs/8258307?t=gh_src=&gh_jid=8258307) _$136k–$160k/yr_ | Toronto, Canada | 1mo |
 | Robinhood | [Software Engineer, Web3 Backend](https://boards.greenhouse.io/robinhood/jobs/8258305?t=gh_src=&gh_jid=8258305) _$166k–$195k/yr_ | Menlo Park, CA; New York, NY | 1mo |
 | Robinhood | [Senior Software Engineer, AI Infra](https://boards.greenhouse.io/robinhood/jobs/8189874?t=gh_src=&gh_jid=8189874) _$196k–$230k/yr_ | Menlo Park, CA | 2mo |
@@ -1879,8 +2025,8 @@ Total roles: 3641
 | SpaceX | [Embedded Software Engineer, Wireless (Starlink)](https://boards.greenhouse.io/spacex/jobs/9001002002?gh_jid=9001002002) | Redmond, WA | 3d |
 | SpaceX | [Embedded Software Engineer, Wireless (Starlink)](https://boards.greenhouse.io/spacex/jobs/9001001002?gh_jid=9001001002) | Palo Alto, CA | 3d |
 | SpaceX | [Platform Integrity Manager (Starlink)](https://boards.greenhouse.io/spacex/jobs/9000788002?gh_jid=9000788002) | Palo Alto, CA | 3d |
-| SpaceX | [Platform Integrity Manager (Starlink)](https://boards.greenhouse.io/spacex/jobs/8956456002?gh_jid=8956456002) | Bastrop, TX | 3d |
 | SpaceX | [Platform Integrity Manager (Starlink)](https://boards.greenhouse.io/spacex/jobs/8956457002?gh_jid=8956457002) | Redmond, WA | 3d |
+| SpaceX | [Platform Integrity Manager (Starlink)](https://boards.greenhouse.io/spacex/jobs/8956456002?gh_jid=8956456002) | Bastrop, TX | 3d |
 | SpaceX | [Principal Wi-Fi Software Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8564810002?gh_jid=8564810002) | Palo Alto, CA | 3d |
 | SpaceX | [Principal Wi-Fi Software Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/9001090002?gh_jid=9001090002) | Bastrop, TX | 3d |
 | SpaceX | [Software Engineer, Unified Billing](https://boards.greenhouse.io/spacex/jobs/8971811002?gh_jid=8971811002) _$140k–$225k/yr_ | Palo Alto, CA | 3d |
@@ -1899,8 +2045,8 @@ Total roles: 3641
 | SpaceX | [Mechanical Engineer, Infrastructure (Palo Alto)](https://boards.greenhouse.io/spacex/jobs/8987889002?gh_jid=8987889002) | Palo Alto, CA | 14d |
 | SpaceX | [Mobile Android Engineer](https://boards.greenhouse.io/spacex/jobs/8955937002?gh_jid=8955937002) _$140k–$225k/yr_ | New York City, NY | 14d |
 | SpaceX | [Mobile Android Engineer](https://boards.greenhouse.io/spacex/jobs/8946348002?gh_jid=8946348002) _$140k–$225k/yr_ | Palo Alto, CA | 14d |
-| SpaceX | [Mobile iOS Engineer](https://boards.greenhouse.io/spacex/jobs/8955932002?gh_jid=8955932002) _$140k–$225k/yr_ | New York City, NY | 14d |
 | SpaceX | [Mobile iOS Engineer](https://boards.greenhouse.io/spacex/jobs/8946350002?gh_jid=8946350002) _$140k–$225k/yr_ | Palo Alto, CA | 14d |
+| SpaceX | [Mobile iOS Engineer](https://boards.greenhouse.io/spacex/jobs/8955932002?gh_jid=8955932002) _$140k–$225k/yr_ | New York City, NY | 14d |
 | SpaceX | [Principal Software Engineer, X Chat](https://boards.greenhouse.io/spacex/jobs/8966456002?gh_jid=8966456002) _$240k–$350k/yr_ | Palo Alto, CA | 14d |
 | SpaceX | [Software Engineer (Falcon)](https://boards.greenhouse.io/spacex/jobs/8991867002?gh_jid=8991867002) | Hawthorne, CA | 14d |
 | SpaceX | [Software Engineer (Starshield SI)](https://boards.greenhouse.io/spacex/jobs/8980338002?gh_jid=8980338002) | Washington, DC | 14d |
@@ -1908,8 +2054,8 @@ Total roles: 3641
 | SpaceX | [Software Engineer, Human Data](https://boards.greenhouse.io/spacex/jobs/8986955002?gh_jid=8986955002) _$175k–$225k/yr_ | Palo Alto, CA | 14d |
 | SpaceX | [Software Engineer, Safety](https://boards.greenhouse.io/spacex/jobs/8966712002?gh_jid=8966712002) _$140k–$225k/yr_ | Palo Alto, CA | 14d |
 | SpaceX | [Sr. ML Infrastructure Engineer](https://boards.greenhouse.io/spacex/jobs/8946087002?gh_jid=8946087002) _$180k–$330k/yr_ | Palo Alto, CA | 14d |
-| SpaceX | [Sr. Mobile Android Engineer](https://boards.greenhouse.io/spacex/jobs/8956011002?gh_jid=8956011002) _$180k–$330k/yr_ | New York City, NY | 14d |
 | SpaceX | [Sr. Mobile Android Engineer](https://boards.greenhouse.io/spacex/jobs/8946352002?gh_jid=8946352002) _$180k–$330k/yr_ | Palo Alto, CA | 14d |
+| SpaceX | [Sr. Mobile Android Engineer](https://boards.greenhouse.io/spacex/jobs/8956011002?gh_jid=8956011002) _$180k–$330k/yr_ | New York City, NY | 14d |
 | SpaceX | [Sr. Mobile iOS Engineer](https://boards.greenhouse.io/spacex/jobs/8959327002?gh_jid=8959327002) _$180k–$330k/yr_ | New York City, NY | 14d |
 | SpaceX | [Sr. Mobile iOS Engineer](https://boards.greenhouse.io/spacex/jobs/8946354002?gh_jid=8946354002) _$180k–$330k/yr_ | Palo Alto, CA | 14d |
 | SpaceX | [Sr. Software Engineer (Starshield SI)](https://boards.greenhouse.io/spacex/jobs/8980343002?gh_jid=8980343002) | Washington, DC | 14d |
@@ -1918,8 +2064,8 @@ Total roles: 3641
 | SpaceX | [Sr. Software Engineer, Observability](https://boards.greenhouse.io/spacex/jobs/8946360002?gh_jid=8946360002) _$180k–$330k/yr_ | Palo Alto, CA | 14d |
 | SpaceX | [Sr. Software Engineer, Real-Time Storage](https://boards.greenhouse.io/spacex/jobs/8946235002?gh_jid=8946235002) _$180k–$330k/yr_ | Palo Alto, CA | 14d |
 | SpaceX | [Sr. Software Engineer, Voice and Media Infrastructure](https://boards.greenhouse.io/spacex/jobs/8966458002?gh_jid=8966458002) _$180k–$330k/yr_ | Palo Alto, CA | 14d |
-| SpaceX | [Sr. Software Engineer, X Developer Platform](https://boards.greenhouse.io/spacex/jobs/8946105002?gh_jid=8946105002) _$180k–$330k/yr_ | Palo Alto, CA | 14d |
 | SpaceX | [Sr. Software Engineer, X Developer Platform](https://boards.greenhouse.io/spacex/jobs/8955822002?gh_jid=8955822002) _$180k–$330k/yr_ | New York City, NY | 14d |
+| SpaceX | [Sr. Software Engineer, X Developer Platform](https://boards.greenhouse.io/spacex/jobs/8946105002?gh_jid=8946105002) _$180k–$330k/yr_ | Palo Alto, CA | 14d |
 | SpaceX | [Sr. Web Engineer (X)](https://boards.greenhouse.io/spacex/jobs/8946356002?gh_jid=8946356002) _$180k–$330k/yr_ | Palo Alto, CA | 14d |
 | SpaceX | [Full Stack Software Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8943586002?gh_jid=8943586002) | Palo Alto, CA | 15d |
 | SpaceX | [Mechanical Engineer, Structures (Starship Infrastructure)](https://boards.greenhouse.io/spacex/jobs/8617175002?gh_jid=8617175002) | Starbase, TX | 15d |
@@ -1937,8 +2083,8 @@ Total roles: 3641
 | SpaceX | [Ironworker, Mobile Construction](https://boards.greenhouse.io/spacex/jobs/8987260002?gh_jid=8987260002) | Starbase, TX | 16d |
 | SpaceX | [Millwright (Gas/Steam Turbines), Mobile Construction](https://boards.greenhouse.io/spacex/jobs/8987253002?gh_jid=8987253002) | Starbase, TX | 16d |
 | SpaceX | [Pipe Welder, Mobile Construction](https://boards.greenhouse.io/spacex/jobs/8987149002?gh_jid=8987149002) | Starbase, TX | 16d |
-| SpaceX | [Site Reliability Engineer, Kubernetes](https://boards.greenhouse.io/spacex/jobs/8969912002?gh_jid=8969912002) | Bastrop, TX | 16d |
 | SpaceX | [Site Reliability Engineer, Kubernetes](https://boards.greenhouse.io/spacex/jobs/8930994002?gh_jid=8930994002) | Memphis, TN | 16d |
+| SpaceX | [Site Reliability Engineer, Kubernetes](https://boards.greenhouse.io/spacex/jobs/8969912002?gh_jid=8969912002) | Bastrop, TX | 16d |
 | SpaceX | [Sr. IT Site Reliability Engineer](https://boards.greenhouse.io/spacex/jobs/8971061002?gh_jid=8971061002) | Cape Canaveral, FL | 16d |
 | SpaceX | [Sr. IT Site Reliability Engineer](https://boards.greenhouse.io/spacex/jobs/8975213002?gh_jid=8975213002) | Hawthorne, CA | 16d |
 | SpaceX | [Superintendent, Mobile Construction](https://boards.greenhouse.io/spacex/jobs/8987175002?gh_jid=8987175002) | Starbase, TX | 16d |
@@ -1952,9 +2098,9 @@ Total roles: 3641
 | SpaceX | [Aerospace Sr. Software Engineer (Starfall)](https://boards.greenhouse.io/spacex/jobs/8969380002?gh_jid=8969380002) | Hawthorne, CA | 19d |
 | SpaceX | [AI Software Engineer (Vehicle Engineering)](https://boards.greenhouse.io/spacex/jobs/8910071002?gh_jid=8910071002) | Hawthorne, CA | 19d |
 | SpaceX | [Application Software Engineer](https://boards.greenhouse.io/spacex/jobs/8611118002?gh_jid=8611118002) | Starbase, TX | 19d |
+| SpaceX | [Application Software Engineer](https://boards.greenhouse.io/spacex/jobs/8611189002?gh_jid=8611189002) | Palo Alto, CA | 19d |
 | SpaceX | [Application Software Engineer](https://boards.greenhouse.io/spacex/jobs/8643772002?gh_jid=8643772002) | Cape Canaveral, FL | 19d |
 | SpaceX | [Application Software Engineer](https://boards.greenhouse.io/spacex/jobs/8675909002?gh_jid=8675909002) | Hawthorne, CA | 19d |
-| SpaceX | [Application Software Engineer](https://boards.greenhouse.io/spacex/jobs/8611189002?gh_jid=8611189002) | Palo Alto, CA | 19d |
 | SpaceX | [Application Software Engineer](https://boards.greenhouse.io/spacex/jobs/8696154002?gh_jid=8696154002) | Redmond, WA | 19d |
 | SpaceX | [Application Software Engineer](https://boards.greenhouse.io/spacex/jobs/8611191002?gh_jid=8611191002) | Memphis, TN | 19d |
 | SpaceX | [Application Software Engineer, Employee Experience](https://boards.greenhouse.io/spacex/jobs/8873383002?gh_jid=8873383002) | Hawthorne, CA | 19d |
@@ -1971,8 +2117,8 @@ Total roles: 3641
 | SpaceX | [Civil Engineer, Land Development (Starbase Infrastructure - Louisiana)](https://boards.greenhouse.io/spacex/jobs/8814619002?gh_jid=8814619002) | Pecan Island, LA | 19d |
 | SpaceX | [Civil Engineer, Land Development (Starship Infrastructure)](https://boards.greenhouse.io/spacex/jobs/8673971002?gh_jid=8673971002) | Cape Canaveral, FL | 19d |
 | SpaceX | [Civil Engineer, Starbase Infrastructure (Starship)](https://boards.greenhouse.io/spacex/jobs/8583754002?gh_jid=8583754002) | Starbase, TX | 19d |
-| SpaceX | [Communications Manager, Starlink Mobile](https://boards.greenhouse.io/spacex/jobs/8971903002?gh_jid=8971903002) | Hawthorne, CA | 19d |
 | SpaceX | [Communications Manager, Starlink Mobile](https://boards.greenhouse.io/spacex/jobs/8972427002?gh_jid=8972427002) | Redmond, WA | 19d |
+| SpaceX | [Communications Manager, Starlink Mobile](https://boards.greenhouse.io/spacex/jobs/8971903002?gh_jid=8971903002) | Hawthorne, CA | 19d |
 | SpaceX | [Construction Project Manager (Starship Launch Infrastructure)](https://boards.greenhouse.io/spacex/jobs/8965962002?gh_jid=8965962002) | Cape Canaveral, FL | 19d |
 | SpaceX | [Construction Project Manager (Terafab Infrastructure)](https://boards.greenhouse.io/spacex/jobs/8980122002?gh_jid=8980122002) | Anderson, TX | 19d |
 | SpaceX | [Construction Project Manager, Starbase Infrastructure](https://boards.greenhouse.io/spacex/jobs/8727965002?gh_jid=8727965002) | Starbase, TX | 19d |
@@ -1997,10 +2143,10 @@ Total roles: 3641
 | SpaceX | [Flight Software Infrastructure Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8692260002?gh_jid=8692260002) | Redmond, WA | 19d |
 | SpaceX | [Fluid Systems Engineer, Starlink Infrastructure](https://boards.greenhouse.io/spacex/jobs/8926072002?gh_jid=8926072002) | Bastrop, TX | 19d |
 | SpaceX | [Fulfillment Buyer, Infrastructure (Supercomputer)](https://boards.greenhouse.io/spacex/jobs/8910445002?gh_jid=8910445002) | Starbase, TX | 19d |
-| SpaceX | [Full Stack Engineer (Application Software)](https://boards.greenhouse.io/spacex/jobs/8675232002?gh_jid=8675232002) | Palo Alto, CA | 19d |
-| SpaceX | [Full Stack Engineer (Application Software)](https://boards.greenhouse.io/spacex/jobs/8710146002?gh_jid=8710146002) | Cape Canaveral, FL | 19d |
 | SpaceX | [Full Stack Engineer (Application Software)](https://boards.greenhouse.io/spacex/jobs/8701392002?gh_jid=8701392002) | Redmond, WA | 19d |
 | SpaceX | [Full Stack Engineer (Application Software)](https://boards.greenhouse.io/spacex/jobs/8681166002?gh_jid=8681166002) | Hawthorne, CA | 19d |
+| SpaceX | [Full Stack Engineer (Application Software)](https://boards.greenhouse.io/spacex/jobs/8675232002?gh_jid=8675232002) | Palo Alto, CA | 19d |
+| SpaceX | [Full Stack Engineer (Application Software)](https://boards.greenhouse.io/spacex/jobs/8710146002?gh_jid=8710146002) | Cape Canaveral, FL | 19d |
 | SpaceX | [Full Stack Engineer, Employee Experience](https://boards.greenhouse.io/spacex/jobs/8763492002?gh_jid=8763492002) | Palo Alto, CA | 19d |
 | SpaceX | [Full Stack Software Engineer](https://boards.greenhouse.io/spacex/jobs/8837547002?gh_jid=8837547002) | Starbase, TX | 19d |
 | SpaceX | [Full Stack Software Engineer](https://boards.greenhouse.io/spacex/jobs/8784864002?gh_jid=8784864002) | Hawthorne, CA | 19d |
@@ -2015,46 +2161,46 @@ Total roles: 3641
 | SpaceX | [Full Stack Software Engineer, Data Platform (Starlink)](https://boards.greenhouse.io/spacex/jobs/8746439002?gh_jid=8746439002) | Redmond, WA | 19d |
 | SpaceX | [Full Stack Software Engineer, Developer Systems](https://boards.greenhouse.io/spacex/jobs/8763489002?gh_jid=8763489002) | Hawthorne, CA | 19d |
 | SpaceX | [Full Stack Software Engineer, Flight Software](https://boards.greenhouse.io/spacex/jobs/8784863002?gh_jid=8784863002) | Cape Canaveral, FL | 19d |
-| SpaceX | [Full Stack Software Engineer, Internal Platforms](https://boards.greenhouse.io/spacex/jobs/8934566002?gh_jid=8934566002) | Starbase, TX | 19d |
 | SpaceX | [Full Stack Software Engineer, Internal Platforms](https://boards.greenhouse.io/spacex/jobs/8934563002?gh_jid=8934563002) | Hawthorne, CA | 19d |
+| SpaceX | [Full Stack Software Engineer, Internal Platforms](https://boards.greenhouse.io/spacex/jobs/8934566002?gh_jid=8934566002) | Starbase, TX | 19d |
 | SpaceX | [Full Stack Software Engineer, Internal Systems](https://boards.greenhouse.io/spacex/jobs/8741940002?gh_jid=8741940002) | Cape Canaveral, FL | 19d |
 | SpaceX | [Full Stack Software Engineer, Internal Systems](https://boards.greenhouse.io/spacex/jobs/8686286002?gh_jid=8686286002) | Memphis, TN | 19d |
 | SpaceX | [Full Stack Software Engineer, Launch Software](https://boards.greenhouse.io/spacex/jobs/8849598002?gh_jid=8849598002) | Cape Canaveral, FL | 19d |
 | SpaceX | [Full Stack Software Engineer, Launch Software](https://boards.greenhouse.io/spacex/jobs/8893016002?gh_jid=8893016002) | Starbase, TX | 19d |
 | SpaceX | [Full Stack Software Engineer, Manufacturing Systems](https://boards.greenhouse.io/spacex/jobs/8703540002?gh_jid=8703540002) | Hawthorne, CA | 19d |
-| SpaceX | [Full Stack Software Engineer, Manufacturing Systems](https://boards.greenhouse.io/spacex/jobs/8848609002?gh_jid=8848609002) | Starbase, TX | 19d |
 | SpaceX | [Full Stack Software Engineer, Manufacturing Systems](https://boards.greenhouse.io/spacex/jobs/8934567002?gh_jid=8934567002) | Bastrop, TX | 19d |
+| SpaceX | [Full Stack Software Engineer, Manufacturing Systems](https://boards.greenhouse.io/spacex/jobs/8848609002?gh_jid=8848609002) | Starbase, TX | 19d |
 | SpaceX | [Full Stack Software Engineer, Platform](https://boards.greenhouse.io/spacex/jobs/8859566002?gh_jid=8859566002) | Hawthorne, CA | 19d |
 | SpaceX | [Global Supply Manager (Compute Infrastructure)](https://boards.greenhouse.io/spacex/jobs/8948896002?gh_jid=8948896002) | Austin, TX | 19d |
 | SpaceX | [Global Supply Manager (Compute Infrastructure)](https://boards.greenhouse.io/spacex/jobs/8948930002?gh_jid=8948930002) | Bastrop, TX | 19d |
-| SpaceX | [Global Supply Manager (Network Infrastructure)](https://boards.greenhouse.io/spacex/jobs/8949128002?gh_jid=8949128002) | Austin, TX | 19d |
 | SpaceX | [Global Supply Manager (Network Infrastructure)](https://boards.greenhouse.io/spacex/jobs/8949120002?gh_jid=8949120002) | Bastrop, TX | 19d |
+| SpaceX | [Global Supply Manager (Network Infrastructure)](https://boards.greenhouse.io/spacex/jobs/8949128002?gh_jid=8949128002) | Austin, TX | 19d |
 | SpaceX | [Global Supply Manager, Ground Infrastructure (Starlink)](https://boards.greenhouse.io/spacex/jobs/8604026002?gh_jid=8604026002) | Redmond, WA | 19d |
 | SpaceX | [Global Supply Manager, Utilities & Infrastructure (Starlink)](https://boards.greenhouse.io/spacex/jobs/8929760002?gh_jid=8929760002) | Bastrop, TX | 19d |
 | SpaceX | [GNC Software Engineer (Starship)](https://boards.greenhouse.io/spacex/jobs/8967666002?gh_jid=8967666002) | Starbase, TX | 19d |
-| SpaceX | [GTM Applications Engineer](https://boards.greenhouse.io/spacex/jobs/8954905002?gh_jid=8954905002) _$180k–$250k/yr_ | New York City, NY | 19d |
 | SpaceX | [GTM Applications Engineer](https://boards.greenhouse.io/spacex/jobs/8946160002?gh_jid=8946160002) _$180k–$250k/yr_ | San Francisco, CA | 19d |
+| SpaceX | [GTM Applications Engineer](https://boards.greenhouse.io/spacex/jobs/8954905002?gh_jid=8954905002) _$180k–$250k/yr_ | New York City, NY | 19d |
 | SpaceX | [Infrastructure Engineer](https://boards.greenhouse.io/spacex/jobs/8604308002?gh_jid=8604308002) | Redmond, WA | 19d |
 | SpaceX | [Infrastructure Engineer (Enterprise Products)](https://boards.greenhouse.io/spacex/jobs/8927289002?gh_jid=8927289002) | Redmond, WA | 19d |
 | SpaceX | [Infrastructure Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8966177002?gh_jid=8966177002) | Hawthorne, CA | 19d |
-| SpaceX | [Infrastructure Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8966178002?gh_jid=8966178002) | Palo Alto, CA | 19d |
 | SpaceX | [Infrastructure Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8966181002?gh_jid=8966181002) | Redmond, WA | 19d |
+| SpaceX | [Infrastructure Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8966178002?gh_jid=8966178002) | Palo Alto, CA | 19d |
 | SpaceX | [IT Infrastructure Engineer, Virtualization & Storage](https://boards.greenhouse.io/spacex/jobs/8875925002?gh_jid=8875925002) | Hawthorne, CA | 19d |
 | SpaceX | [IT Network Infrastructure Engineer, Launch](https://boards.greenhouse.io/spacex/jobs/8933928002?gh_jid=8933928002) | Starbase, TX | 19d |
 | SpaceX | [IT Network Infrastructure Engineer, Outside Plant](https://boards.greenhouse.io/spacex/jobs/8869044002?gh_jid=8869044002) | Starbase, TX | 19d |
 | SpaceX | [IT Network Infrastructure Engineer, Outside Plant](https://boards.greenhouse.io/spacex/jobs/8932628002?gh_jid=8932628002) | College Station, TX | 19d |
 | SpaceX | [IT Network Infrastructure Specialist](https://boards.greenhouse.io/spacex/jobs/8751830002?gh_jid=8751830002) | Starbase, TX | 19d |
 | SpaceX | [IT Network Infrastructure Specialist](https://boards.greenhouse.io/spacex/jobs/8948810002?gh_jid=8948810002) | Cape Canaveral, FL | 19d |
-| SpaceX | [IT Network Infrastructure Technician](https://boards.greenhouse.io/spacex/jobs/8827863002?gh_jid=8827863002) | Redmond, WA | 19d |
 | SpaceX | [IT Network Infrastructure Technician](https://boards.greenhouse.io/spacex/jobs/8918407002?gh_jid=8918407002) | Bastrop, TX | 19d |
+| SpaceX | [IT Network Infrastructure Technician](https://boards.greenhouse.io/spacex/jobs/8827863002?gh_jid=8827863002) | Redmond, WA | 19d |
 | SpaceX | [IT Network Infrastructure Technician](https://boards.greenhouse.io/spacex/jobs/8959118002?gh_jid=8959118002) | Starbase, TX | 19d |
 | SpaceX | [IT Network Infrastructure Technician (Night Shift)](https://boards.greenhouse.io/spacex/jobs/8920839002?gh_jid=8920839002) | Bastrop, TX | 19d |
 | SpaceX | [Kubernetes Platform Infrastructure Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8573281002?gh_jid=8573281002) | Redmond, WA | 19d |
 | SpaceX | [Lead Full Stack Engineer, Starship Manufacturing (Application Software)](https://boards.greenhouse.io/spacex/jobs/8641549002?gh_jid=8641549002) | Starbase, TX | 19d |
 | SpaceX | [Lead IT Network Infrastructure Technician (Night Shift)](https://boards.greenhouse.io/spacex/jobs/8952948002?gh_jid=8952948002) | Bastrop, TX | 19d |
 | SpaceX | [Lead Network Infrastructure Technician](https://boards.greenhouse.io/spacex/jobs/8918523002?gh_jid=8918523002) | Bastrop, TX | 19d |
-| SpaceX | [Lead Software Engineer (Full Stack) - Build Reliability](https://boards.greenhouse.io/spacex/jobs/8555708002?gh_jid=8555708002) | Hawthorne, CA | 19d |
 | SpaceX | [Lead Software Engineer (Full Stack) - Build Reliability](https://boards.greenhouse.io/spacex/jobs/8955900002?gh_jid=8955900002) | Hawthorne, CA | 19d |
+| SpaceX | [Lead Software Engineer (Full Stack) - Build Reliability](https://boards.greenhouse.io/spacex/jobs/8555708002?gh_jid=8555708002) | Hawthorne, CA | 19d |
 | SpaceX | [Lead Software Engineer, Application Software (Manufacturing)](https://boards.greenhouse.io/spacex/jobs/8612703002?gh_jid=8612703002) | Starbase, TX | 19d |
 | SpaceX | [Lead Software Engineer, Application Software (Procurement)](https://boards.greenhouse.io/spacex/jobs/8907619002?gh_jid=8907619002) | Hawthorne, CA | 19d |
 | SpaceX | [Lead Software Engineer, Components Test (Starshield)](https://boards.greenhouse.io/spacex/jobs/8827702002?gh_jid=8827702002) | Hawthorne, CA | 19d |
@@ -2076,8 +2222,8 @@ Total roles: 3641
 | SpaceX | [Principal Propulsion Software Engineer](https://boards.greenhouse.io/spacex/jobs/8958739002?gh_jid=8958739002) | Starbase, TX | 19d |
 | SpaceX | [Principal RF Software Engineer (Starshield)](https://boards.greenhouse.io/spacex/jobs/8650021002?gh_jid=8650021002) | Hawthorne, CA | 19d |
 | SpaceX | [Principal Software Engineer (Application Software)](https://boards.greenhouse.io/spacex/jobs/8983839002?gh_jid=8983839002) | Hawthorne, CA | 19d |
-| SpaceX | [Principal Software Engineer, CDN (Starlink)](https://boards.greenhouse.io/spacex/jobs/8940266002?gh_jid=8940266002) | Palo Alto, CA | 19d |
 | SpaceX | [Principal Software Engineer, CDN (Starlink)](https://boards.greenhouse.io/spacex/jobs/8940257002?gh_jid=8940257002) | Redmond, WA | 19d |
+| SpaceX | [Principal Software Engineer, CDN (Starlink)](https://boards.greenhouse.io/spacex/jobs/8940266002?gh_jid=8940266002) | Palo Alto, CA | 19d |
 | SpaceX | [Principal Software Engineer, CDN (Starlink)](https://boards.greenhouse.io/spacex/jobs/8940270002?gh_jid=8940270002) | Hawthorne, CA | 19d |
 | SpaceX | [Principal Software Engineer, Continuous Integration (Starship)](https://boards.greenhouse.io/spacex/jobs/8533847002?gh_jid=8533847002) | Starbase, TX | 19d |
 | SpaceX | [Principal Software Engineer, Continuous Integration (Starship)](https://boards.greenhouse.io/spacex/jobs/8533843002?gh_jid=8533843002) | Hawthorne, CA | 19d |
@@ -2102,24 +2248,24 @@ Total roles: 3641
 | SpaceX | [Site Reliability Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8932369002?gh_jid=8932369002) | Redmond, WA | 19d |
 | SpaceX | [Site Reliability Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8886620002?gh_jid=8886620002) | Hawthorne, CA | 19d |
 | SpaceX | [Site Reliability Engineer (Top Secret Clearance)](https://boards.greenhouse.io/spacex/jobs/8601223002?gh_jid=8601223002) | Hawthorne, CA | 19d |
-| SpaceX | [Site Reliability Engineer, AI Infrastructure (Starshield)](https://boards.greenhouse.io/spacex/jobs/8807493002?gh_jid=8807493002) | Hawthorne, CA | 19d |
 | SpaceX | [Site Reliability Engineer, AI Infrastructure (Starshield)](https://boards.greenhouse.io/spacex/jobs/8807783002?gh_jid=8807783002) | Washington, DC | 19d |
-| SpaceX | [Site Reliability Engineer, AI Infrastructure (Starshield)](https://boards.greenhouse.io/spacex/jobs/8829681002?gh_jid=8829681002) | Palo Alto, CA | 19d |
 | SpaceX | [Site Reliability Engineer, AI Infrastructure (Starshield)](https://boards.greenhouse.io/spacex/jobs/8807795002?gh_jid=8807795002) | Redmond, WA | 19d |
+| SpaceX | [Site Reliability Engineer, AI Infrastructure (Starshield)](https://boards.greenhouse.io/spacex/jobs/8829681002?gh_jid=8829681002) | Palo Alto, CA | 19d |
+| SpaceX | [Site Reliability Engineer, AI Infrastructure (Starshield)](https://boards.greenhouse.io/spacex/jobs/8807493002?gh_jid=8807493002) | Hawthorne, CA | 19d |
 | SpaceX | [Site Reliability Engineer, Data Center Infrastructure](https://boards.greenhouse.io/spacex/jobs/8880672002?gh_jid=8880672002) | Bastrop, TX | 19d |
 | SpaceX | [Site Reliability Engineer, GNC (Falcon)](https://boards.greenhouse.io/spacex/jobs/8944232002?gh_jid=8944232002) | Hawthorne, CA | 19d |
 | SpaceX | [Site Reliability Engineer, Kubernetes Platform (Starshield)](https://boards.greenhouse.io/spacex/jobs/8597455002?gh_jid=8597455002) | Hawthorne, CA | 19d |
 | SpaceX | [Site Reliability Engineer, Kubernetes Platform (Starshield)](https://boards.greenhouse.io/spacex/jobs/8597472002?gh_jid=8597472002) | Redmond, WA | 19d |
 | SpaceX | [Site Reliability Engineer, Kubernetes Platform (Top Secret Clearance)](https://boards.greenhouse.io/spacex/jobs/8843951002?gh_jid=8843951002) | Hawthorne, CA | 19d |
-| SpaceX | [Site Reliability Engineer, Observability (Starlink)](https://boards.greenhouse.io/spacex/jobs/8959038002?gh_jid=8959038002) | Bastrop, TX | 19d |
-| SpaceX | [Site Reliability Engineer, Observability (Starlink)](https://boards.greenhouse.io/spacex/jobs/8959035002?gh_jid=8959035002) | Palo Alto, CA | 19d |
 | SpaceX | [Site Reliability Engineer, Observability (Starlink)](https://boards.greenhouse.io/spacex/jobs/8959037002?gh_jid=8959037002) | Redmond, WA | 19d |
+| SpaceX | [Site Reliability Engineer, Observability (Starlink)](https://boards.greenhouse.io/spacex/jobs/8959038002?gh_jid=8959038002) | Bastrop, TX | 19d |
 | SpaceX | [Site Reliability Engineer, Observability (Starlink)](https://boards.greenhouse.io/spacex/jobs/8959018002?gh_jid=8959018002) | Hawthorne, CA | 19d |
+| SpaceX | [Site Reliability Engineer, Observability (Starlink)](https://boards.greenhouse.io/spacex/jobs/8959035002?gh_jid=8959035002) | Palo Alto, CA | 19d |
 | SpaceX | [Site Reliability Engineer, Platform Infrastructure](https://boards.greenhouse.io/spacex/jobs/8776746002?gh_jid=8776746002) | Bastrop, TX | 19d |
 | SpaceX | [Software Development Test Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8675233002?gh_jid=8675233002) | Bastrop, TX | 19d |
+| SpaceX | [Software Engineer](https://boards.greenhouse.io/spacex/jobs/8563110002?gh_jid=8563110002) | McGregor, TX | 19d |
 | SpaceX | [Software Engineer](https://boards.greenhouse.io/spacex/jobs/8763487002?gh_jid=8763487002) | Cape Canaveral, FL | 19d |
 | SpaceX | [Software Engineer](https://boards.greenhouse.io/spacex/jobs/8726545002?gh_jid=8726545002) | Starbase, TX | 19d |
-| SpaceX | [Software Engineer](https://boards.greenhouse.io/spacex/jobs/8563110002?gh_jid=8563110002) | McGregor, TX | 19d |
 | SpaceX | [Software Engineer (Application Software)](https://boards.greenhouse.io/spacex/jobs/8731256002?gh_jid=8731256002) | Hawthorne, CA | 19d |
 | SpaceX | [Software Engineer (Components)](https://boards.greenhouse.io/spacex/jobs/8842775002?gh_jid=8842775002) | Hawthorne, CA | 19d |
 | SpaceX | [Software Engineer (Controls Software)](https://boards.greenhouse.io/spacex/jobs/8822280002?gh_jid=8822280002) | Starbase, TX | 19d |
@@ -2137,16 +2283,16 @@ Total roles: 3641
 | SpaceX | [Software Engineer (Starlink/Akoustis)](https://boards.greenhouse.io/spacex/jobs/8696779002?gh_jid=8696779002) | Canandaigua, NY | 19d |
 | SpaceX | [Software Engineer (Starshield)](https://boards.greenhouse.io/spacex/jobs/8605075002?gh_jid=8605075002) | Hawthorne, CA | 19d |
 | SpaceX | [Software Engineer (Starshield) - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8621649002?gh_jid=8621649002) | Hawthorne, CA | 19d |
+| SpaceX | [Software Engineer (Starship)](https://boards.greenhouse.io/spacex/jobs/8937029002?gh_jid=8937029002) | Hawthorne, CA | 19d |
 | SpaceX | [Software Engineer (Starship)](https://boards.greenhouse.io/spacex/jobs/8937000002?gh_jid=8937000002) | Starbase, TX | 19d |
 | SpaceX | [Software Engineer (Starship)](https://boards.greenhouse.io/spacex/jobs/8949363002?gh_jid=8949363002) | Bastrop, TX | 19d |
-| SpaceX | [Software Engineer (Starship)](https://boards.greenhouse.io/spacex/jobs/8937029002?gh_jid=8937029002) | Hawthorne, CA | 19d |
 | SpaceX | [Software Engineer (Thermal & Fluid Analysis)](https://boards.greenhouse.io/spacex/jobs/8976476002?gh_jid=8976476002) | Starbase, TX | 19d |
 | SpaceX | [Software Engineer - Simulation & Flight Systems](https://boards.greenhouse.io/spacex/jobs/8735368002?gh_jid=8735368002) | Hawthorne, CA | 19d |
 | SpaceX | [Software Engineer, Ads Serving](https://boards.greenhouse.io/spacex/jobs/8967956002?gh_jid=8967956002) _$140k–$225k/yr_ | Palo Alto, CA | 19d |
 | SpaceX | [Software Engineer, AI Infrastructure (Starshield)](https://boards.greenhouse.io/spacex/jobs/8861903002?gh_jid=8861903002) | Palo Alto, CA | 19d |
 | SpaceX | [Software Engineer, AI Infrastructure (Starshield)](https://boards.greenhouse.io/spacex/jobs/8861902002?gh_jid=8861902002) | Redmond, WA | 19d |
-| SpaceX | [Software Engineer, AI Infrastructure (Starshield)](https://boards.greenhouse.io/spacex/jobs/8861900002?gh_jid=8861900002) | Hawthorne, CA | 19d |
 | SpaceX | [Software Engineer, AI Infrastructure (Starshield)](https://boards.greenhouse.io/spacex/jobs/8861901002?gh_jid=8861901002) | Washington, DC | 19d |
+| SpaceX | [Software Engineer, AI Infrastructure (Starshield)](https://boards.greenhouse.io/spacex/jobs/8861900002?gh_jid=8861900002) | Hawthorne, CA | 19d |
 | SpaceX | [Software Engineer, Alerts (Starlink)](https://boards.greenhouse.io/spacex/jobs/8948735002?gh_jid=8948735002) | Redmond, WA | 19d |
 | SpaceX | [Software Engineer, Application Software](https://boards.greenhouse.io/spacex/jobs/8763491002?gh_jid=8763491002) | Memphis, TN | 19d |
 | SpaceX | [Software Engineer, Backend (C/C++)](https://boards.greenhouse.io/spacex/jobs/8672397002?gh_jid=8672397002) | Hawthorne, CA | 19d |
@@ -2156,53 +2302,53 @@ Total roles: 3641
 | SpaceX | [Software Engineer, C++ (Dragon)](https://boards.greenhouse.io/spacex/jobs/8601802002?gh_jid=8601802002) | Hawthorne, CA | 19d |
 | SpaceX | [Software Engineer, C++ (Raptor)](https://boards.greenhouse.io/spacex/jobs/8598038002?gh_jid=8598038002) | Hawthorne, CA | 19d |
 | SpaceX | [Software Engineer, C++ (Simulations)](https://boards.greenhouse.io/spacex/jobs/8829309002?gh_jid=8829309002) | Hawthorne, CA | 19d |
-| SpaceX | [Software Engineer, C++ (Starlink)](https://boards.greenhouse.io/spacex/jobs/8938571002?gh_jid=8938571002) | Palo Alto, CA | 19d |
 | SpaceX | [Software Engineer, C++ (Starlink)](https://boards.greenhouse.io/spacex/jobs/8938572002?gh_jid=8938572002) | Redmond, WA | 19d |
+| SpaceX | [Software Engineer, C++ (Starlink)](https://boards.greenhouse.io/spacex/jobs/8938571002?gh_jid=8938571002) | Palo Alto, CA | 19d |
 | SpaceX | [Software Engineer, C++ - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8943827002?gh_jid=8943827002) | Hawthorne, CA | 19d |
 | SpaceX | [Software Engineer, C++ Simulations (Starlink)](https://boards.greenhouse.io/spacex/jobs/8682197002?gh_jid=8682197002) | Redmond, WA | 19d |
 | SpaceX | [Software Engineer, CDN (Starlink)](https://boards.greenhouse.io/spacex/jobs/8756159002?gh_jid=8756159002) | Hawthorne, CA | 19d |
-| SpaceX | [Software Engineer, CDN (Starlink)](https://boards.greenhouse.io/spacex/jobs/8656579002?gh_jid=8656579002) | Palo Alto, CA | 19d |
 | SpaceX | [Software Engineer, CDN (Starlink)](https://boards.greenhouse.io/spacex/jobs/8632172002?gh_jid=8632172002) | Redmond, WA | 19d |
+| SpaceX | [Software Engineer, CDN (Starlink)](https://boards.greenhouse.io/spacex/jobs/8656579002?gh_jid=8656579002) | Palo Alto, CA | 19d |
 | SpaceX | [Software Engineer, Collision Avoidance (Starshield)](https://boards.greenhouse.io/spacex/jobs/8749208002?gh_jid=8749208002) | Hawthorne, CA | 19d |
 | SpaceX | [Software Engineer, Components (Starshield)](https://boards.greenhouse.io/spacex/jobs/8625617002?gh_jid=8625617002) | Hawthorne, CA | 19d |
 | SpaceX | [Software Engineer, Components Test (Starshield)](https://boards.greenhouse.io/spacex/jobs/8625615002?gh_jid=8625615002) | Hawthorne, CA | 19d |
 | SpaceX | [Software Engineer, Data (Starlink)](https://boards.greenhouse.io/spacex/jobs/8631217002?gh_jid=8631217002) | Hawthorne, CA | 19d |
 | SpaceX | [Software Engineer, Data - Top Secret Clearance (Starlink)](https://boards.greenhouse.io/spacex/jobs/8640537002?gh_jid=8640537002) | Hawthorne, CA | 19d |
-| SpaceX | [Software Engineer, Design Software (Starship)](https://boards.greenhouse.io/spacex/jobs/8950626002?gh_jid=8950626002) | Starbase, TX | 19d |
 | SpaceX | [Software Engineer, Design Software (Starship)](https://boards.greenhouse.io/spacex/jobs/8949395002?gh_jid=8949395002) | Hawthorne, CA | 19d |
+| SpaceX | [Software Engineer, Design Software (Starship)](https://boards.greenhouse.io/spacex/jobs/8950626002?gh_jid=8950626002) | Starbase, TX | 19d |
 | SpaceX | [Software Engineer, DevOps (Starlink)](https://boards.greenhouse.io/spacex/jobs/8573204002?gh_jid=8573204002) | Redmond, WA | 19d |
 | SpaceX | [Software Engineer, Embedded Software (Starlink)](https://boards.greenhouse.io/spacex/jobs/8752598002?gh_jid=8752598002) | Redmond, WA | 19d |
 | SpaceX | [Software Engineer, Evaluation Infrastructure](https://boards.greenhouse.io/spacex/jobs/8946075002?gh_jid=8946075002) _$140k–$225k/yr_ | Palo Alto, CA | 19d |
 | SpaceX | [Software Engineer, Flight Software (Starlink)](https://boards.greenhouse.io/spacex/jobs/8752581002?gh_jid=8752581002) | Redmond, WA | 19d |
-| SpaceX | [Software Engineer, Flight Software (Starship)](https://boards.greenhouse.io/spacex/jobs/8963078002?gh_jid=8963078002) | Hawthorne, CA | 19d |
-| SpaceX | [Software Engineer, Flight Software (Starship)](https://boards.greenhouse.io/spacex/jobs/8963079002?gh_jid=8963079002) | Cape Canaveral, FL | 19d |
-| SpaceX | [Software Engineer, Flight Software (Starship)](https://boards.greenhouse.io/spacex/jobs/8802854002?gh_jid=8802854002) | Starbase, TX | 19d |
 | SpaceX | [Software Engineer, Flight Software (Starship)](https://boards.greenhouse.io/spacex/jobs/8933873002?gh_jid=8933873002) | Cape Canaveral, FL | 19d |
+| SpaceX | [Software Engineer, Flight Software (Starship)](https://boards.greenhouse.io/spacex/jobs/8802854002?gh_jid=8802854002) | Starbase, TX | 19d |
+| SpaceX | [Software Engineer, Flight Software (Starship)](https://boards.greenhouse.io/spacex/jobs/8963079002?gh_jid=8963079002) | Cape Canaveral, FL | 19d |
+| SpaceX | [Software Engineer, Flight Software (Starship)](https://boards.greenhouse.io/spacex/jobs/8963078002?gh_jid=8963078002) | Hawthorne, CA | 19d |
 | SpaceX | [Software Engineer, Flight Software (Starship)](https://boards.greenhouse.io/spacex/jobs/8562284002?gh_jid=8562284002) | Starbase, TX | 19d |
 | SpaceX | [Software Engineer, Flight Software C++ (Starshield)](https://boards.greenhouse.io/spacex/jobs/8593183002?gh_jid=8593183002) | Hawthorne, CA | 19d |
 | SpaceX | [Software Engineer, Full Stack (Data & Video Analysis)](https://boards.greenhouse.io/spacex/jobs/8927919002?gh_jid=8927919002) | Hawthorne, CA | 19d |
 | SpaceX | [Software Engineer, Ground Network (Starlink)](https://boards.greenhouse.io/spacex/jobs/8958880002?gh_jid=8958880002) | Redmond, WA | 19d |
 | SpaceX | [Software Engineer, Hardware Test & Automation (Starshield)](https://boards.greenhouse.io/spacex/jobs/8574243002?gh_jid=8574243002) _$125k–$150k/yr_ | Hawthorne, CA | 19d |
 | SpaceX | [Software Engineer, High Performance Computing](https://boards.greenhouse.io/spacex/jobs/8621463002?gh_jid=8621463002) | Hawthorne, CA | 19d |
-| SpaceX | [Software Engineer, High Performance Computing (Starlink)](https://boards.greenhouse.io/spacex/jobs/8962753002?gh_jid=8962753002) | Palo Alto, CA | 19d |
 | SpaceX | [Software Engineer, High Performance Computing (Starlink)](https://boards.greenhouse.io/spacex/jobs/8962752002?gh_jid=8962752002) | Redmond, WA | 19d |
+| SpaceX | [Software Engineer, High Performance Computing (Starlink)](https://boards.greenhouse.io/spacex/jobs/8962753002?gh_jid=8962753002) | Palo Alto, CA | 19d |
 | SpaceX | [Software Engineer, HITL - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8749210002?gh_jid=8749210002) | Hawthorne, CA | 19d |
 | SpaceX | [Software Engineer, Infrastructure](https://boards.greenhouse.io/spacex/jobs/8966709002?gh_jid=8966709002) _$140k–$225k/yr_ | Palo Alto, CA | 19d |
 | SpaceX | [Software Engineer, Internal Applications](https://boards.greenhouse.io/spacex/jobs/8812137002?gh_jid=8812137002) | Hawthorne, CA | 19d |
-| SpaceX | [Software Engineer, Kernels/CUDA (C++)](https://boards.greenhouse.io/spacex/jobs/8955830002?gh_jid=8955830002) _$160k–$250k/yr_ | Seattle, WA | 19d |
 | SpaceX | [Software Engineer, Kernels/CUDA (C++)](https://boards.greenhouse.io/spacex/jobs/8946226002?gh_jid=8946226002) _$160k–$250k/yr_ | Palo Alto, CA | 19d |
+| SpaceX | [Software Engineer, Kernels/CUDA (C++)](https://boards.greenhouse.io/spacex/jobs/8955830002?gh_jid=8955830002) _$160k–$250k/yr_ | Seattle, WA | 19d |
 | SpaceX | [Software Engineer, Linux Kernel](https://boards.greenhouse.io/spacex/jobs/8946077002?gh_jid=8946077002) _$140k–$225k/yr_ | Seattle, WA | 19d |
 | SpaceX | [Software Engineer, Linux Kernel](https://boards.greenhouse.io/spacex/jobs/8966030002?gh_jid=8966030002) _$140k–$225k/yr_ | Palo Alto, CA | 19d |
-| SpaceX | [Software Engineer, Linux Kernel (Starlink)](https://boards.greenhouse.io/spacex/jobs/8852114002?gh_jid=8852114002) | Redmond, WA | 19d |
 | SpaceX | [Software Engineer, Linux Kernel (Starlink)](https://boards.greenhouse.io/spacex/jobs/8852121002?gh_jid=8852121002) | Bellevue, WA | 19d |
+| SpaceX | [Software Engineer, Linux Kernel (Starlink)](https://boards.greenhouse.io/spacex/jobs/8852114002?gh_jid=8852114002) | Redmond, WA | 19d |
 | SpaceX | [Software Engineer, Linux Kernel (Starlink)](https://boards.greenhouse.io/spacex/jobs/8852119002?gh_jid=8852119002) | Palo Alto, CA | 19d |
-| SpaceX | [Software Engineer, Low Latency Computing (Starlink)](https://boards.greenhouse.io/spacex/jobs/8962756002?gh_jid=8962756002) | Redmond, WA | 19d |
 | SpaceX | [Software Engineer, Low Latency Computing (Starlink)](https://boards.greenhouse.io/spacex/jobs/8962757002?gh_jid=8962757002) | Palo Alto, CA | 19d |
+| SpaceX | [Software Engineer, Low Latency Computing (Starlink)](https://boards.greenhouse.io/spacex/jobs/8962756002?gh_jid=8962756002) | Redmond, WA | 19d |
 | SpaceX | [Software Engineer, Manufacturing](https://boards.greenhouse.io/spacex/jobs/8928919002?gh_jid=8928919002) | Bastrop, TX | 19d |
 | SpaceX | [Software Engineer, Manufacturing Infrastructure](https://boards.greenhouse.io/spacex/jobs/8848613002?gh_jid=8848613002) | Starbase, TX | 19d |
-| SpaceX | [Software Engineer, Network (C++)](https://boards.greenhouse.io/spacex/jobs/8946079002?gh_jid=8946079002) _$140k–$225k/yr_ | Palo Alto, CA | 19d |
-| SpaceX | [Software Engineer, Network (C++)](https://boards.greenhouse.io/spacex/jobs/8955825002?gh_jid=8955825002) _$140k–$225k/yr_ | Seattle, WA | 19d |
 | SpaceX | [Software Engineer, Network (C++)](https://boards.greenhouse.io/spacex/jobs/8967464002?gh_jid=8967464002) _$140k–$225k/yr_ | Palo Alto, CA | 19d |
+| SpaceX | [Software Engineer, Network (C++)](https://boards.greenhouse.io/spacex/jobs/8955825002?gh_jid=8955825002) _$140k–$225k/yr_ | Seattle, WA | 19d |
+| SpaceX | [Software Engineer, Network (C++)](https://boards.greenhouse.io/spacex/jobs/8946079002?gh_jid=8946079002) _$140k–$225k/yr_ | Palo Alto, CA | 19d |
 | SpaceX | [Software Engineer, Network Observability (Starlink)](https://boards.greenhouse.io/spacex/jobs/8577262002?gh_jid=8577262002) | Hawthorne, CA | 19d |
 | SpaceX | [Software Engineer, Network Software & Services](https://boards.greenhouse.io/spacex/jobs/8946101002?gh_jid=8946101002) _$180k–$330k/yr_ | Palo Alto, CA | 19d |
 | SpaceX | [Software Engineer, Network Software & Services](https://boards.greenhouse.io/spacex/jobs/8966452002?gh_jid=8966452002) | Memphis, TN | 19d |
@@ -2213,16 +2359,16 @@ Total roles: 3641
 | SpaceX | [Software Engineer, Satellite Systems (Starshield)](https://boards.greenhouse.io/spacex/jobs/8621508002?gh_jid=8621508002) | Hawthorne, CA | 19d |
 | SpaceX | [Software Engineer, Simulation](https://boards.greenhouse.io/spacex/jobs/8966378002?gh_jid=8966378002) | Hawthorne, CA | 19d |
 | SpaceX | [Software Engineer, Simulations (Vehicle Engineering)](https://boards.greenhouse.io/spacex/jobs/8829307002?gh_jid=8829307002) | Hawthorne, CA | 19d |
-| SpaceX | [Software Engineer, Starlink Network](https://boards.greenhouse.io/spacex/jobs/8938556002?gh_jid=8938556002) | Palo Alto, CA | 19d |
 | SpaceX | [Software Engineer, Starlink Network](https://boards.greenhouse.io/spacex/jobs/8938574002?gh_jid=8938574002) | Redmond, WA | 19d |
+| SpaceX | [Software Engineer, Starlink Network](https://boards.greenhouse.io/spacex/jobs/8938556002?gh_jid=8938556002) | Palo Alto, CA | 19d |
 | SpaceX | [Software Engineer, Super Intelligence](https://boards.greenhouse.io/spacex/jobs/8959567002?gh_jid=8959567002) _$140k–$225k/yr_ | Palo Alto, CA | 19d |
 | SpaceX | [Software Engineer, Supercomputer Network (Starlink)](https://boards.greenhouse.io/spacex/jobs/8852113002?gh_jid=8852113002) | Redmond, WA | 19d |
-| SpaceX | [Software Engineer, Supercomputer Network (Starlink)](https://boards.greenhouse.io/spacex/jobs/8852122002?gh_jid=8852122002) | Palo Alto, CA | 19d |
 | SpaceX | [Software Engineer, Supercomputer Network (Starlink)](https://boards.greenhouse.io/spacex/jobs/8852123002?gh_jid=8852123002) | Bellevue, WA | 19d |
+| SpaceX | [Software Engineer, Supercomputer Network (Starlink)](https://boards.greenhouse.io/spacex/jobs/8852122002?gh_jid=8852122002) | Palo Alto, CA | 19d |
 | SpaceX | [Software Engineer, Telemetry (Starlink)](https://boards.greenhouse.io/spacex/jobs/8656526002?gh_jid=8656526002) | Redmond, WA | 19d |
 | SpaceX | [Software Engineer, Telemetry (Starlink)](https://boards.greenhouse.io/spacex/jobs/8631930002?gh_jid=8631930002) | Hawthorne, CA | 19d |
-| SpaceX | [Software Engineer, Telemetry - Top Secret Clearance (Starlink)](https://boards.greenhouse.io/spacex/jobs/8918317002?gh_jid=8918317002) | Washington, DC | 19d |
 | SpaceX | [Software Engineer, Telemetry - Top Secret Clearance (Starlink)](https://boards.greenhouse.io/spacex/jobs/8656274002?gh_jid=8656274002) | Hawthorne, CA | 19d |
+| SpaceX | [Software Engineer, Telemetry - Top Secret Clearance (Starlink)](https://boards.greenhouse.io/spacex/jobs/8918317002?gh_jid=8918317002) | Washington, DC | 19d |
 | SpaceX | [Software Engineer, Test Infrastructure (Application Software)](https://boards.greenhouse.io/spacex/jobs/8585072002?gh_jid=8585072002) | Hawthorne, CA | 19d |
 | SpaceX | [Software Engineer, Test Infrastructure (C/C++)](https://boards.greenhouse.io/spacex/jobs/8637049002?gh_jid=8637049002) | Hawthorne, CA | 19d |
 | SpaceX | [Software Engineer, Tracking (Starshield)](https://boards.greenhouse.io/spacex/jobs/8749199002?gh_jid=8749199002) | Hawthorne, CA | 19d |
@@ -2232,14 +2378,14 @@ Total roles: 3641
 | SpaceX | [Software Infrastructure Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8573279002?gh_jid=8573279002) | Redmond, WA | 19d |
 | SpaceX | [Software Infrastructure Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8584920002?gh_jid=8584920002) | Palo Alto, CA | 19d |
 | SpaceX | [Software Infrastructure Engineer, Flight Software (Starlink)](https://boards.greenhouse.io/spacex/jobs/8692270002?gh_jid=8692270002) | Redmond, WA | 19d |
-| SpaceX | [Sourcing Manager (Compute Infrastructure)](https://boards.greenhouse.io/spacex/jobs/8949186002?gh_jid=8949186002) | Austin, TX | 19d |
 | SpaceX | [Sourcing Manager (Compute Infrastructure)](https://boards.greenhouse.io/spacex/jobs/8949190002?gh_jid=8949190002) | Bastrop, TX | 19d |
-| SpaceX | [Sourcing Manager (Network Infrastructure)](https://boards.greenhouse.io/spacex/jobs/8957252002?gh_jid=8957252002) | Austin, TX | 19d |
+| SpaceX | [Sourcing Manager (Compute Infrastructure)](https://boards.greenhouse.io/spacex/jobs/8949186002?gh_jid=8949186002) | Austin, TX | 19d |
 | SpaceX | [Sourcing Manager (Network Infrastructure)](https://boards.greenhouse.io/spacex/jobs/8949272002?gh_jid=8949272002) | Bastrop, TX | 19d |
+| SpaceX | [Sourcing Manager (Network Infrastructure)](https://boards.greenhouse.io/spacex/jobs/8957252002?gh_jid=8957252002) | Austin, TX | 19d |
 | SpaceX | [Sourcing Manager, Ground Infrastructure (Starlink)](https://boards.greenhouse.io/spacex/jobs/8929322002?gh_jid=8929322002) | Redmond, WA | 19d |
 | SpaceX | [Sourcing Manager, Infrastructure (Supercomputer)](https://boards.greenhouse.io/spacex/jobs/8910152002?gh_jid=8910152002) | Starbase, TX | 19d |
-| SpaceX | [Sourcing Specialist (Compute Infrastructure)](https://boards.greenhouse.io/spacex/jobs/8949110002?gh_jid=8949110002) | Bastrop, TX | 19d |
 | SpaceX | [Sourcing Specialist (Compute Infrastructure)](https://boards.greenhouse.io/spacex/jobs/8952158002?gh_jid=8952158002) | Austin, TX | 19d |
+| SpaceX | [Sourcing Specialist (Compute Infrastructure)](https://boards.greenhouse.io/spacex/jobs/8949110002?gh_jid=8949110002) | Bastrop, TX | 19d |
 | SpaceX | [Sourcing Specialist (Network Infrastructure)](https://boards.greenhouse.io/spacex/jobs/8949135002?gh_jid=8949135002) | Bastrop, TX | 19d |
 | SpaceX | [Sourcing Specialist (Network Infrastructure)](https://boards.greenhouse.io/spacex/jobs/8952164002?gh_jid=8952164002) | Austin, TX | 19d |
 | SpaceX | [Sourcing Specialist, Infrastructure (Supercomputer)](https://boards.greenhouse.io/spacex/jobs/8910434002?gh_jid=8910434002) | Starbase, TX | 19d |
@@ -2253,14 +2399,14 @@ Total roles: 3641
 | SpaceX | [Sr. Civil Engineer, Offsite Infrastructure (Starlink)](https://boards.greenhouse.io/spacex/jobs/8954237002?gh_jid=8954237002) | Bastrop, TX | 19d |
 | SpaceX | [Sr. Construction Project Manager (Starship Infrastructure - Louisiana)](https://boards.greenhouse.io/spacex/jobs/8814705002?gh_jid=8814705002) | Pecan Island, LA | 19d |
 | SpaceX | [Sr. Construction Superintendent, Starbase Infrastructure](https://boards.greenhouse.io/spacex/jobs/8815831002?gh_jid=8815831002) | Starbase, TX | 19d |
-| SpaceX | [Sr. Counsel, Datacenter Development & Infrastructure](https://boards.greenhouse.io/spacex/jobs/8975368002?gh_jid=8975368002) | Starbase, TX | 19d |
 | SpaceX | [Sr. Counsel, Datacenter Development & Infrastructure](https://boards.greenhouse.io/spacex/jobs/8932787002?gh_jid=8932787002) | Bastrop, TX | 19d |
+| SpaceX | [Sr. Counsel, Datacenter Development & Infrastructure](https://boards.greenhouse.io/spacex/jobs/8975368002?gh_jid=8975368002) | Starbase, TX | 19d |
 | SpaceX | [Sr. Counsel, Datacenter Development & Infrastructure](https://boards.greenhouse.io/spacex/jobs/8975371002?gh_jid=8975371002) | Cape Canaveral, FL | 19d |
 | SpaceX | [Sr. Counsel, Datacenter Development & Infrastructure](https://boards.greenhouse.io/spacex/jobs/8975372002?gh_jid=8975372002) | Hawthorne, CA | 19d |
 | SpaceX | [Sr. Electrical Engineer, Data Center Infrastructure](https://boards.greenhouse.io/spacex/jobs/8967565002?gh_jid=8967565002) | Memphis, TN | 19d |
 | SpaceX | [Sr. Embedded Software Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8716175002?gh_jid=8716175002) | Bastrop, TX | 19d |
-| SpaceX | [Sr. Full Stack Engineer (Application Software)](https://boards.greenhouse.io/spacex/jobs/8594457002?gh_jid=8594457002) | Hawthorne, CA | 19d |
 | SpaceX | [Sr. Full Stack Engineer (Application Software)](https://boards.greenhouse.io/spacex/jobs/8650986002?gh_jid=8650986002) | Starbase, TX | 19d |
+| SpaceX | [Sr. Full Stack Engineer (Application Software)](https://boards.greenhouse.io/spacex/jobs/8594457002?gh_jid=8594457002) | Hawthorne, CA | 19d |
 | SpaceX | [Sr. Full Stack Engineer, Developer Systems](https://boards.greenhouse.io/spacex/jobs/8769502002?gh_jid=8769502002) | Hawthorne, CA | 19d |
 | SpaceX | [Sr. Full Stack Engineer, Employee Experience](https://boards.greenhouse.io/spacex/jobs/8649509002?gh_jid=8649509002) | Hawthorne, CA | 19d |
 | SpaceX | [Sr. Full Stack Engineer, Fight Software](https://boards.greenhouse.io/spacex/jobs/8934570002?gh_jid=8934570002) | Hawthorne, CA | 19d |
@@ -2278,16 +2424,16 @@ Total roles: 3641
 | SpaceX | [Sr. GNC Software Engineer (Starship)](https://boards.greenhouse.io/spacex/jobs/8967954002?gh_jid=8967954002) | Starbase, TX | 19d |
 | SpaceX | [Sr. Hardware / Infrastructure Site Reliability Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8573251002?gh_jid=8573251002) | Redmond, WA | 19d |
 | SpaceX | [Sr. Infrastructure Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8966191002?gh_jid=8966191002) | Redmond, WA | 19d |
-| SpaceX | [Sr. Infrastructure Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8966188002?gh_jid=8966188002) | Palo Alto, CA | 19d |
 | SpaceX | [Sr. Infrastructure Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8966186002?gh_jid=8966186002) | Hawthorne, CA | 19d |
+| SpaceX | [Sr. Infrastructure Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8966188002?gh_jid=8966188002) | Palo Alto, CA | 19d |
 | SpaceX | [Sr. IT Systems Engineer, DevOps](https://boards.greenhouse.io/spacex/jobs/8846406002?gh_jid=8846406002) | Hawthorne, CA | 19d |
 | SpaceX | [Sr. Kubernetes Platform Site Reliability Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8573253002?gh_jid=8573253002) | Redmond, WA | 19d |
 | SpaceX | [Sr. Materials Engineer, Applications Engineering](https://boards.greenhouse.io/spacex/jobs/8966321002?gh_jid=8966321002) | Hawthorne, CA | 19d |
 | SpaceX | [Sr. Mechanical Engineer, Infrastructure](https://boards.greenhouse.io/spacex/jobs/8735901002?gh_jid=8735901002) | Starbase, TX | 19d |
 | SpaceX | [Sr. Network Engineer, AI Infrastructure (Starshield)](https://boards.greenhouse.io/spacex/jobs/8829677002?gh_jid=8829677002) | Palo Alto, CA | 19d |
 | SpaceX | [Sr. Network Engineer, AI Infrastructure (Starshield)](https://boards.greenhouse.io/spacex/jobs/8808192002?gh_jid=8808192002) | Washington, DC | 19d |
-| SpaceX | [Sr. Network Engineer, AI Infrastructure (Starshield)](https://boards.greenhouse.io/spacex/jobs/8808186002?gh_jid=8808186002) | Hawthorne, CA | 19d |
 | SpaceX | [Sr. Network Engineer, AI Infrastructure (Starshield)](https://boards.greenhouse.io/spacex/jobs/8808194002?gh_jid=8808194002) | Redmond, WA | 19d |
+| SpaceX | [Sr. Network Engineer, AI Infrastructure (Starshield)](https://boards.greenhouse.io/spacex/jobs/8808186002?gh_jid=8808186002) | Hawthorne, CA | 19d |
 | SpaceX | [Sr. Network Engineer, High-Speed Interconnects (ML Infrastructure)](https://boards.greenhouse.io/spacex/jobs/8946224002?gh_jid=8946224002) _$180k–$330k/yr_ | Palo Alto, CA | 19d |
 | SpaceX | [Sr. RAN Software Engineer (Starlink Mobile)](https://boards.greenhouse.io/spacex/jobs/8672784002?gh_jid=8672784002) | Palo Alto, CA | 19d |
 | SpaceX | [Sr. RAN Software Engineer (Starlink Mobile)](https://boards.greenhouse.io/spacex/jobs/8673035002?gh_jid=8673035002) | Redmond, WA | 19d |
@@ -2299,24 +2445,24 @@ Total roles: 3641
 | SpaceX | [Sr. Simulation Software Engineer (Vehicle Engineering)](https://boards.greenhouse.io/spacex/jobs/8829326002?gh_jid=8829326002) | Hawthorne, CA | 19d |
 | SpaceX | [Sr. Site Reliability Engineer](https://boards.greenhouse.io/spacex/jobs/8928311002?gh_jid=8928311002) | Bastrop, TX | 19d |
 | SpaceX | [Sr. Site Reliability Engineer (Application Software)](https://boards.greenhouse.io/spacex/jobs/8611174002?gh_jid=8611174002) | Hawthorne, CA | 19d |
-| SpaceX | [Sr. Site Reliability Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8639503002?gh_jid=8639503002) | Hawthorne, CA | 19d |
 | SpaceX | [Sr. Site Reliability Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8654200002?gh_jid=8654200002) | Redmond, WA | 19d |
+| SpaceX | [Sr. Site Reliability Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8639503002?gh_jid=8639503002) | Hawthorne, CA | 19d |
 | SpaceX | [Sr. Site Reliability Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8654199002?gh_jid=8654199002) | Palo Alto, CA | 19d |
-| SpaceX | [Sr. Site Reliability Engineer (Starshield)](https://boards.greenhouse.io/spacex/jobs/8597536002?gh_jid=8597536002) | Redmond, WA | 19d |
 | SpaceX | [Sr. Site Reliability Engineer (Starshield)](https://boards.greenhouse.io/spacex/jobs/8597497002?gh_jid=8597497002) | Hawthorne, CA | 19d |
+| SpaceX | [Sr. Site Reliability Engineer (Starshield)](https://boards.greenhouse.io/spacex/jobs/8597536002?gh_jid=8597536002) | Redmond, WA | 19d |
 | SpaceX | [Sr. Site Reliability Engineer (Starshield)](https://boards.greenhouse.io/spacex/jobs/8597547002?gh_jid=8597547002) | Washington, DC | 19d |
 | SpaceX | [Sr. Site Reliability Engineer - Top Secret Clearance (Starlink)](https://boards.greenhouse.io/spacex/jobs/8640515002?gh_jid=8640515002) | Hawthorne, CA | 19d |
 | SpaceX | [Sr. Site Reliability Engineer - Top Secret Clearance (Starlink)](https://boards.greenhouse.io/spacex/jobs/8701706002?gh_jid=8701706002) | Redmond, WA | 19d |
 | SpaceX | [Sr. Site Reliability Engineer, AI Infrastructure (Starshield)](https://boards.greenhouse.io/spacex/jobs/8807840002?gh_jid=8807840002) | Redmond, WA | 19d |
-| SpaceX | [Sr. Site Reliability Engineer, AI Infrastructure (Starshield)](https://boards.greenhouse.io/spacex/jobs/8829684002?gh_jid=8829684002) | Palo Alto, CA | 19d |
 | SpaceX | [Sr. Site Reliability Engineer, AI Infrastructure (Starshield)](https://boards.greenhouse.io/spacex/jobs/8807844002?gh_jid=8807844002) | Washington, DC | 19d |
+| SpaceX | [Sr. Site Reliability Engineer, AI Infrastructure (Starshield)](https://boards.greenhouse.io/spacex/jobs/8829684002?gh_jid=8829684002) | Palo Alto, CA | 19d |
 | SpaceX | [Sr. Site Reliability Engineer, AI Infrastructure (Starshield)](https://boards.greenhouse.io/spacex/jobs/8807816002?gh_jid=8807816002) | Hawthorne, CA | 19d |
 | SpaceX | [Sr. Site Reliability Engineer, Data Center Infrastructure](https://boards.greenhouse.io/spacex/jobs/8882642002?gh_jid=8882642002) | Bastrop, TX | 19d |
 | SpaceX | [Sr. Site Reliability Engineer, Infrastructure](https://boards.greenhouse.io/spacex/jobs/8928312002?gh_jid=8928312002) | Bastrop, TX | 19d |
-| SpaceX | [Sr. Site Reliability Engineer, Observability (Starlink)](https://boards.greenhouse.io/spacex/jobs/8959051002?gh_jid=8959051002) | Redmond, WA | 19d |
-| SpaceX | [Sr. Site Reliability Engineer, Observability (Starlink)](https://boards.greenhouse.io/spacex/jobs/8959061002?gh_jid=8959061002) | Bastrop, TX | 19d |
-| SpaceX | [Sr. Site Reliability Engineer, Observability (Starlink)](https://boards.greenhouse.io/spacex/jobs/8959058002?gh_jid=8959058002) | Palo Alto, CA | 19d |
 | SpaceX | [Sr. Site Reliability Engineer, Observability (Starlink)](https://boards.greenhouse.io/spacex/jobs/8959057002?gh_jid=8959057002) | Hawthorne, CA | 19d |
+| SpaceX | [Sr. Site Reliability Engineer, Observability (Starlink)](https://boards.greenhouse.io/spacex/jobs/8959058002?gh_jid=8959058002) | Palo Alto, CA | 19d |
+| SpaceX | [Sr. Site Reliability Engineer, Observability (Starlink)](https://boards.greenhouse.io/spacex/jobs/8959061002?gh_jid=8959061002) | Bastrop, TX | 19d |
+| SpaceX | [Sr. Site Reliability Engineer, Observability (Starlink)](https://boards.greenhouse.io/spacex/jobs/8959051002?gh_jid=8959051002) | Redmond, WA | 19d |
 | SpaceX | [Sr. Site Reliability Engineer, Platform Infrastructure](https://boards.greenhouse.io/spacex/jobs/8880755002?gh_jid=8880755002) | Bastrop, TX | 19d |
 | SpaceX | [Sr. Software Engineer](https://boards.greenhouse.io/spacex/jobs/8928979002?gh_jid=8928979002) | Bastrop, TX | 19d |
 | SpaceX | [Sr. Software Engineer](https://boards.greenhouse.io/spacex/jobs/8726252002?gh_jid=8726252002) | Hawthorne, CA | 19d |
@@ -2325,23 +2471,23 @@ Total roles: 3641
 | SpaceX | [Sr. Software Engineer (Starfall)](https://boards.greenhouse.io/spacex/jobs/8642277002?gh_jid=8642277002) | Hawthorne, CA | 19d |
 | SpaceX | [Sr. Software Engineer (Starlink Enterprise)](https://boards.greenhouse.io/spacex/jobs/8927341002?gh_jid=8927341002) | Palo Alto, CA | 19d |
 | SpaceX | [Sr. Software Engineer (Starlink Ground Network)](https://boards.greenhouse.io/spacex/jobs/8961082002?gh_jid=8961082002) | Redmond, WA | 19d |
-| SpaceX | [Sr. Software Engineer (Starlink Mobile)](https://boards.greenhouse.io/spacex/jobs/8935776002?gh_jid=8935776002) | Redmond, WA | 19d |
 | SpaceX | [Sr. Software Engineer (Starlink Mobile)](https://boards.greenhouse.io/spacex/jobs/8935801002?gh_jid=8935801002) | Palo Alto, CA | 19d |
+| SpaceX | [Sr. Software Engineer (Starlink Mobile)](https://boards.greenhouse.io/spacex/jobs/8935776002?gh_jid=8935776002) | Redmond, WA | 19d |
 | SpaceX | [Sr. Software Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8924709002?gh_jid=8924709002) | Redmond, WA | 19d |
 | SpaceX | [Sr. Software Engineer (Starshield)](https://boards.greenhouse.io/spacex/jobs/8684403002?gh_jid=8684403002) | Hawthorne, CA | 19d |
 | SpaceX | [Sr. Software Engineer, Additive Manufacturing (Raptor)](https://boards.greenhouse.io/spacex/jobs/8843293002?gh_jid=8843293002) | Hawthorne, CA | 19d |
 | SpaceX | [Sr. Software Engineer, Ads Serving](https://boards.greenhouse.io/spacex/jobs/8967960002?gh_jid=8967960002) _$180k–$330k/yr_ | Palo Alto, CA | 19d |
-| SpaceX | [Sr. Software Engineer, AI Infrastructure (Starshield)](https://boards.greenhouse.io/spacex/jobs/8861768002?gh_jid=8861768002) | Palo Alto, CA | 19d |
-| SpaceX | [Sr. Software Engineer, AI Infrastructure (Starshield)](https://boards.greenhouse.io/spacex/jobs/8861764002?gh_jid=8861764002) | Hawthorne, CA | 19d |
-| SpaceX | [Sr. Software Engineer, AI Infrastructure (Starshield)](https://boards.greenhouse.io/spacex/jobs/8861767002?gh_jid=8861767002) | Washington, DC | 19d |
 | SpaceX | [Sr. Software Engineer, AI Infrastructure (Starshield)](https://boards.greenhouse.io/spacex/jobs/8861751002?gh_jid=8861751002) | Redmond, WA | 19d |
+| SpaceX | [Sr. Software Engineer, AI Infrastructure (Starshield)](https://boards.greenhouse.io/spacex/jobs/8861764002?gh_jid=8861764002) | Hawthorne, CA | 19d |
+| SpaceX | [Sr. Software Engineer, AI Infrastructure (Starshield)](https://boards.greenhouse.io/spacex/jobs/8861768002?gh_jid=8861768002) | Palo Alto, CA | 19d |
+| SpaceX | [Sr. Software Engineer, AI Infrastructure (Starshield)](https://boards.greenhouse.io/spacex/jobs/8861767002?gh_jid=8861767002) | Washington, DC | 19d |
 | SpaceX | [Sr. Software Engineer, Beam Planning (Starlink)](https://boards.greenhouse.io/spacex/jobs/8962773002?gh_jid=8962773002) | Redmond, WA | 19d |
 | SpaceX | [Sr. Software Engineer, Beam Planning (Starlink)](https://boards.greenhouse.io/spacex/jobs/8962790002?gh_jid=8962790002) | Palo Alto, CA | 19d |
 | SpaceX | [Sr. Software Engineer, C++ (Dragon)](https://boards.greenhouse.io/spacex/jobs/8602061002?gh_jid=8602061002) | Hawthorne, CA | 19d |
 | SpaceX | [Sr. Software Engineer, C++ (Simulations)](https://boards.greenhouse.io/spacex/jobs/8829330002?gh_jid=8829330002) | Hawthorne, CA | 19d |
-| SpaceX | [Sr. Software Engineer, CDN (Starlink)](https://boards.greenhouse.io/spacex/jobs/8940248002?gh_jid=8940248002) | Hawthorne, CA | 19d |
 | SpaceX | [Sr. Software Engineer, CDN (Starlink)](https://boards.greenhouse.io/spacex/jobs/8940235002?gh_jid=8940235002) | Redmond, WA | 19d |
 | SpaceX | [Sr. Software Engineer, CDN (Starlink)](https://boards.greenhouse.io/spacex/jobs/8940244002?gh_jid=8940244002) | Palo Alto, CA | 19d |
+| SpaceX | [Sr. Software Engineer, CDN (Starlink)](https://boards.greenhouse.io/spacex/jobs/8940248002?gh_jid=8940248002) | Hawthorne, CA | 19d |
 | SpaceX | [Sr. Software Engineer, Components Test (Starshield)](https://boards.greenhouse.io/spacex/jobs/8568934002?gh_jid=8568934002) | Hawthorne, CA | 19d |
 | SpaceX | [Sr. Software Engineer, Computer Vision](https://boards.greenhouse.io/spacex/jobs/8959528002?gh_jid=8959528002) | Hawthorne, CA | 19d |
 | SpaceX | [Sr. Software Engineer, Consumer Subscriptions](https://boards.greenhouse.io/spacex/jobs/8946095002?gh_jid=8946095002) _$180k–$330k/yr_ | Palo Alto, CA | 19d |
@@ -2353,8 +2499,8 @@ Total roles: 3641
 | SpaceX | [Sr. Software Engineer, High Performance Computing (Starlink)](https://boards.greenhouse.io/spacex/jobs/8962786002?gh_jid=8962786002) | Redmond, WA | 19d |
 | SpaceX | [Sr. Software Engineer, HITL - Top Secret Clearance](https://boards.greenhouse.io/spacex/jobs/8749217002?gh_jid=8749217002) | Hawthorne, CA | 19d |
 | SpaceX | [Sr. Software Engineer, Kernels/CUDA (C++)](https://boards.greenhouse.io/spacex/jobs/8946231002?gh_jid=8946231002) _$220k–$357k/yr_ | Palo Alto, CA | 19d |
-| SpaceX | [Sr. Software Engineer, Linux Kernel](https://boards.greenhouse.io/spacex/jobs/8957633002?gh_jid=8957633002) _$180k–$330k/yr_ | Palo Alto, CA | 19d |
 | SpaceX | [Sr. Software Engineer, Linux Kernel](https://boards.greenhouse.io/spacex/jobs/8946099002?gh_jid=8946099002) _$180k–$330k/yr_ | Seattle, WA | 19d |
+| SpaceX | [Sr. Software Engineer, Linux Kernel](https://boards.greenhouse.io/spacex/jobs/8957633002?gh_jid=8957633002) _$180k–$330k/yr_ | Palo Alto, CA | 19d |
 | SpaceX | [Sr. Software Engineer, Low Latency Computing (Starlink)](https://boards.greenhouse.io/spacex/jobs/8962800002?gh_jid=8962800002) | Palo Alto, CA | 19d |
 | SpaceX | [Sr. Software Engineer, Low Latency Computing (Starlink)](https://boards.greenhouse.io/spacex/jobs/8962799002?gh_jid=8962799002) | Redmond, WA | 19d |
 | SpaceX | [Sr. Software Engineer, Network Observability (Starlink)](https://boards.greenhouse.io/spacex/jobs/8871849002?gh_jid=8871849002) | Hawthorne, CA | 19d |
@@ -2362,30 +2508,30 @@ Total roles: 3641
 | SpaceX | [Sr. Software Engineer, Platform Infrastructure](https://boards.greenhouse.io/spacex/jobs/8946103002?gh_jid=8946103002) _$180k–$330k/yr_ | Palo Alto, CA | 19d |
 | SpaceX | [Sr. Software Engineer, Propulsion Simulation & Data Analysis (Raptor)](https://boards.greenhouse.io/spacex/jobs/8581310002?gh_jid=8581310002) | Hawthorne, CA | 19d |
 | SpaceX | [Sr. Software Engineer, Simulations (Vehicle Engineering)](https://boards.greenhouse.io/spacex/jobs/8829320002?gh_jid=8829320002) | Hawthorne, CA | 19d |
-| SpaceX | [Sr. Software Engineer, Telemetry (Starlink)](https://boards.greenhouse.io/spacex/jobs/8656520002?gh_jid=8656520002) | Redmond, WA | 19d |
 | SpaceX | [Sr. Software Engineer, Telemetry (Starlink)](https://boards.greenhouse.io/spacex/jobs/8631952002?gh_jid=8631952002) | Hawthorne, CA | 19d |
+| SpaceX | [Sr. Software Engineer, Telemetry (Starlink)](https://boards.greenhouse.io/spacex/jobs/8656520002?gh_jid=8656520002) | Redmond, WA | 19d |
 | SpaceX | [Sr. Software Engineer, Training/Inference (C++)](https://boards.greenhouse.io/spacex/jobs/8946233002?gh_jid=8946233002) _$220k–$357k/yr_ | Palo Alto, CA | 19d |
 | SpaceX | [Sr. Software Engineer, Training/Inference (C++)](https://boards.greenhouse.io/spacex/jobs/8957232002?gh_jid=8957232002) _$220k–$357k/yr_ | Seattle, WA | 19d |
 | SpaceX | [Sr. Software Engineer, X Money](https://boards.greenhouse.io/spacex/jobs/8957074002?gh_jid=8957074002) _$180k–$330k/yr_ | Palo Alto, CA | 19d |
 | SpaceX | [Sr. Software Engineer, X Money](https://boards.greenhouse.io/spacex/jobs/8946358002?gh_jid=8946358002) _$180k–$330k/yr_ | New York City, NY | 19d |
 | SpaceX | [Sr. Software Infrastructure Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8573254002?gh_jid=8573254002) | Redmond, WA | 19d |
 | SpaceX | [Sr. Sourcing Specialist, Infrastructure (Supercomputer)](https://boards.greenhouse.io/spacex/jobs/8910455002?gh_jid=8910455002) | Starbase, TX | 19d |
-| SpaceX | [Sr. Wi-Fi Software Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8716120002?gh_jid=8716120002) | Bastrop, TX | 19d |
 | SpaceX | [Sr. Wi-Fi Software Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8716131002?gh_jid=8716131002) | Palo Alto, CA | 19d |
+| SpaceX | [Sr. Wi-Fi Software Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8716120002?gh_jid=8716120002) | Bastrop, TX | 19d |
 | SpaceX | [Sr. Wireless Firmware Engineer (Starlink Mobile)](https://boards.greenhouse.io/spacex/jobs/8965864002?gh_jid=8965864002) | Redmond, WA | 19d |
 | SpaceX | [Sr. Wireless Firmware Engineer (Starlink Mobile)](https://boards.greenhouse.io/spacex/jobs/8965853002?gh_jid=8965853002) | Palo Alto, CA | 19d |
-| SpaceX | [Sr. Wireless Software Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8966317002?gh_jid=8966317002) | Redmond, WA | 19d |
 | SpaceX | [Sr. Wireless Software Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8966213002?gh_jid=8966213002) | Palo Alto, CA | 19d |
+| SpaceX | [Sr. Wireless Software Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8966317002?gh_jid=8966317002) | Redmond, WA | 19d |
 | SpaceX | [Structural Engineer (Starship Infrastructure)](https://boards.greenhouse.io/spacex/jobs/8790404002?gh_jid=8790404002) | Starbase, TX | 19d |
 | SpaceX | [Structural Engineer, Launch Infrastructure (Starship)](https://boards.greenhouse.io/spacex/jobs/8737416002?gh_jid=8737416002) | Cape Canaveral, FL | 19d |
 | SpaceX | [Supervisor, IT Network Infrastructure](https://boards.greenhouse.io/spacex/jobs/8932324002?gh_jid=8932324002) | Memphis, TN | 19d |
 | SpaceX | [Supervisor, IT Network Infrastructure - 2nd Shift](https://boards.greenhouse.io/spacex/jobs/8818980002?gh_jid=8818980002) | Starbase, TX | 19d |
 | SpaceX | [Wi-Fi Software Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8715832002?gh_jid=8715832002) | Palo Alto, CA | 19d |
 | SpaceX | [Wi-Fi Software Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8715500002?gh_jid=8715500002) | Bastrop, TX | 19d |
-| SpaceX | [Wireless Firmware Engineer (Starlink Mobile)](https://boards.greenhouse.io/spacex/jobs/8965830002?gh_jid=8965830002) | Palo Alto, CA | 19d |
 | SpaceX | [Wireless Firmware Engineer (Starlink Mobile)](https://boards.greenhouse.io/spacex/jobs/8965841002?gh_jid=8965841002) | Redmond, WA | 19d |
-| SpaceX | [Wireless Software Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8966313002?gh_jid=8966313002) | Redmond, WA | 19d |
+| SpaceX | [Wireless Firmware Engineer (Starlink Mobile)](https://boards.greenhouse.io/spacex/jobs/8965830002?gh_jid=8965830002) | Palo Alto, CA | 19d |
 | SpaceX | [Wireless Software Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8962922002?gh_jid=8962922002) | Palo Alto, CA | 19d |
+| SpaceX | [Wireless Software Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8966313002?gh_jid=8966313002) | Redmond, WA | 19d |
 | Twilio | [DevOps Engineer (Observability)](https://job-boards.greenhouse.io/twilio/jobs/8507111) | Remote - United Kingdom | 1d |
 | Twilio | [Software Engineer (DevOps Observability)](https://job-boards.greenhouse.io/twilio/jobs/8108771) | Remote - Ireland | 1d |
 | Twilio | [Software Engineer (L2) Supernetwork](https://job-boards.greenhouse.io/twilio/jobs/8494651) | Remote - Estonia | 1d |
@@ -2407,147 +2553,63 @@ Total roles: 3641
 | Twilio | [Staff Software Engineer (L4) Data Platform](https://job-boards.greenhouse.io/twilio/jobs/7782805) | Remote - US | 22d |
 | Twilio | [Staff Software Engineer, Backend](https://job-boards.greenhouse.io/twilio/jobs/8447760) _$175k–$219k/yr_ | Remote - US | 22d |
 | Twilio | [Staff, Fullstack Software Engineer (P4)](https://job-boards.greenhouse.io/twilio/jobs/8393931) _$175k–$219k/yr_ | Remote - US | 22d |
+| Visa | [SW Engineer (Python, Kafka, GenAI; Exp: 6 months-24 months only)](https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/SW-Engineer--Python--Kafka--GenAI--Exp--6-months-24-months-only-_REF091418W-1) | IN - Bengaluru, India | 1d |
+| Visa | [Staff Software Engineer](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Staff-Software-Engineer_REF092044W-1) | US - Foster City, CA | 2d |
+| Visa | [Sr. Director (Java/Python, Cloud Platform Engineering, Reliability, GenAI - 18+ years ' experience)](https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-Director--Java-Python--Cloud-Platform-Engineering--Reliability--GenAI---18--years---experience-_REF092081W) | IN - Bengaluru, India | 3d |
+| Visa | [Sr. Software Engineer (3+ years, Golang, Event Driven)](https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-Software-Engineer--3--years--Golang--Event-Driven-_REF091962W) | IN - Bengaluru, India | 3d |
+| Visa | [Software Engineer - Developer Platform & SRE](https://visa.wd5.myworkdayjobs.com/Visa/job/GB---Basingstoke-United-Kingdom/Software-Engineer---Developer-Platform---SRE--Open-_REF076349W) | GB - Basingstoke, United Kingdom | 7d |
+| Visa | [Sr. Software Engineer - Developer Platform & SRE](https://visa.wd5.myworkdayjobs.com/Visa/job/GB---Basingstoke-United-Kingdom/Software-Engineer_REF076350W) | GB - Basingstoke, United Kingdom | 7d |
+| Visa | [Lead Software Engineer](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Bellevue-WA/Lead-Software-Engineer_REF084840W) | US - Bellevue, WA | 8d |
+| Visa | [Sr. Data SW Engineer](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Sr-Data-SW-Engineer_REF091859W) | US - Austin, TX | 8d |
+| Visa | [Sr. Director, Software Engineering](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Bellevue-WA/Sr-Director--Software-Engineering_REF091725W) | US - Bellevue, WA | 8d |
+| Visa | [Sr. SW Engineer](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Sr-SW-Engineer_REF092010W) | US - Austin, TX | 8d |
+| Visa | [Sr. SW Engineer - DevOps](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Sr-SW-Engineer---DevOps_REF091874W) | US - Austin, TX | 8d |
+| Visa | [Staff SW Engineer; Software Engineering- JAVA FULLSTACK](https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Staff-SW-Engineer--Software-Engineering--JAVA-FULLSTACK_REF092062W) | IN - Bengaluru, India | 9d |
+| Workday | [Account Executive, Platform](https://workday.wd5.myworkdayjobs.com/Workday/job/Canada-ON-Toronto/Account-Executive--Platform_JR-0111008) | <details><summary>2 locations</summary>Canada, ON<br>Toronto<br>Canada, QC<br>Montreal</details> | 1d |
+| Workday | [Large Enterprise Account Executive, Platform - Diversified Industries](https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-Home-Office/Account-Executive--Platform---Large-Enterprise-Diversified-Industries_JR-0111005) | <details><summary>12 locations</summary>USA, CA<br>Home Office<br>USA, TX<br>Frisco<br>USA, MA<br>Boston<br>USA, GA<br>Atlanta<br>USA, MN<br>Minneapolis<br>USA, CA<br>Santa Clara<br>USA, CA<br>San Francisco<br>USA, IL<br>Chicago<br>USA, NY<br>New York City<br>USA, CO<br>Denver<br>USA, TX<br>Austin<br>USA, TX<br>Home Office</details> | 1d |
+| Workday | [Site Reliability Engineer (US Federal)](https://workday.wd5.myworkdayjobs.com/Workday/job/USAVAReston/Senior-Site-Reliability-Engineer--US-Federal-_JR-0105507) | USA.VA.Reston | 1d |
+| Workday | [Senior Software Engineer - US Federal](https://workday.wd5.myworkdayjobs.com/Workday/job/USAVAReston/Senior-Software-Engineer--DBaas---US-Federal_JR-0111525) | USA.VA.Reston | 2d |
+| Workday | [Software Development Engineer](https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CO-Boulder/Software-Development-Engineer_JR-0111958) | USA, CO, Boulder | 2d |
+| Workday | [Sr Software Development Engineer - Agent Factory](https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-Pleasanton/Senior-Software-Engineer--Agent-Factory_JR-0112046) | USA, CA, Pleasanton | 2d |
+| Workday | [Account Executive, Platform - Healthcare](https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-Pleasanton/Account-Executive--Platform---Healthcare_JR-0111004) | <details><summary>24 locations</summary>USA, CA<br>Pleasanton<br>USA, CO<br>Home Office<br>USA, CA<br>Home Office<br>USA.NJ.Home Office NY Metro Tri-State<br>USA, NY<br>Home Office<br>USA, CO<br>Denver<br>USA, NJ<br>Home Office<br>USA, TX<br>Frisco<br>USA, MA<br>Boston<br>USA, WA<br>Seattle<br>USA, UT<br>Salt Lake City<br>USA, MN<br>Home Office<br>USA, MA<br>Home Office<br>USA, GA<br>Atlanta<br>USA, MN<br>Minneapolis<br>USA, CA<br>San Francisco<br>USA, IL<br>Chicago<br>USA, NY<br>New York City<br>USA, WA<br>Home Office<br>USA, IL<br>Home Office<br>USA, UT<br>Home Office<br>USA.NY.Home Office NY Metro Tri-State<br>USA, TX<br>Home Office<br>USA, GA<br>Home Office</details> | 3d |
+| Workday | [Principal Software Development Engineer - Database Engineering](https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-Pleasanton/Principal-Software-Development-Engineer---Database-Engineering_JR-0111447) | USA, CA, Pleasanton | 3d |
+| Workday | [Software Development Engineer in Test, Evisort AI](https://workday.wd5.myworkdayjobs.com/Workday/job/Canada-BC-Vancouver/Software-Development-Engineer-in-Test--Evisort-AI_JR-0111106) | Canada, BC, Vancouver | 3d |
+| Workday | [Principal Software Engineer, Distributed Systems (Platform)](https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Principal-Software-Engineer--Distributed-Systems--Platform-_JR-0112750) | Israel, Tel Aviv | 7d |
+| Workday | [Principal Software Engineer, Distributed Systems (Semantic Compiler)](https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Principal-Software-Engineer--Distributed-Systems--Semantic-Compiler-_JR-0112754) | Israel, Tel Aviv | 7d |
+| Workday | [Senior Software Engineer, Distributed Systems (Platform)](https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Senior-Software-Engineer--Distributed-Systems--Platform-_JR-0112749) | Israel, Tel Aviv | 7d |
+| Workday | [Senior Software Engineer, Distributed Systems (Semantic Compiler)](https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Senior-Software-Engineer--Distributed-Systems--Semantic-Compiler-_JR-0112753) | Israel, Tel Aviv | 7d |
+| Workday | [Software Development Engineer, Full Stack](https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Software-Development-Engineer--Full-Stack_JR-0112755) | Israel, Tel Aviv | 7d |
+| Workday | [Software Development Engineer - US Federal](https://workday.wd5.myworkdayjobs.com/Workday/job/USAVAReston/Software-Development-Engineer---US-Federal_JR-0111561) | USA.VA.Reston | 8d |
+| Workday | [Software Development Engineer, Platform](https://workday.wd5.myworkdayjobs.com/Workday/job/Israel-Tel-Aviv/Software-Development-Engineer--Platform_JR-0112748) | Israel, Tel Aviv | 8d |
+| Workday | [P4 Senior Software Development Engineer](https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-Pleasanton/P4-Senior-Software-Development-Engineer_JR-0112528) | USA, CA, Pleasanton | 9d |
+| Workday | [Sr Platform Product Marketing Manager](https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CO-Boulder/Platform-Product-Marketing-Manager_JR-0109687) | <details><summary>2 locations</summary>USA, CO<br>Boulder<br>USA, CA<br>Pleasanton</details> | 9d |
+| Workday | [Senior/Principal Software Engineer - C1.ai](https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-San-Francisco-C1/Senior-Software-Development-Engineer---C1ai_JR-0112671) | 3 Locations | 12d |
+| Workday | [Senior DevOps Engineer - Developer Foundations](https://workday.wd5.myworkdayjobs.com/Workday/job/Ireland-Dublin/Senior-DevOps-Engineer---Developer-Foundations_JR-0111948) | 2 Locations | 13d |
+| Workday | [Senior Forward Deployed Engineer (FDE) - Developer Platform](https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-Pleasanton/Senior-Forward-Deployed-Engineer_JR-0111466) | 2 Locations | 13d |
+| Workday | [Senior Product Marketing Manager, Platform GTM](https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CO-Boulder/Senior-Product-Marketing-Manager--Platform-GTM_JR-0109782) | 2 Locations | 13d |
 | Dropbox | [Senior Full Stack Product Software Engineer](https://jobs.dropbox.com/listing/7172905?gh_jid=7172905) | Remote - Mexico | 2d |
 | Dropbox | [Staff Backend Product Software Engineer, Tigris Agent Cloud](https://jobs.dropbox.com/listing/8443111?gh_jid=8443111) _$205k–$277k/yr_ | Remote - Canada: Select locations | 8d |
 | Dropbox | [Staff Backend Product Software Engineer, Tigris Agent Cloud](https://jobs.dropbox.com/listing/8443107?gh_jid=8443107) _$248k–$336k/yr_ | Remote - US: All locations | 8d |
 | Dropbox | [Backend Product Software Engineer](https://jobs.dropbox.com/listing/7752226?gh_jid=7752226) | Remote - Mexico | 13d |
 | Dropbox | [Backend Product Software Engineer](https://jobs.dropbox.com/listing/7172701?gh_jid=7172701) | Remote - Mexico | 13d |
 | Dropbox | [Backend Product Software Engineer, Product Trust](https://jobs.dropbox.com/listing/8415561?gh_jid=8415561) _$184k–$248k/yr_ | Remote - US: Select locations | 13d |
-| Dropbox | [FDE & AI Platform Engineering Manager, Corp IT](https://jobs.dropbox.com/listing/8328489?gh_jid=8328489) | Remote - Mexico | 13d |
-| Dropbox | [FDE & AI Platform Engineering Manager, Corp IT](https://jobs.dropbox.com/listing/8328491?gh_jid=8328491) _$168k–$227k/yr_ | Remote - US: Select locations | 13d |
 | Dropbox | [FDE & AI Platform Engineering Manager, Corp IT](https://jobs.dropbox.com/listing/8328492?gh_jid=8328492) _$144k–$196k/yr_ | Remote - Canada: Select locations | 13d |
+| Dropbox | [FDE & AI Platform Engineering Manager, Corp IT](https://jobs.dropbox.com/listing/8328491?gh_jid=8328491) _$168k–$227k/yr_ | Remote - US: Select locations | 13d |
+| Dropbox | [FDE & AI Platform Engineering Manager, Corp IT](https://jobs.dropbox.com/listing/8328489?gh_jid=8328489) | Remote - Mexico | 13d |
 | Dropbox | [Senior Atlassian Cloud Engineer, Confluence & AI Enablement](https://jobs.dropbox.com/listing/8301489?gh_jid=8301489) _$162k–$219k/yr_ | Remote - US: Select locations | 13d |
 | Dropbox | [Senior Atlassian Cloud Engineer, Confluence & AI Enablement](https://jobs.dropbox.com/listing/8301490?gh_jid=8301490) _$134k–$182k/yr_ | Remote - Canada: Select locations | 13d |
 | Dropbox | [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328530?gh_jid=8328530) _$134k–$182k/yr_ | Remote - Canada: Select locations | 13d |
-| Dropbox | [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328520?gh_jid=8328520) | Remote - Poland | 13d |
 | Dropbox | [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328519?gh_jid=8328519) | Remote - Mexico | 13d |
+| Dropbox | [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328520?gh_jid=8328520) | Remote - Poland | 13d |
 | Dropbox | [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328529?gh_jid=8328529) _$162k–$219k/yr_ | Remote - US: Select locations | 13d |
 | Dropbox | [Senior Backend Product Software Engineer](https://jobs.dropbox.com/listing/6330333?gh_jid=6330333) | Remote - Poland | 13d |
+| Dropbox | [Senior Client Platform Engineer, Endpoint Platform & Automation](https://jobs.dropbox.com/listing/8356942?gh_jid=8356942) _$125k–$170k/yr_ | Remote - Canada: Select locations | 13d |
 | Dropbox | [Senior Client Platform Engineer, Endpoint Platform & Automation](https://jobs.dropbox.com/listing/8356939?gh_jid=8356939) | Remote - Ireland | 13d |
 | Dropbox | [Senior Client Platform Engineer, Endpoint Platform & Automation](https://jobs.dropbox.com/listing/8356941?gh_jid=8356941) _$159k–$215k/yr_ | Remote - US: Select locations | 13d |
-| Dropbox | [Senior Client Platform Engineer, Endpoint Platform & Automation](https://jobs.dropbox.com/listing/8356942?gh_jid=8356942) _$125k–$170k/yr_ | Remote - Canada: Select locations | 13d |
 | Dropbox | [Senior Corporate Enterprise Platform Engineer, Windows](https://jobs.dropbox.com/listing/8280094?gh_jid=8280094) _$125k–$170k/yr_ | Remote - Canada: Select locations | 13d |
 | Dropbox | [Senior Corporate Enterprise Platform Engineer, Windows](https://jobs.dropbox.com/listing/8280093?gh_jid=8280093) _$159k–$215k/yr_ | Remote - US: Select locations | 13d |
-| Dropbox | [Staff Infrastructure Software Engineer, Tigris Agent Cloud](https://jobs.dropbox.com/listing/8469714?gh_jid=8469714) _$248k–$336k/yr_ | Remote - US: All locations | 13d |
 | Dropbox | [Staff Infrastructure Software Engineer, Tigris Agent Cloud](https://jobs.dropbox.com/listing/8469718?gh_jid=8469718) _$205k–$277k/yr_ | Remote - Canada: Select locations | 13d |
-| Elastic | [Principal Software Engineer - Vector Search - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8407503&gh_jid=8407503) _$160k–$253k/yr_ | United States | 2d |
-| Elastic | [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8176967&gh_jid=8176967) | Spain | 2d |
-| Elastic | [Principal Software Developer - Search Infra - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8407549&gh_jid=8407549) _$154k–$244k/yr_ | Canada | 3d |
-| Elastic | [Principal Software Engineer - Search Infra - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8487295&gh_jid=8487295) | Greece; Hungary; Ireland; Norway; Poland; Portugal; Romania; Spain; Switzerland; United Kingdom | 3d |
-| Elastic | [Principal Software Engineer - Search Infra - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8407578&gh_jid=8407578) _$160k–$253k/yr_ | United States | 3d |
-| Elastic | [Senior Platform Engineer, RevTech Engineering](https://jobs.elastic.co/jobs?gh_jid=8486320&gh_jid=8486320) _$133k–$211k/yr_ | United States | 3d |
-| Elastic | [Senior Site Reliability Engineer - Platform Infrastructure (Networking)](https://jobs.elastic.co/jobs?gh_jid=8412096&gh_jid=8412096) _$158k–$199k/yr_ | United States | 9d |
-| Elastic | [Software Engineering Manager - Global UX - Applications - Platform](https://jobs.elastic.co/jobs?gh_jid=8301334&gh_jid=8301334) | Greece; Portugal; Spain | 9d |
-| Elastic | [Backend Software Engineer - Response Ops (Application Experience)](https://jobs.elastic.co/jobs?gh_jid=8501880&gh_jid=8501880) | Portugal | 13d |
-| Elastic | [Backend Software Engineer - Response Ops (Application Experience)](https://jobs.elastic.co/jobs?gh_jid=8493942&gh_jid=8493942) | Spain | 13d |
-| Elastic | [Backend Software Engineer - Response Ops (Application Experience)](https://jobs.elastic.co/jobs?gh_jid=8501881&gh_jid=8501881) | Greece | 13d |
-| Elastic | [Senior Software Engineer - Agent Framework](https://jobs.elastic.co/jobs?gh_jid=8495042&gh_jid=8495042) | Greece | 13d |
-| Elastic | [Senior Software Engineer - Agent Framework](https://jobs.elastic.co/jobs?gh_jid=8495038&gh_jid=8495038) | Portugal | 13d |
-| Elastic | [Senior Software Engineer - Agent Framework](https://jobs.elastic.co/jobs?gh_jid=8468932&gh_jid=8468932) | Spain | 13d |
-| Elastic | [Senior Software Engineer, AI Observability](https://jobs.elastic.co/jobs?gh_jid=8468926&gh_jid=8468926) | Spain | 13d |
-| Elastic | [Senior Full Stack Engineer - Observability APM UI](https://jobs.elastic.co/jobs?gh_jid=8314141&gh_jid=8314141) | Spain | 14d |
-| Elastic | [Senior Java Developer - Core/Infra - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8074285&gh_jid=8074285) _$128k–$203k/yr_ | Canada | 15d |
-| Elastic | [Senior Java Engineer - Core/Infra - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8352180&gh_jid=8352180) _$133k–$211k/yr_ | United States | 15d |
-| Elastic | [Senior Software Engineer (TypeScript, Node) - SSC](https://jobs.elastic.co/jobs?gh_jid=8372378&gh_jid=8372378) | Spain | 15d |
-| Elastic | [Senior Software Engineer - Agent Framework](https://jobs.elastic.co/jobs?gh_jid=8495047&gh_jid=8495047) | United Kingdom | 15d |
-| Elastic | [Senior Software Engineer, AI Observability](https://jobs.elastic.co/jobs?gh_jid=8494028&gh_jid=8494028) | United Kingdom | 15d |
-| Elastic | [Software Engineer II - AI Observability](https://jobs.elastic.co/jobs?gh_jid=8446123&gh_jid=8446123) | Greece | 15d |
-| Elastic | [Software Engineer II - AI Observability](https://jobs.elastic.co/jobs?gh_jid=8346198&gh_jid=8346198) | Spain | 15d |
-| Elastic | [Software Engineer II - AI Observability](https://jobs.elastic.co/jobs?gh_jid=8446124&gh_jid=8446124) | Portugal | 15d |
-| Elastic | [Senior Software Engineer - Node - Search Inference - Platform](https://jobs.elastic.co/jobs?gh_jid=8412110&gh_jid=8412110) | Greece; Israel; Spain; United Kingdom | 16d |
-| Elastic | [Principal Infrastructure Architect, Curriculum (Platform Engineering)](https://jobs.elastic.co/jobs?gh_jid=8469190&gh_jid=8469190) | France; Germany; Italy; Spain; The Netherlands; United Kingdom | 20d |
-| Elastic | [Senior Software Engineer - Search Engineering - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8476465&gh_jid=8476465) | Greece; Ireland; Norway; Poland; Portugal; Romania; Spain; Switzerland; United Kingdom | 20d |
-| Elastic | [Senior Software Engineer (Java, Gradle, CI/CD) - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8227060&gh_jid=8227060) _$133k–$211k/yr_ | United States | 21d |
-| Elastic | [Senior Software Engineer (Java, Gradle, CI/CD) - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8352185&gh_jid=8352185) _$128k–$203k/yr_ | Canada | 21d |
-| Elastic | [Software Engineering Manager - Search Relevance - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8468827&gh_jid=8468827) | Greece; Ireland; Norway; Poland; Portugal; Romania; Spain; Switzerland; United Kingdom | 22d |
-| Elastic | [Principal Java Developer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8378130&gh_jid=8378130) _$128k–$203k/yr_ | Canada | 23d |
-| Elastic | [Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8378131&gh_jid=8378131) _$160k–$253k/yr_ | United States | 23d |
-| Elastic | [Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8378143&gh_jid=8378143) | Spain | 23d |
-| Elastic | [Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8378140&gh_jid=8378140) | Romania | 23d |
-| Elastic | [Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8378139&gh_jid=8378139) | Portugal | 23d |
-| Elastic | [Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8352578&gh_jid=8352578) | Switzerland | 23d |
-| Elastic | [Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8352581&gh_jid=8352581) | United Kingdom | 23d |
-| Elastic | [Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8352585&gh_jid=8352585) | Poland | 23d |
-| Elastic | [Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8378138&gh_jid=8378138) | Norway | 23d |
-| Elastic | [Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8378135&gh_jid=8378135) | Ireland | 23d |
-| Elastic | [Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8378132&gh_jid=8378132) | Greece | 23d |
-| Elastic | [Principal Software Developer - Query Engine, Database Internals - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8169102&gh_jid=8169102) _$154k–$244k/yr_ | Canada | 23d |
-| Elastic | [Principal Software Developer - Storage Engine - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8074820&gh_jid=8074820) _$154k–$244k/yr_ | Canada | 23d |
-| Elastic | [Principal Software Engineer - Global UX - Application - Platform](https://jobs.elastic.co/jobs?gh_jid=8075239&gh_jid=8075239) | Greece; Portugal; Spain | 23d |
-| Elastic | [Principal Software Engineer - Query Engine, Database Internals - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=7784606&gh_jid=7784606) _$160k–$253k/yr_ | United States | 23d |
-| Elastic | [Principal Software Engineer - Storage Engine - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8074819&gh_jid=8074819) _$160k–$253k/yr_ | United States | 23d |
-| Elastic | [Principal Software Engineer I - CI/CD - Platform Engineering Productivity](https://jobs.elastic.co/jobs?gh_jid=8240105&gh_jid=8240105) _$160k–$253k/yr_ | United States | 23d |
-| Elastic | [Senior Full Stack Engineer - Observability](https://jobs.elastic.co/jobs?gh_jid=8245848&gh_jid=8245848) | Spain | 23d |
-| Elastic | [Senior Full Stack Engineer - Observability](https://jobs.elastic.co/jobs?gh_jid=8446448&gh_jid=8446448) | Greece | 23d |
-| Elastic | [Senior Go/Kubernetes Engineer - Core/Infra - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8352187&gh_jid=8352187) _$128k–$203k/yr_ | Canada | 23d |
-| Elastic | [Senior Go/Kubernetes Engineer - Core/Infra - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8126357&gh_jid=8126357) _$133k–$211k/yr_ | United States | 23d |
-| Elastic | [Senior Java Developer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8378072&gh_jid=8378072) _$128k–$203k/yr_ | Canada | 23d |
-| Elastic | [Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8378081&gh_jid=8378081) | Portugal | 23d |
-| Elastic | [Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8378080&gh_jid=8378080) | Norway | 23d |
-| Elastic | [Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8378079&gh_jid=8378079) | Ireland | 23d |
-| Elastic | [Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8315564&gh_jid=8315564) | Switzerland | 23d |
-| Elastic | [Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8378076&gh_jid=8378076) | Greece | 23d |
-| Elastic | [Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8378074&gh_jid=8378074) | Spain | 23d |
-| Elastic | [Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8378070&gh_jid=8378070) _$133k–$211k/yr_ | United States | 23d |
-| Elastic | [Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8378126&gh_jid=8378126) | United Kingdom | 23d |
-| Elastic | [Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8378082&gh_jid=8378082) | Romania | 23d |
-| Elastic | [Senior Platform Engineer - Developer Productivity](https://jobs.elastic.co/jobs?gh_jid=8412060&gh_jid=8412060) _$133k–$211k/yr_ | United States | 23d |
-| Elastic | [Senior Site Reliability Engineer (Hosted Infra)](https://jobs.elastic.co/jobs?gh_jid=8166580&gh_jid=8166580) | Australia | 23d |
-| Elastic | [Senior Software Developer - Query Engine, Database Internals - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8174948&gh_jid=8174948) _$128k–$203k/yr_ | Canada | 23d |
-| Elastic | [Senior Software Developer - Storage Engine, Database Internals - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8418949&gh_jid=8418949) _$128k–$203k/yr_ | Canada | 23d |
-| Elastic | [Senior Software Developer - Vector Search - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8066493&gh_jid=8066493) _$128k–$203k/yr_ | Canada | 23d |
-| Elastic | [Senior Software Engineer - Query Engine, Database Internals - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=7723819&gh_jid=7723819) _$133k–$211k/yr_ | United States | 23d |
-| Elastic | [Senior Software Engineer - Serverless - Platform Control Plane](https://jobs.elastic.co/jobs?gh_jid=8423010&gh_jid=8423010) | Portugal | 23d |
-| Elastic | [Senior Software Engineer - Serverless - Platform Control Plane](https://jobs.elastic.co/jobs?gh_jid=8274558&gh_jid=8274558) | United Kingdom | 23d |
-| Elastic | [Senior Software Engineer - Serverless - Platform Control Plane](https://jobs.elastic.co/jobs?gh_jid=8423008&gh_jid=8423008) | Ireland | 23d |
-| Elastic | [Senior Software Engineer - Serverless - Platform Control Plane](https://jobs.elastic.co/jobs?gh_jid=8423009&gh_jid=8423009) | Spain | 23d |
-| Elastic | [Senior Software Engineer - Serverless - Platform Control Plane](https://jobs.elastic.co/jobs?gh_jid=8423011&gh_jid=8423011) | Greece | 23d |
-| Elastic | [Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8418955&gh_jid=8418955) | Portugal | 23d |
-| Elastic | [Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8418950&gh_jid=8418950) | Greece | 23d |
-| Elastic | [Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8418951&gh_jid=8418951) | Hungary | 23d |
-| Elastic | [Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8418952&gh_jid=8418952) | Ireland | 23d |
-| Elastic | [Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8418957&gh_jid=8418957) | Spain | 23d |
-| Elastic | [Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8066491&gh_jid=8066491) _$133k–$211k/yr_ | United States | 23d |
-| Elastic | [Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8418954&gh_jid=8418954) | Poland | 23d |
-| Elastic | [Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8418953&gh_jid=8418953) | Norway | 23d |
-| Elastic | [Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8418956&gh_jid=8418956) | Romania | 23d |
-| Elastic | [Senior Software Engineer - Streams - Observability](https://jobs.elastic.co/jobs?gh_jid=8229992&gh_jid=8229992) | Greece; Poland; Portugal; Spain | 23d |
-| Elastic | [Senior Software Engineer - Vector Search - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8406166&gh_jid=8406166) | Ireland | 23d |
-| Elastic | [Senior Software Engineer - Vector Search - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8406163&gh_jid=8406163) _$133k–$211k/yr_ | United States | 23d |
-| Elastic | [Senior Software Engineer - Vector Search - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8406169&gh_jid=8406169) | Portugal | 23d |
-| Elastic | [Senior Software Engineer - Vector Search - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8406168&gh_jid=8406168) | Poland | 23d |
-| Elastic | [Senior Software Engineer - Vector Search - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8406167&gh_jid=8406167) | Norway | 23d |
-| Elastic | [Senior Software Engineer - Vector Search - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8406164&gh_jid=8406164) | Greece | 23d |
-| Elastic | [Senior Software Engineer - Vector Search - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8406174&gh_jid=8406174) | United Kingdom | 23d |
-| Elastic | [Senior Software Engineer - Vector Search - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8406173&gh_jid=8406173) | Switzerland | 23d |
-| Elastic | [Senior Software Engineer - Vector Search - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8406171&gh_jid=8406171) | Spain | 23d |
-| Elastic | [Senior Software Engineer - Vector Search - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8406165&gh_jid=8406165) | Hungary | 23d |
-| Elastic | [Senior Software Engineer - Vector Search - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8406170&gh_jid=8406170) | Romania | 23d |
-| Elastic | [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232032&gh_jid=8232032) | Portugal | 23d |
-| Elastic | [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232131&gh_jid=8232131) | Poland | 23d |
-| Elastic | [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232039&gh_jid=8232039) | United Kingdom | 23d |
-| Elastic | [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232037&gh_jid=8232037) | Ireland | 23d |
-| Elastic | [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232033&gh_jid=8232033) | Greece | 23d |
-| Elastic | [Software Engineer II (Go) - Observability - Integrations](https://jobs.elastic.co/jobs?gh_jid=8412112&gh_jid=8412112) | Spain | 23d |
-| Elastic | [Software Engineer II (Go) - Observability - Integrations](https://jobs.elastic.co/jobs?gh_jid=8446115&gh_jid=8446115) | Greece | 23d |
-| Elastic | [Software Engineer II (Go) - Observability - Integrations](https://jobs.elastic.co/jobs?gh_jid=8446116&gh_jid=8446116) | Portugal | 23d |
-| Elastic | [Sr. Software Engineer - IT Software Engineering](https://jobs.elastic.co/jobs?gh_jid=8350342&gh_jid=8350342) _$133k–$211k/yr_ | United States | 23d |
-| Elastic | [Tech Lead, Web Development - Full Stack](https://jobs.elastic.co/jobs?gh_jid=8285465&gh_jid=8285465) _$160k–$253k/yr_ | United States | 23d |
-| Expedia Group | [Software Development Engineer III](https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Software-Development-Engineer-III_R-112084) | Washington - Seattle Campus | 2d |
-| Expedia Group | [Software Development Engineer II](https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Software-Development-Engineer-II_R-112033) | Washington - Seattle Campus | 13d |
-| Expedia Group | [iOS Engineer II - Vrbo Brand](https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Mobile-Engineer-II---iOS_R-111883) | Washington - Seattle Campus | 14d |
-| Expedia Group | [Mobile Engineer II](https://expedia.wd108.myworkdayjobs.com/private/job/Austin-Domain-11---HomeAway/Mobile-Engineer-II_R-111960) | Austin Domain 11 - HomeAway | 14d |
-| Expedia Group | [Senior Software Development Engineer](https://expedia.wd108.myworkdayjobs.com/private/job/USA---Illinois---Chicago/Senior-Software-Development-Engineer_R-111866) | USA - Illinois - Chicago | 14d |
-| Expedia Group | [Senior Manager, Software Development Engineering](https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Senior-Manager--Software-Development-Engineering_R-112093-2) | Washington - Seattle Campus | 15d |
-| Expedia Group | [Software Development Engineer III](https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Software-Development-Engineer-III_R-111585-1) | <details><summary>2 locations</summary>Washington - Seattle Campus<br>USA - Illinois - Chicago</details> | 15d |
-| Expedia Group | [Senior Mobile Engineer, Flutter (iOS & Android) - Layla AI](https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Senior-Mobile-Engineer--Flutter--iOS---Android----Layla-AI_R-111609) | <details><summary>2 locations</summary>Washington - Seattle Campus<br>Austin Domain 11 - HomeAway</details> | 23d |
-| Expedia Group | [Senior Software Development Engineer - Payments](https://expedia.wd108.myworkdayjobs.com/private/job/Austin-Domain-11---HomeAway/Senior-Software-Development-Engineer---Payments_R-111334) | Austin Domain 11 - HomeAway | 28d |
-| Expedia Group | [iOS Engineer II - Search Entry](https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/iOS-Engineer-II---Search-Entry_R-109973) | Washington - Seattle Campus | 1mo |
-| Expedia Group | [Senior Manager, Software Development Engineering](https://expedia.wd108.myworkdayjobs.com/private/job/UK---London/Senior-Manager--Software-Development-Engineering_R-111582) | UK - London | 1mo |
-| Expedia Group | [Senior Manager, Software Development Engineering: BEX Engineering Home](https://expedia.wd108.myworkdayjobs.com/private/job/USA---Illinois---Chicago/Senior-Manager--Software-Development-Engineering--BEX-Engineering-Home_R-110010-1) | USA - Illinois - Chicago | 1mo |
-| Expedia Group | [Senior Software Development Engineer](https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Senior-Software-Development-Engineer_R-111084) | Washington - Seattle Campus | 1mo |
-| Expedia Group | [Senior Software Development Engineer - GenAI](https://expedia.wd108.myworkdayjobs.com/private/job/USA---Illinois---Chicago/Senior-Software-Development-Engineer---GenAI_R-109437) | USA - Illinois - Chicago | 1mo |
-| Expedia Group | [Senior Software Development Engineer - ML Platform](https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Senior-Software-Development-Engineer---ML-Platform_R-110741) | <details><summary>2 locations</summary>Washington - Seattle Campus<br>USA - California - San Jose</details> | 1mo |
+| Dropbox | [Staff Infrastructure Software Engineer, Tigris Agent Cloud](https://jobs.dropbox.com/listing/8469714?gh_jid=8469714) _$248k–$336k/yr_ | Remote - US: All locations | 13d |
 | Okta | [Senior Software Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8359949) _$137k–$234k/yr_ | San Francisco, CA, United States | 2d |
 | Okta | [Staff Software Engineer - Advanced Threat Protection](https://www.okta.com/company/careers/job-listing/?gh_jid=8242386) | Bengaluru, India | 6d |
 | Okta | [Staff DevSecOps Engineer, Enterprise Technology](https://www.okta.com/company/careers/job-listing/?gh_jid=8130056) | Bengaluru | 7d |
@@ -2568,16 +2630,16 @@ Total roles: 3641
 | Okta | [Senior Software Engineer - Authentication](https://www.okta.com/company/careers/job-listing/?gh_jid=8443723) | Bengaluru | 14d |
 | Okta | [Senior Software Engineer, Authn B2C Login - Social Connections (Auth0)](https://www.okta.com/company/careers/job-listing/?gh_jid=8458119) _$140k–$192k/yr_ | Toronto, ON, Canada | 14d |
 | Okta | [Staff FullStack Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8242227) | Bengaluru | 14d |
-| Okta | [Staff Software Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8440095) _$164k–$226k/yr_ | Toronto, ON, Canada | 14d |
 | Okta | [Staff Software Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8450545) | Bengaluru | 14d |
+| Okta | [Staff Software Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8440095) _$164k–$226k/yr_ | Toronto, ON, Canada | 14d |
 | Okta | [Staff Software Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8356549) _$164k–$226k/yr_ | Toronto, Ontario, Canada | 14d |
 | Okta | [Staff Software Engineer - Authentication](https://www.okta.com/company/careers/job-listing/?gh_jid=8443645) | Bengaluru | 14d |
 | Okta | [Staff Software Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8236496) | Bengaluru, India | 15d |
 | Okta | [Staff Software Engineer - Full Stack](https://www.okta.com/company/careers/job-listing/?gh_jid=8236508) | Bengaluru, India | 15d |
 | Okta | [Staff Software Engineer - Windows](https://www.okta.com/company/careers/job-listing/?gh_jid=8487643) | Bengaluru | 15d |
 | Okta | [Principal Software Engineer - Backend, Identity Threat Protection](https://www.okta.com/company/careers/job-listing/?gh_jid=8358102) | Bengaluru | 16d |
-| Okta | [Senior Site Reliability Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8469232) _$144k–$198k/yr_ | Toronto, ON, Canada | 16d |
 | Okta | [Senior Site Reliability Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8184826) | Dublin, Ireland | 16d |
+| Okta | [Senior Site Reliability Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8469232) _$144k–$198k/yr_ | Toronto, ON, Canada | 16d |
 | Okta | [Senior Site Reliability Engineer - Kubernetes & AWS](https://www.okta.com/company/careers/job-listing/?gh_jid=8255907) | Bengaluru | 16d |
 | Okta | [Senior Software Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8203628) | Tel Aviv 1 | 16d |
 | Okta | [Senior Software Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8441027) | Bengaluru | 16d |
@@ -2585,9 +2647,9 @@ Total roles: 3641
 | Okta | [Senior Software Engineer, Data Platform](https://www.okta.com/company/careers/job-listing/?gh_jid=8384001) _$165k–$227k/yr_ | Bellevue, WA, United States | 16d |
 | Okta | [Sr. Site Reliability Engineer, Kubernetes](https://www.okta.com/company/careers/job-listing/?gh_jid=8359941) _$170k–$234k/yr_ | San Francisco, CA, United States | 16d |
 | Okta | [Staff Site Reliability Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8385706) _$180k–$248k/yr_ | Bellevue, WA, United States | 16d |
+| Okta | [Staff Software Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8487724) _$164k–$226k/yr_ | Toronto, ON, Canada | 16d |
 | Okta | [Staff Software Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8385692) _$164k–$226k/yr_ | Toronto, ON, Canada | 16d |
 | Okta | [Staff Software Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8384022) _$160k–$220k/yr_ | Toronto, ON, Canada | 16d |
-| Okta | [Staff Software Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8487724) _$164k–$226k/yr_ | Toronto, ON, Canada | 16d |
 | Okta | [Senior Software Engineer - Full Stack](https://www.okta.com/company/careers/job-listing/?gh_jid=8317731) | Bengaluru, India | 17d |
 | Okta | [Senior Software Engineer - Java Developer](https://www.okta.com/company/careers/job-listing/?gh_jid=7529446) | Bengaluru, India | 17d |
 | Okta | [Senior Software Engineer, OIN](https://www.okta.com/company/careers/job-listing/?gh_jid=8440097) _$170k–$234k/yr_ | Bellevue, WA, United States | 17d |
@@ -2605,20 +2667,20 @@ Total roles: 3641
 | Okta | [Senior Site Reliability Engineer - EPG](https://www.okta.com/company/careers/job-listing/?gh_jid=8268917) _$165k–$227k/yr_ | San Francisco, CA, United States | 20d |
 | Okta | [Senior Software Development Engineer in Test - Okta Identity Governance](https://www.okta.com/company/careers/job-listing/?gh_jid=8396726) _$120k–$165k/yr_ | Toronto, ON, Canada | 20d |
 | Okta | [Senior Software Development Engineer in Test - Okta Identity Governance](https://www.okta.com/company/careers/job-listing/?gh_jid=8396722) _$120k–$165k/yr_ | Toronto, ON, Canada | 20d |
-| Okta | [Senior Software Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8432329) | Bengaluru | 20d |
 | Okta | [Senior Software Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8039085) | Bengaluru, India | 20d |
-| Okta | [Senior Software Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8396761) _$140k–$192k/yr_ | Toronto, ON, Canada | 20d |
-| Okta | [Senior Software Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8359953) _$140k–$192k/yr_ | Toronto, ON, Canada | 20d |
-| Okta | [Senior Software Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8359921) _$140k–$192k/yr_ | Toronto, ON, Canada | 20d |
 | Okta | [Senior Software Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8401257) _$140k–$192k/yr_ | Toronto, ON, Canada | 20d |
+| Okta | [Senior Software Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8396761) _$140k–$192k/yr_ | Toronto, ON, Canada | 20d |
+| Okta | [Senior Software Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8432329) | Bengaluru | 20d |
+| Okta | [Senior Software Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8359921) _$140k–$192k/yr_ | Toronto, ON, Canada | 20d |
+| Okta | [Senior Software Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8359953) _$140k–$192k/yr_ | Toronto, ON, Canada | 20d |
 | Okta | [Senior Software Engineer (NetSuite Developer)](https://www.okta.com/company/careers/job-listing/?gh_jid=8154916) | Bengaluru | 20d |
 | Okta | [Senior Software Engineer (TS/SCI)](https://www.okta.com/company/careers/job-listing/?gh_jid=8210915) _$152k–$209k/yr_ | Washington D.C. | 20d |
 | Okta | [Senior Software Engineer - Client SDK Team](https://www.okta.com/company/careers/job-listing/?gh_jid=8237676) _$140k–$192k/yr_ | Toronto, ON, Canada | 20d |
 | Okta | [Senior Software Engineer - Core Infrastructure](https://www.okta.com/company/careers/job-listing/?gh_jid=8212358) _$165k–$227k/yr_ | San Francisco, California | 20d |
 | Okta | [Senior Software Engineer - Full Stack Developer](https://www.okta.com/company/careers/job-listing/?gh_jid=8358353) | Bengaluru, India | 20d |
 | Okta | [Senior Software Engineer in Test](https://www.okta.com/company/careers/job-listing/?gh_jid=7744555) | Bengaluru, India | 20d |
-| Okta | [Senior Software Engineer in Test](https://www.okta.com/company/careers/job-listing/?gh_jid=8240685) _$120k–$165k/yr_ | Toronto, ON, Canada | 20d |
 | Okta | [Senior Software Engineer in Test](https://www.okta.com/company/careers/job-listing/?gh_jid=8359861) _$120k–$165k/yr_ | Toronto, ON, Canada | 20d |
+| Okta | [Senior Software Engineer in Test](https://www.okta.com/company/careers/job-listing/?gh_jid=8240685) _$120k–$165k/yr_ | Toronto, ON, Canada | 20d |
 | Okta | [Senior Software Engineer in Test](https://www.okta.com/company/careers/job-listing/?gh_jid=8301847) _$120k–$165k/yr_ | Toronto, ON, Canada | 20d |
 | Okta | [Senior Software Engineer in Test](https://www.okta.com/company/careers/job-listing/?gh_jid=8143141) _$120k–$165k/yr_ | Toronto, ON, Canada | 20d |
 | Okta | [Senior Software Engineer in Test, Android](https://www.okta.com/company/careers/job-listing/?gh_jid=8287671) _$120k–$165k/yr_ | Toronto, ON, Canada | 20d |
@@ -2633,8 +2695,8 @@ Total roles: 3641
 | Okta | [Senior Software Engineer, Developer Experience (CI/CD & Release Engineering)](https://www.okta.com/company/careers/job-listing/?gh_jid=8237695) _$140k–$192k/yr_ | Toronto, ON, Canada | 20d |
 | Okta | [Senior Software Engineer, Fullstack](https://www.okta.com/company/careers/job-listing/?gh_jid=8186804) _$136k–$187k/yr_ | Toronto, Ontario, Canada | 20d |
 | Okta | [Senior Software Engineer, Identity Threat Protection](https://www.okta.com/company/careers/job-listing/?gh_jid=8395735) _$140k–$192k/yr_ | Toronto, ON, Canada | 20d |
-| Okta | [Senior Software Engineer, OIG](https://www.okta.com/company/careers/job-listing/?gh_jid=8243128) _$170k–$234k/yr_ | San Francisco, CA, United States | 20d |
 | Okta | [Senior Software Engineer, OIG](https://www.okta.com/company/careers/job-listing/?gh_jid=8264443) _$136k–$187k/yr_ | Toronto, Ontario, Canada | 20d |
+| Okta | [Senior Software Engineer, OIG](https://www.okta.com/company/careers/job-listing/?gh_jid=8243128) _$170k–$234k/yr_ | San Francisco, CA, United States | 20d |
 | Okta | [Senior Software Engineer, Platform Scalability ( Toronto)](https://www.okta.com/company/careers/job-listing/?gh_jid=8329646) _$136k–$187k/yr_ | Toronto, ON, Canada | 20d |
 | Okta | [Software Architect, Java Backend](https://www.okta.com/company/careers/job-listing/?gh_jid=7882676) | Bengaluru, India | 20d |
 | Okta | [Software Backend Architect](https://www.okta.com/company/careers/job-listing/?gh_jid=7233212) | Bengaluru, India | 20d |
@@ -2649,21 +2711,21 @@ Total roles: 3641
 | Okta | [Staff Fullstack Engineer, Okta Secures AI](https://www.okta.com/company/careers/job-listing/?gh_jid=8398497) _$160k–$220k/yr_ | Toronto, ON, Canada | 20d |
 | Okta | [Staff FullStack Engineer, Secures AI](https://www.okta.com/company/careers/job-listing/?gh_jid=8314936) _$164k–$225k/yr_ | Toronto, Ontario, Canada | 20d |
 | Okta | [Staff Observability Infrastructure Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8359929) _$206k–$283k/yr_ | San Francisco, CA, United States | 20d |
-| Okta | [Staff Site Reliability Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8458121) _$184k–$253k/yr_ | Maryland Remote | 20d |
 | Okta | [Staff Site Reliability Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8464418) _$184k–$253k/yr_ | Washington D.C. | 20d |
+| Okta | [Staff Site Reliability Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8458121) _$184k–$253k/yr_ | Maryland Remote | 20d |
 | Okta | [Staff Site Reliability Engineer - IDaaS](https://www.okta.com/company/careers/job-listing/?gh_jid=8071442) _$168k–$231k/yr_ | Toronto, ON, Canada | 20d |
 | Okta | [Staff Site Reliability Engineer, Networking w/ active TS/SCI](https://www.okta.com/company/careers/job-listing/?gh_jid=7575679) _$184k–$253k/yr_ | Maryland; Washington, DC | 20d |
 | Okta | [Staff Software Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8266577) | Bengaluru, India | 20d |
-| Okta | [Staff Software Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8359934) _$180k–$247k/yr_ | Bellevue, WA, United States | 20d |
-| Okta | [Staff Software Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8359831) _$164k–$225k/yr_ | Toronto, ON, Canada | 20d |
 | Okta | [Staff Software Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8243997) _$202k–$277k/yr_ | San Francisco, CA, United States | 20d |
 | Okta | [Staff Software Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8450541) | Bengaluru | 20d |
+| Okta | [Staff Software Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8359934) _$180k–$247k/yr_ | Bellevue, WA, United States | 20d |
 | Okta | [Staff Software Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8161278) | Bengaluru | 20d |
-| Okta | [Staff Software Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8385710) _$180k–$248k/yr_ | Washington D.C. | 20d |
-| Okta | [Staff Software Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=7599312) | Bengaluru | 20d |
 | Okta | [Staff Software Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8147075) | Bengaluru, India | 20d |
-| Okta | [Staff Software Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8081016) | Bengaluru, India | 20d |
+| Okta | [Staff Software Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=7599312) | Bengaluru | 20d |
+| Okta | [Staff Software Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8385710) _$180k–$248k/yr_ | Washington D.C. | 20d |
+| Okta | [Staff Software Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8359831) _$164k–$225k/yr_ | Toronto, ON, Canada | 20d |
 | Okta | [Staff Software Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8359871) _$180k–$247k/yr_ | Washington, District of Columbia, United States | 20d |
+| Okta | [Staff Software Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8081016) | Bengaluru, India | 20d |
 | Okta | [Staff Software Engineer (TS/SCI)](https://www.okta.com/company/careers/job-listing/?gh_jid=8210784) _$152k–$209k/yr_ | Maryland Remote | 20d |
 | Okta | [Staff Software Engineer - Backend, Identity Threat Protection](https://www.okta.com/company/careers/job-listing/?gh_jid=8358096) | Bengaluru, India | 20d |
 | Okta | [Staff Software Engineer - Core Identity](https://www.okta.com/company/careers/job-listing/?gh_jid=8262963) _$160k–$220k/yr_ | Toronto, ON, Canada | 20d |
@@ -2832,8 +2894,8 @@ Total roles: 3641
 | SumUp | [(Senior/Mid) Software Engineer, Golang - Payments Platform](https://sumup.com/careers/positions/8520784002?gh_jid=8520784002) | Sofia, Bulgaria | 9d |
 | SumUp | [Senior Frontend Engineer](https://sumup.com/careers/positions/8634748002?gh_jid=8634748002) | Cologne, Germany | 13d |
 | SumUp | [Senior Android Engineer - KMP](https://sumup.com/careers/positions/8003469002?gh_jid=8003469002) | Berlin, Germany | 17d |
-| SumUp | [Senior Backend Engineer (Golang) - Business Account](https://sumup.com/careers/positions/8966820002?gh_jid=8966820002) | Berlin, Germany | 20d |
 | SumUp | [Senior Backend Engineer (Golang) - Business Account](https://sumup.com/careers/positions/8785374002?gh_jid=8785374002) | Vilnius, Lithuania | 20d |
+| SumUp | [Senior Backend Engineer (Golang) - Business Account](https://sumup.com/careers/positions/8966820002?gh_jid=8966820002) | Berlin, Germany | 20d |
 | SumUp | [Backend Engineer - Business Account](https://sumup.com/careers/positions/6651430002?gh_jid=6651430002) | Sofia, Bulgaria | 22d |
 | SumUp | [Backend Engineer - Cards](https://sumup.com/careers/positions/8583444002?gh_jid=8583444002) | Berlin, Germany | 22d |
 | SumUp | [Senior Backend Engineer (Kotlin) - Cards](https://sumup.com/careers/positions/8881640002?gh_jid=8881640002) | Sofia, Bulgaria | 22d |
@@ -2841,10 +2903,10 @@ Total roles: 3641
 | SumUp | [Senior Embedded Software Engineer (AOSP Engineer)- Hardware](https://sumup.com/careers/positions/8658154002?gh_jid=8658154002) | Berlin, Germany | 1mo |
 | SumUp | [Senior Embedded Software Engineer (AOSP Engineer)- Hardware](https://sumup.com/careers/positions/8958362002?gh_jid=8958362002) | Brazil | 1mo |
 | SumUp | [Senior Embedded Software Engineer (AOSP Engineer)- Hardware](https://sumup.com/careers/positions/8958363002?gh_jid=8958363002) | Barcelona, Barcelona, Spain | 1mo |
-| SumUp | [Senior Backend Engineer - Identity](https://sumup.com/careers/positions/8951363002?gh_jid=8951363002) | Cologne, Germany | 1mo |
 | SumUp | [Senior Backend Engineer - Identity](https://sumup.com/careers/positions/8821323002?gh_jid=8821323002) | Berlin, Germany | 1mo |
-| SumUp | [Senior Backend Engineer - Run & Grow](https://sumup.com/careers/positions/8842256002?gh_jid=8842256002) | Berlin, Germany | 1mo |
+| SumUp | [Senior Backend Engineer - Identity](https://sumup.com/careers/positions/8951363002?gh_jid=8951363002) | Cologne, Germany | 1mo |
 | SumUp | [Senior Backend Engineer - Run & Grow](https://sumup.com/careers/positions/8842258002?gh_jid=8842258002) | Cologne, Germany | 1mo |
+| SumUp | [Senior Backend Engineer - Run & Grow](https://sumup.com/careers/positions/8842256002?gh_jid=8842256002) | Berlin, Germany | 1mo |
 | Thndr | [Senior DevOps/Infrastructure Engineer](https://jobs.ashbyhq.com/thndr/190780e9-489b-4a3b-9d1b-c5076aeabacc) | Cairo Office | 2d |
 | Thndr | [Senior Backend Engineer - Money Movements Squad](https://jobs.ashbyhq.com/thndr/feca2297-2530-4596-beb2-38daa7e8a453) | Sofia, Bulgaria | 22d |
 | Thndr | [Senior DevOps/Infrastructure Engineer](https://jobs.ashbyhq.com/thndr/7415b26c-a8aa-460a-8caf-9baed7602290) | Sofia, Bulgaria | 29d |
@@ -2901,8 +2963,8 @@ Total roles: 3641
 | Anthropic | 🛂 [Senior Software Engineer, Full-stack](https://job-boards.greenhouse.io/anthropic/jobs/5174743008) _$320k–$320k/yr_ | San Francisco, CA   New York City, NY   Seattle, WA | 21d |
 | Anthropic | 🛂 [Senior Staff Software Engineer, API](https://job-boards.greenhouse.io/anthropic/jobs/5134895008) _$405k–$485k/yr_ | San Francisco, CA   New York City, NY | 21d |
 | Anthropic | 🛂 [Software Engineer, Beneficial Deployments](https://job-boards.greenhouse.io/anthropic/jobs/4942024008) _$320k–$405k/yr_ | San Francisco, CA   New York City, NY | 21d |
-| Anthropic | 🛂 [Software Engineer, Business Technology](https://job-boards.greenhouse.io/anthropic/jobs/5400153008) _$320k–$405k/yr_ | New York City, NY   Seattle, WA; San Francisco, CA   New York City, NY | 21d |
 | Anthropic | 🛂 [Software Engineer, Business Technology](https://job-boards.greenhouse.io/anthropic/jobs/5400160008) _£255k–£325k/yr_ | London, UK | 21d |
+| Anthropic | 🛂 [Software Engineer, Business Technology](https://job-boards.greenhouse.io/anthropic/jobs/5400153008) _$320k–$405k/yr_ | New York City, NY   Seattle, WA; San Francisco, CA   New York City, NY | 21d |
 | Anthropic | 🛂 [Software Engineer, Labs](https://job-boards.greenhouse.io/anthropic/jobs/5017202008) _$320k–$485k/yr_ | San Francisco, CA   New York City, NY   Seattle, WA | 21d |
 | Anthropic | 🛂 [Software Engineer, Model-to-Product Behavior Engineering](https://job-boards.greenhouse.io/anthropic/jobs/5487188008) _$320k–$485k/yr_ | San Francisco, CA | 21d |
 | Anthropic | 🛂 [Staff + Senior Software Engineer, Inference](https://job-boards.greenhouse.io/anthropic/jobs/5385998008) | Ontario, CAN | 21d |
@@ -3031,46 +3093,6 @@ Total roles: 3641
 | ClickHouse | [Senior Software Engineer - Integrations - AI/ML](https://jobs.ashbyhq.com/clickhouse/7fb1aca5-b7d2-463b-aac0-28b75cfbec7d) | Spain | 5mo |
 | ClickHouse | [Senior Software Engineer - Integrations - AI/ML](https://jobs.ashbyhq.com/clickhouse/bf41aec7-162d-4e97-bcbe-44e4febb877e) | Germany | 5mo |
 | ClickHouse | [Senior Software Engineer - Integrations - AI/ML](https://jobs.ashbyhq.com/clickhouse/4590946c-3e3c-4ce9-9d59-dbe41b0503b8) | Canada | 5mo |
-| DoorDash | [Software Engineer, Visualization Tools](https://job-boards.greenhouse.io/doordashusa/jobs/8212984) _$154k–$230k/yr_ | San Francisco, CA | 3d |
-| DoorDash | [Senior Software Engineer, Deploy Platform](https://job-boards.greenhouse.io/doordashusa/jobs/8506755) _$160k–$235k/yr_ | New York City, NY | 9d |
-| DoorDash | [Associate Manager, Tax Technology — DoorDash Tax Platform & Business Projects (US East Coast)](https://job-boards.greenhouse.io/doordashusa/jobs/8257415) _$106k–$156k/yr_ | United States - Remote | 10d |
-| DoorDash | [Marketing Web Developer, Organic Search & AI Discovery (Senior Associate)](https://job-boards.greenhouse.io/doordashusa/jobs/8500235) _$83k–$122k/yr_ | Atlanta, GA; Austin, TX; Boston, MA; Chicago, IL; Denver, CO; Los Angeles, CA; Miami, FL; New York City, NY; San Francisco, CA; Seattle, WA; Sunnyvale, CA; United States - Remote; Washington D.C. | 13d |
-| DoorDash | [Senior Software Engineer, iOS (All Teams)](https://job-boards.greenhouse.io/doordashcanada/jobs/8148451) _$150k–$187k/yr_ | Toronto, ON, Canada | 14d |
-| DoorDash | [Software Engineer, iOS (Canada)](https://job-boards.greenhouse.io/doordashcanada/jobs/8149246) _$120k–$150k/yr_ | Toronto, ON | 14d |
-| DoorDash | [Staff Software Engineer, Backend](https://job-boards.greenhouse.io/doordashcanada/jobs/8072115) _$185k–$232k/yr_ | Toronto, ON | 14d |
-| DoorDash | [Staff Software Engineer, Notification Hub & Experience](https://job-boards.greenhouse.io/doordashcanada/jobs/8279052) _$185k–$232k/yr_ | Toronto, ON | 14d |
-| DoorDash | [Account Manager, Platform Innovation](https://job-boards.greenhouse.io/doordashusa/jobs/7958917) _$102k–$150k/yr_ | Los Angeles, CA; San Francisco, CA; New York, NY; Philadelphia, PA | 15d |
-| DoorDash | [Autonomy Platform Engineer](https://job-boards.greenhouse.io/doordashusa/jobs/8225722) _$137k–$202k/yr_ | San Francisco, CA | 15d |
-| DoorDash | [Corporate Infrastructure Engineer lll](https://job-boards.greenhouse.io/doordashusa/jobs/8494049) _$137k–$202k/yr_ | Austin, TX; Baltimore, MD; Chicago, IL; Denver, CO; Hartford, CT; New Haven, CT; Philadelphia, PA; Miami, FL; Atlanta, GA; Tempe, AZ | 15d |
-| DoorDash | [Embedded Software Engineer (Firmware) - DoorDash Air](https://job-boards.greenhouse.io/doordashusa/jobs/8122134) _$168k–$247k/yr_ | San Francisco, CA | 15d |
-| DoorDash | [Manager, Strategic Account Development - Platform](https://job-boards.greenhouse.io/doordashusa/jobs/8485604) _$151k–$223k/yr_ | San Francisco, CA | 15d |
-| DoorDash | [Principal Engineer AI/ML Platform](https://job-boards.greenhouse.io/doordashusa/jobs/8417670) _$282k–$415k/yr_ | San Francisco, CA; Sunnyvale, CA; Seattle, WA | 15d |
-| DoorDash | [Robotics Software Engineer - Labs, DoorDash Air](https://job-boards.greenhouse.io/doordashusa/jobs/6682078) _$131k–$192k/yr_ | San Francisco, CA | 15d |
-| DoorDash | [Senior Software Engineer, Build Systems & CI](https://job-boards.greenhouse.io/doordashusa/jobs/8208005) _$160k–$235k/yr_ | Bay Area, CA; Seattle, WA; Los Angeles, CA; New York, NY | 15d |
-| DoorDash | [Senior Software Engineer, iOS](https://job-boards.greenhouse.io/doordashusa/jobs/8139094) _$160k–$235k/yr_ | San Francisco, CA ; Sunnyvale, CA | 15d |
-| DoorDash | [Senior Software Engineer, ML Serving Platform](https://job-boards.greenhouse.io/doordashusa/jobs/8384127) _$168k–$247k/yr_ | San Francisco, CA; Sunnyvale, CA; Seattle, WA | 15d |
-| DoorDash | [Senior Software Engineer, Motion Planning – DOT](https://job-boards.greenhouse.io/doordashusa/jobs/7763162) _$168k–$247k/yr_ | San Francisco, CA | 15d |
-| DoorDash | [Senior Software Engineer, Spark Platform](https://job-boards.greenhouse.io/doordashusa/jobs/8193574) _$160k–$235k/yr_ | San Francisco, CA; Sunnyvale, CA; Seattle, WA; New York City, NY | 15d |
-| DoorDash | [Software Engineer, Backend - DoorDash Air](https://job-boards.greenhouse.io/doordashusa/jobs/6599474) _$131k–$192k/yr_ | San Francisco, CA | 15d |
-| DoorDash | [Software Engineer, Cloud Infrastructure](https://job-boards.greenhouse.io/doordashusa/jobs/8180903) _$131k–$192k/yr_ | New York, NY | 15d |
-| DoorDash | [Software Engineer, Code Quality](https://job-boards.greenhouse.io/doordashusa/jobs/8202736) _$160k–$235k/yr_ | San Francisco, CA; Seattle, WA; New York, NY; Los Angeles, CA | 15d |
-| DoorDash | [Software Engineer, Compute](https://job-boards.greenhouse.io/doordashusa/jobs/8448683) _$131k–$192k/yr_ | San Francisco, CA; Seattle, WA | 15d |
-| DoorDash | [Software Engineer, Data and AI Platform](https://job-boards.greenhouse.io/doordashusa/jobs/8192187) _$131k–$192k/yr_ | San Francisco, CA; Sunnyvale, CA | 15d |
-| DoorDash | [Software Engineer, Data Platform](https://job-boards.greenhouse.io/doordashusa/jobs/8191886) _$131k–$192k/yr_ | San Francisco, CA; Sunnyvale, CA; Seattle, WA; New York City, NY | 15d |
-| DoorDash | [Software Engineer, iOS](https://job-boards.greenhouse.io/doordashusa/jobs/8141072) _$131k–$192k/yr_ | Sunnyvale, CA; San Francisco, CA; Seattle, WA; New York, NY | 15d |
-| DoorDash | [Software Engineer, ML Infrastructure (MDX)](https://job-boards.greenhouse.io/doordashusa/jobs/8283735) _$131k–$192k/yr_ | San Francisco, CA; Sunnyvale, CA; Seattle, WA | 15d |
-| DoorDash | [Software Engineer, Planning & Controls - Autonomy & Robotics, DoorDash Air](https://job-boards.greenhouse.io/doordashusa/jobs/8046982) _$199k–$292k/yr_ | San Francisco, CA | 15d |
-| DoorDash | [Software Engineer, Reliability Platform](https://job-boards.greenhouse.io/doordashusa/jobs/8304878) _$131k–$192k/yr_ | San Francisco, CA; Sunnyvale, CA; Seattle, WA; New York City, NY | 15d |
-| DoorDash | [Software Engineer, Robotics Infrastructure - Autonomy & Robotics, DoorDash Air](https://job-boards.greenhouse.io/doordashusa/jobs/8046909) _$168k–$247k/yr_ | San Francisco, CA | 15d |
-| DoorDash | [Software Engineer, Spark Platform](https://job-boards.greenhouse.io/doordashusa/jobs/8192190) _$131k–$192k/yr_ | San Francisco, CA; Sunnyvale, CA; Seattle, WA; New York City, NY | 15d |
-| DoorDash | [Software Engineer, Storage](https://job-boards.greenhouse.io/doordashusa/jobs/8024644) _$131k–$192k/yr_ | San Francisco, CA; Seattle, WA; New York, NY | 15d |
-| DoorDash | [Software Engineer, Storage - Distributed Caching](https://job-boards.greenhouse.io/doordashusa/jobs/8191134) _$160k–$235k/yr_ | San Francisco, CA; Seattle, WA; New York, NY | 15d |
-| DoorDash | [Software Engineering, Android (All Teams)](https://job-boards.greenhouse.io/doordashusa/jobs/8161616) _$131k–$192k/yr_ | San Francisco, CA; New York City, NY; Sunnyvale, CA; Seattle, WA | 15d |
-| DoorDash | [Staff Software Engineer, Event Streaming Systems](https://job-boards.greenhouse.io/doordashusa/jobs/8049133) _$194k–$285k/yr_ | New York, NY; Seattle, WA; San Francisco, CA; Sunnyvale, CA | 15d |
-| DoorDash | [Staff Software Engineer, Storage - Taulu](https://job-boards.greenhouse.io/doordashusa/jobs/8207891) _$194k–$285k/yr_ | New York, NY; Bay Area, CA; Seattle, WA | 15d |
-| DoorDash | [Staff Software Engineer, Traffic](https://job-boards.greenhouse.io/doordashusa/jobs/8333742) _$194k–$285k/yr_ | San Francisco, CA; Seattle, WA; New York, NY | 15d |
-| DoorDash | [Staff Software Engineering, Backend (All Teams)](https://job-boards.greenhouse.io/doordashusa/jobs/8084453) _$194k–$285k/yr_ | San Francisco, CA; New York, NY; Sunnyvale, CA; Seattle, WA | 15d |
-| DoorDash | [Strategic Account Development Executive - Platform Innovation](https://job-boards.greenhouse.io/doordashusa/jobs/8465245) _$99k–$145k/yr_ | Chicago, IL; New York, NY; San Diego, CA; Los Angeles, CA; San Francisco, CA; Sacramento, CA | 15d |
 | ElevenLabs | [Full-Stack Engineer (Backend Leaning) - Poland](https://jobs.ashbyhq.com/ElevenLabs/777342d9-9256-4227-8aaa-8bd8e4b6a08b) | Poland | 3d |
 | ElevenLabs | [Full-Stack Engineer (Front-End Leaning) - Poland](https://jobs.ashbyhq.com/ElevenLabs/ee02db36-19e1-4a0c-9b74-4cc8cda524df) | Poland | 3d |
 | ElevenLabs | [Full-Stack Engineer (Backend Leaning) - Payments Engineering](https://jobs.ashbyhq.com/ElevenLabs/e4e0450f-d139-4f8e-b210-2f326a680d90) | Remote | 13d |
@@ -3090,6 +3112,21 @@ Total roles: 3641
 | ElevenLabs | [Forward Deployed Engineer - Software Engineer - Argentina](https://jobs.ashbyhq.com/ElevenLabs/1f7a2786-46d3-46c9-81f3-c3849b412988) | Argentina | 2mo |
 | ElevenLabs | [Forward Deployed Engineer - Software Engineer - Mexico](https://jobs.ashbyhq.com/ElevenLabs/8a573932-b1fb-4df7-9023-e13a6cecbbbb) | Mexico | 2mo |
 | ElevenLabs | [Forward Deployed Engineer - Software Engineer - United Kingdom](https://jobs.ashbyhq.com/ElevenLabs/2d0016e0-3cc2-4ec7-b164-bc2b83990fb6) | London | 2mo |
+| Expedia Group | [Software Development Engineer III](https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Software-Development-Engineer-III_R-112084) | Washington - Seattle Campus | 3d |
+| Expedia Group | [Software Development Engineer II](https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Software-Development-Engineer-II_R-112033) | Washington - Seattle Campus | 14d |
+| Expedia Group | [iOS Engineer II - Vrbo Brand](https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Mobile-Engineer-II---iOS_R-111883) | Washington - Seattle Campus | 15d |
+| Expedia Group | [Mobile Engineer II](https://expedia.wd108.myworkdayjobs.com/private/job/Austin-Domain-11---HomeAway/Mobile-Engineer-II_R-111960) | Austin Domain 11 - HomeAway | 15d |
+| Expedia Group | [Senior Software Development Engineer](https://expedia.wd108.myworkdayjobs.com/private/job/USA---Illinois---Chicago/Senior-Software-Development-Engineer_R-111866) | USA - Illinois - Chicago | 15d |
+| Expedia Group | [Senior Manager, Software Development Engineering](https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Senior-Manager--Software-Development-Engineering_R-112093-2) | Washington - Seattle Campus | 16d |
+| Expedia Group | [Software Development Engineer III](https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Software-Development-Engineer-III_R-111585-1) | <details><summary>2 locations</summary>Washington - Seattle Campus<br>USA - Illinois - Chicago</details> | 16d |
+| Expedia Group | [Senior Mobile Engineer, Flutter (iOS & Android) - Layla AI](https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Senior-Mobile-Engineer--Flutter--iOS---Android----Layla-AI_R-111609) | <details><summary>2 locations</summary>Washington - Seattle Campus<br>Austin Domain 11 - HomeAway</details> | 24d |
+| Expedia Group | [Senior Software Development Engineer - Payments](https://expedia.wd108.myworkdayjobs.com/private/job/Austin-Domain-11---HomeAway/Senior-Software-Development-Engineer---Payments_R-111334) | Austin Domain 11 - HomeAway | 29d |
+| Expedia Group | [iOS Engineer II - Search Entry](https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/iOS-Engineer-II---Search-Entry_R-109973) | Washington - Seattle Campus | 1mo |
+| Expedia Group | [Senior Manager, Software Development Engineering](https://expedia.wd108.myworkdayjobs.com/private/job/UK---London/Senior-Manager--Software-Development-Engineering_R-111582) | UK - London | 1mo |
+| Expedia Group | [Senior Manager, Software Development Engineering: BEX Engineering Home](https://expedia.wd108.myworkdayjobs.com/private/job/USA---Illinois---Chicago/Senior-Manager--Software-Development-Engineering--BEX-Engineering-Home_R-110010-1) | USA - Illinois - Chicago | 1mo |
+| Expedia Group | [Senior Software Development Engineer](https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Senior-Software-Development-Engineer_R-111084) | Washington - Seattle Campus | 1mo |
+| Expedia Group | [Senior Software Development Engineer - GenAI](https://expedia.wd108.myworkdayjobs.com/private/job/USA---Illinois---Chicago/Senior-Software-Development-Engineer---GenAI_R-109437) | USA - Illinois - Chicago | 1mo |
+| Expedia Group | [Senior Software Development Engineer - ML Platform](https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Senior-Software-Development-Engineer---ML-Platform_R-110741) | <details><summary>2 locations</summary>Washington - Seattle Campus<br>USA - California - San Jose</details> | 1mo |
 | Photoroom | [Senior Backend Engineer - (Django)](https://jobs.ashbyhq.com/photoroom/0b858315-5ed3-4200-a398-f3638d1c4a04) | Paris | 3d |
 | Cisco | [Software Engineer](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Armenia/Software-Engineer_2034829) | Armenia | 5d |
 | Cisco | [Software Engineering Technical Leader](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Boulder-Colorado-US/Software-Engineering-Technical-Leader_2024745) | <details><summary>2 locations</summary>Boulder<br>Colorado, US<br>RTP<br>North Carolina, US</details> | 7d |
@@ -3140,7 +3177,6 @@ Total roles: 3641
 | Cohere | [Forward Deployed Engineer, Agentic Platform (Korea)](https://jobs.ashbyhq.com/cohere/031c2335-db85-4265-8a88-a54b911be36a) | Korea | 2mo |
 | Cohere | [Forward Deployed Engineer, Infrastructure Specialist (Middle East)](https://jobs.ashbyhq.com/cohere/291e5dee-dcda-49e6-a1b6-dae0d48f80af) | Middle East | 3mo |
 | Cohere | [Forward Deployed Engineer, Agentic Platform (UK Public Sector)](https://jobs.ashbyhq.com/cohere/691982e3-9357-42e4-b4c3-a65cae906935) | United Kingdom | 4mo |
-| PwC | [Senior - Capital Projects & Infrastructure](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Montevideo/Senior---Capital-Projects---Infrastructure_782109WD) | Montevideo | 7d |
 | Coinbase | [Senior Software Engineer, Backend (Retail Spot)](https://www.coinbase.com/careers/positions/8243517?gh_jid=8243517) _$191k–$191k/yr_ | Remote - Canada | 8d |
 | Coinbase | [Senior Software Engineer, Native Mobile](https://www.coinbase.com/careers/positions/8509053?gh_jid=8509053) | Remote - Brazil | 9d |
 | Coinbase | [Senior Threat Intelligence Platform Engineer](https://www.coinbase.com/careers/positions/8508296?gh_jid=8508296) _$180k–$212k/yr_ | Remote - USA | 10d |
@@ -3223,8 +3259,8 @@ Total roles: 3641
 | Sony Interactive Entertainment | [Software Development Engineer in Test II (SDET II)](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6121689004) | United Kingdom, Bristol | 10d |
 | Sony Interactive Entertainment | [Sr. SDET (Contractor)](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6298256004) _$65–$72/hr_ | United States, San Mateo, CA | 10d |
 | Sony Interactive Entertainment | [Animation Tools Programmer](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6234944004) | United States, San Diego, CA | 12d |
-| Sony Interactive Entertainment | [Contract Software Development Engineer in Test - Subscription Platform](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6237074004) | United States, Aliso Viejo, CA | 12d |
 | Sony Interactive Entertainment | [Contract Software Development Engineer in Test - Subscription Platform](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6232183004) | United States, San Diego, CA | 12d |
+| Sony Interactive Entertainment | [Contract Software Development Engineer in Test - Subscription Platform](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6237074004) | United States, Aliso Viejo, CA | 12d |
 | Sony Interactive Entertainment | [Front End Software Engineer II (Contract)](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6281691004) | Canada, Waterloo, ON | 12d |
 | Sony Interactive Entertainment | [Kubernetes Platform Engineer (Controllers)](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6191600004) | Ireland, Dublin | 12d |
 | Sony Interactive Entertainment | [Manager, Software Engineering](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6226719004) | United States, San Mateo, CA | 12d |
@@ -3250,8 +3286,8 @@ Total roles: 3641
 | Sony Interactive Entertainment | [Software Development Engineer in Test II](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6269317004) _$60–$65/hr_ | United States, San Mateo, CA | 12d |
 | Sony Interactive Entertainment | [Software Development Engineer in Test II](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6269318004) _$60–$65/hr_ | United States, San Diego, CA | 12d |
 | Sony Interactive Entertainment | [Software Development Engineer in Test II](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6145091004) _$140k–$211k/yr_ | United States, San Mateo, CA | 12d |
-| Sony Interactive Entertainment | [Software Eng II, Platform Core Solutions (Shared Frameworks & Services)](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6279002004) _$164k–$246k/yr_ | United States, Austin, TX | 12d |
 | Sony Interactive Entertainment | [Software Eng II, Platform Core Solutions (Shared Frameworks & Services)](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6267314004) _$164k–$246k/yr_ | United States, San Diego, CA | 12d |
+| Sony Interactive Entertainment | [Software Eng II, Platform Core Solutions (Shared Frameworks & Services)](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6279002004) _$164k–$246k/yr_ | United States, Austin, TX | 12d |
 | Sony Interactive Entertainment | [Software Engineer](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6176297004) | Ireland, Dublin | 12d |
 | Sony Interactive Entertainment | [Software Engineer II DevEx](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6211665004) _$164k–$246k/yr_ | United States, San Mateo, CA | 12d |
 | Sony Interactive Entertainment | [Software Engineer II Platform Data Reliability](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6151876004) _$150k–$225k/yr_ | United States, San Mateo, CA | 12d |
@@ -3262,9 +3298,9 @@ Total roles: 3641
 | Sony Interactive Entertainment | [Sr. Software Development Engineer in Test (Contract)](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6277272004) _$65–$70/hr_ | United States, San Mateo, CA | 12d |
 | Sony Interactive Entertainment | [Staff Software Engineer](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6218037004) | Australia, Adelaide | 12d |
 | Sony Interactive Entertainment | [Staff Software Engineer (Linux Kernel)](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6239791004) | United States, Aliso Viejo, CA | 12d |
-| Sony Interactive Entertainment | [Staff Software Engineer – Data](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6225845004) _$198k–$297k/yr_ | United States, Remote | 12d |
-| Sony Interactive Entertainment | [Staff Software Engineer – Data](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6147288004) _$198k–$297k/yr_ | United States, San Mateo, CA | 12d |
 | Sony Interactive Entertainment | [Staff Software Engineer – Data](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6141163004) _$198k–$297k/yr_ | United States, San Diego, CA | 12d |
+| Sony Interactive Entertainment | [Staff Software Engineer – Data](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6147288004) _$198k–$297k/yr_ | United States, San Mateo, CA | 12d |
+| Sony Interactive Entertainment | [Staff Software Engineer – Data](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6225845004) _$198k–$297k/yr_ | United States, Remote | 12d |
 | Sony Interactive Entertainment | [Staff Software Engineer – Network Automation](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6219259004) | Germany, Berlin | 12d |
 | Sony Interactive Entertainment | [Staff Software Engineer, Console GPU Inference](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6210439004) | United Kingdom, London | 12d |
 | Sony Interactive Entertainment | [Staff Software Engineer, Data Governance & Trust](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6233298004) _$216k–$324k/yr_ | United States, San Mateo, CA | 12d |
@@ -3352,9 +3388,6 @@ Total roles: 3641
 | Wise | [Senior Software Engineer - Fraud Handling](https://jobs.smartrecruiters.com/Wise/744000165756410) | Budapest, Hungary | 24d |
 | Wise | [Senior Software Engineer - Payment Processing Platform](https://jobs.smartrecruiters.com/Wise/744000165757674) | Tallinn, Estonia | 24d |
 | Wise | [Senior Software Engineer - Risk Intelligence Platform](https://jobs.smartrecruiters.com/Wise/744000165756644) | Budapest, Hungary | 24d |
-| Wise | [Wise Platform Enterprise Specialist](https://jobs.smartrecruiters.com/Wise/744000165670999) | Singapore, Singapore | 24d |
-| Adobe | [Senior Software Development Engineer](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/Senior-Software-Development-Engineer_R171470) | San Francisco | 9d |
-| Adobe | [Software Development Engineer 3](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Software-Development-Engineer-3_R173673) | Noida | 1mo |
 | Asana | [Staff Software Engineer, APIs](https://www.asana.com/jobs/apply/7895699?gh_jid=7895699) _$211k–$240k/yr_ | Vancouver, BC | 9d |
 | Asana | [Lead Salesforce Developer, CX Systems](https://www.asana.com/jobs/apply/8418067?gh_jid=8418067) | Warsaw | 13d |
 | Asana | [Backend Software Engineer](https://www.asana.com/jobs/apply/7964297?gh_jid=7964297) | Reykjavík | 15d |
@@ -3380,22 +3413,22 @@ Total roles: 3641
 | Block | [Senior Software Engineer, Developer Experience](http://block.xyz/careers/jobs/5461961008?gh_jid=5461961008) _$218k–$327k/yr_ | Bay Area, CA, United States of America | 9d |
 | Block | [Senior Software Engineer, Platform Hardening](http://block.xyz/careers/jobs/5515376008?gh_jid=5515376008) _$218k–$327k/yr_ | Bay Area, CA, United States of America | 9d |
 | Block | [Staff Software Engineer, Platform Hardening](http://block.xyz/careers/jobs/5515364008?gh_jid=5515364008) _$264k–$395k/yr_ | Bay Area, CA, United States of America | 9d |
-| Block | [Software Engineer, Bank Rails](http://block.xyz/careers/jobs/5505322008?gh_jid=5505322008) _$142k–$213k/yr_ | Bay Area, CA, United States of America | 10d |
-| Block | [Software Engineer, Bank Rails](http://block.xyz/careers/jobs/5505326008?gh_jid=5505326008) | Melbourne, Australia | 10d |
-| Block | [Software Engineer, Bank Rails](http://block.xyz/careers/jobs/5505298008?gh_jid=5505298008) | Melbourne, Australia | 10d |
-| Block | [Software Engineer, Bank Rails](http://block.xyz/careers/jobs/5505294008?gh_jid=5505294008) _$180k–$270k/yr_ | Bay Area, CA, United States of America | 10d |
 | Block | [Software Engineer, Bank Rails](http://block.xyz/careers/jobs/5509033008?gh_jid=5509033008) _$142k–$213k/yr_ | Seattle, WA, United States of America | 10d |
+| Block | [Software Engineer, Bank Rails](http://block.xyz/careers/jobs/5505326008?gh_jid=5505326008) | Melbourne, Australia | 10d |
+| Block | [Software Engineer, Bank Rails](http://block.xyz/careers/jobs/5505322008?gh_jid=5505322008) _$142k–$213k/yr_ | Bay Area, CA, United States of America | 10d |
+| Block | [Software Engineer, Bank Rails](http://block.xyz/careers/jobs/5505294008?gh_jid=5505294008) _$180k–$270k/yr_ | Bay Area, CA, United States of America | 10d |
+| Block | [Software Engineer, Bank Rails](http://block.xyz/careers/jobs/5505298008?gh_jid=5505298008) | Melbourne, Australia | 10d |
 | Block | [Software Engineer, Bank Rails](http://block.xyz/careers/jobs/5509010008?gh_jid=5509010008) _$180k–$270k/yr_ | Seattle, WA, United States of America | 10d |
-| Block | [Senior iOS Software Engineer, Banking](http://block.xyz/careers/jobs/5498132008?gh_jid=5498132008) _$218k–$327k/yr_ | Bay Area, CA, United States of America | 13d |
 | Block | [Senior iOS Software Engineer, Banking](http://block.xyz/careers/jobs/5431394008?gh_jid=5431394008) _$218k–$327k/yr_ | Seattle, WA, United States of America | 13d |
+| Block | [Senior iOS Software Engineer, Banking](http://block.xyz/careers/jobs/5498132008?gh_jid=5498132008) _$218k–$327k/yr_ | Bay Area, CA, United States of America | 13d |
 | Block | [Senior iOS Software Engineer, Banking](http://block.xyz/careers/jobs/5498131008?gh_jid=5498131008) _$218k–$327k/yr_ | New York, NY, United States of America | 13d |
 | Block | [Senior Software Engineer - Data Enablement](http://block.xyz/careers/jobs/5478819008?gh_jid=5478819008) _$218k–$327k/yr_ | Bay Area, CA, United States of America | 13d |
 | Block | [Senior Software Engineer — Employee Experience Engineering (EXE)](http://block.xyz/careers/jobs/5453088008?gh_jid=5453088008) _$180k–$270k/yr_ | Bay Area, CA, United States of America | 13d |
 | Block | [Senior Software Engineer, Developer Platform](http://block.xyz/careers/jobs/5453094008?gh_jid=5453094008) _$218k–$327k/yr_ | Bay Area, CA, United States of America | 13d |
-| Block | [Senior Software Engineer, Product Platform](http://block.xyz/careers/jobs/5440325008?gh_jid=5440325008) _$218k–$327k/yr_ | New York, NY, United States of America | 13d |
 | Block | [Senior Software Engineer, Product Platform](http://block.xyz/careers/jobs/5438117008?gh_jid=5438117008) _$218k–$327k/yr_ | Bay Area, CA, United States of America | 13d |
-| Block | [Senior Software Engineer, Service Infrastructure — Compute & Observability](http://block.xyz/careers/jobs/5515634008?gh_jid=5515634008) _$218k–$327k/yr_ | Bay Area, CA, United States of America | 13d |
+| Block | [Senior Software Engineer, Product Platform](http://block.xyz/careers/jobs/5440325008?gh_jid=5440325008) _$218k–$327k/yr_ | New York, NY, United States of America | 13d |
 | Block | [Senior Software Engineer, Service Infrastructure — Compute & Observability](http://block.xyz/careers/jobs/5515919008?gh_jid=5515919008) _$218k–$327k/yr_ | New York, NY, United States of America | 13d |
+| Block | [Senior Software Engineer, Service Infrastructure — Compute & Observability](http://block.xyz/careers/jobs/5515634008?gh_jid=5515634008) _$218k–$327k/yr_ | Bay Area, CA, United States of America | 13d |
 | Block | [Software Engineer, Cloud Infrastructure — Platform Foundations](http://block.xyz/careers/jobs/5516018008?gh_jid=5516018008) _$180k–$270k/yr_ | New York, NY, United States of America | 13d |
 | Block | [Software Engineer, Cloud Infrastructure — Platform Foundations](http://block.xyz/careers/jobs/5514415008?gh_jid=5514415008) _$180k–$270k/yr_ | Bay Area, CA, United States of America | 13d |
 | Block | [Software Engineer, Finance Applications](http://block.xyz/careers/jobs/4901418008?gh_jid=4901418008) _$218k–$327k/yr_ | Bay Area, CA, United States of America | 13d |
@@ -3404,16 +3437,16 @@ Total roles: 3641
 | Block | [Software Engineer, Privacy Engineering](http://block.xyz/careers/jobs/5418586008?gh_jid=5418586008) _$180k–$270k/yr_ | Bay Area, CA, United States of America | 13d |
 | Block | [Staff iOS Software Engineer, Product Platform](http://block.xyz/careers/jobs/5423630008?gh_jid=5423630008) _$264k–$395k/yr_ | Bay Area, CA, United States of America | 13d |
 | Block | [Staff Software Engineer, Cards](http://block.xyz/careers/jobs/5207148008?gh_jid=5207148008) _$264k–$395k/yr_ | New York, NY, United States of America | 13d |
-| Block | [Staff Software Engineer, Cards](http://block.xyz/careers/jobs/5196196008?gh_jid=5196196008) _$223k–$334k/yr_ | Toronto, Ontario, Canada | 13d |
 | Block | [Staff Software Engineer, Cards](http://block.xyz/careers/jobs/5196194008?gh_jid=5196194008) _$264k–$395k/yr_ | Bay Area, CA, United States of America | 13d |
+| Block | [Staff Software Engineer, Cards](http://block.xyz/careers/jobs/5196196008?gh_jid=5196196008) _$223k–$334k/yr_ | Toronto, Ontario, Canada | 13d |
 | Block | [Staff Software Engineer, Financial Platform - Issuing](http://block.xyz/careers/jobs/5421096008?gh_jid=5421096008) _$264k–$395k/yr_ | Seattle, WA, United States of America | 13d |
-| Block | [Staff Software Engineer, Financial Platform - Issuing](http://block.xyz/careers/jobs/5414628008?gh_jid=5414628008) | Melbourne, Australia | 13d |
 | Block | [Staff Software Engineer, Financial Platform - Issuing](http://block.xyz/careers/jobs/5414624008?gh_jid=5414624008) _$264k–$395k/yr_ | Bay Area, CA, United States of America | 13d |
+| Block | [Staff Software Engineer, Financial Platform - Issuing](http://block.xyz/careers/jobs/5414628008?gh_jid=5414628008) | Melbourne, Australia | 13d |
 | Block | [Staff Software Engineer, Payments Acquiring](http://block.xyz/careers/jobs/5447957008?gh_jid=5447957008) _$264k–$395k/yr_ | Seattle, WA, United States of America | 13d |
 | Block | [Staff Software Engineer, Payments Acquiring](http://block.xyz/careers/jobs/5372210008?gh_jid=5372210008) _$264k–$395k/yr_ | Bay Area, CA, United States of America | 13d |
 | Databricks | [Senior Engineering Manager for Workspace Platform](https://databricks.com/company/careers/open-positions/job?gh_jid=7987658002) _$217k–$312k/yr_ | San Francisco, California | 9d |
-| Databricks | [Senior Manager, Infrastructure Data Science](https://databricks.com/company/careers/open-positions/job?gh_jid=7641390002) _$229k–$314k/yr_ | Mountain View, California | 9d |
 | Databricks | [Senior Manager, Infrastructure Data Science](https://databricks.com/company/careers/open-positions/job?gh_jid=7734812002) _$229k–$314k/yr_ | San Francisco, California | 9d |
+| Databricks | [Senior Manager, Infrastructure Data Science](https://databricks.com/company/careers/open-positions/job?gh_jid=7641390002) _$229k–$314k/yr_ | Mountain View, California | 9d |
 | Databricks | [Senior Software Engineer, Digital Employee Experience](https://databricks.com/company/careers/open-positions/job?gh_jid=8829053002) _$160k–$220k/yr_ | San Francisco, California | 9d |
 | Databricks | [Senior Staff Software Engineer - App and Partner Ecosystem](https://databricks.com/company/careers/open-positions/job?gh_jid=7807722002) _$217k–$299k/yr_ | Seattle, Washington | 9d |
 | Databricks | [Software Engineer, Infrastructure](https://databricks.com/company/careers/open-positions/job?gh_jid=8829039002) _$136k–$187k/yr_ | Mountain View, California | 9d |
@@ -3423,8 +3456,8 @@ Total roles: 3641
 | Databricks | [Sr Software Engineer, Infrastructure](https://databricks.com/company/careers/open-positions/job?gh_jid=8493170002) _$160k–$220k/yr_ | San Francisco, California | 9d |
 | Databricks | [Sr. Engineering Manager - Agentic Service Platform](https://databricks.com/company/careers/open-positions/job?gh_jid=8510921002) _$229k–$314k/yr_ | Mountain View, California | 9d |
 | Databricks | [Sr. Staff Certification Platform Engineer](https://databricks.com/company/careers/open-positions/job?gh_jid=8996166002) _$161k–$222k/yr_ | United States | 9d |
-| Databricks | [Sr. Staff Software Engineer — Observability, Insights & Governance](https://databricks.com/company/careers/open-positions/job?gh_jid=8575248002) _$229k–$314k/yr_ | Mountain View, California; San Francisco, California | 9d |
 | Databricks | [Sr. Staff Software Engineer — Observability, Insights & Governance](https://databricks.com/company/careers/open-positions/job?gh_jid=8575251002) _$217k–$299k/yr_ | Bellevue, Washington; Seattle, Washington | 9d |
+| Databricks | [Sr. Staff Software Engineer — Observability, Insights & Governance](https://databricks.com/company/careers/open-positions/job?gh_jid=8575248002) _$229k–$314k/yr_ | Mountain View, California; San Francisco, California | 9d |
 | Databricks | [Sr. Staff Software Engineer, Agentic Applications](https://databricks.com/company/careers/open-positions/job?gh_jid=8927749002) _$234k–$322k/yr_ | Mountain View, California | 9d |
 | Databricks | [Staff Software Engineer – Genie One Mobile & Desktop](https://databricks.com/company/careers/open-positions/job?gh_jid=8692516002) _$190k–$261k/yr_ | Mountain View, California; San Francisco, California | 9d |
 | Databricks | [Forward Deployed Engineer (Full-stack)](https://databricks.com/company/careers/open-positions/job?gh_jid=8741922002) | Tokyo, Japan | 10d |
@@ -3444,29 +3477,29 @@ Total roles: 3641
 | Databricks | [Engineering Manager - Compute Infra](https://databricks.com/company/careers/open-positions/job?gh_jid=6736119002) _$190k–$254k/yr_ | Mountain View, California; San Francisco, California | 27d |
 | Databricks | [Engineering Manager - UI Platform](https://databricks.com/company/careers/open-positions/job?gh_jid=8013809002) _$182k–$247k/yr_ | Seattle, Washington | 27d |
 | Databricks | [Senior Software Engineer - Access Management](https://databricks.com/company/careers/open-positions/job?gh_jid=8931033002) _$156k–$214k/yr_ | Bellevue, Washington | 27d |
-| Databricks | [Senior Software Engineer - Backend](https://databricks.com/company/careers/open-positions/job?gh_jid=8012803002) | Belgrade, Serbia | 27d |
 | Databricks | [Senior Software Engineer - Backend](https://databricks.com/company/careers/open-positions/job?gh_jid=7477087002) | Berlin, Germany | 27d |
+| Databricks | [Senior Software Engineer - Backend](https://databricks.com/company/careers/open-positions/job?gh_jid=8012803002) | Belgrade, Serbia | 27d |
 | Databricks | [Senior Software Engineer - Database Engine Internals](https://databricks.com/company/careers/open-positions/job?gh_jid=8012809002) | Belgrade, Serbia | 27d |
 | Databricks | [Senior Software Engineer - Database Engine Internals](https://databricks.com/company/careers/open-positions/job?gh_jid=6544383002) _$166k–$225k/yr_ | Mountain View, California | 27d |
 | Databricks | [Senior Software Engineer - Database Engine Internals](https://databricks.com/company/careers/open-positions/job?gh_jid=5048461002) _$166k–$225k/yr_ | San Francisco, California | 27d |
-| Databricks | [Senior Software Engineer - Distributed Data Systems](https://databricks.com/company/careers/open-positions/job?gh_jid=6544325002) _$166k–$225k/yr_ | Mountain View, California | 27d |
 | Databricks | [Senior Software Engineer - Distributed Data Systems](https://databricks.com/company/careers/open-positions/job?gh_jid=4513122002) _$166k–$225k/yr_ | San Francisco, California | 27d |
 | Databricks | [Senior Software Engineer - Distributed Data Systems](https://databricks.com/company/careers/open-positions/job?gh_jid=8012800002) | Belgrade, Serbia | 27d |
+| Databricks | [Senior Software Engineer - Distributed Data Systems](https://databricks.com/company/careers/open-positions/job?gh_jid=6544325002) _$166k–$225k/yr_ | Mountain View, California | 27d |
 | Databricks | [Senior Staff Software Engineer (Backend)](https://databricks.com/company/careers/open-positions/job?gh_jid=7651345002) | Bengaluru, India | 27d |
 | Databricks | [Senior Staff Software Engineer - Backend](https://databricks.com/company/careers/open-positions/job?gh_jid=8421894002) | Bengaluru, India | 27d |
-| Databricks | [Senior Staff Software Engineer - Delta](https://databricks.com/company/careers/open-positions/job?gh_jid=8303015002) | Amsterdam, Netherlands | 27d |
-| Databricks | [Senior Staff Software Engineer - Delta](https://databricks.com/company/careers/open-positions/job?gh_jid=8303020002) | London, United Kingdom | 27d |
-| Databricks | [Senior Staff Software Engineer - Delta](https://databricks.com/company/careers/open-positions/job?gh_jid=7319791002) | Berlin, Germany | 27d |
 | Databricks | [Senior Staff Software Engineer - Delta](https://databricks.com/company/careers/open-positions/job?gh_jid=8303014002) | Aarhus, Denmark | 27d |
+| Databricks | [Senior Staff Software Engineer - Delta](https://databricks.com/company/careers/open-positions/job?gh_jid=7319791002) | Berlin, Germany | 27d |
+| Databricks | [Senior Staff Software Engineer - Delta](https://databricks.com/company/careers/open-positions/job?gh_jid=8303015002) | Amsterdam, Netherlands | 27d |
 | Databricks | [Senior Staff Software Engineer - Delta](https://databricks.com/company/careers/open-positions/job?gh_jid=8303017002) | Zürich, Switzerland | 27d |
+| Databricks | [Senior Staff Software Engineer - Delta](https://databricks.com/company/careers/open-positions/job?gh_jid=8303020002) | London, United Kingdom | 27d |
 | Databricks | [Senior Staff Software Engineer - Enzyme](https://databricks.com/company/careers/open-positions/job?gh_jid=7934466002) _$235k–$295k/yr_ | Mountain View, California | 27d |
-| Databricks | [Senior Staff Software Engineer - IAM](https://databricks.com/company/careers/open-positions/job?gh_jid=7274557002) _$220k–$297k/yr_ | Seattle, Washington | 27d |
 | Databricks | [Senior Staff Software Engineer - IAM](https://databricks.com/company/careers/open-positions/job?gh_jid=7274563002) _$232k–$313k/yr_ | Mountain View, California | 27d |
+| Databricks | [Senior Staff Software Engineer - IAM](https://databricks.com/company/careers/open-positions/job?gh_jid=7274557002) _$220k–$297k/yr_ | Seattle, Washington | 27d |
 | Databricks | [Senior Staff Software Engineer - Lakeflow Pipelines Datasets](https://databricks.com/company/careers/open-positions/job?gh_jid=8493002002) _$229k–$314k/yr_ | Mountain View, California; San Francisco, California | 27d |
 | Databricks | [Senior Staff Software Engineer, AI Runtime](https://databricks.com/company/careers/open-positions/job?gh_jid=8909305002) _$229k–$299k/yr_ | Mountain View, California; San Francisco, California | 27d |
 | Databricks | [Senior Staff Software Engineer- Networking](https://databricks.com/company/careers/open-positions/job?gh_jid=8433583002) | Bengaluru, India | 27d |
-| Databricks | [Software Engineer - Backend](https://databricks.com/company/careers/open-positions/job?gh_jid=8012650002) | Belgrade, Serbia | 27d |
 | Databricks | [Software Engineer - Backend](https://databricks.com/company/careers/open-positions/job?gh_jid=7737233002) | Aarhus, Denmark | 27d |
+| Databricks | [Software Engineer - Backend](https://databricks.com/company/careers/open-positions/job?gh_jid=8012650002) | Belgrade, Serbia | 27d |
 | Databricks | [Software Engineer - Database Engine Internals](https://databricks.com/company/careers/open-positions/job?gh_jid=8012658002) | Belgrade, Serbia | 27d |
 | Databricks | [Software Engineer - Distributed Data Systems](https://databricks.com/company/careers/open-positions/job?gh_jid=8012691002) | Belgrade, Serbia | 27d |
 | Databricks | [Sr Software Engineer -Public Sector](https://databricks.com/company/careers/open-positions/job?gh_jid=8512856002) _$156k–$214k/yr_ | McLean, Virginia | 27d |
@@ -3483,20 +3516,20 @@ Total roles: 3641
 | Databricks | [Staff Fullstack Engineer, Agentic Applications](https://databricks.com/company/careers/open-positions/job?gh_jid=8220836002) _$192k–$260k/yr_ | Mountain View, California | 27d |
 | Databricks | [Staff Fullstack Engineer, Agentic Applications](https://databricks.com/company/careers/open-positions/job?gh_jid=8220840002) _$192k–$260k/yr_ | Mountain View, California | 27d |
 | Databricks | [Staff Software Engineer - AI Gateway](https://databricks.com/company/careers/open-positions/job?gh_jid=8468436002) _$190k–$261k/yr_ | New York | 27d |
-| Databricks | [Staff Software Engineer - Backend](https://databricks.com/company/careers/open-positions/job?gh_jid=6544443002) _$192k–$260k/yr_ | Mountain View, California | 27d |
-| Databricks | [Staff Software Engineer - Backend](https://databricks.com/company/careers/open-positions/job?gh_jid=7984907002) | Berlin, Germany | 27d |
-| Databricks | [Staff Software Engineer - Backend](https://databricks.com/company/careers/open-positions/job?gh_jid=8012814002) | Belgrade, Serbia | 27d |
 | Databricks | [Staff Software Engineer - Backend](https://databricks.com/company/careers/open-positions/job?gh_jid=5408888002) _$192k–$260k/yr_ | San Francisco, California | 27d |
+| Databricks | [Staff Software Engineer - Backend](https://databricks.com/company/careers/open-positions/job?gh_jid=6544443002) _$192k–$260k/yr_ | Mountain View, California | 27d |
 | Databricks | [Staff Software Engineer - Backend](https://databricks.com/company/careers/open-positions/job?gh_jid=6779232002) _$182k–$247k/yr_ | Seattle, Washington | 27d |
 | Databricks | [Staff Software Engineer - Backend](https://databricks.com/company/careers/open-positions/job?gh_jid=6779233002) _$182k–$247k/yr_ | Bellevue, Washington | 27d |
+| Databricks | [Staff Software Engineer - Backend](https://databricks.com/company/careers/open-positions/job?gh_jid=8012814002) | Belgrade, Serbia | 27d |
+| Databricks | [Staff Software Engineer - Backend](https://databricks.com/company/careers/open-positions/job?gh_jid=7984907002) | Berlin, Germany | 27d |
 | Databricks | [Staff Software Engineer - Backend](https://databricks.com/company/careers/open-positions/job?gh_jid=7642799002) | Aarhus, Denmark | 27d |
 | Databricks | [Staff Software Engineer - Customer Engagement & Docs Platform](https://databricks.com/company/careers/open-positions/job?gh_jid=8032546002) _$190k–$260k/yr_ | San Francisco, California | 27d |
 | Databricks | [Staff Software Engineer - Database Engine Internals](https://databricks.com/company/careers/open-positions/job?gh_jid=6544386002) _$192k–$260k/yr_ | Mountain View, California | 27d |
-| Databricks | [Staff Software Engineer - Database Engine Internals](https://databricks.com/company/careers/open-positions/job?gh_jid=5646866002) _$192k–$260k/yr_ | San Francisco, California | 27d |
 | Databricks | [Staff Software Engineer - Database Engine Internals](https://databricks.com/company/careers/open-positions/job?gh_jid=8012818002) | Belgrade, Serbia | 27d |
-| Databricks | [Staff Software Engineer - Distributed Data Systems](https://databricks.com/company/careers/open-positions/job?gh_jid=6544364002) _$192k–$260k/yr_ | Mountain View, California | 27d |
+| Databricks | [Staff Software Engineer - Database Engine Internals](https://databricks.com/company/careers/open-positions/job?gh_jid=5646866002) _$192k–$260k/yr_ | San Francisco, California | 27d |
 | Databricks | [Staff Software Engineer - Distributed Data Systems](https://databricks.com/company/careers/open-positions/job?gh_jid=5646855002) _$192k–$260k/yr_ | San Francisco, California | 27d |
 | Databricks | [Staff Software Engineer - Distributed Data Systems](https://databricks.com/company/careers/open-positions/job?gh_jid=8012831002) | Belgrade, Serbia | 27d |
+| Databricks | [Staff Software Engineer - Distributed Data Systems](https://databricks.com/company/careers/open-positions/job?gh_jid=6544364002) _$192k–$260k/yr_ | Mountain View, California | 27d |
 | Databricks | [Staff Software Engineer - Frontend (NYC)](https://databricks.com/company/careers/open-positions/job?gh_jid=8384595002) _$191k–$254k/yr_ | New York City, New York | 27d |
 | Databricks | [Staff Software Engineer - GenAI inference](https://databricks.com/company/careers/open-positions/job?gh_jid=8202698002) _$191k–$233k/yr_ | San Francisco, California | 27d |
 | Databricks | [Staff Software Engineer - IAM](https://databricks.com/company/careers/open-positions/job?gh_jid=7994790002) _$181k–$261k/yr_ | Bellevue, Washington | 27d |
@@ -3524,13 +3557,19 @@ Total roles: 3641
 | Datadog | [Senior AI Research Engineer - LLM Training & Inference Infrastructure](https://careers.datadoghq.com/detail/8364908/?gh_jid=8364908) | Paris, France | 14d |
 | Datadog | [Senior Software Engineer](https://careers.datadoghq.com/detail/3851935/?gh_jid=3851935) _$192k–$240k/yr_ | Boston, Massachusetts, USA; New York, New York, USA | 14d |
 | Datadog | [Senior Software Engineer - Autonomous Ops & Maintenance (ATOM)](https://careers.datadoghq.com/detail/8248968/?gh_jid=8248968) | Paris, France | 14d |
-| Datadog | [Senior Software Engineer - Distributed Systems](https://careers.datadoghq.com/detail/3851927/?gh_jid=3851927) _$192k–$240k/yr_ | Boston, Massachusetts, USA; New York, New York, USA | 14d |
 | Datadog | [Senior Software Engineer - Distributed Systems](https://careers.datadoghq.com/detail/4599111/?gh_jid=4599111) | Paris, France | 14d |
+| Datadog | [Senior Software Engineer - Distributed Systems](https://careers.datadoghq.com/detail/3851927/?gh_jid=3851927) _$192k–$240k/yr_ | Boston, Massachusetts, USA; New York, New York, USA | 14d |
 | Datadog | [Staff Software Engineer - SRE](https://careers.datadoghq.com/detail/8462830/?gh_jid=8462830) | Paris, France | 14d |
 | Datadog | [Staff Software Engineer - Transactional Storage](https://careers.datadoghq.com/detail/8441588/?gh_jid=8441588) | Madrid, Spain | 14d |
 | Datadog | [Technical Escalations Engineer 2 (Web Platform)](https://careers.datadoghq.com/detail/8351509/?gh_jid=8351509) | Seoul, South Korea; Sydney, Australia; Tokyo, Japan | 14d |
 | Synthesia | [Director of Cloud Infrastructure](https://jobs.ashbyhq.com/synthesia/3693fce1-aff5-4f2d-b564-b94651c0c00e) | Europe | 9d |
 | Synthesia | [Senior Frontend Engineer, Marketing Website](https://jobs.ashbyhq.com/synthesia/78656c70-f0c9-44d2-83d4-f18ad4fb593f) | London | 1mo |
+| Adobe | [Senior SAP Platform Engineer](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Senior-SAP-Platform-Engineer_R172263) | San Jose | 10d |
+| Adobe | [Senior Software Development Engineer](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/Senior-Software-Development-Engineer_R171470) | San Francisco | 10d |
+| Adobe | [Full Stack Engineer](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Full-Stack-Engineer_R174197) | Bangalore | 15d |
+| Adobe | [Mobile Engineering Manager - Adobe Scan](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Mobile-Engineering-Manager---Adobe-Scan_R173239) | San Jose | 16d |
+| Adobe | [Software Development Engineer 3](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Software-Development-Engineer-3_R173673) | Noida | 1mo |
+| Adobe | [Software Development Engineer 4](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Software-Development-Engineer-4_R171262) | San Jose | 1mo |
 | Airbnb | [Senior Backend Engineer, GraphQL](https://careers.airbnb.com/positions/8502470?gh_jid=8502470) _$196k–$230k/yr_ | United States - Remote | 10d |
 | Airbnb | [Senior Software Engineer, Marketing Technology](https://careers.airbnb.com/positions/8347087?gh_jid=8347087) _$196k–$227k/yr_ | San Francisco, CA | 10d |
 | Airbnb | [Senior Staff Software Engineer, Services & Experiences](https://careers.airbnb.com/positions/8507536?gh_jid=8507536) _$248k–$310k/yr_ | San Francisco, CA | 10d |
@@ -3799,50 +3838,41 @@ Total roles: 3641
 | Duolingo | [Senior Software Engineer, iOS, Growth](https://careers.duolingo.com/jobs/8693210002?gh_jid=8693210002) | Beijing, China | 14d |
 | Duolingo | [Software Engineer II, iOS, Growth](https://careers.duolingo.com/jobs/8612120002?gh_jid=8612120002) | Beijing, China | 14d |
 | Epic Games | [Développeur back-end sénior, plateforme de serveurs dédiés](https://epicgames.com/careers/jobs/6291841004?gh_jid=6291841004) | Montreal,Quebec,Canada | 14d |
+| Epic Games | [Lead Gameplay Programmer](https://epicgames.com/careers/jobs/6206041004?gh_jid=6206041004) _$190k–$279k/yr_ | BLANK,BLANK,Multiple Locations | 14d |
 | Epic Games | [Lead Gameplay Programmer](https://epicgames.com/careers/jobs/6206043004?gh_jid=6206043004) | Porto Alegre,Rio Grande do Sul,Brazil | 14d |
 | Epic Games | [Lead Gameplay Programmer](https://epicgames.com/careers/jobs/6006101004?gh_jid=6006101004) | Cary,North Carolina,United States | 14d |
 | Epic Games | [Lead Gameplay Programmer](https://epicgames.com/careers/jobs/6021022004?gh_jid=6021022004) | Montreal,Quebec,Canada | 14d |
-| Epic Games | [Lead Gameplay Programmer](https://epicgames.com/careers/jobs/6206041004?gh_jid=6206041004) _$190k–$279k/yr_ | BLANK,BLANK,Multiple Locations | 14d |
-| Epic Games | [Principal Backend Programmer (Developer Platform)](https://epicgames.com/careers/jobs/6250142004?gh_jid=6250142004) _$246k–$360k/yr_ | BLANK,BLANK,Multiple Locations | 14d |
-| Epic Games | [Principal Backend Programmer (Developer Platform)](https://epicgames.com/careers/jobs/6258000004?gh_jid=6258000004) | Montreal,Quebec,Canada | 14d |
 | Epic Games | [Principal Backend Programmer (Developer Platform)](https://epicgames.com/careers/jobs/6250140004?gh_jid=6250140004) | Cary,North Carolina,United States | 14d |
-| Epic Games | [Principal Engineer, AI Platform](https://epicgames.com/careers/jobs/6122975004?gh_jid=6122975004) | Cary,North Carolina,United States | 14d |
+| Epic Games | [Principal Backend Programmer (Developer Platform)](https://epicgames.com/careers/jobs/6258000004?gh_jid=6258000004) | Montreal,Quebec,Canada | 14d |
+| Epic Games | [Principal Backend Programmer (Developer Platform)](https://epicgames.com/careers/jobs/6250142004?gh_jid=6250142004) _$246k–$360k/yr_ | BLANK,BLANK,Multiple Locations | 14d |
 | Epic Games | [Principal Engineer, AI Platform](https://epicgames.com/careers/jobs/6122977004?gh_jid=6122977004) _$223k–$327k/yr_ | BLANK,BLANK,Multiple Locations | 14d |
-| Epic Games | [Senior Backend Engineer, Dedicated Server Platform](https://epicgames.com/careers/jobs/6291589004?gh_jid=6291589004) _$173k–$253k/yr_ | BLANK,BLANK,Multiple Locations | 14d |
+| Epic Games | [Principal Engineer, AI Platform](https://epicgames.com/careers/jobs/6122975004?gh_jid=6122975004) | Cary,North Carolina,United States | 14d |
 | Epic Games | [Senior Backend Engineer, Dedicated Server Platform](https://epicgames.com/careers/jobs/6291555004?gh_jid=6291555004) | London,England,United Kingdom | 14d |
+| Epic Games | [Senior Backend Engineer, Dedicated Server Platform](https://epicgames.com/careers/jobs/6291589004?gh_jid=6291589004) _$173k–$253k/yr_ | BLANK,BLANK,Multiple Locations | 14d |
 | Epic Games | [Senior Backend Programmer (SCM & CI/CD)](https://epicgames.com/careers/jobs/6257189004?gh_jid=6257189004) _$190k–$279k/yr_ | BLANK,BLANK,Multiple Locations | 14d |
 | Epic Games | [Senior Backend Programmer (SCM & CI/CD)](https://epicgames.com/careers/jobs/6250171004?gh_jid=6250171004) | Cary,North Carolina,United States | 14d |
 | Epic Games | [Senior Backend Programmer (SCM & CI/CD)](https://epicgames.com/careers/jobs/6250173004?gh_jid=6250173004) | Montreal,Quebec,Canada | 14d |
-| Epic Games | [Senior Backend Programmer, Dedicated Server Platform](https://epicgames.com/careers/jobs/6291761004?gh_jid=6291761004) _$166k–$244k/yr_ | Vancouver,British Columbia,Canada | 14d |
 | Epic Games | [Senior Backend Programmer, Dedicated Server Platform](https://epicgames.com/careers/jobs/6291825004?gh_jid=6291825004) | Montreal,Quebec,Canada | 14d |
-| Epic Games | [Senior Engine Programmer, Verse Framework](https://epicgames.com/careers/jobs/6268759004?gh_jid=6268759004) | Cary,North Carolina,United States | 14d |
-| Epic Games | [Senior Engine Programmer, Verse Framework](https://epicgames.com/careers/jobs/6268761004?gh_jid=6268761004) _$173k–$253k/yr_ | BLANK,BLANK,Multiple Locations | 14d |
-| Epic Games | [Senior Engine Programmer, Verse Framework](https://epicgames.com/careers/jobs/6270309004?gh_jid=6270309004) | London,England,United Kingdom | 14d |
-| Epic Games | [Senior Engine Programmer, Verse Framework](https://epicgames.com/careers/jobs/6270596004?gh_jid=6270596004) | Montreal,Quebec,Canada | 14d |
+| Epic Games | [Senior Backend Programmer, Dedicated Server Platform](https://epicgames.com/careers/jobs/6291761004?gh_jid=6291761004) _$166k–$244k/yr_ | Vancouver,British Columbia,Canada | 14d |
 | Epic Games | [Senior Engine Programmer, Verse Framework](https://epicgames.com/careers/jobs/6270304004?gh_jid=6270304004) _$166k–$244k/yr_ | Vancouver,British Columbia,Canada | 14d |
-| Epic Games | [Senior Mobile Programmer](https://epicgames.com/careers/jobs/6186139004?gh_jid=6186139004) _$190k–$279k/yr_ | BLANK,BLANK,Multiple Locations | 14d |
+| Epic Games | [Senior Engine Programmer, Verse Framework](https://epicgames.com/careers/jobs/6268759004?gh_jid=6268759004) | Cary,North Carolina,United States | 14d |
+| Epic Games | [Senior Engine Programmer, Verse Framework](https://epicgames.com/careers/jobs/6270596004?gh_jid=6270596004) | Montreal,Quebec,Canada | 14d |
+| Epic Games | [Senior Engine Programmer, Verse Framework](https://epicgames.com/careers/jobs/6270309004?gh_jid=6270309004) | London,England,United Kingdom | 14d |
+| Epic Games | [Senior Engine Programmer, Verse Framework](https://epicgames.com/careers/jobs/6268761004?gh_jid=6268761004) _$173k–$253k/yr_ | BLANK,BLANK,Multiple Locations | 14d |
+| Epic Games | [Senior Mobile Programmer](https://epicgames.com/careers/jobs/6186137004?gh_jid=6186137004) | Cary,North Carolina,United States | 14d |
 | Epic Games | [Senior Mobile Programmer](https://epicgames.com/careers/jobs/6193455004?gh_jid=6193455004) | Montreal,Quebec,Canada | 14d |
 | Epic Games | [Senior Mobile Programmer](https://epicgames.com/careers/jobs/6193433004?gh_jid=6193433004) | Porto Alegre,Rio Grande do Sul,Brazil | 14d |
-| Epic Games | [Senior Mobile Programmer](https://epicgames.com/careers/jobs/6186137004?gh_jid=6186137004) | Cary,North Carolina,United States | 14d |
-| Epic Games | [Senior Rendering Programmer](https://epicgames.com/careers/jobs/6208110004?gh_jid=6208110004) _$198k–$290k/yr_ | Vancouver,British Columbia,Canada | 14d |
+| Epic Games | [Senior Mobile Programmer](https://epicgames.com/careers/jobs/6186139004?gh_jid=6186139004) _$190k–$279k/yr_ | BLANK,BLANK,Multiple Locations | 14d |
 | Epic Games | [Senior Rendering Programmer](https://epicgames.com/careers/jobs/6208072004?gh_jid=6208072004) | Cary,North Carolina,United States | 14d |
+| Epic Games | [Senior Rendering Programmer](https://epicgames.com/careers/jobs/6208110004?gh_jid=6208110004) _$198k–$290k/yr_ | Vancouver,British Columbia,Canada | 14d |
 | Epic Games | [Senior Rendering Programmer](https://epicgames.com/careers/jobs/6208074004?gh_jid=6208074004) _$209k–$307k/yr_ | BLANK,BLANK,Multiple Locations | 14d |
-| Epic Games | [Senior Tools Programmer, UI & AI Workflows](https://epicgames.com/careers/jobs/6226623004?gh_jid=6226623004) _$173k–$253k/yr_ | BLANK,BLANK,Multiple Locations | 14d |
-| Epic Games | [Senior Tools Programmer, UI & AI Workflows](https://epicgames.com/careers/jobs/6229255004?gh_jid=6229255004) | Montreal,Quebec,Canada | 14d |
 | Epic Games | [Senior Tools Programmer, UI & AI Workflows](https://epicgames.com/careers/jobs/6229262004?gh_jid=6229262004) _$183k–$268k/yr_ | Vancouver,British Columbia,Canada | 14d |
+| Epic Games | [Senior Tools Programmer, UI & AI Workflows](https://epicgames.com/careers/jobs/6229255004?gh_jid=6229255004) | Montreal,Quebec,Canada | 14d |
+| Epic Games | [Senior Tools Programmer, UI & AI Workflows](https://epicgames.com/careers/jobs/6226623004?gh_jid=6226623004) _$173k–$253k/yr_ | BLANK,BLANK,Multiple Locations | 14d |
 | Epic Games | [Senior Tools Programmer, UI & AI Workflows](https://epicgames.com/careers/jobs/6226621004?gh_jid=6226621004) | Cary,North Carolina,United States | 14d |
 | Epic Games | [Senior UI Programmer](https://epicgames.com/careers/jobs/5658563004?gh_jid=5658563004) | Porto Alegre,Rio Grande do Sul,Brazil | 14d |
 | Epic Games | [Software Engineer - ML Infrastructure](https://epicgames.com/careers/jobs/6293411004?gh_jid=6293411004) | London,England,United Kingdom | 14d |
 | Epic Games | [UI Programmer](https://epicgames.com/careers/jobs/5838212004?gh_jid=5838212004) | Porto Alegre,Rio Grande do Sul,Brazil | 14d |
-| Monzo | [Android Engineer](https://job-boards.greenhouse.io/monzo/jobs/7343996) | Barcelona | 14d |
-| Monzo | 🛂 [Backend Engineer III](https://job-boards.greenhouse.io/monzo/jobs/6635595) _£85k–£110k/yr_ | Cardiff, London or Remote (UK) | 14d |
-| Monzo | [Senior Android Engineer](https://job-boards.greenhouse.io/monzo/jobs/6674282) | Barcelona | 14d |
-| Monzo | 🛂 [Senior Backend Engineer](https://job-boards.greenhouse.io/monzo/jobs/8392368) _£105k–£135k/yr_ | Cardiff, London or Remote (UK) | 14d |
-| Monzo | [Senior Software Engineer](https://job-boards.greenhouse.io/monzo/jobs/8392754) | Barcelona | 14d |
-| Monzo | 🛂 [Senior Staff Backend Engineer](https://job-boards.greenhouse.io/monzo/jobs/6036797) _£155k–£200k/yr_ | Cardiff, London or Remote (UK) | 14d |
-| Monzo | [Software Engineer III](https://job-boards.greenhouse.io/monzo/jobs/6758449) | Barcelona | 14d |
-| Monzo | [Staff Backend Engineer](https://job-boards.greenhouse.io/monzo/jobs/6656228) | Barcelona | 14d |
-| Monzo | 🛂 [Staff Backend Engineer](https://job-boards.greenhouse.io/monzo/jobs/8392560) _£130k–£170k/yr_ | London | 14d |
 | Palantir | [Software Engineer - Connectivity Platform and Product](https://jobs.lever.co/palantir/3fad64c5-8560-483b-a73e-c34dec2fda7b) | New York, NY | 14d |
 | Palantir | [Forward Deployed Software Engineer - Commercial](https://jobs.lever.co/palantir/a20e5085-3a36-497e-bf09-11de7f3cb87e) | Warsaw, Poland | 15d |
 | Palantir | [Full Stack Software Engineer - Sovereign AI Platform](https://jobs.lever.co/palantir/ed33f634-71ca-47d4-89c0-9bb1eaea1878) | London, United Kingdom | 16d |
@@ -3900,22 +3930,22 @@ Total roles: 3641
 | Ramp | [Software Engineer, Tech Lead, Travel](https://jobs.ashbyhq.com/ramp/3c43dea1-3cd7-45ab-96f1-4054cfa875ff) | New York, NY (HQ) | 3mo |
 | Ramp | [Software Engineer, Frontend, Growth](https://jobs.ashbyhq.com/ramp/7cd46077-05fe-4cd7-816f-5528638342f1) | New York, NY (HQ) | 3mo |
 | Ramp | [Software Engineer, Forward Deployed, AI Solutions](https://jobs.ashbyhq.com/ramp/b614563f-3ce6-4dca-b5ba-0e5a6c8bda27) | New York, NY (HQ) | 5mo |
+| GoCardless | [Senior Site Reliability Engineer (Database Focus)](https://job-boards.greenhouse.io/gocardless/jobs/8385166) _€6k–€9k/mo_ | Riga, Latvia | 20d |
 | GoCardless | [Senior Site Reliability Engineer (Database Focus)](https://job-boards.greenhouse.io/gocardless/jobs/8385160) _€76k–€114k/yr_ | Lisbon, Portugal | 20d |
 | GoCardless | [Senior Site Reliability Engineer (Database Focus)](https://job-boards.greenhouse.io/gocardless/jobs/7996584) _£62k–£108k/yr_ | London, UK | 20d |
-| GoCardless | [Senior Site Reliability Engineer (Database Focus)](https://job-boards.greenhouse.io/gocardless/jobs/8385166) _€6k–€9k/mo_ | Riga, Latvia | 20d |
-| Instacart | [Senior AI Applications Engineer, Finance](https://instacart.careers/job/?gh_jid=8474576) _$180k–$190k/yr_ | United States - Remote | 21d |
 | Instacart | [Senior AI Applications Engineer, Finance](https://instacart.careers/job/?gh_jid=8474578) _$144k–$152k/yr_ | Canada - Remote (ON, AB, BC, or NS Only) | 21d |
+| Instacart | [Senior AI Applications Engineer, Finance](https://instacart.careers/job/?gh_jid=8474576) _$180k–$190k/yr_ | United States - Remote | 21d |
 | Instacart | [Sr. MarTech Platform Strategist, Integrated Programs](https://instacart.careers/job/?gh_jid=8448620) _$185k–$195k/yr_ | United States - Remote | 27d |
 | Instacart | [Sr. MarTech Platform Strategist, Integrated Programs](https://instacart.careers/job/?gh_jid=8448622) _$142k–$150k/yr_ | Canada - Remote (ON, AB, BC, or NS Only) | 27d |
 | Instacart | [Senior Software Engineer II - Ads Data Solutions Engineering](https://instacart.careers/job/?gh_jid=8444141) _$196k–$207k/yr_ | Canada - Remote (ON, AB, BC, or NS Only) | 28d |
-| Instacart | [Senior Software Engineer II, Marketing Enablement & Technology](https://instacart.careers/job/?gh_jid=8141535) _$196k–$207k/yr_ | Canada - Remote (ON, AB, BC, or NS Only) | 29d |
 | Instacart | [Senior Software Engineer II, Marketing Enablement & Technology](https://instacart.careers/job/?gh_jid=8141533) _$230k–$242k/yr_ | United States - Remote | 29d |
+| Instacart | [Senior Software Engineer II, Marketing Enablement & Technology](https://instacart.careers/job/?gh_jid=8141535) _$196k–$207k/yr_ | Canada - Remote (ON, AB, BC, or NS Only) | 29d |
 | Instacart | [Senior Staff Software Engineer, AI Productivity](https://instacart.careers/job/?gh_jid=8415777) _$304k–$321k/yr_ | United States - Remote | 1mo |
 | Instacart | [Staff Software Engineer, Developer Experience](https://instacart.careers/job/?gh_jid=8415557) _$229k–$242k/yr_ | Canada - Remote (ON, AB, BC, or NS Only) | 1mo |
-| Instacart | [Staff Software Engineer, Ads Data Platform](https://instacart.careers/job/?gh_jid=8372846) _$265k–$280k/yr_ | United States - Remote | 1mo |
 | Instacart | [Staff Software Engineer, Ads Data Platform](https://instacart.careers/job/?gh_jid=8372848) _$229k–$242k/yr_ | Canada - Remote (ON, AB, BC, or NS Only) | 1mo |
-| Instacart | [Senior Software Engineer, Enterprise AI](https://instacart.careers/job/?gh_jid=8240350) _$199k–$210k/yr_ | United States - Remote | 2mo |
+| Instacart | [Staff Software Engineer, Ads Data Platform](https://instacart.careers/job/?gh_jid=8372846) _$265k–$280k/yr_ | United States - Remote | 1mo |
 | Instacart | [Senior Software Engineer, Enterprise AI](https://instacart.careers/job/?gh_jid=8240352) _$168k–$178k/yr_ | Canada - Remote (ON, AB, BC, or NS Only) | 2mo |
+| Instacart | [Senior Software Engineer, Enterprise AI](https://instacart.careers/job/?gh_jid=8240350) _$199k–$210k/yr_ | United States - Remote | 2mo |
 | Instacart | [Staff Software Engineer, Data Governance & Foundations](https://instacart.careers/job/?gh_jid=7778693) _$265k–$280k/yr_ | United States - Remote | 4mo |
 | Plaid | [Senior Site Reliability Engineer](https://jobs.ashbyhq.com/plaid/1a0a728b-b482-4932-8d1f-9a8cf6f4b0a9) | San Francisco HQ | 21d |
 | Plaid | [Staff Software Engineer - KYA & Agent Intelligence](https://jobs.ashbyhq.com/plaid/9d0d825c-08be-4460-82f1-ef464029d588) | New York City Office | 23d |
@@ -3937,15 +3967,15 @@ Total roles: 3641
 | Jane Street | [Infrastructure Automation Specialist](https://www.janestreet.com/join-jane-street/apply/4760538002?gh_jid=4760538002) | Hong Kong, Hong Kong | 23d |
 | Jane Street | [Software Engineer](https://www.janestreet.com/join-jane-street/apply/4756741002?gh_jid=4756741002) | Hong Kong, Hong Kong | 23d |
 | Jane Street | [Software Engineer](https://www.janestreet.com/join-jane-street/apply/8632392002?gh_jid=8632392002) | Singapore | 23d |
-| Jane Street | [Software Engineer](https://www.janestreet.com/join-jane-street/apply/4274814002?gh_jid=4274814002) | London, England, United Kingdom | 23d |
-| Jane Street | [Software Engineer](https://www.janestreet.com/join-jane-street/apply/8589868002?gh_jid=8589868002) | London, England, United Kingdom | 23d |
-| Jane Street | [Software Engineer](https://www.janestreet.com/join-jane-street/apply/8617298002?gh_jid=8617298002) | Hong Kong, Hong Kong | 23d |
 | Jane Street | [Software Engineer](https://www.janestreet.com/join-jane-street/apply/5791948002?gh_jid=5791948002) | Singapore | 23d |
-| Jane Street | [Software Engineer](https://www.janestreet.com/join-jane-street/apply/8647260002?gh_jid=8647260002) | London, England, United Kingdom | 23d |
-| Jane Street | [Software Engineer](https://www.janestreet.com/join-jane-street/apply/8637960002?gh_jid=8637960002) | Hong Kong, Hong Kong | 23d |
-| Jane Street | [Software Engineer](https://www.janestreet.com/join-jane-street/apply/8646746002?gh_jid=8646746002) | Singapore | 23d |
+| Jane Street | [Software Engineer](https://www.janestreet.com/join-jane-street/apply/4274814002?gh_jid=4274814002) | London, England, United Kingdom | 23d |
 | Jane Street | [Software Engineer](https://www.janestreet.com/join-jane-street/apply/8599644002?gh_jid=8599644002) | New York, New York, United States | 23d |
+| Jane Street | [Software Engineer](https://www.janestreet.com/join-jane-street/apply/8617298002?gh_jid=8617298002) | Hong Kong, Hong Kong | 23d |
+| Jane Street | [Software Engineer](https://www.janestreet.com/join-jane-street/apply/8646746002?gh_jid=8646746002) | Singapore | 23d |
 | Jane Street | [Software Engineer](https://www.janestreet.com/join-jane-street/apply/4274288002?gh_jid=4274288002) | New York, New York, United States | 23d |
+| Jane Street | [Software Engineer](https://www.janestreet.com/join-jane-street/apply/8589868002?gh_jid=8589868002) | London, England, United Kingdom | 23d |
+| Jane Street | [Software Engineer](https://www.janestreet.com/join-jane-street/apply/8637960002?gh_jid=8637960002) | Hong Kong, Hong Kong | 23d |
+| Jane Street | [Software Engineer](https://www.janestreet.com/join-jane-street/apply/8647260002?gh_jid=8647260002) | London, England, United Kingdom | 23d |
 | Jane Street | [Software Engineer](https://www.janestreet.com/join-jane-street/apply/8594541002?gh_jid=8594541002) | New York, New York, United States | 23d |
 | Jane Street | [Software Engineer / Writer](https://www.janestreet.com/join-jane-street/apply/7604415002?gh_jid=7604415002) | New York, New York, United States | 23d |
 | Lovable | [Staff/Principal Software Engineer, Coding Agents](https://jobs.ashbyhq.com/lovable/e4ae710a-db50-4165-a7c8-a6a6cff020c5) | London | 23d |
@@ -4070,51 +4100,58 @@ Total roles: 3641
 
 ## Hackathons
 
-Total hackathons: 168
+Total hackathons: 176
 
 | Organizer | Hackathon | Location | Closes |
 |---|---|---|---|
 | HackerEarth | [Developer Specialist (Front-End)](https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-front-end-developer-specialist/) | Online | last day |
 | HackerEarth | [Full Stack Developer Specialist – Applied AI and Engineering](https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-full-stack-developer-specialist-2/) | Online | last day |
-| VNIT Ventures Vault Foundation (V3F) | [Wellness Vault – National Health-Tech Hackathon | ₹1.5 Lakh Prize Pool + 18-Month Incubation Opportunity](https://unstop.com/hackathons/wellness-vault-national-health-tech-hackathon-rs15-lakh-prize-pool-18-month-incubation-opportunity-vnit-ventu-1889657) | Offline | last day |
-| Zyrelyx | [Zyrelyx Global AI Hackathon](https://zyrelyx-global-ai-hackathon.devpost.com/) | Online | about 13 hours left |
-| elite coders | [Global Open source competition (Elite Coders Winter of Code)](https://ecwoc.devpost.com/) | Online | about 20 hours left |
-| Hackspire AI | [Dev Winter of Creativity](https://devwoc.devpost.com/) | Online | about 21 hours left |
-| Cal Poly San Luis Obispo | [CSAI RESEARCH | WINTER 26](https://csai-research-winter-26.devpost.com/) | Online | about 23 hours left |
-| COLORSTACKatFIU | [305 CodeFest Edition December 2026 — 305Hackathons.vercel.app](https://305codefestdec2026.devpost.com/) | Online | 1 day left |
-| Binnovative | [InnovArt 2027: Art and Technology Hack Day](https://innovart2027.devpost.com/) | Online | 3 days left |
+| Zyrelyx | [Zyrelyx Global AI Hackathon](https://zyrelyx-global-ai-hackathon.devpost.com/) | Online | about 4 hours left |
+| Hackspire AI | [Dev Winter of Creativity](https://devwoc.devpost.com/) | Online | about 12 hours left |
+| elite coders | [Global Open source competition (Elite Coders Winter of Code)](https://ecwoc.devpost.com/) | Online | about 13 hours left |
+| Cal Poly San Luis Obispo | [CSAI RESEARCH | WINTER 26](https://csai-research-winter-26.devpost.com/) | Online | about 18 hours left |
+| HoustonHacks2026 | [evensonarisnord](https://evensonarisnord.devpost.com/) | Online | about 18 hours left |
+| COLORSTACKatFIU | [305 CodeFest Edition December 2026 — 305Hackathons.vercel.app](https://305codefestdec2026.devpost.com/) | Online | about 19 hours left |
+| KPR Institute of Engineering and Technology Coimbatore | [Turbo Horizon 1.0](https://unstop.com/hackathons/turbo-horizon-10-kpr-institute-of-engineering-and-technology-coimbatore-1862324) | Offline | 1 days left |
+| VNIT Ventures Vault Foundation (V3F) | [Wellness Vault – National Health-Tech Hackathon | ₹1.5 Lakh Prize Pool + 18-Month Incubation Opportunity](https://unstop.com/hackathons/wellness-vault-national-health-tech-hackathon-rs15-lakh-prize-pool-18-month-incubation-opportunity-vnit-ventu-1889657) | Offline | 1 days left |
+| Binnovative | [InnovArt 2027: Art and Technology Hack Day](https://innovart2027.devpost.com/) | Online | 2 days left |
+| beyond Tomorrow Summit | [BeyondTomorrow Summit](https://beyondtomorrow-summit.devpost.com/) | Online | 3 days left |
 | Dr D Y Patil Technical Campus | [Punehacks](https://unstop.com/hackathons/punehacks-dr-d-y-patil-technical-campus-1897608) | Hybrid | 3 days left |
 | HackTheCure | [HackTheCure](https://hackthecure.devpost.com/) | Online | 3 days left |
+| not yet | [UEC BuildFest](https://uec-buildfest.devpost.com/) | Online | 3 days left |
 | Product Space | [Build with AI Hackahton](https://unstop.com/hackathons/build-with-ai-hackahton-product-space-1901533) | Online | 3 days left |
 | Product Space | [Prompt to Prototype Hackathon](https://unstop.com/hackathons/prompt-to-prototype-hackathon-product-space-1901539) | Online | 3 days left |
-| VIT Bhopal University (VIT), Bhopal | [UNBound 1.0: 24-Hour Hackathon](https://unstop.com/hackathons/unbound-10-24-hour-hackathon-vit-bhopal-university-vit-bhopal-1882095) | Offline | 3 days left |
-| beyond Tomorrow Summit | [BeyondTomorrow Summit](https://beyondtomorrow-summit.devpost.com/) | Online | 4 days left |
 | GlobalInnovationLeague | [VentureForge: Winter Break Startup Challenge](https://ventureforge.devpost.com/) | Online | 4 days left |
 | Hyperlattice | [CrackleHacks](https://cracklehacks.devpost.com/) | Online | 4 days left |
-| not yet | [UEC BuildFest](https://uec-buildfest.devpost.com/) | Online | 4 days left |
+| IITI Drishti CPS Foundation (IIT Indore) | [Bharat Edge Builders 2027](https://unstop.com/hackathons/bharat-edge-builders-2027-iiti-drishti-cps-foundation-iit-indore-1903973) | Online | 4 days left |
 | Devpost | [AQX Sports Analytics Data Bowl 5.0](https://aqxanalyticsfive.devpost.com/) | Online | 5 days left |
+| Dnyanvilas College of Engineering, Pune | [HACKATHON- BEYOND AI VERSE](https://unstop.com/hackathons/hackathon-beyond-ai-verse-dnyanvilas-college-of-engineering-pune-1906840) | Offline | 5 days left |
+| Vikram University, Ujjain | [Incursion of Coders — 8-Hour Build Hackathon](https://unstop.com/hackathons/incursion-of-coders-8-hour-build-hackathon-vikram-university-ujjain-1905740) | Offline | 5 days left |
+| Career Point (CP) University, Kota | [Project Expo](https://unstop.com/hackathons/project-expo-technovation-2027-career-point-cp-university-kota-1906593) | Offline | 6 days left |
+| Career Point (CP) University, Kota | [Robotic Innovation Challenge](https://unstop.com/hackathons/robotic-innovation-challenge-technovation-2027-career-point-cp-university-kota-1906626) | Offline | 6 days left |
 | CodeTheCure | [CodeTheCure Winter Hackathon: Advancing the Future of Oncology](https://codethecure-winter-hackathon.devpost.com/) | Online | 6 days left |
-| LGTM | [Hack The New Year 2027](https://unstop.com/hackathons/hack-the-new-year-2027-lgtm-1887611) | Online | 6 days left |
 | Rajalakshmi Engineering College (REC), Chennai | [CHEM-HACK ’27](https://unstop.com/hackathons/chem-hack-27-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1888478) | Offline | 6 days left |
 | Vellore Institute of Technology (VIT), Chennai | [MechNova: New Year Edition](https://unstop.com/hackathons/mechnova-new-year-edition-vellore-institute-of-technology-vit-chennai-1894842) | Hybrid | 6 days left |
 | Anil Neerukonda Institute of Technology and Sciences | [Sudo Code](https://unstop.com/hackathons/sudo-code-inventum-anil-neerukonda-institute-of-technology-and-sciences-1901174) | Online | 7 days left |
 | Career Point (CP) University, Kota | [TECHNOVATION 2027 - Bug Hunt & Code Auditor](https://unstop.com/hackathons/technovation-2027-bug-hunt-code-auditor-career-point-cp-university-kota-1903120) | Offline | 7 days left |
+| OrangeCat Technologies | [OrangeCat Hiring Hackathon 2027 – Build Sovereign AI for India](https://unstop.com/hackathons/orangecat-hiring-hackathon-2027-build-sovereign-ai-for-india-orangecat-technologies-1906228) | Online | 7 days left |
 | Andropedia Community - SRMIST.RMP | [AndroForge '27](https://unstop.com/hackathons/androforge-27-andropedia-community-srmistrmp-1882664) | Online | 8 days left |
 | Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai | [CineSynth (🎬 AI Wizarding Film Challenge)](https://unstop.com/hackathons/cinesynth-ai-wizarding-film-challenge-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-a-1888850) | Offline | 9 days left |
 | Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai | [CTF – Capture The Flag](https://unstop.com/hackathons/ctf-capture-the-flag-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-and-technology-nav-1888814) | Online | 9 days left |
-| E-Cell, IIT Bombay | [FirstCheq's Build with AI challenge || Entrepreneurship Cel,](https://unstop.com/hackathons/firstcheqs-build-with-ai-challenge-entrepreneurship-cel-e-cell-iit-bombay-1892683) | Hybrid | 9 days left |
-| Ceptra Labs | [Flat Hack 605](https://unstop.com/hackathons/flat-hack-605-ceptra-labs-1892403) | Offline | 10 days left |
+| E-Cell, IIT Bombay | [FirstCheq's Build with AI challenge || Entrepreneurship Cell](https://unstop.com/hackathons/firstcheqs-build-with-ai-challenge-entrepreneurship-cel-e-cell-iit-bombay-1892683) | Hybrid | 9 days left |
+| Anil Neerukonda Institute of Technology and Sciences | [CodeQuest](https://unstop.com/hackathons/codequest-anil-neerukonda-institute-of-technology-and-sciences-1892385) | Online | 10 days left |
+| BuilderUnionLabs | [Vibe Coding Hackathon 2027](https://unstop.com/hackathons/vibe-coding-hackathon-2027-builderunionlabs-1907549) | Online | 10 days left |
 | Pepper Build | [SPICE 01](https://unstop.com/hackathons/spice-01-spice-01-pepper-build-1856934) | Online | 10 days left |
-| Anil Neerukonda Institute of Technology and Sciences | [CodeQuest](https://unstop.com/hackathons/codequest-anil-neerukonda-institute-of-technology-and-sciences-1892385) | Online | 11 days left |
 | Career Point (CP) University, Kota | [Grand Hackathon – Technovation 2027](https://unstop.com/hackathons/grand-hackathon-technovation-2027-technovation-2027-career-point-cp-university-kota-1902873) | Online | 11 days left |
+| Cognizant | [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/) | Online | 11 days left |
 | IIT Dharwad | [DevHack 8.0](https://unstop.com/hackathons/devhack-80-parsec-70-iit-dharwad-1881869) | Hybrid | 11 days left |
 | Open Health AI Collective | [AI in Finance: Investing & Financial Decisions](https://ai-in-finance-investing.devpost.com/) | Online | 11 days left |
 | Skill Learners | [Ideathon](https://unstop.com/hackathons/ideathon-skill-learners-1896177) | Online | 11 days left |
-| Cognizant | [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/) | Online | 12 days left |
+| Army Institute of Technology (AIT), Pune | [Zenith](https://unstop.com/hackathons/zenith-army-institute-of-technology-ait-pune-1905076) | Hybrid | 12 days left |
+| AutoPilotMeeting.in | [SynapseForge 2026: Autonomous AI & Code Sprint](https://unstop.com/hackathons/synapseforge-2026-autonomous-ai-code-sprint-youth-in-ai-1801661) | Online | 12 days left |
+| Cloud9 | [Cloud9 x JetBrains: Sky's The Limit Hackathon 2026](https://cloud9.devpost.com/) | Online | 12 days left |
 | IIT Dharwad | [Starquest](https://unstop.com/hackathons/starquest-parsec-70-iit-dharwad-1877977) | Hybrid | 12 days left |
-| AutoPilotMeeting.in | [SynapseForge 2026: Autonomous AI & Code Sprint](https://unstop.com/hackathons/synapseforge-2026-autonomous-ai-code-sprint-youth-in-ai-1801661) | Online | 13 days left |
-| Cloud9 | [Cloud9 x JetBrains: Sky's The Limit Hackathon 2026](https://cloud9.devpost.com/) | Online | 13 days left |
-| NUS Fintech Society | [NUS FinTech Summit 2027](https://nus-fintech-summit-2027.devpost.com/) | Online | 13 days left |
+| NUS Fintech Society | [NUS FinTech Summit 2027](https://nus-fintech-summit-2027.devpost.com/) | Online | 12 days left |
 | Skillinf | [Skillinf Open Challenge 2027](https://unstop.com/hackathons/skillinf-open-challenge-2027-skillinf-1902420) | Online | 13 days left |
 | Zetheta Algorithms Pvt. Ltd | [Bank-a-Thon 2027 | Hackathon by Zetheta | ₹30 Lakhs Worth of Internship Stipends](https://unstop.com/hackathons/bank-a-thon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897001) | Online | 13 days left |
 | Zetheta Algorithms Pvt. Ltd | [Fin-IdeaThon 2027 | Hackathon by Zetheta | ₹30 Lakhs Worth of Internship Stipends](https://unstop.com/hackathons/fin-ideathon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897033) | Online | 13 days left |
@@ -4122,130 +4159,131 @@ Total hackathons: 168
 | Zetheta Algorithms Pvt. Ltd | [Invest-Thon 2027 | Hackathon by Zetheta | ₹30,00,000 Worth of Internship Stipends](https://unstop.com/hackathons/invest-thon-2027-by-zetheta-rs500000-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1896967) | Online | 13 days left |
 | Zetheta Algorithms Pvt. Ltd | [Marketing Strategy IdeaThon 2027 | Hackathon by Zetheta | ₹30 Lakhs Worth of Internship Stipends](https://unstop.com/hackathons/marketing-strategy-ideathon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorith-1897053) | Online | 13 days left |
 | Blinkpals | [Blinkpals AI Hackathon](https://unstop.com/hackathons/blinkpals-ai-hackathon-blinkpals-1886554) | Online | 14 days left |
+| Hyderabad Institute of Technology and Management (HITM), Hyderabad | [Hack Your Path 8.0](https://unstop.com/hackathons/hack-your-path-80-hyderabad-institute-of-technology-and-management-hitm-hyderabad-1899191) | Offline | 14 days left |
 | Sharadchandra Pawar Colloge of Engineering Dumbareadi | [ARONEX 1.0 – 24 Hours National Level Hackathon](https://unstop.com/hackathons/aronex-10-24-hours-national-level-hackathon-sharadchandra-pawar-colloge-of-engineering-dumbareadi-1876231) | Offline | 14 days left |
+| Student Organization | [Syntax Summit](https://syntax-summit.devpost.com/) | Online | 14 days left |
 | Westwood AI Club | [12 days of AI](https://12-days-of-ai.devpost.com/) | Online | 14 days left |
-| Hyderabad Institute of Technology and Management (HITM), Hyderabad | [Hack Your Path 8.0](https://unstop.com/hackathons/hack-your-path-80-hyderabad-institute-of-technology-and-management-hitm-hyderabad-1899191) | Offline | 15 days left |
+| Devfolio | [Techacks 5.0](https://techacks05.devfolio.co) | Rajpura, India | 15 days left |
 | nill | [Code for Humanity](https://code-for-humanity.devpost.com/) | Online | 15 days left |
 | OWASP Student Chapter PCCoE | [QUESTCON CTF 27](https://unstop.com/hackathons/questcon-ctf-27-owasp-student-chapter-pccoe-1879484) | Offline | 15 days left |
-| Student Organization | [Syntax Summit](https://syntax-summit.devpost.com/) | Online | 15 days left |
-| Devfolio | [Techacks 5.0](https://techacks05.devfolio.co) | Rajpura, India | 16 days left |
+| Devfolio | [GOA BUILDATHON 27](https://goa-buildathon.devfolio.co) | India | 16 days left |
+| Devfolio | [PeakHacks 2027](https://peakhacks-2027.devfolio.co) | Hamirpur, India | 16 days left |
 | Hackers Cult | [The Flutter Protocol](https://unstop.com/hackathons/the-flutter-protocol-hackers-cult-1883760) | Offline | 16 days left |
 | Jadavpur University (JU), Kolkata | [BYTEBLITZ – INSTRONOVA 2K27](https://unstop.com/hackathons/byteblitz-instronova-2k27-instronova-2k27-jadavpur-university-kolkata-1881640) | Offline | 16 days left |
-| Devfolio | [GOA BUILDATHON 27](https://goa-buildathon.devfolio.co) | India | 17 days left |
-| Devfolio | [PeakHacks 2027](https://peakhacks-2027.devfolio.co) | Hamirpur, India | 17 days left |
 | HackerEarth | [ContextCon: Remember Everything](https://www.hackerearth.com/challenges/hackathon/contextcon-remember-everything/) | Online | 17 days left |
 | RANKUP | [CodeStorm X – AI Cybersecurity Open Innovation Hackathon](https://unstop.com/hackathons/codestorm-x-ai-cybersecurity-open-innovation-hackathon-rankup-1889876) | Online | 17 days left |
+| Syntax Hacks Team | [Syntax Hacks 2026](https://syntax-hacks-2026.devpost.com/) | Online | 17 days left |
+| Cosmo Hacks | [Cosmo Hacks 2026](https://cosmohacks.devpost.com/) | Online | 18 days left |
 | Google Developer Groups - SUI | [DEVWARS](https://unstop.com/hackathons/devwars-google-developer-groups-sui-1899284) | Offline | 18 days left |
-| Syntax Hacks Team | [Syntax Hacks 2026](https://syntax-hacks-2026.devpost.com/) | Online | 18 days left |
 | Acharya Shrimannarayan Polytechnic, Pipri meghe ,Wardha | [Maharashtra Student Innovation Hackathon 2027](https://unstop.com/hackathons/maharashtra-student-innovation-hackathon-2027-acharya-shrimannarayan-polytechnic-pipri-meghe-wardha-1862838) | Offline | 19 days left |
-| Cosmo Hacks | [Cosmo Hacks 2026](https://cosmohacks.devpost.com/) | Online | 19 days left |
 | Delhi Technological University (DTU), New Delhi | [Execute Hackathon](https://unstop.com/hackathons/execute-hackathon-dtu-new-delhi-1896163) | Offline | 19 days left |
-| Devfolio | [Winter of Code 6.0](https://woc6.devfolio.co) | Various | 19 days left |
+| GLA University, Greater Noida ,Uttar Pradesh | [Synapverse Hackathon – 2nd Global AI Summit 2027](https://unstop.com/hackathons/synapverse-hackathon-2nd-global-ai-summit-2027-gla-university-greater-noida-uttar-pradesh-1891373) | Offline | 19 days left |
+| Indian Institute of Management (IIM), Sambalpur | [HACK-A-THON 7.0](https://unstop.com/hackathons/hack-a-thon-70-iim-sambalpur-1888216) | Online | 19 days left |
 | ITM Skills University | [Hack4Insights 2026–27: 24-Hour Data Analytics Hackathon | ITM DataMinds Club](https://unstop.com/hackathons/hack4insights-2026-27-24-hour-data-analytics-hackathon-itm-dataminds-club-itm-skills-university-1879955) | Hybrid | 19 days left |
-| GLA University, Greater Noida ,Uttar Pradesh | [Synapverse Hackathon – 2nd Global AI Summit 2027](https://unstop.com/hackathons/synapverse-hackathon-2nd-global-ai-summit-2027-gla-university-greater-noida-uttar-pradesh-1891373) | Offline | 20 days left |
-| Indian Institute of Management (IIM), Sambalpur | [HACK-A-THON 7.0](https://unstop.com/hackathons/hack-a-thon-70-iim-sambalpur-1888216) | Online | 20 days left |
-| JustCode | [CodeDreamer Hackathon](https://unstop.com/hackathons/codedreamer-hackathon-justcode-1872189) | Online | 20 days left |
+| JustCode | [CodeDreamer Hackathon](https://unstop.com/hackathons/codedreamer-hackathon-justcode-1872189) | Online | 19 days left |
+| Pimpri Chinchwad College Of Engineering & Research (PCCOE &R), Pimpri-Chinchwad, Pune | [ANVAY : IGNITE THE IMPOSSIBLE](https://unstop.com/hackathons/anvay-ignite-the-impossible-pimpri-chinchwad-college-of-engineering-research-pccoe-r-pimpri-chinchwad-pune-1892393) | Offline | 19 days left |
+| Thiagarajar School of Management (TSM), Tamil Nadu | [Hackathon-AI for Business Reinvention](https://unstop.com/hackathons/hackathon-ai-for-business-reinvention-yukti-27-thiagarajar-school-of-management-tsm-tamil-nadu-1888883) | Offline | 19 days left |
+| Amazon | [AWS Partnerships re:Imagined - Agents and Automations Hackathon](https://awspartnerautomation.devpost.com/) | Online | 20 days left |
 | Kalinga University, Raipur | [KU Hackathon 2027 : A 24-Hour Non-Stop Innovation Challenge](https://unstop.com/hackathons/ku-hackathon-2027-a-24-hour-non-stop-innovation-challenge-kalinga-university-raipur-1878358) | Hybrid | 20 days left |
 | ONEWHO | [Ignition: online project competition, January 2027](https://unstop.com/hackathons/ignition-online-project-competition-january-2027-onewho-1899726) | Online | 20 days left |
-| Amazon | [AWS Partnerships re:Imagined - Agents and Automations Hackathon](https://awspartnerautomation.devpost.com/) | Online | 21 days left |
-| SRM Easwari Engineering College (SRMEEC), Ramapuram | [Easwari AAKAM Hackfest '27](https://unstop.com/hackathons/easwari-aakam-hackfest-27-srm-easwari-engineering-college-srmeec-ramapuram-1890458) | Hybrid | 21 days left |
+| SRM Easwari Engineering College (SRMEEC), Ramapuram | [Easwari AAKAM Hackfest '27](https://unstop.com/hackathons/easwari-aakam-hackfest-27-srm-easwari-engineering-college-srmeec-ramapuram-1890458) | Hybrid | 20 days left |
 | AI SKILLS LAB KIET | [HackTheFashion Global'26](https://hackthefashion-global-26.devpost.com/) | Online | 22 days left |
-| JustCode | [HackForTomorrow Hackathon](https://unstop.com/hackathons/hackfortomorrow-hackathon-justcode-1869009) | Online | 23 days left |
+| JustCode | [HackForTomorrow Hackathon](https://unstop.com/hackathons/hackfortomorrow-hackathon-justcode-1869009) | Online | 22 days left |
+| Thadomal Sahani Engineering college | [HackSync 2027 -24 hour hackathon](https://unstop.com/hackathons/hacksync-2027-24-hour-hackathon-thadomal-sahani-engineering-college-1899209) | Hybrid | 22 days left |
+| Devfolio | [HACK 6.0](https://hack-1736.devfolio.co) | Hamirpur, India | 23 days left |
 | KIET deemed to Univeristy | [DataVerse 2.0](https://unstop.com/hackathons/dataverse-20-kiet-deemed-to-univeristy-1875905) | Hybrid | 23 days left |
-| Thadomal Sahani Engineering college | [HackSync 2027 -24 hour hackathon](https://unstop.com/hackathons/hacksync-2027-24-hour-hackathon-thadomal-sahani-engineering-college-1899209) | Hybrid | 23 days left |
 | Devfolio | [DevNexus Vidisha](https://devnexus-3.devfolio.co) | Vidisha, India | 24 days left |
-| Devfolio | [HACK 6.0](https://hack-1736.devfolio.co) | Hamirpur, India | 24 days left |
 | Devfolio | [Hack Nexus 2027](https://hack-nexus.devfolio.co) | Various | 24 days left |
-| MatruCare AI | [CUREX 2k27: 36-Hour National-Level Online Hackathon 2027](https://unstop.com/hackathons/matrucare-ai-36-hour-national-level-online-hackathon-2027-matrucare-ai-1886805) | Online | 24 days left |
-| DataNovathon | [Beyond Tomorrow Summit Chapter 2](https://unstop.com/hackathons/beyond-tomorrow-summit-chapter-2-datanovathon-1874525) | Online | 25 days left |
-| Devpost | [Learn AR with SPECS](https://learn-specs.devpost.com/) | Online | 26 days left |
+| Devpost | [Learn AR with SPECS](https://learn-specs.devpost.com/) | Online | 25 days left |
+| The Astro Club | [OBSCURA_27](https://unstop.com/hackathons/obscura-27-the-astro-club-1894840) | Offline | 25 days left |
 | Knownshare | [Build for Viksit Bharat](https://unstop.com/hackathons/build-for-viksit-bharat-knownshare-1899652) | Online | 26 days left |
 | Netaji Subhas University of Technology (NSUT), Delhi | [Capture The Flag](https://unstop.com/hackathons/capture-the-flag-spacecon-2027-netaji-subhas-university-of-technology-nsut-delhi-1892665) | Offline | 26 days left |
 | Twilio | [Twilio Voice AI Hackathon](https://twilio.devpost.com/) | Online | 26 days left |
 | VidOpt LLC | [unihacks](https://unihacks-youth.devpost.com/) | Online | 26 days left |
-| Devfolio | [Health Hackathon 3.0](https://health-hackathon.devfolio.co) | Kothri Kalan, India | 29 days left |
+| Devfolio | [Health Hackathon 3.0](https://health-hackathon.devfolio.co) | Kothri Kalan, India | 28 days left |
+| Devfolio | [HackCelerate'27](https://hackcelerate27.devfolio.co) | Chennai, India | 29 days left |
+| Devfolio | [HackJNU5.0](https://hackjnu5.devfolio.co) | New Delhi, India | 29 days left |
+| Devfolio | [Innerve 11.0](https://innerve-11.devfolio.co) | Pune, India | 29 days left |
 | Inderprastha Engineering College, Ghaziabad | [HACKWARTS: THE 24-HOUR HACKATHON](https://unstop.com/hackathons/hackwarts-the-24-hour-hackathon-inderprastha-engineering-college-ghaziabad-1882531) | Offline | 29 days left |
 | Indian Institute of Technology (IIT), Dharwad | [BitHunt 5.0](https://unstop.com/hackathons/bithunt-50-indian-institute-of-technology-iit-dharwad-1888781) | Online | 29 days left |
 | Indian Institute of Technology (IIT), Dharwad | [Build a Bot 4.0](https://unstop.com/hackathons/build-a-bot-40-parsec-70-indian-institute-of-technology-iit-dharwad-1877443) | Hybrid | 29 days left |
+| JustCode | [CodeOrCope Hackathon](https://unstop.com/hackathons/codeorcope-hackathon-justcode-1887116) | Online | 29 days left |
 | Paavai Engineering College (PEC), Namakkal | [VibeX 2.0 – Vibe Coding Hackathon| Google Developers Group On Campus](https://unstop.com/hackathons/vibex-20-gdg-on-campus-paavai-engineering-college-paavai-engineering-college-pec-namakkal-1887398) | Offline | 29 days left |
 | BranchOut! | [HackOut! 2027](https://hackout-branchout.devpost.com/) | Online | about 1 month left |
-| Devfolio | [HackCelerate'27](https://hackcelerate27.devfolio.co) | Chennai, India | 30 days left |
-| Devfolio | [HackJNU5.0](https://hackjnu5.devfolio.co) | New Delhi, India | 30 days left |
-| Devfolio | [Innerve 11.0](https://innerve-11.devfolio.co) | Pune, India | 30 days left |
+| Devfolio | [Astrathon](https://astrathon.devfolio.co) | Hamirpur, India | 30 days left |
+| Devfolio | [Makeathon 9.0](https://makeathon-9.devfolio.co) | Patiala, India | 30 days left |
 | IIT Dharwad | [Aurora 3.0](https://unstop.com/hackathons/aurora-30-parsec-70-iit-dharwad-1877963) | Hybrid | 30 days left |
 | IIT Dharwad | [Electroverse](https://unstop.com/hackathons/electroverse-parsec-70-iit-dharwad-1877961) | Hybrid | 30 days left |
 | IIT Dharwad | [Singularity 2.0](https://unstop.com/hackathons/singularity-20-parsec-70-iit-dharwad-1877801) | Hybrid | 30 days left |
 | Innovation Hacks | [AGENTRA 2K26](https://agentra-2k26.devpost.com/) | Online | about 1 month left |
-| JustCode | [CodeOrCope Hackathon](https://unstop.com/hackathons/codeorcope-hackathon-justcode-1887116) | Online | 30 days left |
 | Mulearn MBCCET | [HACKRISE'26](https://hackrise-26.devpost.com/) | Online | about 1 month left |
+| Netaji Subhas University of Technology (NSUT), Delhi | [Parallax - Quantitative Trading Challenge](https://unstop.com/hackathons/parallax-quantitative-trading-challenge-netaji-subhas-university-of-technology-nsut-delhi-1906319) | Hybrid | 30 days left |
+| Rajalakshmi Engineering College (REC), Chennai | [0xTi 2.0](https://unstop.com/hackathons/0xti-20-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1888373) | Online | 30 days left |
+| Rajalakshmi Engineering College (REC), Chennai | [Ti Forge 2.0](https://unstop.com/hackathons/ti-forge-20-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1885153) | Offline | 30 days left |
 | XR Bootcamp | [Build with AI - PICO Space Program](https://pico-space-program.devpost.com/) | Online | about 1 month left |
-| Devfolio | [Astrathon](https://astrathon.devfolio.co) | Hamirpur, India | 31 days left |
-| Devfolio | [Makeathon 9.0](https://makeathon-9.devfolio.co) | Patiala, India | 31 days left |
+| Ceptra Labs | [Flat Hack 605](https://unstop.com/hackathons/flat-hack-605-ceptra-labs-1892403) | Offline | 31 days left |
+| Devfolio | [Flat Hack](https://flat-hack.devfolio.co) | Noida, India | 31 days left |
 | Ganeshi Lal Bajaj Institute Of Technology And Management (GLBITM), Greater Noida | [Hackers Inside](https://unstop.com/hackathons/hackers-inside-ganeshi-lal-bajaj-institute-of-technology-and-management-glbitm-greater-noida-1902670) | Hybrid | 31 days left |
-| Rajalakshmi Engineering College (REC), Chennai | [0xTi 2.0](https://unstop.com/hackathons/0xti-20-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1888373) | Online | 31 days left |
-| Rajalakshmi Engineering College (REC), Chennai | [Ti Forge 2.0](https://unstop.com/hackathons/ti-forge-20-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1885153) | Offline | 31 days left |
 | Hackathon Raptors | [Speed Demon II: Golden Gate Grand Prix](https://unstop.com/hackathons/speed-demon-ii-golden-gate-grand-prix-hackathon-raptors-1842258) | Online | 32 days left |
-| Devfolio | [haxfinity](https://haxfinity.devfolio.co) | Myladi, India | 36 days left |
-| International Institute of Information Technology (IIIT), Bhubaneswar | [QuantFest](https://unstop.com/hackathons/quantfest-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhubanesw-1868952) | Online | 36 days left |
-| Panimalar Engineering College (PEC), Chennai | [Zenithon 2.0 – Zenith of Hacks Burst of Ideas](https://unstop.com/hackathons/zenithon-20-zenith-of-hacks-burst-of-ideas-panimalar-engineering-college-pec-chennai-1891302) | Hybrid | 36 days left |
+| KPR Institution of Engineering and Technology | [HackXelerate ’27 – National Level 24-Hour Hackathon](https://unstop.com/hackathons/hackxelerate-27-national-level-24-hour-hackathon-kpr-institution-of-engineering-and-technology-1905339) | Hybrid | 33 days left |
+| Devfolio | [haxfinity](https://haxfinity.devfolio.co) | Myladi, India | 35 days left |
+| International Institute of Information Technology (IIIT), Bhubaneswar | [QuantFest](https://unstop.com/hackathons/quantfest-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhubanesw-1868952) | Online | 35 days left |
+| Panimalar Engineering College (PEC), Chennai | [Zenithon 2.0 – Zenith of Hacks Burst of Ideas](https://unstop.com/hackathons/zenithon-20-zenith-of-hacks-burst-of-ideas-panimalar-engineering-college-pec-chennai-1891302) | Hybrid | 35 days left |
+| International Institute of Information Technology (IIIT), Bhubaneswar | [Craft N Code (Bihar)](https://unstop.com/hackathons/craft-n-code-bihar-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit--1831393) | Online | 36 days left |
+| International Institute of Information Technology (IIIT), Bhubaneswar | [Craft N Code (Punjab)](https://unstop.com/hackathons/craft-n-code-punjab-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-1831394) | Online | 36 days left |
+| International Institute of Information Technology (IIIT), Bhubaneswar | [Craft N Code Gujarat](https://unstop.com/hackathons/craft-n-code-gujarat-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iii-1889920) | Online | 36 days left |
 | Devfolio | [Convergence-1.0](https://convergence2027.devfolio.co) | Kalyani, India | 37 days left |
 | Devfolio | [Hacksprint 3.0](https://hacksprint-3.devfolio.co) | Various | 37 days left |
+| Devfolio | [HackTU 8.0](https://hacktu-8.devfolio.co) | Patiala, India | 37 days left |
 | DevHarbour | [DevSprint India Hackathon](https://unstop.com/hackathons/devsprint-india-hackathon-devharbour-1893905) | Online | 37 days left |
-| International Institute of Information Technology (IIIT), Bhubaneswar | [Craft N Code (Andhra Pradesh)](https://unstop.com/hackathons/craft-n-code-andhra-pradesh-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technol-1831381) | Online | 37 days left |
-| International Institute of Information Technology (IIIT), Bhubaneswar | [Craft N Code (Bihar)](https://unstop.com/hackathons/craft-n-code-bihar-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit--1831393) | Online | 37 days left |
-| International Institute of Information Technology (IIIT), Bhubaneswar | [Craft N Code (Delhi)](https://unstop.com/hackathons/craft-n-code-delhi-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit--1746233) | Online | 37 days left |
-| International Institute of Information Technology (IIIT), Bhubaneswar | [Craft N Code (Haryana)](https://unstop.com/hackathons/craft-n-code-haryana-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iii-1746142) | Online | 37 days left |
-| International Institute of Information Technology (IIIT), Bhubaneswar | [Craft N Code (Jharkhand)](https://unstop.com/hackathons/craft-n-code-jharkhand-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-i-1831390) | Online | 37 days left |
-| International Institute of Information Technology (IIIT), Bhubaneswar | [Craft N Code (Punjab)](https://unstop.com/hackathons/craft-n-code-punjab-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-1831394) | Online | 37 days left |
-| International Institute of Information Technology (IIIT), Bhubaneswar | [Craft N Code (Tamil Nadu)](https://unstop.com/hackathons/craft-n-code-tamil-nadu-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology--1746234) | Online | 37 days left |
-| International Institute of Information Technology (IIIT), Bhubaneswar | [Craft N Code (Telangana)](https://unstop.com/hackathons/craft-n-code-telangana-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-i-1746232) | Online | 37 days left |
-| International Institute of Information Technology (IIIT), Bhubaneswar | [Craft N Code Gujarat](https://unstop.com/hackathons/craft-n-code-gujarat-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iii-1889920) | Online | 37 days left |
-| Devfolio | [HackTU 8.0](https://hacktu-8.devfolio.co) | Patiala, India | 38 days left |
 | Indian Institute of Information Technology (IIIT), Bhopal | [HACKAXIOS 2K27](https://unstop.com/hackathons/hackaxios-2k27-indian-institute-of-information-technology-iiit-bhopal-1898100) | Online | 38 days left |
 | International Institute of Information Technology (IIIT), Bhubaneswar | [Code Kombat](https://unstop.com/hackathons/code-kombat-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhubane-1848744) | Online | 38 days left |
 | ScaleFox Media Private Limited | [BUILD2HIRE](https://unstop.com/hackathons/build2hire-build-scalefox-media-private-limited-1846985) | Online | 41 days left |
+| Campus Code | [AdaptBuildX](https://unstop.com/hackathons/adaptbuildx-campus-code-1905771) | Online | 43 days left |
 | Devfolio | [CODERAVE 2.0](https://coderave-2.devfolio.co) | Various | 45 days left |
 | Devfolio | [HACK WITH GDG S4](https://hack-with-gdg-s4.devfolio.co) | KSR Kalvi Nagar, India | 45 days left |
 | HackerEarth | [FORGE 2027](https://www.hackerearth.com/challenges/hackathon/forge-2027/) | Online | 45 days left |
 | Devfolio | [MedTech Innovators Challenge](https://medtech-innovators-challenge.devfolio.co) | Online | 48 days left |
-| Devfolio | [HACK2027](https://hack2027.devfolio.co) | Chennai, India | 50 days left |
+| Devfolio | [HACK2027](https://hack2027.devfolio.co) | Chennai, India | 49 days left |
+| National Forensic science University, Goa | [DRONICS - Drone Hackathon](https://unstop.com/hackathons/dronics-drone-hackathon-national-forensic-science-university-goa-1881319) | Hybrid | 49 days left |
 | Indian Institute of Information Technology (IIIT), Bhagalpur | [Bit By Bit | Enyugma '27-IIIT Bhagalpur](https://unstop.com/hackathons/bit-by-bit-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1884563) | Offline | 50 days left |
-| National Forensic science University, Goa | [DRONICS - Drone Hackathon](https://unstop.com/hackathons/dronics-drone-hackathon-national-forensic-science-university-goa-1881319) | Hybrid | 50 days left |
 | Devfolio | [Minefesto 2K27](https://minefesto2k27.devfolio.co) | Kolkata, India | 51 days left |
-| KPR Institute of Engineering and Technology (KPRIET), Coimbatore | [Algo15 – 24-Hour SDG Challenge (Software Edition)](https://unstop.com/hackathons/algo15-24-hour-sdg-challenge-software-edition-kpr-institute-of-engineering-and-technology-kpriet-coimbatore-1882198) | Hybrid | 57 days left |
+| KPR Institute of Engineering and Technology (KPRIET), Coimbatore | [Algo15 – 24-Hour SDG Challenge (Software Edition)](https://unstop.com/hackathons/algo15-24-hour-sdg-challenge-software-edition-kpr-institute-of-engineering-and-technology-kpriet-coimbatore-1882198) | Hybrid | 56 days left |
+| MES Institute of Management & Career Courses (IMCC), Pune | [Navonmesh 27](https://unstop.com/hackathons/navonmesh-27-mes-institute-of-management-career-courses-imcc-pune-1906321) | Online | 57 days left |
 | Army Institute of Technology (AIT), Pune | [Codeft 7.0](https://unstop.com/hackathons/codeft-70-army-institute-of-technology-ait-pune-1902457) | Hybrid | 58 days left |
+| Devfolio | [doubleSlash 5.0](https://doubleslash5.devfolio.co) | Bidhannagar, India | 58 days left |
 | Devfolio | [Hackpulse : The heist](https://hackpulse-the-heist.devfolio.co) | Jaipur, India | 58 days left |
-| Devfolio | [doubleSlash 5.0](https://doubleslash5.devfolio.co) | Bidhannagar, India | 59 days left |
-| Devfolio | [RECKON 8.0](https://reckon8.devfolio.co) | Mogra, India | 59 days left |
+| Devfolio | [RECKON 8.0](https://reckon8.devfolio.co) | Mogra, India | 58 days left |
 | DotRepo Corp. | [Bengaluru Hacks 2027](https://unstop.com/hackathons/bengaluru-hacks-2027-dotrepo-corp-1891199) | Online | 59 days left |
 | SSOJET | [SSOJet Hackathon India 2027: Build a B2B SaaS App](https://unstop.com/hackathons/ssojet-hackathon-india-2027-build-a-b2b-saas-app-ssojet-1889873) | Online | 59 days left |
 | nebius | [Nebius AI Builder Hackathon](https://nebiusaibuilderhackathon.devpost.com/) | Online | 2 months left |
 | Teens in AI | [Teens in AI Global Challenge 2027](https://teens-in-ai.devpost.com/) | Online | about 2 months left |
 | Technocrats Institute Of Technology & Science | [Technocrats Innovation Challenge 2k27](https://unstop.com/hackathons/technocrats-innovation-challenge-2k27-technocrats-institute-of-technology-science-1851454) | Offline | 64 days left |
-| Devfolio | [DAY ZERO 2027](https://day-zero27.devfolio.co) | Vallikavu, India | 66 days left |
-| Devfolio | [Diversion 2k27](https://diversion2k27.devfolio.co) | Bidhannagar, India | 66 days left |
-| Devfolio | [Electrothon 9.0](https://electrothon-9.devfolio.co) | Hamirpur, India | 66 days left |
-| Devfolio | [Binary v3](https://binary-v3.devfolio.co) | Kalyani, India | 73 days left |
+| Devfolio | [DAY ZERO 2027](https://day-zero27.devfolio.co) | Vallikavu, India | 65 days left |
+| Devfolio | [Diversion 2k27](https://diversion2k27.devfolio.co) | Bidhannagar, India | 65 days left |
+| Devfolio | [Electrothon 9.0](https://electrothon-9.devfolio.co) | Hamirpur, India | 65 days left |
+| National Institute of Technology (NIT), Silchar | [Neurathon 2027](https://unstop.com/hackathons/neurathon-2027-national-institute-of-technology-nit-silchar-1878995) | Offline | 66 days left |
+| Devfolio | [Binary v3](https://binary-v3.devfolio.co) | Kalyani, India | 72 days left |
 | Devfolio | [DUHacks 6.0](https://duhacks6.devfolio.co) | Various | 73 days left |
 | Admiezo Solutions Private Limited | [SUPERBRAIN – The Ultimate Intelligence & Innovation Challenge](https://unstop.com/hackathons/superbrain-the-ultimate-intelligence-innovation-challenge-admiezo-solutions-pvt-lmtd-1895289) | Offline | 74 days left |
-| Devfolio | [DevsHouse'27](https://devshouse27.devfolio.co) | Chennai, India | 80 days left |
+| Devfolio | [DevsHouse'27](https://devshouse27.devfolio.co) | Chennai, India | 79 days left |
 | Next Bharat Ventures | [Build Your Bharat](https://unstop.com/hackathons/build-your-bharat-hackathon-next-bharat-ventures-1853486) | Online | 83 days left |
 | Devfolio | [CUREX 2K27 National-Level Hackathon](https://curex-2k27.devfolio.co) | Online | 86 days left |
-| Devfolio | [EDUC-A-THON '27](https://educathon.devfolio.co) | Kolkata, India | 87 days left |
+| Devfolio | [EDUC-A-THON '27](https://educathon.devfolio.co) | Kolkata, India | 86 days left |
+| Devfolio | [Hacktonix'27](https://hacktonix-27.devfolio.co) | Kolkata, India | 86 days left |
 | Devfolio | [Hack-n-Win 4.0](https://hacknwin-4.devfolio.co) | India | 87 days left |
-| Devfolio | [Hacktonix'27](https://hacktonix-27.devfolio.co) | Kolkata, India | 87 days left |
 | Devfolio | [Touch Some Grass](https://touch-some-grass.devfolio.co) | Chennai, India | 89 days left |
 | Devfolio | [ECLIPSE 7.0](https://eclipse.devfolio.co) | Patiala, India | 94 days left |
 | Pimpri Chinchwad College of Engineering (PCCOE), Pune | [CyberSecurity Innovation Challenge 2.0](https://unstop.com/hackathons/cybersecurity-innovation-challenge-20-cyber-security-innovation-challenge-20-pimpri-chinchwad-college-of-engi-1901496) | Online | 99 days left |
 | Vellore Institute of Technology, Chennai Campus | [Espresso - 100 Day DSA Challenge](https://unstop.com/hackathons/espresso-100-day-dsa-challenge-vellore-institute-of-technology-chennai-campus-1897756) | Hybrid | 100 days left |
 | Devfolio | [Off The Way](https://off-the-way.devfolio.co) | Mumbai, India | 121 days left |
 | Devfolio | [Susegad Sprint 2027](https://susegad-sprint-1.devfolio.co) | Online | 134 days left |
-| Devfolio | [ETHPrague 2027](https://ethprague2027.devfolio.co) | Prague, Czechia | 150 days left |
+| Devfolio | [ETHPrague 2027](https://ethprague2027.devfolio.co) | Prague, Czechia | 149 days left |
 | Binnovative | [PhysTech 2027: Physical Activity and Technology Hack Day](https://phystech2027.devpost.com/) | Online | 6 months left |
 
 ## Events
 
-Total events: 117
+Total events: 119
 
 | Organizer | Event | Location | When |
 |---|---|---|---|
@@ -4361,11 +4399,13 @@ Total events: 117
 | International PHP Conference Munich | [International PHP Conference Munich](https://phpconference.com/munich) | Munich, Germany | 319 days left |
 | webinale Munich | [webinale Munich](https://webinale.com/munich) | Munich, Germany | 319 days left |
 | IT Security Summit Munich | [IT Security Summit Munich](https://it-security-summit.com/munich) | Munich, Germany | 340 days left |
+| Luma | [Bond AI](https://lu.ma/genai-sf?k=c) | Global | — |
 | Luma | [Build Club](https://lu.ma/buildercommunityanz?k=c) | Global | — |
 | Luma | [Creative Coffee](https://lu.ma/coffeeclubworldwide?k=c) | Global | — |
-| Luma | [DC Data](https://lu.ma/DC2?k=c) | Global | — |
+| Luma | [Frontier Tower](https://lu.ma/frontiertower?k=c) | Global | — |
 | Luma | [Google DeepMind](https://lu.ma/deepmind?k=c) | Global | — |
-| Luma | [STATION DC](https://lu.ma/stationdc?k=c) | Global | — |
+| Luma | [J.P. Morgan](https://lu.ma/jpm-healthcare-conference?k=c) | Global | — |
+| Luma | [SF Hardware](https://lu.ma/sf-hardware-meetup?k=c) | Global | — |
 
 ## Browse Every Role
 

@@ -4,7 +4,70 @@
     <title>tracker — Europe Jobs</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>Software engineering jobs in Europe tracker currently tracks.</description>
-    <lastBuildDate>Thu, 31 Dec 2026 02:45:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 10:56:28 GMT</lastBuildDate>
+    <item>
+      <title>Monzo — Android Engineer</title>
+      <link>https://job-boards.greenhouse.io/monzo/jobs/7343996</link>
+      <guid isPermaLink="false">a91385c3daff4fb1</guid>
+      <description>Barcelona · other · 0d</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Monzo — Backend Engineer III</title>
+      <link>https://job-boards.greenhouse.io/monzo/jobs/6635595</link>
+      <guid isPermaLink="false">20b411680111d54a</guid>
+      <description>UK · other · 0d</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Monzo — Senior Android Engineer</title>
+      <link>https://job-boards.greenhouse.io/monzo/jobs/6674282</link>
+      <guid isPermaLink="false">15c430395e6609c6</guid>
+      <description>Barcelona · mid_level · 0d</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Monzo — Senior Backend Engineer</title>
+      <link>https://job-boards.greenhouse.io/monzo/jobs/8392368</link>
+      <guid isPermaLink="false">40324a1c25f18c7a</guid>
+      <description>UK · mid_level · 0d</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Monzo — Senior Software Engineer</title>
+      <link>https://job-boards.greenhouse.io/monzo/jobs/8392754</link>
+      <guid isPermaLink="false">37efd07051ea3ee5</guid>
+      <description>Barcelona · mid_level · 0d</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Monzo — Senior Staff Backend Engineer</title>
+      <link>https://job-boards.greenhouse.io/monzo/jobs/6036797</link>
+      <guid isPermaLink="false">66ad6827709754f8</guid>
+      <description>UK · mid_level · 0d</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Monzo — Software Engineer III</title>
+      <link>https://job-boards.greenhouse.io/monzo/jobs/6758449</link>
+      <guid isPermaLink="false">87adfff063d795ba</guid>
+      <description>Barcelona · other · 0d</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Monzo — Staff Backend Engineer</title>
+      <link>https://job-boards.greenhouse.io/monzo/jobs/6656228</link>
+      <guid isPermaLink="false">902543626b880452</guid>
+      <description>Barcelona · mid_level · 0d</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Monzo — Staff Backend Engineer</title>
+      <link>https://job-boards.greenhouse.io/monzo/jobs/8392560</link>
+      <guid isPermaLink="false">7a47c583e8b34a2e</guid>
+      <description>London · mid_level · 0d</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>HelloFresh — Senior Frontend Product Engineer, Consumer (all genders)</title>
       <link>https://careers.hellofresh.com/global/en/job/8493722?gh_jid=8493722</link>
@@ -74,13 +137,6 @@
       <guid isPermaLink="false">46a306172e6ae101</guid>
       <description>Paris · mid_level · 3d</description>
       <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Stripe — Software Engineer, New Grad</title>
-      <link>https://www.linkedin.com/jobs/view/4461530764</link>
-      <guid isPermaLink="false">a99afa9811696910</guid>
-      <description>Bucharest, Bucharest, Romania · new_grad · 4d</description>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Robinhood — Staff Software Engineer, Exchange Platform</title>
@@ -153,20 +209,6 @@
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Cohere — Machine Learning Intern/co-Op (winter 2027)</title>
-      <link>https://www.linkedin.com/jobs/view/4414175997</link>
-      <guid isPermaLink="false">7aa8f5e0366281d3</guid>
-      <description>United Kingdom · internship · 9d</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Epic Games — Machine Learning Intern</title>
-      <link>https://www.linkedin.com/jobs/view/4450376410</link>
-      <guid isPermaLink="false">33c3e9a967fbfc5c</guid>
-      <description>Greater London, England, United Kingdom · internship · 9d</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Amazon — Software Development Engineer (ML Inference), RIVR</title>
       <link>https://www.amazon.jobs/en/jobs/10635284/software-development-engineer-ml-inference-rivr</link>
       <guid isPermaLink="false">437f876d489e1aa0</guid>
@@ -224,16 +266,16 @@
     </item>
     <item>
       <title>MongoDB — Senior Software Engineer</title>
-      <link>https://www.mongodb.com/careers/job/?gh_jid=8349265</link>
-      <guid isPermaLink="false">5ae35058d531e695</guid>
-      <description>Dublin; Dublin, Ireland · mid_level · 9d</description>
+      <link>https://www.mongodb.com/careers/job/?gh_jid=8381944</link>
+      <guid isPermaLink="false">878a87cbd43a6782</guid>
+      <description>Dublin, Ireland · mid_level · 9d</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>MongoDB — Senior Software Engineer</title>
-      <link>https://www.mongodb.com/careers/job/?gh_jid=8381944</link>
-      <guid isPermaLink="false">878a87cbd43a6782</guid>
-      <description>Dublin, Ireland · mid_level · 9d</description>
+      <link>https://www.mongodb.com/careers/job/?gh_jid=8438101</link>
+      <guid isPermaLink="false">1ebb189f2edd02a5</guid>
+      <description>Ireland · mid_level · 9d</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -245,16 +287,16 @@
     </item>
     <item>
       <title>MongoDB — Senior Software Engineer</title>
-      <link>https://www.mongodb.com/careers/job/?gh_jid=8429878</link>
-      <guid isPermaLink="false">8664c403e8516fe9</guid>
-      <description>Munich · mid_level · 9d</description>
+      <link>https://www.mongodb.com/careers/job/?gh_jid=8306655</link>
+      <guid isPermaLink="false">5a24643fb0490392</guid>
+      <description>Dublin, Ireland · mid_level · 9d</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>MongoDB — Senior Software Engineer</title>
-      <link>https://www.mongodb.com/careers/job/?gh_jid=8438101</link>
-      <guid isPermaLink="false">1ebb189f2edd02a5</guid>
-      <description>Ireland · mid_level · 9d</description>
+      <link>https://www.mongodb.com/careers/job/?gh_jid=8429878</link>
+      <guid isPermaLink="false">8664c403e8516fe9</guid>
+      <description>Munich · mid_level · 9d</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -273,9 +315,9 @@
     </item>
     <item>
       <title>MongoDB — Senior Software Engineer</title>
-      <link>https://www.mongodb.com/careers/job/?gh_jid=8306655</link>
-      <guid isPermaLink="false">5a24643fb0490392</guid>
-      <description>Dublin, Ireland · mid_level · 9d</description>
+      <link>https://www.mongodb.com/careers/job/?gh_jid=8349265</link>
+      <guid isPermaLink="false">5ae35058d531e695</guid>
+      <description>Dublin; Dublin, Ireland · mid_level · 9d</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -538,13 +580,6 @@
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Pinterest — Machine Learning Intern 2027 (dublin)</title>
-      <link>https://www.linkedin.com/jobs/view/4475832754</link>
-      <guid isPermaLink="false">0cf6dc65bc8f6ed9</guid>
-      <description>Dublin, County Dublin, Ireland · internship · 13d</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Amazon — Software Development Engineer, Real-Time Robot Control, RIVR</title>
       <link>https://www.amazon.jobs/en/jobs/10633272/software-development-engineer-real-time-robot-control-rivr</link>
       <guid isPermaLink="false">193cef318e22ce37</guid>
@@ -616,9 +651,9 @@
     </item>
     <item>
       <title>Elastic — Backend Software Engineer - Response Ops (Application Experience)</title>
-      <link>https://jobs.elastic.co/jobs?gh_jid=8501880&amp;gh_jid=8501880</link>
-      <guid isPermaLink="false">2f1a23f3431d2d27</guid>
-      <description>Portugal · other · 13d</description>
+      <link>https://jobs.elastic.co/jobs?gh_jid=8501881&amp;gh_jid=8501881</link>
+      <guid isPermaLink="false">1efa344fef11a018</guid>
+      <description>Greece · other · 13d</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -630,9 +665,9 @@
     </item>
     <item>
       <title>Elastic — Backend Software Engineer - Response Ops (Application Experience)</title>
-      <link>https://jobs.elastic.co/jobs?gh_jid=8501881&amp;gh_jid=8501881</link>
-      <guid isPermaLink="false">1efa344fef11a018</guid>
-      <description>Greece · other · 13d</description>
+      <link>https://jobs.elastic.co/jobs?gh_jid=8501880&amp;gh_jid=8501880</link>
+      <guid isPermaLink="false">2f1a23f3431d2d27</guid>
+      <description>Portugal · other · 13d</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -644,16 +679,16 @@
     </item>
     <item>
       <title>Elastic — Senior Software Engineer - Agent Framework</title>
-      <link>https://jobs.elastic.co/jobs?gh_jid=8495038&amp;gh_jid=8495038</link>
-      <guid isPermaLink="false">c9b49235154c1a5c</guid>
-      <description>Portugal · mid_level · 13d</description>
+      <link>https://jobs.elastic.co/jobs?gh_jid=8468932&amp;gh_jid=8468932</link>
+      <guid isPermaLink="false">7f2f0efd99af1d66</guid>
+      <description>Spain · mid_level · 13d</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Elastic — Senior Software Engineer - Agent Framework</title>
-      <link>https://jobs.elastic.co/jobs?gh_jid=8468932&amp;gh_jid=8468932</link>
-      <guid isPermaLink="false">7f2f0efd99af1d66</guid>
-      <description>Spain · mid_level · 13d</description>
+      <link>https://jobs.elastic.co/jobs?gh_jid=8495038&amp;gh_jid=8495038</link>
+      <guid isPermaLink="false">c9b49235154c1a5c</guid>
+      <description>Portugal · mid_level · 13d</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -815,48 +850,6 @@
       <link>https://careers.hellofresh.com/global/en/job/8366501?gh_jid=8366501</link>
       <guid isPermaLink="false">8d93bd2d2a12a6b3</guid>
       <description>Warszawa, Masovian Voivodeship, Poland · mid_level · 14d</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Monzo — Android Engineer</title>
-      <link>https://job-boards.greenhouse.io/monzo/jobs/7343996</link>
-      <guid isPermaLink="false">a91385c3daff4fb1</guid>
-      <description>Barcelona · other · 14d</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Monzo — Senior Android Engineer</title>
-      <link>https://job-boards.greenhouse.io/monzo/jobs/6674282</link>
-      <guid isPermaLink="false">15c430395e6609c6</guid>
-      <description>Barcelona · mid_level · 14d</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Monzo — Senior Software Engineer</title>
-      <link>https://job-boards.greenhouse.io/monzo/jobs/8392754</link>
-      <guid isPermaLink="false">37efd07051ea3ee5</guid>
-      <description>Barcelona · mid_level · 14d</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Monzo — Software Engineer III</title>
-      <link>https://job-boards.greenhouse.io/monzo/jobs/6758449</link>
-      <guid isPermaLink="false">87adfff063d795ba</guid>
-      <description>Barcelona · other · 14d</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Monzo — Staff Backend Engineer</title>
-      <link>https://job-boards.greenhouse.io/monzo/jobs/6656228</link>
-      <guid isPermaLink="false">902543626b880452</guid>
-      <description>Barcelona · mid_level · 14d</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Monzo — Staff Backend Engineer</title>
-      <link>https://job-boards.greenhouse.io/monzo/jobs/8392560</link>
-      <guid isPermaLink="false">7a47c583e8b34a2e</guid>
-      <description>London · mid_level · 14d</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1085,16 +1078,16 @@
     </item>
     <item>
       <title>Stripe — Software Engineer, New Grad</title>
-      <link>https://stripe.com/jobs/search?gh_jid=8130881</link>
-      <guid isPermaLink="false">b836bebf63487343</guid>
-      <description>Dublin · new_grad · 16d</description>
+      <link>https://stripe.com/jobs/search?gh_jid=8130922</link>
+      <guid isPermaLink="false">c543a8c9860ed243</guid>
+      <description>Bucharest · new_grad · 16d</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Stripe — Software Engineer, New Grad</title>
-      <link>https://stripe.com/jobs/search?gh_jid=8130922</link>
-      <guid isPermaLink="false">c543a8c9860ed243</guid>
-      <description>Bucharest · new_grad · 16d</description>
+      <link>https://stripe.com/jobs/search?gh_jid=8130881</link>
+      <guid isPermaLink="false">b836bebf63487343</guid>
+      <description>Dublin · new_grad · 16d</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1143,6 +1136,13 @@
       <title>Amazon — Software Development Engineer - Lambda, AWS Lambda Control Plane</title>
       <link>https://www.amazon.jobs/en/jobs/10627782/software-development-engineer-lambda-aws-lambda-control-plane</link>
       <guid isPermaLink="false">dad1170448e9532a</guid>
+      <description>Dublin, IRL · unknown · 17d</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Amazon — Software Development Engineer - Lambda, AWS Lambda Control Plane</title>
+      <link>https://www.amazon.jobs/en/jobs/10627787/software-development-engineer-lambda-aws-lambda-control-plane</link>
+      <guid isPermaLink="false">87eddc8313d67df6</guid>
       <description>Dublin, IRL · unknown · 17d</description>
       <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -1281,6 +1281,13 @@
     </item>
     <item>
       <title>GoCardless — Senior Site Reliability Engineer (Database Focus)</title>
+      <link>https://job-boards.greenhouse.io/gocardless/jobs/8385166</link>
+      <guid isPermaLink="false">ae2834d5b6eae637</guid>
+      <description>Riga, Latvia · mid_level · 20d</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>GoCardless — Senior Site Reliability Engineer (Database Focus)</title>
       <link>https://job-boards.greenhouse.io/gocardless/jobs/8385160</link>
       <guid isPermaLink="false">3a2977f98f6690b3</guid>
       <description>Lisbon, Portugal · mid_level · 20d</description>
@@ -1291,13 +1298,6 @@
       <link>https://job-boards.greenhouse.io/gocardless/jobs/7996584</link>
       <guid isPermaLink="false">758be90179cb599f</guid>
       <description>London, UK · mid_level · 20d</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>GoCardless — Senior Site Reliability Engineer (Database Focus)</title>
-      <link>https://job-boards.greenhouse.io/gocardless/jobs/8385166</link>
-      <guid isPermaLink="false">ae2834d5b6eae637</guid>
-      <description>Riga, Latvia · mid_level · 20d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1316,16 +1316,16 @@
     </item>
     <item>
       <title>SumUp — Senior Backend Engineer (Golang) - Business Account</title>
-      <link>https://sumup.com/careers/positions/8966820002?gh_jid=8966820002</link>
-      <guid isPermaLink="false">55f81703d80b9a0a</guid>
-      <description>Berlin, Germany · mid_level · 20d</description>
+      <link>https://sumup.com/careers/positions/8785374002?gh_jid=8785374002</link>
+      <guid isPermaLink="false">257bf3862b63b002</guid>
+      <description>Vilnius, Lithuania · mid_level · 20d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>SumUp — Senior Backend Engineer (Golang) - Business Account</title>
-      <link>https://sumup.com/careers/positions/8785374002?gh_jid=8785374002</link>
-      <guid isPermaLink="false">257bf3862b63b002</guid>
-      <description>Vilnius, Lithuania · mid_level · 20d</description>
+      <link>https://sumup.com/careers/positions/8966820002?gh_jid=8966820002</link>
+      <guid isPermaLink="false">55f81703d80b9a0a</guid>
+      <description>Berlin, Germany · mid_level · 20d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1456,16 +1456,9 @@
     </item>
     <item>
       <title>Elastic — Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch</title>
-      <link>https://jobs.elastic.co/jobs?gh_jid=8378143&amp;gh_jid=8378143</link>
-      <guid isPermaLink="false">a6eaae245b6c7d8c</guid>
-      <description>Spain · mid_level · 23d</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Elastic — Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch</title>
-      <link>https://jobs.elastic.co/jobs?gh_jid=8378140&amp;gh_jid=8378140</link>
-      <guid isPermaLink="false">5157082fc8ffd958</guid>
-      <description>Romania · mid_level · 23d</description>
+      <link>https://jobs.elastic.co/jobs?gh_jid=8352585&amp;gh_jid=8352585</link>
+      <guid isPermaLink="false">dd21853f3ab946a0</guid>
+      <description>Poland · mid_level · 23d</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1477,13 +1470,6 @@
     </item>
     <item>
       <title>Elastic — Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch</title>
-      <link>https://jobs.elastic.co/jobs?gh_jid=8352578&amp;gh_jid=8352578</link>
-      <guid isPermaLink="false">3074b28afa248609</guid>
-      <description>Switzerland · mid_level · 23d</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Elastic — Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch</title>
       <link>https://jobs.elastic.co/jobs?gh_jid=8352581&amp;gh_jid=8352581</link>
       <guid isPermaLink="false">bd34441e46593cbb</guid>
       <description>United Kingdom · mid_level · 23d</description>
@@ -1491,9 +1477,16 @@
     </item>
     <item>
       <title>Elastic — Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch</title>
-      <link>https://jobs.elastic.co/jobs?gh_jid=8352585&amp;gh_jid=8352585</link>
-      <guid isPermaLink="false">dd21853f3ab946a0</guid>
-      <description>Poland · mid_level · 23d</description>
+      <link>https://jobs.elastic.co/jobs?gh_jid=8352578&amp;gh_jid=8352578</link>
+      <guid isPermaLink="false">3074b28afa248609</guid>
+      <description>Switzerland · mid_level · 23d</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Elastic — Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch</title>
+      <link>https://jobs.elastic.co/jobs?gh_jid=8378140&amp;gh_jid=8378140</link>
+      <guid isPermaLink="false">5157082fc8ffd958</guid>
+      <description>Romania · mid_level · 23d</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1501,6 +1494,13 @@
       <link>https://jobs.elastic.co/jobs?gh_jid=8378138&amp;gh_jid=8378138</link>
       <guid isPermaLink="false">af5a1c6f34db9e85</guid>
       <description>Norway · mid_level · 23d</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Elastic — Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch</title>
+      <link>https://jobs.elastic.co/jobs?gh_jid=8378143&amp;gh_jid=8378143</link>
+      <guid isPermaLink="false">a6eaae245b6c7d8c</guid>
+      <description>Spain · mid_level · 23d</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1526,16 +1526,16 @@
     </item>
     <item>
       <title>Elastic — Senior Full Stack Engineer - Observability</title>
-      <link>https://jobs.elastic.co/jobs?gh_jid=8245848&amp;gh_jid=8245848</link>
-      <guid isPermaLink="false">acb55d52c3e7a043</guid>
-      <description>Spain · mid_level · 23d</description>
+      <link>https://jobs.elastic.co/jobs?gh_jid=8446448&amp;gh_jid=8446448</link>
+      <guid isPermaLink="false">ec8af3d110577367</guid>
+      <description>Greece · mid_level · 23d</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Elastic — Senior Full Stack Engineer - Observability</title>
-      <link>https://jobs.elastic.co/jobs?gh_jid=8446448&amp;gh_jid=8446448</link>
-      <guid isPermaLink="false">ec8af3d110577367</guid>
-      <description>Greece · mid_level · 23d</description>
+      <link>https://jobs.elastic.co/jobs?gh_jid=8245848&amp;gh_jid=8245848</link>
+      <guid isPermaLink="false">acb55d52c3e7a043</guid>
+      <description>Spain · mid_level · 23d</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1547,37 +1547,9 @@
     </item>
     <item>
       <title>Elastic — Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch</title>
-      <link>https://jobs.elastic.co/jobs?gh_jid=8378080&amp;gh_jid=8378080</link>
-      <guid isPermaLink="false">db460acc0f512122</guid>
-      <description>Norway · mid_level · 23d</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Elastic — Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch</title>
-      <link>https://jobs.elastic.co/jobs?gh_jid=8378079&amp;gh_jid=8378079</link>
-      <guid isPermaLink="false">dca6b232ca3ca2c2</guid>
-      <description>Ireland · mid_level · 23d</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Elastic — Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch</title>
-      <link>https://jobs.elastic.co/jobs?gh_jid=8315564&amp;gh_jid=8315564</link>
-      <guid isPermaLink="false">78673529fe9041a3</guid>
-      <description>Switzerland · mid_level · 23d</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Elastic — Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch</title>
-      <link>https://jobs.elastic.co/jobs?gh_jid=8378076&amp;gh_jid=8378076</link>
-      <guid isPermaLink="false">fda6e81421410d25</guid>
-      <description>Greece · mid_level · 23d</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Elastic — Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch</title>
-      <link>https://jobs.elastic.co/jobs?gh_jid=8378074&amp;gh_jid=8378074</link>
-      <guid isPermaLink="false">e3d5a4487b461fb6</guid>
-      <description>Spain · mid_level · 23d</description>
+      <link>https://jobs.elastic.co/jobs?gh_jid=8378082&amp;gh_jid=8378082</link>
+      <guid isPermaLink="false">c7bd3c7f7861bf7b</guid>
+      <description>Romania · mid_level · 23d</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1589,9 +1561,58 @@
     </item>
     <item>
       <title>Elastic — Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch</title>
-      <link>https://jobs.elastic.co/jobs?gh_jid=8378082&amp;gh_jid=8378082</link>
-      <guid isPermaLink="false">c7bd3c7f7861bf7b</guid>
-      <description>Romania · mid_level · 23d</description>
+      <link>https://jobs.elastic.co/jobs?gh_jid=8315564&amp;gh_jid=8315564</link>
+      <guid isPermaLink="false">78673529fe9041a3</guid>
+      <description>Switzerland · mid_level · 23d</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Elastic — Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch</title>
+      <link>https://jobs.elastic.co/jobs?gh_jid=8378074&amp;gh_jid=8378074</link>
+      <guid isPermaLink="false">e3d5a4487b461fb6</guid>
+      <description>Spain · mid_level · 23d</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Elastic — Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch</title>
+      <link>https://jobs.elastic.co/jobs?gh_jid=8378076&amp;gh_jid=8378076</link>
+      <guid isPermaLink="false">fda6e81421410d25</guid>
+      <description>Greece · mid_level · 23d</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Elastic — Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch</title>
+      <link>https://jobs.elastic.co/jobs?gh_jid=8378079&amp;gh_jid=8378079</link>
+      <guid isPermaLink="false">dca6b232ca3ca2c2</guid>
+      <description>Ireland · mid_level · 23d</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Elastic — Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch</title>
+      <link>https://jobs.elastic.co/jobs?gh_jid=8378080&amp;gh_jid=8378080</link>
+      <guid isPermaLink="false">db460acc0f512122</guid>
+      <description>Norway · mid_level · 23d</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Elastic — Senior Software Engineer - Serverless - Platform Control Plane</title>
+      <link>https://jobs.elastic.co/jobs?gh_jid=8423009&amp;gh_jid=8423009</link>
+      <guid isPermaLink="false">9dd69b5f9ac677e0</guid>
+      <description>Spain · mid_level · 23d</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Elastic — Senior Software Engineer - Serverless - Platform Control Plane</title>
+      <link>https://jobs.elastic.co/jobs?gh_jid=8423008&amp;gh_jid=8423008</link>
+      <guid isPermaLink="false">5a458e0be6b252b7</guid>
+      <description>Ireland · mid_level · 23d</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Elastic — Senior Software Engineer - Serverless - Platform Control Plane</title>
+      <link>https://jobs.elastic.co/jobs?gh_jid=8423011&amp;gh_jid=8423011</link>
+      <guid isPermaLink="false">8c7d21b5b2b166e1</guid>
+      <description>Greece · mid_level · 23d</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1609,59 +1630,10 @@
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Elastic — Senior Software Engineer - Serverless - Platform Control Plane</title>
-      <link>https://jobs.elastic.co/jobs?gh_jid=8423008&amp;gh_jid=8423008</link>
-      <guid isPermaLink="false">5a458e0be6b252b7</guid>
-      <description>Ireland · mid_level · 23d</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Elastic — Senior Software Engineer - Serverless - Platform Control Plane</title>
-      <link>https://jobs.elastic.co/jobs?gh_jid=8423009&amp;gh_jid=8423009</link>
-      <guid isPermaLink="false">9dd69b5f9ac677e0</guid>
-      <description>Spain · mid_level · 23d</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Elastic — Senior Software Engineer - Serverless - Platform Control Plane</title>
-      <link>https://jobs.elastic.co/jobs?gh_jid=8423011&amp;gh_jid=8423011</link>
-      <guid isPermaLink="false">8c7d21b5b2b166e1</guid>
-      <description>Greece · mid_level · 23d</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Elastic — Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch</title>
       <link>https://jobs.elastic.co/jobs?gh_jid=8418955&amp;gh_jid=8418955</link>
       <guid isPermaLink="false">207f55f921439bb5</guid>
       <description>Portugal · mid_level · 23d</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Elastic — Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch</title>
-      <link>https://jobs.elastic.co/jobs?gh_jid=8418950&amp;gh_jid=8418950</link>
-      <guid isPermaLink="false">4e26a55d2eebddef</guid>
-      <description>Greece · mid_level · 23d</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Elastic — Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch</title>
-      <link>https://jobs.elastic.co/jobs?gh_jid=8418951&amp;gh_jid=8418951</link>
-      <guid isPermaLink="false">d1d86872b1956c50</guid>
-      <description>Hungary · mid_level · 23d</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Elastic — Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch</title>
-      <link>https://jobs.elastic.co/jobs?gh_jid=8418952&amp;gh_jid=8418952</link>
-      <guid isPermaLink="false">e926b0acc5478feb</guid>
-      <description>Ireland · mid_level · 23d</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Elastic — Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch</title>
-      <link>https://jobs.elastic.co/jobs?gh_jid=8418957&amp;gh_jid=8418957</link>
-      <guid isPermaLink="false">06d1005dcedd942f</guid>
-      <description>Spain · mid_level · 23d</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1680,6 +1652,34 @@
     </item>
     <item>
       <title>Elastic — Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch</title>
+      <link>https://jobs.elastic.co/jobs?gh_jid=8418952&amp;gh_jid=8418952</link>
+      <guid isPermaLink="false">e926b0acc5478feb</guid>
+      <description>Ireland · mid_level · 23d</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Elastic — Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch</title>
+      <link>https://jobs.elastic.co/jobs?gh_jid=8418951&amp;gh_jid=8418951</link>
+      <guid isPermaLink="false">d1d86872b1956c50</guid>
+      <description>Hungary · mid_level · 23d</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Elastic — Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch</title>
+      <link>https://jobs.elastic.co/jobs?gh_jid=8418950&amp;gh_jid=8418950</link>
+      <guid isPermaLink="false">4e26a55d2eebddef</guid>
+      <description>Greece · mid_level · 23d</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Elastic — Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch</title>
+      <link>https://jobs.elastic.co/jobs?gh_jid=8418957&amp;gh_jid=8418957</link>
+      <guid isPermaLink="false">06d1005dcedd942f</guid>
+      <description>Spain · mid_level · 23d</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Elastic — Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch</title>
       <link>https://jobs.elastic.co/jobs?gh_jid=8418956&amp;gh_jid=8418956</link>
       <guid isPermaLink="false">3785269ebfabc3b6</guid>
       <description>Romania · mid_level · 23d</description>
@@ -1694,9 +1694,30 @@
     </item>
     <item>
       <title>Elastic — Senior Software Engineer - Vector Search - Elasticsearch</title>
+      <link>https://jobs.elastic.co/jobs?gh_jid=8406165&amp;gh_jid=8406165</link>
+      <guid isPermaLink="false">a74a87c268d8cb2d</guid>
+      <description>Hungary · mid_level · 23d</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Elastic — Senior Software Engineer - Vector Search - Elasticsearch</title>
       <link>https://jobs.elastic.co/jobs?gh_jid=8406166&amp;gh_jid=8406166</link>
       <guid isPermaLink="false">115bfff7ff4f10d6</guid>
       <description>Ireland · mid_level · 23d</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Elastic — Senior Software Engineer - Vector Search - Elasticsearch</title>
+      <link>https://jobs.elastic.co/jobs?gh_jid=8406171&amp;gh_jid=8406171</link>
+      <guid isPermaLink="false">00534c2e515ff841</guid>
+      <description>Spain · mid_level · 23d</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Elastic — Senior Software Engineer - Vector Search - Elasticsearch</title>
+      <link>https://jobs.elastic.co/jobs?gh_jid=8406170&amp;gh_jid=8406170</link>
+      <guid isPermaLink="false">46cef39c13be9485</guid>
+      <description>Romania · mid_level · 23d</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1742,45 +1763,10 @@
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Elastic — Senior Software Engineer - Vector Search - Elasticsearch</title>
-      <link>https://jobs.elastic.co/jobs?gh_jid=8406171&amp;gh_jid=8406171</link>
-      <guid isPermaLink="false">00534c2e515ff841</guid>
-      <description>Spain · mid_level · 23d</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Elastic — Senior Software Engineer - Vector Search - Elasticsearch</title>
-      <link>https://jobs.elastic.co/jobs?gh_jid=8406165&amp;gh_jid=8406165</link>
-      <guid isPermaLink="false">a74a87c268d8cb2d</guid>
-      <description>Hungary · mid_level · 23d</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Elastic — Senior Software Engineer - Vector Search - Elasticsearch</title>
-      <link>https://jobs.elastic.co/jobs?gh_jid=8406170&amp;gh_jid=8406170</link>
-      <guid isPermaLink="false">46cef39c13be9485</guid>
-      <description>Romania · mid_level · 23d</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Elastic — Site Reliability Engineer - Platform Reliability</title>
-      <link>https://jobs.elastic.co/jobs?gh_jid=8232032&amp;gh_jid=8232032</link>
-      <guid isPermaLink="false">418008aff10512c0</guid>
-      <description>Portugal · other · 23d</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Elastic — Site Reliability Engineer - Platform Reliability</title>
       <link>https://jobs.elastic.co/jobs?gh_jid=8232131&amp;gh_jid=8232131</link>
       <guid isPermaLink="false">52266e1639c7ff44</guid>
       <description>Poland · other · 23d</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Elastic — Site Reliability Engineer - Platform Reliability</title>
-      <link>https://jobs.elastic.co/jobs?gh_jid=8232039&amp;gh_jid=8232039</link>
-      <guid isPermaLink="false">5ea6be5d59a0215e</guid>
-      <description>United Kingdom · other · 23d</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1795,6 +1781,20 @@
       <link>https://jobs.elastic.co/jobs?gh_jid=8232033&amp;gh_jid=8232033</link>
       <guid isPermaLink="false">a70545586d805f31</guid>
       <description>Greece · other · 23d</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Elastic — Site Reliability Engineer - Platform Reliability</title>
+      <link>https://jobs.elastic.co/jobs?gh_jid=8232039&amp;gh_jid=8232039</link>
+      <guid isPermaLink="false">5ea6be5d59a0215e</guid>
+      <description>United Kingdom · other · 23d</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Elastic — Site Reliability Engineer - Platform Reliability</title>
+      <link>https://jobs.elastic.co/jobs?gh_jid=8232032&amp;gh_jid=8232032</link>
+      <guid isPermaLink="false">418008aff10512c0</guid>
+      <description>Portugal · other · 23d</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1939,16 +1939,16 @@
     </item>
     <item>
       <title>Databricks — Senior Software Engineer - Backend</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8012803002</link>
-      <guid isPermaLink="false">4c3fca2b744fa4a7</guid>
-      <description>Belgrade, Serbia · mid_level · 27d</description>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7477087002</link>
+      <guid isPermaLink="false">e1262f4b1afb16ec</guid>
+      <description>Berlin, Germany · mid_level · 27d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Databricks — Senior Software Engineer - Backend</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7477087002</link>
-      <guid isPermaLink="false">e1262f4b1afb16ec</guid>
-      <description>Berlin, Germany · mid_level · 27d</description>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8012803002</link>
+      <guid isPermaLink="false">4c3fca2b744fa4a7</guid>
+      <description>Belgrade, Serbia · mid_level · 27d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1967,16 +1967,9 @@
     </item>
     <item>
       <title>Databricks — Senior Staff Software Engineer - Delta</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8303015002</link>
-      <guid isPermaLink="false">bcddd175f2cfb885</guid>
-      <description>Amsterdam, Netherlands · mid_level · 27d</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Databricks — Senior Staff Software Engineer - Delta</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8303020002</link>
-      <guid isPermaLink="false">893d8bdfdabf2b1c</guid>
-      <description>London, United Kingdom · mid_level · 27d</description>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8303014002</link>
+      <guid isPermaLink="false">11ccc4a3fa96e3bd</guid>
+      <description>Aarhus, Denmark · mid_level · 27d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1988,9 +1981,9 @@
     </item>
     <item>
       <title>Databricks — Senior Staff Software Engineer - Delta</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8303014002</link>
-      <guid isPermaLink="false">11ccc4a3fa96e3bd</guid>
-      <description>Aarhus, Denmark · mid_level · 27d</description>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8303015002</link>
+      <guid isPermaLink="false">bcddd175f2cfb885</guid>
+      <description>Amsterdam, Netherlands · mid_level · 27d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2001,10 +1994,10 @@
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Databricks — Software Engineer - Backend</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8012650002</link>
-      <guid isPermaLink="false">08c6994d46264745</guid>
-      <description>Belgrade, Serbia · other · 27d</description>
+      <title>Databricks — Senior Staff Software Engineer - Delta</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8303020002</link>
+      <guid isPermaLink="false">893d8bdfdabf2b1c</guid>
+      <description>London, United Kingdom · mid_level · 27d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2012,6 +2005,13 @@
       <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7737233002</link>
       <guid isPermaLink="false">5e9d6b027d5b47fc</guid>
       <description>Aarhus, Denmark · other · 27d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Databricks — Software Engineer - Backend</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8012650002</link>
+      <guid isPermaLink="false">08c6994d46264745</guid>
+      <description>Belgrade, Serbia · other · 27d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2079,16 +2079,16 @@
     </item>
     <item>
       <title>Databricks — Staff Software Engineer - Backend</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7984907002</link>
-      <guid isPermaLink="false">ef6f23c47c8166fe</guid>
-      <description>Berlin, Germany · mid_level · 27d</description>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8012814002</link>
+      <guid isPermaLink="false">cee270926d3d303b</guid>
+      <description>Belgrade, Serbia · mid_level · 27d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Databricks — Staff Software Engineer - Backend</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8012814002</link>
-      <guid isPermaLink="false">cee270926d3d303b</guid>
-      <description>Belgrade, Serbia · mid_level · 27d</description>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7984907002</link>
+      <guid isPermaLink="false">ef6f23c47c8166fe</guid>
+      <description>Berlin, Germany · mid_level · 27d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2125,6 +2125,13 @@
       <guid isPermaLink="false">cbad98539fa6f25e</guid>
       <description>London, UK · other · 27d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Amazon — Software Development Engineer - Lambda, AWS Lambda Control Plane</title>
+      <link>https://www.amazon.jobs/en/jobs/10619951/software-development-engineer-lambda-aws-lambda-control-plane</link>
+      <guid isPermaLink="false">ed59da0446617fc1</guid>
+      <description>Dublin, IRL · unknown · 28d</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>JPMorgan Chase — Software Engineer II</title>
@@ -2226,16 +2233,16 @@
     </item>
     <item>
       <title>SumUp — Senior Backend Engineer - Identity</title>
-      <link>https://sumup.com/careers/positions/8951363002?gh_jid=8951363002</link>
-      <guid isPermaLink="false">488a6122046de21d</guid>
-      <description>Cologne, Germany · mid_level · 37d</description>
+      <link>https://sumup.com/careers/positions/8821323002?gh_jid=8821323002</link>
+      <guid isPermaLink="false">cd446f2f70a0f078</guid>
+      <description>Berlin, Germany · mid_level · 37d</description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>SumUp — Senior Backend Engineer - Identity</title>
-      <link>https://sumup.com/careers/positions/8821323002?gh_jid=8821323002</link>
-      <guid isPermaLink="false">cd446f2f70a0f078</guid>
-      <description>Berlin, Germany · mid_level · 37d</description>
+      <link>https://sumup.com/careers/positions/8951363002?gh_jid=8951363002</link>
+      <guid isPermaLink="false">488a6122046de21d</guid>
+      <description>Cologne, Germany · mid_level · 37d</description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2457,16 +2464,16 @@
     </item>
     <item>
       <title>SumUp — Senior Backend Engineer - Run &amp; Grow</title>
-      <link>https://sumup.com/careers/positions/8842256002?gh_jid=8842256002</link>
-      <guid isPermaLink="false">08ef15c78c1feb1b</guid>
-      <description>Berlin, Germany · mid_level · 57d</description>
+      <link>https://sumup.com/careers/positions/8842258002?gh_jid=8842258002</link>
+      <guid isPermaLink="false">6b49240809a5a800</guid>
+      <description>Cologne, Germany · mid_level · 57d</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>SumUp — Senior Backend Engineer - Run &amp; Grow</title>
-      <link>https://sumup.com/careers/positions/8842258002?gh_jid=8842258002</link>
-      <guid isPermaLink="false">6b49240809a5a800</guid>
-      <description>Cologne, Germany · mid_level · 57d</description>
+      <link>https://sumup.com/careers/positions/8842256002?gh_jid=8842256002</link>
+      <guid isPermaLink="false">08ef15c78c1feb1b</guid>
+      <description>Berlin, Germany · mid_level · 57d</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -3079,16 +3086,28 @@
       <pubDate>Wed, 08 Jul 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Salesforce — Senior Manager, Software Engineering</title>
+      <link>https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Senior-Manager--Software-Engineering_JR373969</link>
+      <guid isPermaLink="false">4fbed3bc115d62a3</guid>
+      <description>Ireland - Dublin · mid_level · 0d</description>
+    </item>
+    <item>
+      <title>Salesforce — Senior Manager, Software Engineering</title>
+      <link>https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/Ireland---Dublin/Senior-Manager--Software-Engineering_JR373969</link>
+      <guid isPermaLink="false">4fbed3bc115d62a3</guid>
+      <description>Ireland - Dublin · mid_level · 0d</description>
+    </item>
+    <item>
       <title>Hitachi — HVDC Control &amp; Protection Software Engineer</title>
       <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Ludvika-Dalarna-County-Sweden/HVDC-Control---Protection--Software-Engineer_R0149878</link>
       <guid isPermaLink="false">ace7c520c1ee95d8</guid>
-      <description>Ludvika, Dalarna County, Sweden · other · 0d</description>
+      <description>Ludvika, Dalarna County, Sweden · other · 1d</description>
     </item>
     <item>
       <title>Hitachi — Software Engineer to Converter Control at HVDC Control &amp; Protection</title>
       <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Ludvika-Dalarna-County-Sweden/Software-Engineer-to-Converter-Control-at-HVDC-Control---Protection_R0147401</link>
       <guid isPermaLink="false">8dc96d091ff4be94</guid>
-      <description>Ludvika, Dalarna County, Sweden · other · 0d</description>
+      <description>Ludvika, Dalarna County, Sweden · other · 1d</description>
     </item>
     <item>
       <title>Mastercard — Senior Software Engineer</title>
@@ -3115,10 +3134,16 @@
       <description>GB - Basingstoke, United Kingdom · mid_level · 7d</description>
     </item>
     <item>
+      <title>Hitachi — C++ Developer</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Krakow-Lesser-Poland-Poland/C---Developer_R0145087</link>
+      <guid isPermaLink="false">452f31a1a735e596</guid>
+      <description>Krakow, Lesser Poland, Poland · other · 8d</description>
+    </item>
+    <item>
       <title>Hitachi — R&amp;D Software Engineer in HVDC</title>
       <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Krakow-Lesser-Poland-Poland/R-D-Software-Engineer-in-HVDC_R0155373</link>
       <guid isPermaLink="false">59d3aac24b076af4</guid>
-      <description>Krakow, Lesser Poland, Poland · other · 8d</description>
+      <description>Krakow, Lesser Poland, Poland · other · 9d</description>
     </item>
     <item>
       <title>PayPal — Senior Software Engineer, Scala – Ads Tech</title>
@@ -3127,16 +3152,22 @@
       <description>London, County London, England, United Kingdom · mid_level · 9d</description>
     </item>
     <item>
+      <title>Hitachi — R&amp;D Senior SW developer engineer</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Vaesteras-Vastmanland-County-Sweden/R-D-Senior-SW-developer-engineer_R0148242</link>
+      <guid isPermaLink="false">7d82bd3ed33cf04e</guid>
+      <description>Vaesteras, Vastmanland County, Sweden · mid_level · 13d</description>
+    </item>
+    <item>
+      <title>Hitachi — Mid-Level Java Developer</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Bucharest-Ilfov-Romania/Mid-Level-Java-Developer_R0155302</link>
+      <guid isPermaLink="false">1ef7a2022f1dfedc</guid>
+      <description>Bucharest, Ilfov, Romania · mid_level · 14d</description>
+    </item>
+    <item>
       <title>Hitachi — Junior Automation Software Engineer</title>
       <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Genoa-Ligura-Italy/Junior-Automation-Software-Engineer_R0139444</link>
       <guid isPermaLink="false">09cb517fcb4a6f57</guid>
-      <description>Genoa, Ligura, Italy · junior · 14d</description>
-    </item>
-    <item>
-      <title>Hitachi — Senior .NET Software Developer</title>
-      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Lodz-Lodz-Poland/Senior-NET-Software-Developer-_R0148815</link>
-      <guid isPermaLink="false">2a2c2057c4757a6e</guid>
-      <description>Lodz, Lodz, Poland · mid_level · 16d</description>
+      <description>Genoa, Ligura, Italy · junior · 15d</description>
     </item>
     <item>
       <title>Warner Bros. Discovery — Senior Gameplay Programmer</title>
@@ -3149,6 +3180,18 @@
       <link>https://warnerbros.wd5.myworkdayjobs.com/global/job/London-Rocksteady-Studios-Limited/Senior-UI-Programmer_R000108926-1</link>
       <guid isPermaLink="false">79646b50402280c2</guid>
       <description>London Rocksteady Studios Limited · mid_level · 16d</description>
+    </item>
+    <item>
+      <title>Hitachi — DevOps Engineer</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Lodz-Lodz-Poland/DevOps-Engineer_R0147343</link>
+      <guid isPermaLink="false">fa9f9d1d209e11a4</guid>
+      <description>Lodz, Lodz, Poland · other · 17d</description>
+    </item>
+    <item>
+      <title>Hitachi — Senior .NET Software Developer</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Lodz-Lodz-Poland/Senior-NET-Software-Developer-_R0148815</link>
+      <guid isPermaLink="false">2a2c2057c4757a6e</guid>
+      <description>Lodz, Lodz, Poland · mid_level · 17d</description>
     </item>
     <item>
       <title>Cisco — Software Engineer - Webex Native Client</title>
@@ -3181,6 +3224,12 @@
       <description>Lysaker, Norway · other · 22d</description>
     </item>
     <item>
+      <title>Hitachi — Tester/ DevOps Engineer</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Krakow-Lesser-Poland-Poland/Tester--DevOps-Engineer_R0153348</link>
+      <guid isPermaLink="false">50156be15410e112</guid>
+      <description>Krakow, Lesser Poland, Poland · other · 22d</description>
+    </item>
+    <item>
       <title>Cisco — Embedded Software Engineer Wireless</title>
       <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Lysaker-Norway/Embedded-Software-Engineer-Wireless_2031653</link>
       <guid isPermaLink="false">7fa4e8883b66032c</guid>
@@ -3208,7 +3257,13 @@
       <title>Hitachi — AI Software Engineer</title>
       <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Vaesteras-Vastmanland-County-Sweden/AI-Software-Engineer_R0148953</link>
       <guid isPermaLink="false">522085870d6d778e</guid>
-      <description>Vaesteras, Vastmanland County, Sweden · other · 26d</description>
+      <description>Vaesteras, Vastmanland County, Sweden · other · 27d</description>
+    </item>
+    <item>
+      <title>Hitachi — Full-stack Developer</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Madrid-Madrid-Spain/Full-stack-Developer_R0150687-1</link>
+      <guid isPermaLink="false">ee9b18366f22f66b</guid>
+      <description>Madrid, Madrid, Spain · other · 29d</description>
     </item>
     <item>
       <title>Snap — Software Engineer, Embedded</title>
@@ -3229,10 +3284,64 @@
       <description>UK - London · mid_level · 30d</description>
     </item>
     <item>
+      <title>Hitachi — (staż) Inżynier ds. Przygotowania Danych Aplikacyjnych (Customer Application Engineer)</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Warszawa-Masovian-Poland/XMLNAME--sta--Inynier-ds-Przygotowania-Danych-Aplikacyjnych--Customer-Application-Engineer-_R0140806</link>
+      <guid isPermaLink="false">47c338be420d7848</guid>
+      <description>Warszawa, Masovian, Poland · other · 30d</description>
+    </item>
+    <item>
+      <title>Hitachi — .Net Developer</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Lodz-Lodz-Poland/XMLNAME-Net-Developer_R0123395</link>
+      <guid isPermaLink="false">5b501f04f49d0a17</guid>
+      <description>Lodz, Lodz, Poland · other · 30d</description>
+    </item>
+    <item>
+      <title>Hitachi — AWS Cloud Engineer</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Lisbon-Lisbon-Portugal/AWS-Cloud-Engineer_R0130102</link>
+      <guid isPermaLink="false">4f718d086a54f7c1</guid>
+      <description>Lisbon, Lisbon, Portugal · other · 30d</description>
+    </item>
+    <item>
+      <title>Hitachi — Full Stack Developer (Data Center Assessment &amp; Analytics)</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Lisbon-Lisbon-Portugal/Full-Stack-Developer--Data-Center-Assessment---Analytics-_R0152751-1</link>
+      <guid isPermaLink="false">9c05e40ddfbac947</guid>
+      <description>Lisbon, Lisbon, Portugal · other · 30d</description>
+    </item>
+    <item>
       <title>Hitachi — Inżynier ds. Rozwoju Oprogramowania (Software Engineer) (f/m/x)</title>
       <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Warszawa-Masovian-Poland/Inynier-ds-Rozwoju-Oprogramowania--Software-Engineer---f-m-x-_R0150471</link>
       <guid isPermaLink="false">a49192bfb7511514</guid>
       <description>Warszawa, Masovian, Poland +3 more · other · 30d</description>
+    </item>
+    <item>
+      <title>Hitachi — Junior AWS Cloud Engineer</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Lisbon-Lisbon-Portugal/Junior-AWS-Cloud-Engineer_R0130098</link>
+      <guid isPermaLink="false">2b4c111ea4925609</guid>
+      <description>Lisbon, Lisbon, Portugal · junior · 30d</description>
+    </item>
+    <item>
+      <title>Hitachi — Senior C++ developer</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Krakow-Lesser-Poland-Poland/Senior-C---developer_R0125394</link>
+      <guid isPermaLink="false">921eb3523547d134</guid>
+      <description>Krakow, Lesser Poland, Poland · mid_level · 30d</description>
+    </item>
+    <item>
+      <title>Hitachi — Senior C++ Developer</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Krakow-Lesser-Poland-Poland/Senior-C---developer_R0145082</link>
+      <guid isPermaLink="false">55d21a7abeb7f655</guid>
+      <description>Krakow, Lesser Poland, Poland · mid_level · 30d</description>
+    </item>
+    <item>
+      <title>Hitachi — Senior C++ Developer</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Krakow-Lesser-Poland-Poland/Senior-C---Developer_R0145081</link>
+      <guid isPermaLink="false">772490d2433a3752</guid>
+      <description>Krakow, Lesser Poland, Poland · mid_level · 30d</description>
+    </item>
+    <item>
+      <title>Hitachi — Senior Fullstack Developer</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Krakow-Lesser-Poland-Poland/Senior-net-SW-developer_R0145084</link>
+      <guid isPermaLink="false">9ebe433196839d6f</guid>
+      <description>Krakow, Lesser Poland, Poland · mid_level · 30d</description>
     </item>
     <item>
       <title>Hitachi — Senior Software Test Engineer - ETCS RBC Operation &amp; Maintenance Server</title>
@@ -3263,6 +3372,18 @@
       <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Lodz-Lodz-Poland/Solution-Architect--Software-Engineering-_R0123436</link>
       <guid isPermaLink="false">deb61e70e8bf5cf4</guid>
       <description>Lodz, Lodz, Poland · mid_level · 30d</description>
+    </item>
+    <item>
+      <title>Hitachi — SW Development and Tester Engineer</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Madrid-Madrid-Spain/SW-Development-and-Tester-Engineer_R0147882</link>
+      <guid isPermaLink="false">4f57c8f8218f6c3d</guid>
+      <description>Madrid, Madrid, Spain · other · 30d</description>
+    </item>
+    <item>
+      <title>Hitachi — SW Engineer Full Stack</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Krakow-Lesser-Poland-Poland/SW-Engineer-Full-Stack_R0121069</link>
+      <guid isPermaLink="false">2e2e510bb9e72dc6</guid>
+      <description>Krakow, Lesser Poland, Poland · other · 30d</description>
     </item>
     <item>
       <title>Cisco — Audio Software Developer</title>

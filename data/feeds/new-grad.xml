@@ -4,7 +4,7 @@
     <title>tracker — New Grad Roles</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>New-grad software engineering roles tracker currently tracks.</description>
-    <lastBuildDate>Thu, 31 Dec 2026 02:45:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 10:56:28 GMT</lastBuildDate>
     <item>
       <title>SpaceX — New Graduate Engineer, Software - '26/'27 (Starlink)</title>
       <link>https://boards.greenhouse.io/spacex/jobs/8696097002?gh_jid=8696097002</link>
@@ -17,13 +17,6 @@
       <link>https://www.google.com/about/careers/applications/jobs/results/76908711519363782?utm_source=zapply</link>
       <guid isPermaLink="false">11b2a2a484c6728e</guid>
       <description>United States · new_grad · 4d</description>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Stripe — Software Engineer, New Grad</title>
-      <link>https://www.linkedin.com/jobs/view/4461530764</link>
-      <guid isPermaLink="false">a99afa9811696910</guid>
-      <description>Bucharest, Bucharest, Romania · new_grad · 4d</description>
       <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -93,13 +86,6 @@
       <title>ByteDance — Large Language Model Inference System Engineer Graduate (Applied Machine Learning) - 2027 Start</title>
       <link>https://joinbytedance.com/search/7667726338627356933?utm_source=zapply</link>
       <guid isPermaLink="false">64d1d426da84842d</guid>
-      <description>San Jose, California · new_grad · 7d</description>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>ByteDance — Large Language Model Training System Engineer Graduate (Applied Machine Learning) - 2027 Start</title>
-      <link>https://joinbytedance.com/search/7667685712993650997?utm_source=zapply</link>
-      <guid isPermaLink="false">23162b636916fc4a</guid>
       <description>San Jose, California · new_grad · 7d</description>
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -259,9 +245,16 @@
     </item>
     <item>
       <title>Stripe — Software Engineer, New Grad</title>
-      <link>https://stripe.com/jobs/search?gh_jid=8157838</link>
-      <guid isPermaLink="false">485c7a19842acde7</guid>
-      <description>Toronto · new_grad · 16d</description>
+      <link>https://stripe.com/jobs/search?gh_jid=8202299</link>
+      <guid isPermaLink="false">96c447bc3e584e46</guid>
+      <description>Taiwan · new_grad · 16d</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Stripe — Software Engineer, New Grad</title>
+      <link>https://stripe.com/jobs/search?gh_jid=8130922</link>
+      <guid isPermaLink="false">c543a8c9860ed243</guid>
+      <description>Bucharest · new_grad · 16d</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -273,16 +266,9 @@
     </item>
     <item>
       <title>Stripe — Software Engineer, New Grad</title>
-      <link>https://stripe.com/jobs/search?gh_jid=8202299</link>
-      <guid isPermaLink="false">96c447bc3e584e46</guid>
-      <description>Taiwan · new_grad · 16d</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Stripe — Software Engineer, New Grad</title>
-      <link>https://stripe.com/jobs/search?gh_jid=8130922</link>
-      <guid isPermaLink="false">c543a8c9860ed243</guid>
-      <description>Bucharest · new_grad · 16d</description>
+      <link>https://stripe.com/jobs/search?gh_jid=8157838</link>
+      <guid isPermaLink="false">485c7a19842acde7</guid>
+      <description>Toronto · new_grad · 16d</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -382,6 +368,13 @@
       <guid isPermaLink="false">6ff882e148149829</guid>
       <description>San Jose · new_grad · 29d</description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>NVIDIA — AI Computing Software Developer - New College Graduate 2027</title>
+      <link>https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/AI-Computing-Software-Developer---New-College-Graduate-2027_JR2029372</link>
+      <guid isPermaLink="false">d1c4da087faef04b</guid>
+      <description>Taiwan, Taipei · new_grad · 30d</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Scale AI — Software Engineer - New Grad</title>
