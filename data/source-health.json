@@ -4,24 +4,14 @@
       "carried_rows": 0,
       "error": "HTTP Error 403: Ip Forbidden",
       "failing_since": "2026-12-25T10:27:06Z"
-    },
-    "netflix": {
-      "carried_rows": 3,
-      "error": "HTTP Error 429: TOO MANY REQUESTS",
-      "failing_since": "2026-12-31T02:39:28Z"
     }
   },
-  "generated_at": "2026-12-31T02:39:46Z",
+  "generated_at": "2026-12-31T10:50:42Z",
   "public": {
     "https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/accenturecareers/jobs": {
       "carried_rows": 2,
       "error": "HTTP Error 429: Too Many Requests",
       "failing_since": "2026-12-29T18:00:55Z"
-    },
-    "https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs": {
-      "carried_rows": 0,
-      "error": "HTTP Error 429: Too Many Requests",
-      "failing_since": "2026-12-26T03:00:00Z"
     },
     "https://careers.se.com/jobs": {
       "carried_rows": 0,
@@ -34,7 +24,7 @@
       "failing_since": "2026-12-30T21:21:07Z"
     },
     "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/cisco_careers/jobs": {
-      "carried_rows": 0,
+      "carried_rows": 4,
       "error": "HTTP Error 429: Too Many Requests",
       "failing_since": "2026-12-30T06:19:38Z"
     },
@@ -57,6 +47,11 @@
       "carried_rows": 11,
       "error": "HTTP Error 429: Too Many Requests",
       "failing_since": "2026-12-30T06:19:38Z"
+    },
+    "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs": {
+      "carried_rows": 25,
+      "error": "HTTP Error 429: Too Many Requests",
+      "failing_since": "2026-12-31T10:50:42Z"
     },
     "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs": {
       "carried_rows": 39,
@@ -102,6 +97,11 @@
       "carried_rows": 3,
       "error": "HTTP Error 429: Too Many Requests",
       "failing_since": "2026-12-28T17:47:18Z"
+    },
+    "https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs": {
+      "carried_rows": 13,
+      "error": "HTTP Error 429: Too Many Requests",
+      "failing_since": "2026-12-31T10:50:42Z"
     }
   }
 }
