@@ -4,7 +4,7 @@
     <title>tracker — Europe Jobs</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>Software engineering jobs in Europe tracker currently tracks.</description>
-    <lastBuildDate>Fri, 01 Jan 2027 16:51:39 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 22:48:52 GMT</lastBuildDate>
     <item>
       <title>Stripe — Software Engineer, New Grad</title>
       <link>https://www.linkedin.com/jobs/view/4461530764</link>
@@ -1337,16 +1337,16 @@
     </item>
     <item>
       <title>SumUp — Senior Backend Engineer (Golang) - Business Account</title>
-      <link>https://sumup.com/careers/positions/8966820002?gh_jid=8966820002</link>
-      <guid isPermaLink="false">55f81703d80b9a0a</guid>
-      <description>Berlin, Germany · mid_level · 21d</description>
+      <link>https://sumup.com/careers/positions/8785374002?gh_jid=8785374002</link>
+      <guid isPermaLink="false">257bf3862b63b002</guid>
+      <description>Vilnius, Lithuania · mid_level · 21d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>SumUp — Senior Backend Engineer (Golang) - Business Account</title>
-      <link>https://sumup.com/careers/positions/8785374002?gh_jid=8785374002</link>
-      <guid isPermaLink="false">257bf3862b63b002</guid>
-      <description>Vilnius, Lithuania · mid_level · 21d</description>
+      <link>https://sumup.com/careers/positions/8966820002?gh_jid=8966820002</link>
+      <guid isPermaLink="false">55f81703d80b9a0a</guid>
+      <description>Berlin, Germany · mid_level · 21d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2054,6 +2054,13 @@
       <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8133691002</link>
       <guid isPermaLink="false">401660fede219fac</guid>
       <description>Aarhus, Denmark · new_grad · 28d</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Databricks — Software Engineer - New Grad (2027 Start) - London</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8847747002</link>
+      <guid isPermaLink="false">62b02fb1e3cc1271</guid>
+      <description>London, United Kingdom · new_grad · 28d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -3126,12 +3133,6 @@
       <description>Ireland - Dublin · mid_level · 1d</description>
     </item>
     <item>
-      <title>Hitachi — HVDC Control &amp; Protection Software Engineer</title>
-      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Ludvika-Dalarna-County-Sweden/HVDC-Control---Protection--Software-Engineer_R0149878</link>
-      <guid isPermaLink="false">ace7c520c1ee95d8</guid>
-      <description>Ludvika, Dalarna County, Sweden · other · 2d</description>
-    </item>
-    <item>
       <title>Mastercard — Senior Software Engineer</title>
       <link>https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Dublin-Ireland/Senior-Software-Engineer_R-293208</link>
       <guid isPermaLink="false">c79ca41244425eed</guid>
@@ -3156,28 +3157,10 @@
       <description>GB - Basingstoke, United Kingdom · mid_level · 8d</description>
     </item>
     <item>
-      <title>Hitachi — R&amp;D Software Engineer in HVDC</title>
-      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Krakow-Lesser-Poland-Poland/R-D-Software-Engineer-in-HVDC_R0155373</link>
-      <guid isPermaLink="false">59d3aac24b076af4</guid>
-      <description>Krakow, Lesser Poland, Poland · other · 10d</description>
-    </item>
-    <item>
       <title>PayPal — Senior Software Engineer, Scala – Ads Tech</title>
       <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/London-County-London-England-United-Kingdom/Sr-Software-Engineer_R0138325-1</link>
       <guid isPermaLink="false">6b677f65d6e603cc</guid>
       <description>London, County London, England, United Kingdom · mid_level · 10d</description>
-    </item>
-    <item>
-      <title>Hitachi — Junior Automation Software Engineer</title>
-      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Genoa-Ligura-Italy/Junior-Automation-Software-Engineer_R0139444</link>
-      <guid isPermaLink="false">09cb517fcb4a6f57</guid>
-      <description>Genoa, Ligura, Italy · junior · 16d</description>
-    </item>
-    <item>
-      <title>Hitachi — Senior .NET Software Developer</title>
-      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Lodz-Lodz-Poland/Senior-NET-Software-Developer-_R0148815</link>
-      <guid isPermaLink="false">2a2c2057c4757a6e</guid>
-      <description>Lodz, Lodz, Poland · mid_level · 18d</description>
     </item>
     <item>
       <title>Cisco — Software Engineer - Webex Native Client</title>
@@ -3234,12 +3217,6 @@
       <description>Bratislava, Slovakia · other · 25d</description>
     </item>
     <item>
-      <title>Hitachi — AI Software Engineer</title>
-      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Vaesteras-Vastmanland-County-Sweden/AI-Software-Engineer_R0148953</link>
-      <guid isPermaLink="false">522085870d6d778e</guid>
-      <description>Vaesteras, Vastmanland County, Sweden · other · 28d</description>
-    </item>
-    <item>
       <title>Expedia Group — Mobile Engineering Intern - 2027 - London</title>
       <link>https://expedia.wd108.myworkdayjobs.com/private/job/UK---London/Mobile-Engineering-Intern---2027---London_R-110545</link>
       <guid isPermaLink="false">b542d77ddb4b6b73</guid>
@@ -3250,30 +3227,6 @@
       <link>https://expedia.wd108.myworkdayjobs.com/private/job/UK---London/Senior-Manager--Software-Development-Engineering_R-111582</link>
       <guid isPermaLink="false">1da69d21a55eef4c</guid>
       <description>UK - London · mid_level · 30d</description>
-    </item>
-    <item>
-      <title>Hitachi — Software Developer - Cybersecurity (f/m/d)</title>
-      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Vienna-Vienna-Austria/Software-Developer---Cybersecurity--f-m-d-_R0138225-1</link>
-      <guid isPermaLink="false">74e48c3df319b5b7</guid>
-      <description>Vienna, Vienna, Austria · other · 30d</description>
-    </item>
-    <item>
-      <title>Hitachi — Software Engineer</title>
-      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Potenza-Basilicata-Italy/Software-Engineer_R0015774</link>
-      <guid isPermaLink="false">f85515a0c9e93d56</guid>
-      <description>Potenza, Basilicata, Italy · other · 30d</description>
-    </item>
-    <item>
-      <title>Hitachi — Software Engineering Researcher</title>
-      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Krakow-Lesser-Poland-Poland/Software-Engineering-Researcher_R0045250</link>
-      <guid isPermaLink="false">56da726e693bf5ce</guid>
-      <description>Krakow, Lesser Poland, Poland · other · 30d</description>
-    </item>
-    <item>
-      <title>Hitachi — Solution Architect (Software Engineering)</title>
-      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Lodz-Lodz-Poland/Solution-Architect--Software-Engineering-_R0123436</link>
-      <guid isPermaLink="false">deb61e70e8bf5cf4</guid>
-      <description>Lodz, Lodz, Poland · mid_level · 30d</description>
     </item>
     <item>
       <title>Snap — Software Engineer, Embedded</title>
