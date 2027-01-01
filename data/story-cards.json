@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T08:20:01Z",
+  "generated_at": "2027-01-01T16:51:39Z",
   "cards": [
     {
       "id": "internship-trend",
@@ -9,17 +9,6 @@
         "kind": "job",
         "levels": [
           "internship"
-        ]
-      }
-    },
-    {
-      "id": "new_grad-trend",
-      "title": "This month",
-      "detail": "New-grad roles up 13%",
-      "filter": {
-        "kind": "job",
-        "levels": [
-          "new_grad"
         ]
       }
     },
