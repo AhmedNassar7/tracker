@@ -4,7 +4,14 @@
     <title>tracker — Internships</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>Software engineering internships tracker currently tracks.</description>
-    <lastBuildDate>Fri, 01 Jan 2027 00:37:34 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 08:20:00 GMT</lastBuildDate>
+    <item>
+      <title>Epic Games — Machine Learning Intern</title>
+      <link>https://www.linkedin.com/jobs/view/4450376410</link>
+      <guid isPermaLink="false">33c3e9a967fbfc5c</guid>
+      <description>Greater London, England, United Kingdom · internship · 0d</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Pinterest — Machine Learning Intern 2027 (dublin)</title>
       <link>https://www.linkedin.com/jobs/view/4475832754</link>
@@ -24,20 +31,6 @@
       <link>https://careers.qualcomm.com/careers/job/446721141411?utm_source=zapply</link>
       <guid isPermaLink="false">587c068942c6e984</guid>
       <description>Toronto · internship · 1d</description>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Snap — Software Engineer Intern - Summer 2027</title>
-      <link>https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI?utm_source=Simplify&amp;ref=Simplify</link>
-      <guid isPermaLink="false">4b42d6659e6ea8cd</guid>
-      <description>4 locationsLA NYC Bellevue, WA Sunnyvale, CA · internship · 17d</description>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Notion — Software Engineer Intern - Frontend</title>
-      <link>https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413/application?embed=true&amp;utm_source=Simplify&amp;ref=Simplify</link>
-      <guid isPermaLink="false">e2d0865099dff5b5</guid>
-      <description>NYC · internship · 1mo</description>
       <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -73,13 +66,6 @@
       <link>https://www.tesla.com/careers/search/job/289241?utm_source=zapply</link>
       <guid isPermaLink="false">644a26b281056d4b</guid>
       <description>Palo Alto, CA, United States · internship · 2d</description>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Tesla — Software Engineer Intern - Engineering Automation Software Engineer - Vehicle Engineering</title>
-      <link>https://www.tesla.com/careers/search/job/291577?utm_source=Simplify&amp;ref=Simplify</link>
-      <guid isPermaLink="false">5fec7e3d12758dea</guid>
-      <description>Palo Alto, CA Fremont, CA California · internship · 21d</description>
       <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -143,6 +129,13 @@
       <link>https://go.vansh.nyc/2cC?utm_source=github-vansh-ouckah</link>
       <guid isPermaLink="false">ae6cd7885215f37b</guid>
       <description>Boulder, CO, San Diego, CA · internship · 3d</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Amazon — Junior Software Development Engineer Intern - Jr. Developer Program</title>
+      <link>https://amazon.jobs/en/jobs/10628342/jr-software-development-engineer-santa-cruz-ca-jr-developer-program?utm_source=Simplify&amp;ref=Simplify</link>
+      <guid isPermaLink="false">e937c4afc836b0b2</guid>
+      <description>Santa Cruz, CA · internship · 10d</description>
       <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -468,6 +461,13 @@
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Tesla — Embedded Software Engineer Intern</title>
+      <link>https://www.tesla.com/careers/search/job/293546?utm_source=Simplify&amp;ref=Simplify</link>
+      <guid isPermaLink="false">523379d6f9447204</guid>
+      <description>Palo Alto, CA · internship · 10d</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Tesla — Software Engineer Intern - Integration Tools</title>
       <link>https://www.tesla.com/careers/search/job/293543?utm_source=Simplify&amp;ref=Simplify</link>
       <guid isPermaLink="false">98021676e62f6ec4</guid>
@@ -479,13 +479,6 @@
       <link>https://go.vansh.nyc/27g?utm_source=github-vansh-ouckah</link>
       <guid isPermaLink="false">902579949c8f07e8</guid>
       <description>Research Triangle Park, NC · internship · 10d</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Tesla — Embedded Software Engineer Intern</title>
-      <link>https://www.tesla.com/careers/search/job/293546?utm_source=Simplify&amp;ref=Simplify</link>
-      <guid isPermaLink="false">523379d6f9447204</guid>
-      <description>Palo Alto, CA · internship · 10d</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -510,10 +503,10 @@
       <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Amazon — Junior Software Development Engineer Intern</title>
-      <link>https://amazon.jobs/en/jobs/10628427/jr-software-development-engineer-san-luis-obispo-ca-jr-developer-program?utm_source=Simplify&amp;ref=Simplify</link>
-      <guid isPermaLink="false">48774c996c7dbbec</guid>
-      <description>San Luis Obispo, CA · internship · 13d</description>
+      <title>Tesla — Data Engineer Intern - Fleet Data, Self-Driving</title>
+      <link>https://www.tesla.com/careers/search/job/293527?utm_source=Simplify&amp;ref=Simplify</link>
+      <guid isPermaLink="false">18b74607727fb9e4</guid>
+      <description>Palo Alto, CA · internship · 13d</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -532,6 +525,13 @@
     </item>
     <item>
       <title>Amazon — Junior Software Development Engineer Intern</title>
+      <link>https://amazon.jobs/en/jobs/10628427/jr-software-development-engineer-san-luis-obispo-ca-jr-developer-program?utm_source=Simplify&amp;ref=Simplify</link>
+      <guid isPermaLink="false">48774c996c7dbbec</guid>
+      <description>San Luis Obispo, CA · internship · 13d</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Amazon — Junior Software Development Engineer Intern</title>
       <link>https://go.vansh.nyc/25E?utm_source=github-vansh-ouckah</link>
       <guid isPermaLink="false">a5bd93aac5ac3b0b</guid>
       <description>San Luis Obispo, CA · internship · 13d</description>
@@ -546,16 +546,9 @@
     </item>
     <item>
       <title>Amazon — Junior Software Development Engineer Intern - Jr. Developer Program</title>
-      <link>https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program?utm_source=Simplify&amp;ref=Simplify</link>
-      <guid isPermaLink="false">1990cce71bbe9c3d</guid>
-      <description>Sunnyvale, CA · internship · 13d</description>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Amazon — Junior Software Development Engineer Intern - Jr. Developer Program</title>
-      <link>https://amazon.jobs/en/jobs/10629546/jr-software-development-engineer-seattle-bellevue-wa-jr-developer-program?utm_source=Simplify&amp;ref=Simplify</link>
-      <guid isPermaLink="false">c1653d11df16f79a</guid>
-      <description>Seattle, WA Bellevue, WA · internship · 13d</description>
+      <link>https://amazon.jobs/en/jobs/10628277/jr-software-development-engineer-austin-tx-jr-developer-program?utm_source=Simplify&amp;ref=Simplify</link>
+      <guid isPermaLink="false">a7c9355da94a2f06</guid>
+      <description>Austin, TX · internship · 13d</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -574,16 +567,16 @@
     </item>
     <item>
       <title>Amazon — Junior Software Development Engineer Intern - Jr. Developer Program</title>
-      <link>https://amazon.jobs/en/jobs/10628277/jr-software-development-engineer-austin-tx-jr-developer-program?utm_source=Simplify&amp;ref=Simplify</link>
-      <guid isPermaLink="false">a7c9355da94a2f06</guid>
-      <description>Austin, TX · internship · 13d</description>
+      <link>https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program?utm_source=Simplify&amp;ref=Simplify</link>
+      <guid isPermaLink="false">1990cce71bbe9c3d</guid>
+      <description>Sunnyvale, CA · internship · 13d</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Junior Software Development Engineer Intern - Jr. Developer Program</title>
-      <link>https://amazon.jobs/en/jobs/10628342/jr-software-development-engineer-santa-cruz-ca-jr-developer-program?utm_source=Simplify&amp;ref=Simplify</link>
-      <guid isPermaLink="false">cb2c23a921ab0623</guid>
-      <description>Santa Cruz, CA · internship · 13d</description>
+      <link>https://amazon.jobs/en/jobs/10629546/jr-software-development-engineer-seattle-bellevue-wa-jr-developer-program?utm_source=Simplify&amp;ref=Simplify</link>
+      <guid isPermaLink="false">c1653d11df16f79a</guid>
+      <description>Seattle, WA Bellevue, WA · internship · 13d</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -595,9 +588,9 @@
     </item>
     <item>
       <title>Amazon — Junior Software Development Engineer Intern, Junior Developer Program</title>
-      <link>https://go.vansh.nyc/25x?utm_source=github-vansh-ouckah</link>
-      <guid isPermaLink="false">ac18a259c49d61ae</guid>
-      <description>Detroit, MI · internship · 13d</description>
+      <link>https://go.vansh.nyc/25D?utm_source=github-vansh-ouckah</link>
+      <guid isPermaLink="false">2e76bff0a3ce61ef</guid>
+      <description>Austin, TX · internship · 13d</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -609,16 +602,16 @@
     </item>
     <item>
       <title>Amazon — Junior Software Development Engineer Intern, Junior Developer Program</title>
-      <link>https://go.vansh.nyc/25w?utm_source=github-vansh-ouckah</link>
-      <guid isPermaLink="false">689dd481885c7745</guid>
-      <description>Vancouver, Canada · internship · 13d</description>
+      <link>https://go.vansh.nyc/25z?utm_source=github-vansh-ouckah</link>
+      <guid isPermaLink="false">2f0ef48caa2c600c</guid>
+      <description>Arlington, VA, Herndon, VA · internship · 13d</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Junior Software Development Engineer Intern, Junior Developer Program</title>
-      <link>https://go.vansh.nyc/25D?utm_source=github-vansh-ouckah</link>
-      <guid isPermaLink="false">2e76bff0a3ce61ef</guid>
-      <description>Austin, TX · internship · 13d</description>
+      <link>https://go.vansh.nyc/25w?utm_source=github-vansh-ouckah</link>
+      <guid isPermaLink="false">689dd481885c7745</guid>
+      <description>Vancouver, Canada · internship · 13d</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -630,16 +623,9 @@
     </item>
     <item>
       <title>Amazon — Junior Software Development Engineer Intern, Junior Developer Program</title>
-      <link>https://go.vansh.nyc/25z?utm_source=github-vansh-ouckah</link>
-      <guid isPermaLink="false">2f0ef48caa2c600c</guid>
-      <description>Arlington, VA, Herndon, VA · internship · 13d</description>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Tesla — Data Engineer Intern - Fleet Data, Self-Driving</title>
-      <link>https://www.tesla.com/careers/search/job/293527?utm_source=Simplify&amp;ref=Simplify</link>
-      <guid isPermaLink="false">18b74607727fb9e4</guid>
-      <description>Palo Alto, CA · internship · 13d</description>
+      <link>https://go.vansh.nyc/25x?utm_source=github-vansh-ouckah</link>
+      <guid isPermaLink="false">ac18a259c49d61ae</guid>
+      <description>Detroit, MI · internship · 13d</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -664,27 +650,6 @@
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Tesla — Mobile Applications Intern - Automated Diagnostics</title>
-      <link>https://www.tesla.com/careers/search/job/292512?utm_source=Simplify&amp;ref=Simplify</link>
-      <guid isPermaLink="false">bc4a071e5bdc3c06</guid>
-      <description>Palo Alto, CA · internship · 14d</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Tesla — Software Engineer Intern - Cell Data Engineering</title>
-      <link>https://www.tesla.com/careers/search/job/293227?utm_source=Simplify&amp;ref=Simplify</link>
-      <guid isPermaLink="false">b06407655c5734af</guid>
-      <description>Palo Alto, CA · internship · 14d</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Tesla — Software Engineer Intern - Module Infrastructure, Terafab</title>
-      <link>https://www.tesla.com/careers/search/job/293401?utm_source=Simplify&amp;ref=Simplify</link>
-      <guid isPermaLink="false">54c11fe8fdb7e8b5</guid>
-      <description>Austin, TX · internship · 14d</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Nokia — Bell Labs Machine Learning &amp; AI Intern</title>
       <link>https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42732?utm_source=zapply</link>
       <guid isPermaLink="false">1eee9c7b2170f61b</guid>
@@ -703,6 +668,27 @@
       <link>https://instacart.careers/job/?gh_jid=8487972&amp;utm_source=zapply</link>
       <guid isPermaLink="false">d40786cf0812465e</guid>
       <description>United States - Remote · internship · 14d</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tesla — Mobile Applications Intern - Automated Diagnostics</title>
+      <link>https://www.tesla.com/careers/search/job/292512?utm_source=Simplify&amp;ref=Simplify</link>
+      <guid isPermaLink="false">bc4a071e5bdc3c06</guid>
+      <description>Palo Alto, CA · internship · 14d</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tesla — Software Engineer Intern - Cell Data Engineering</title>
+      <link>https://www.tesla.com/careers/search/job/293227?utm_source=Simplify&amp;ref=Simplify</link>
+      <guid isPermaLink="false">b06407655c5734af</guid>
+      <description>Palo Alto, CA · internship · 14d</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tesla — Software Engineer Intern - Module Infrastructure, Terafab</title>
+      <link>https://www.tesla.com/careers/search/job/293401?utm_source=Simplify&amp;ref=Simplify</link>
+      <guid isPermaLink="false">54c11fe8fdb7e8b5</guid>
+      <description>Austin, TX · internship · 14d</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -783,13 +769,6 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Amazon — Software Engineer Intern</title>
-      <link>https://go.vansh.nyc/225?utm_source=github-vansh-ouckah</link>
-      <guid isPermaLink="false">c22f8be62efc5cd0</guid>
-      <description>San Francisco, CA · internship · 16d</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Nokia — Machine Learning &amp; AI Intern 🎓</title>
       <link>https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42732?utm_source=Simplify&amp;ref=Simplify</link>
       <guid isPermaLink="false">68ef013a4c7af0b0</guid>
@@ -811,6 +790,13 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Amazon — Software Engineer Intern</title>
+      <link>https://go.vansh.nyc/225?utm_source=github-vansh-ouckah</link>
+      <guid isPermaLink="false">c22f8be62efc5cd0</guid>
+      <description>San Francisco, CA · internship · 16d</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Tesla — Software Engineer Intern - SI Infrastructure</title>
       <link>https://www.tesla.com/careers/search/job/293013?utm_source=Simplify&amp;ref=Simplify</link>
       <guid isPermaLink="false">1686596b13307b5d</guid>
@@ -829,6 +815,13 @@
       <link>https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Machine-Learning-Engineer-Intern--Summer-2027_H127SWEMLEI?utm_source=Simplify&amp;ref=Simplify</link>
       <guid isPermaLink="false">a69c7f259f0b95e5</guid>
       <description>LA Bellevue, WA Sunnyvale, CA · internship · 16d</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Snap — Software Engineer Intern - Summer 2027</title>
+      <link>https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI?utm_source=Simplify&amp;ref=Simplify</link>
+      <guid isPermaLink="false">8816f101c831ae6f</guid>
+      <description>LA +3 more · internship · 16d</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -860,17 +853,17 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Mastercard — Software Engineer Intern</title>
-      <link>https://go.vansh.nyc/20d?utm_source=github-vansh-ouckah</link>
-      <guid isPermaLink="false">83adb4f26b0b7bcf</guid>
-      <description>Vancouver, Canada · internship · 17d</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Tesla — Embedded Software Engineer Intern - High Voltage Systems</title>
       <link>https://www.tesla.com/careers/search/job/283996?utm_source=Simplify&amp;ref=Simplify</link>
       <guid isPermaLink="false">51bac5be0fd5d9bd</guid>
       <description>Palo Alto, CA · internship · 17d</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Mastercard — Software Engineer Intern</title>
+      <link>https://go.vansh.nyc/20d?utm_source=github-vansh-ouckah</link>
+      <guid isPermaLink="false">83adb4f26b0b7bcf</guid>
+      <description>Vancouver, Canada · internship · 17d</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -993,6 +986,13 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Oracle — Application Software Engineer New Grad Intern</title>
+      <link>https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353769?utm_source=Simplify&amp;ref=Simplify</link>
+      <guid isPermaLink="false">135f78f8610a517c</guid>
+      <description>United States · internship · 18d</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Asana — Software Engineer Intern</title>
       <link>https://www.asana.com/jobs/apply/8443370?gh_jid=8443370&amp;utm_source=zapply</link>
       <guid isPermaLink="false">cbafbb1cb1c9184d</guid>
@@ -1026,13 +1026,6 @@
       <guid isPermaLink="false">3c6d31ccb8c27e84</guid>
       <description>Vancouver, BC · internship · 1mo</description>
       <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Oracle — Application Software Engineer New Grad Intern</title>
-      <link>https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353769?utm_source=Simplify&amp;ref=Simplify</link>
-      <guid isPermaLink="false">346644eb003a95e8</guid>
-      <description>United States · internship · 20d</description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>SpaceX — Spring 2027 Software Engineering Internship/Co-op</title>
@@ -1088,6 +1081,13 @@
       <link>https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003</link>
       <guid isPermaLink="false">8cb5005a333923bf</guid>
       <description>San Diego, CA · internship · 23d</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tesla — Software Engineer Intern - Engineering Automation Software Engineer - Vehicle Engineering</title>
+      <link>https://www.tesla.com/careers/search/job/291577?utm_source=Simplify&amp;ref=Simplify</link>
+      <guid isPermaLink="false">80069db40b7f397c</guid>
+      <description>Palo Alto, CA Fremont, CA California · internship · 23d</description>
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1299,13 +1299,6 @@
       <guid isPermaLink="false">158d0c59942aa776</guid>
       <description>Los Gatos, CA +2 · internship · 30d</description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Robinhood — Software Engineering Intern, iOS (Summer 2027)</title>
-      <link>https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&amp;gh_jid=8417735</link>
-      <guid isPermaLink="false">2aac04ec2e0f1767</guid>
-      <description>Menlo Park, CA · internship · 31d</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Roblox — [Summer 2027 Canada] Software Engineer Intern, Engine</title>
