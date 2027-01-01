@@ -4,12 +4,17 @@
       "carried_rows": 0,
       "error": "HTTP Error 403: Ip Forbidden",
       "failing_since": "2026-12-25T10:27:06Z"
+    },
+    "netflix": {
+      "carried_rows": 3,
+      "error": "HTTP Error 429: TOO MANY REQUESTS",
+      "failing_since": "2027-01-01T16:45:51Z"
     }
   },
-  "generated_at": "2027-01-01T08:15:32Z",
+  "generated_at": "2027-01-01T16:46:38Z",
   "public": {
     "https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/accenturecareers/jobs": {
-      "carried_rows": 0,
+      "carried_rows": 2,
       "error": "HTTP Error 429: Too Many Requests",
       "failing_since": "2026-12-29T18:00:55Z"
     },
@@ -54,12 +59,12 @@
       "failing_since": "2026-12-30T06:19:38Z"
     },
     "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs": {
-      "carried_rows": 25,
+      "carried_rows": 32,
       "error": "HTTP Error 429: Too Many Requests",
       "failing_since": "2026-12-31T10:50:42Z"
     },
     "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs": {
-      "carried_rows": 32,
+      "carried_rows": 39,
       "error": "HTTP Error 429: Too Many Requests",
       "failing_since": "2026-12-31T02:39:46Z"
     },
@@ -89,7 +94,7 @@
       "failing_since": "2026-12-25T10:29:13Z"
     },
     "https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs": {
-      "carried_rows": 12,
+      "carried_rows": 13,
       "error": "HTTP Error 429: Too Many Requests",
       "failing_since": "2026-12-31T02:39:46Z"
     },
