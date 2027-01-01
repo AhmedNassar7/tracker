@@ -6,10 +6,10 @@
       "failing_since": "2026-12-25T10:27:06Z"
     }
   },
-  "generated_at": "2027-01-01T00:32:04Z",
+  "generated_at": "2027-01-01T08:15:32Z",
   "public": {
     "https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/accenturecareers/jobs": {
-      "carried_rows": 2,
+      "carried_rows": 0,
       "error": "HTTP Error 429: Too Many Requests",
       "failing_since": "2026-12-29T18:00:55Z"
     },
@@ -29,7 +29,7 @@
       "failing_since": "2026-12-30T21:21:07Z"
     },
     "https://crowdstrike.wd5.myworkdayjobs.com/wday/cxs/crowdstrike/CrowdStrikeCareers/jobs": {
-      "carried_rows": 4,
+      "carried_rows": 14,
       "error": "HTTP Error 429: Too Many Requests",
       "failing_since": "2026-12-31T02:39:46Z"
     },
@@ -59,7 +59,7 @@
       "failing_since": "2026-12-31T10:50:42Z"
     },
     "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs": {
-      "carried_rows": 39,
+      "carried_rows": 32,
       "error": "HTTP Error 429: Too Many Requests",
       "failing_since": "2026-12-31T02:39:46Z"
     },

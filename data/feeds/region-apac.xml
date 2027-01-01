@@ -4,7 +4,28 @@
     <title>tracker — Asia-Pacific Jobs</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>Software engineering jobs in Asia-Pacific tracker currently tracks.</description>
-    <lastBuildDate>Fri, 01 Jan 2027 00:37:34 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 08:20:00 GMT</lastBuildDate>
+    <item>
+      <title>Databricks — Forward Deployed Engineer (Full-stack)</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8741922002</link>
+      <guid isPermaLink="false">cb91122e64acb8f4</guid>
+      <description>Tokyo, Japan · other · 0d</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Databricks — Sr Software Engineer - Agentic Applications (Full Stack)</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8679982002</link>
+      <guid isPermaLink="false">aaa35e17283a1e89</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Databricks — Team Lead - Platform Monitoring Engineer</title>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8788176002</link>
+      <guid isPermaLink="false">d2d133feb8c3c145</guid>
+      <description>Bengaluru, India · mid_level · 0d</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Amazon — Software Development Engineer, RBS Tech</title>
       <link>https://www.amazon.jobs/en/jobs/10619095/software-development-engineer-rbs-tech</link>
@@ -31,27 +52,6 @@
       <link>https://www.coupang.jobs/en/jobs/?gh_jid=8500265</link>
       <guid isPermaLink="false">967f76ddfbc508bd</guid>
       <description>Seoul, South Korea · mid_level · 1d</description>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Databricks — Forward Deployed Engineer (Full-stack)</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8741922002</link>
-      <guid isPermaLink="false">cb91122e64acb8f4</guid>
-      <description>Tokyo, Japan · other · 1d</description>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Databricks — Sr Software Engineer - Agentic Applications (Full Stack)</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8679982002</link>
-      <guid isPermaLink="false">aaa35e17283a1e89</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Databricks — Team Lead - Platform Monitoring Engineer</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8788176002</link>
-      <guid isPermaLink="false">d2d133feb8c3c145</guid>
-      <description>Bengaluru, India · mid_level · 1d</description>
       <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -308,15 +308,15 @@
     </item>
     <item>
       <title>MongoDB — Senior Software Engineer</title>
-      <link>https://www.mongodb.com/careers/job/?gh_jid=8415246</link>
-      <guid isPermaLink="false">0c2f5d24cc9f85bc</guid>
+      <link>https://www.mongodb.com/careers/job/?gh_jid=8323897</link>
+      <guid isPermaLink="false">98935599874b407c</guid>
       <description>Gurugram · mid_level · 10d</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>MongoDB — Senior Software Engineer</title>
-      <link>https://www.mongodb.com/careers/job/?gh_jid=8323897</link>
-      <guid isPermaLink="false">98935599874b407c</guid>
+      <link>https://www.mongodb.com/careers/job/?gh_jid=8415246</link>
+      <guid isPermaLink="false">0c2f5d24cc9f85bc</guid>
       <description>Gurugram · mid_level · 10d</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -2456,18 +2456,6 @@
       <description>Tokyo, Tokyo Prefecture, Japan · mid_level · 2d</description>
     </item>
     <item>
-      <title>Salesforce — Software Engineering LMTS - Backend Distributed Systems</title>
-      <link>https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-LMTS_JR338174</link>
-      <guid isPermaLink="false">6aac2aa1147c2989</guid>
-      <description>India - Bangalore +1 more · other · 2d</description>
-    </item>
-    <item>
-      <title>Salesforce — Software Engineering LMTS - Backend Distributed Systems</title>
-      <link>https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/India---Bangalore/Software-Engineering-LMTS_JR338174</link>
-      <guid isPermaLink="false">6aac2aa1147c2989</guid>
-      <description>India - Bangalore +1 more · other · 2d</description>
-    </item>
-    <item>
       <title>Visa — SW Engineer (Python, Kafka, GenAI; Exp: 6 months-24 months only)</title>
       <link>https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/SW-Engineer--Python--Kafka--GenAI--Exp--6-months-24-months-only-_REF091418W-1</link>
       <guid isPermaLink="false">54f39b2910fcc5fc</guid>
@@ -2478,6 +2466,18 @@
       <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0139717-1</link>
       <guid isPermaLink="false">d5c4d74656180b6d</guid>
       <description>Bangalore, Karnataka, India · mid_level · 3d</description>
+    </item>
+    <item>
+      <title>Salesforce — Software Engineering LMTS - Backend Distributed Systems</title>
+      <link>https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-LMTS_JR338174</link>
+      <guid isPermaLink="false">6aac2aa1147c2989</guid>
+      <description>India - Bangalore +1 more · other · 3d</description>
+    </item>
+    <item>
+      <title>Salesforce — Software Engineering LMTS - Backend Distributed Systems</title>
+      <link>https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/India---Bangalore/Software-Engineering-LMTS_JR338174</link>
+      <guid isPermaLink="false">6aac2aa1147c2989</guid>
+      <description>India - Bangalore +1 more · other · 3d</description>
     </item>
     <item>
       <title>PayPal — Sr Software Engineer</title>
@@ -2507,13 +2507,13 @@
       <title>Salesforce — Commerical Account Executive - Agent Infrastructure</title>
       <link>https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Australia---Sydney/Commerical-Account-Executive---Data-Foundations--Mulesoft-Informatica-_JR366387</link>
       <guid isPermaLink="false">cd440b646b52ad80</guid>
-      <description>Australia - Sydney +2 more · mid_level · 8d</description>
+      <description>Australia - Sydney +2 more · mid_level · 9d</description>
     </item>
     <item>
       <title>Salesforce — Commerical Account Executive - Agent Infrastructure</title>
       <link>https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/Australia---Sydney/Commerical-Account-Executive---Data-Foundations--Mulesoft-Informatica-_JR366387</link>
       <guid isPermaLink="false">cd440b646b52ad80</guid>
-      <description>Australia - Sydney +2 more · mid_level · 8d</description>
+      <description>Australia - Sydney +2 more · mid_level · 9d</description>
     </item>
     <item>
       <title>Visa — Staff SW Engineer; Software Engineering- JAVA FULLSTACK</title>
@@ -2534,10 +2534,22 @@
       <description>Hyderabad, India +1 more · mid_level · 11d</description>
     </item>
     <item>
+      <title>Hitachi — Software Engineer</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/STSPhilippines/Software-Engineer_R0135603</link>
+      <guid isPermaLink="false">caa10fa104916bba</guid>
+      <description>(STS)Philippines · other · 14d</description>
+    </item>
+    <item>
       <title>Adobe — Full Stack Engineer</title>
       <link>https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Full-Stack-Engineer_R174197</link>
       <guid isPermaLink="false">b786c69b892edc44</guid>
       <description>Bangalore · other · 16d</description>
+    </item>
+    <item>
+      <title>Hitachi — Senior Software Developer - Golang</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Pune-Maharashtra-India/Senior-Software-Developer---Golang_R0152057</link>
+      <guid isPermaLink="false">a17f64d624814d87</guid>
+      <description>Pune, Maharashtra, India · mid_level · 16d</description>
     </item>
     <item>
       <title>Cisco — Senior Software Engineer - AI Platform</title>
@@ -2550,6 +2562,36 @@
       <link>https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/North-Sydney-Australia/Software-Engineer---AI-Platform_2031604-1</link>
       <guid isPermaLink="false">e4cae22756a38631</guid>
       <description>North Sydney, Australia · other · 21d</description>
+    </item>
+    <item>
+      <title>Hitachi — Senior Automation Software Engineer</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/STS-Brisbane---Office/Senior-Automation-Software-Engineer_R0150759</link>
+      <guid isPermaLink="false">68886932b00686dc</guid>
+      <description>(STS) Brisbane - Office · mid_level · 30d</description>
+    </item>
+    <item>
+      <title>Hitachi — Senior Software Developer - Golang</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Pune-Maharashtra-India/Senior-Software-Developer---Golang_R0152148</link>
+      <guid isPermaLink="false">61f2a49d74b75fa2</guid>
+      <description>Pune, Maharashtra, India · mid_level · 30d</description>
+    </item>
+    <item>
+      <title>Hitachi — Senior Software Engineer</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Kuala-Lumpur-Malaysia/Senior-Software-Engineer_R0012212</link>
+      <guid isPermaLink="false">75469674287ea2ec</guid>
+      <description>Kuala Lumpur, Malaysia · mid_level · 30d</description>
+    </item>
+    <item>
+      <title>Hitachi — Software Engineer</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Singapore-Central-Singapore-Singapore/Software-Engineer_R1012313-1</link>
+      <guid isPermaLink="false">8653fdc17951c78a</guid>
+      <description>Singapore, Central Singapore, Singapore · other · 30d</description>
+    </item>
+    <item>
+      <title>Hitachi — Software Engineer</title>
+      <link>https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Kuala-Lumpur-Malaysia/Software-Engineer_R0017061</link>
+      <guid isPermaLink="false">ebfaafbdde884b1c</guid>
+      <description>Kuala Lumpur, Malaysia · other · 30d</description>
     </item>
     <item>
       <title>Adobe — Software Development Engineer 3</title>
