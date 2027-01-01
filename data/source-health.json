@@ -4,17 +4,12 @@
       "carried_rows": 0,
       "error": "HTTP Error 403: Ip Forbidden",
       "failing_since": "2026-12-25T10:27:06Z"
-    },
-    "netflix": {
-      "carried_rows": 3,
-      "error": "HTTP Error 429: TOO MANY REQUESTS",
-      "failing_since": "2026-12-31T18:42:43Z"
     }
   },
-  "generated_at": "2026-12-31T18:43:01Z",
+  "generated_at": "2027-01-01T00:32:04Z",
   "public": {
     "https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/accenturecareers/jobs": {
-      "carried_rows": 0,
+      "carried_rows": 2,
       "error": "HTTP Error 429: Too Many Requests",
       "failing_since": "2026-12-29T18:00:55Z"
     },
@@ -33,13 +28,8 @@
       "error": "HTTP Error 429: Too Many Requests",
       "failing_since": "2026-12-30T21:21:07Z"
     },
-    "https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/cisco_careers/jobs": {
-      "carried_rows": 0,
-      "error": "HTTP Error 429: Too Many Requests",
-      "failing_since": "2026-12-30T06:19:38Z"
-    },
     "https://crowdstrike.wd5.myworkdayjobs.com/wday/cxs/crowdstrike/CrowdStrikeCareers/jobs": {
-      "carried_rows": 13,
+      "carried_rows": 4,
       "error": "HTTP Error 429: Too Many Requests",
       "failing_since": "2026-12-31T02:39:46Z"
     },
@@ -48,13 +38,18 @@
       "error": "HTTP Error 429: Too Many Requests",
       "failing_since": "2026-12-25T10:29:13Z"
     },
+    "https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs": {
+      "carried_rows": 0,
+      "error": "HTTP Error 429: Too Many Requests",
+      "failing_since": "2027-01-01T00:32:04Z"
+    },
     "https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/Campus/jobs": {
       "carried_rows": 0,
       "error": "HTTP Error 429: Too Many Requests",
       "failing_since": "2026-12-31T02:39:46Z"
     },
     "https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs": {
-      "carried_rows": 9,
+      "carried_rows": 12,
       "error": "HTTP Error 429: Too Many Requests",
       "failing_since": "2026-12-30T06:19:38Z"
     },
@@ -94,7 +89,7 @@
       "failing_since": "2026-12-25T10:29:13Z"
     },
     "https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs": {
-      "carried_rows": 11,
+      "carried_rows": 12,
       "error": "HTTP Error 429: Too Many Requests",
       "failing_since": "2026-12-31T02:39:46Z"
     },
@@ -109,7 +104,7 @@
       "failing_since": "2026-12-28T17:47:18Z"
     },
     "https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs": {
-      "carried_rows": 17,
+      "carried_rows": 22,
       "error": "HTTP Error 429: Too Many Requests",
       "failing_since": "2026-12-31T10:50:42Z"
     }
