@@ -33,7 +33,7 @@ import type { SiteIndex, SiteIndexEntry } from "../lib/types";
 import { loadProfile, type Profile } from "../lib/profile";
 import { profileCanMatch, scoreJobForProfile, type JobMatch } from "../lib/profileMatch";
 import { companyTier } from "../lib/companyTiers";
-import { countryForItem, regionForItem, REGION_ORDER } from "../lib/geo";
+import { countriesForItem, regionForItem, REGION_ORDER } from "../lib/geo";
 import { readLastVisit, writeLastVisit } from "../lib/visitHistory";
 import { pushWebhookMatches } from "../lib/notifications";
 import { trackEvent } from "../lib/analytics";
@@ -435,13 +435,12 @@ export default function OpportunityBrowser({ presetFilters }: { presetFilters?: 
   }, [opportunityItems]);
 
   const availableCountries = useMemo(() => {
-    // countryForItem falls back to detecting from the location string, so
+    // countriesForItem falls back to detecting from the location string, so
     // Gulf / North-Africa / APAC countries appear here even before the
     // pipeline re-runs detect_country over the public layer.
     const countries = new Set<string>();
     for (const item of opportunityItems) {
-      const c = countryForItem(item);
-      if (c) countries.add(c);
+      for (const c of countriesForItem(item)) countries.add(c);
     }
     return [...countries].sort((a, b) => a.localeCompare(b));
   }, [opportunityItems]);

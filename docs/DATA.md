@@ -35,6 +35,9 @@ No database. All state is JSON files committed under [data/](../data/), regenera
 | Recruitee | `<slug>.recruitee.com/api/offers/` (one keyless GET; `{offers:[…]}`, `status=="published"` only) | Manual — `config/extra_job_boards.yml` `recruitee:` section |
 | BambooHR | `<token>.bamboohr.com/careers/list` (list) + `/careers/<id>/detail` (one extra GET per posting, for description/location/date) | Manual — `config/extra_job_boards.yml` `bamboohr:` section |
 | Freshteam | `<slug>.freshteam.com/jobs` — **HTML scrape, no JSON API exists** for this ATS | Manual — `config/extra_job_boards.yml` `freshteam:` section |
+| Zoho Recruit | `https://<host>/jobs/Careers` — the job list is JSON in a hidden `<input id="jobs">`; a job's own page fills in the date/text when the list has none | Manual — `config/extra_job_boards.yml` `zoho:` section (bare token or full host) |
+| Avature | `<portal>/SearchJobs/<text>/?folderOffset=N` (HTML, 6 rows a page) + each kept job's page | Manual — `config/extra_job_boards.yml` `avature:` section, `Company \| portal URL \| search text` (Siemens, Deloitte) |
+| Workable search | `jobs.workable.com/api/v1/jobs?location=<country>&query=<text>` (keyless, 20 a page, ≤28 pages) — any company on Workable in that country | Manual — `config/extra_job_boards.yml` `workable_countries:` section, `Country \| search text` |
 | Devpost | `devpost.com/api/hackathons?status[]=open&order_by=recently-added&page=N` | Standalone (not company-driven) |
 | Unstop | `unstop.com/api/public/opportunity/search-result?opportunity=hackathons&oppstatus=recruiting&page=N` | Standalone; paginated, filtered to still-recruiting hackathons |
 | Devfolio | `api.devfolio.co/api/hackathons?page=N` | Standalone; filtered client-side to events whose `ends_at` hasn't passed |
@@ -136,7 +139,7 @@ Plain YAML, hand-parsed (no PyYAML). Top-level keys are category labels (`faang`
 
 ### `config/extra_job_boards.yml`
 
-Sections `ashby:` / `smartrecruiters:` (and `greenhouse:`/`lever:`/`workday:`/`pinpoint:`/`workable:`/`recruitee:`), each a flat token/slug list. Loaded by `load_extra_job_boards()` in `scripts/public_sources.py`. **Caveat (in the file):** SmartRecruiters' API returns HTTP 200 + empty for *any* slug — confirm out-of-band before adding. Ashby 404s an invalid token: `curl https://api.ashbyhq.com/posting-api/job-board/<token>`.
+Sections `ashby:` / `smartrecruiters:` (and `greenhouse:`/`lever:`/`workday:`/`pinpoint:`/`workable:`/`recruitee:`/`zoho:`/`workable_countries:`, plus `avature:` with three fields), each a flat token/slug list. Loaded by `load_extra_job_boards()` in `scripts/public_sources.py`. **Caveat (in the file):** SmartRecruiters' API returns HTTP 200 + empty for *any* slug — confirm out-of-band before adding. Ashby 404s an invalid token: `curl https://api.ashbyhq.com/posting-api/job-board/<token>`.
 
 ### `config/events.yml`
 

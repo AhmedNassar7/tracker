@@ -1,4 +1,5 @@
 import contextlib
+import html
 import importlib.util
 import io
 import json
@@ -488,6 +489,127 @@ def main():
         and ashby_rows[0]["url"] == "https://jobs.ashbyhq.com/example/1",
     ))
 
+    # Every location counts, not only the main one (Overjet lists Cairo second).
+    multi = {"jobs": [{"title": "Data Engineer", "location": "Pakistan", "jobUrl": "https://jobs.ashbyhq.com/x/1",
+                       "secondaryLocations": [{"location": "Cairo, Egypt"}, {"location": "Pakistan"}]},
+                      {"title": "IT Support Specialist", "location": "Pakistan", "jobUrl": "https://jobs.ashbyhq.com/x/2",
+                       "secondaryLocations": []}]}
+    with patch.object(mod, "fetch_json", return_value=multi):
+        multi_ashby = mod.fetch_ashby_board_jobs("x", "X")
+    lever_multi = [{"text": "Data Analyst", "hostedUrl": "https://jobs.lever.co/x/1", "createdAt": 1767225600000,
+                    "categories": {"location": "Lagos, Nigeria", "allLocations": ["Lagos, Nigeria", "Cairo, Egypt"]}}]
+    with patch.object(mod, "fetch_json", return_value=lever_multi):
+        multi_lever = mod.fetch_lever_jobs("x", "X")
+    run("ashby/lever: a second location in Egypt is kept and shown", lambda: check(
+        "secondary locations",
+        [r["title"] for r in multi_ashby] == ["Data Engineer"]
+        and mod.split_display_location(multi_ashby[0]["location"])[1:] == ["Pakistan", "Cairo, Egypt"]
+        and len(multi_lever) == 1 and "Cairo, Egypt" in multi_lever[0]["location"],
+        details=f"{multi_ashby} {multi_lever}",
+    ))
+
+    # Zoho Recruit — job list in a hidden <input>; the job page fills in the gaps.
+    def zoho_page(rows):
+        return (f'<input type="hidden" value="{html.escape(json.dumps([{"api_name": "Job_Opening_Name"}]))}" id="moduleMeta">'
+                f'<input type="hidden" value="{html.escape(json.dumps(rows))}" id="jobs">')
+    zoho_rows = [
+        {"id": "1", "Posting_Title": "Senior Backend Developer", "City": "Cairo", "Country": "Egypt", "Remote_Job": False, "Publish": True},
+        {"id": "2", "Posting_Title": "Java Developer", "City": "Cairo", "Country": "Egypt", "Publish": True,
+         "Date_Opened": "2026-12-01", "Job_Description": "<p>Java and Spring Boot</p>", "Remote_Job": True},
+        {"id": "3", "Posting_Title": "Java Developer", "City": "Cairo", "Country": "Egypt", "Publish": False},
+        {"id": "4", "Posting_Title": "Collection Specialist", "City": "Giza", "Country": "Egypt", "Publish": True},
+    ]
+    zoho_detail = (r"var jobs = JSON.parse('[{\x22Job_Opening_Name\x22:\x22Senior Backend Developer\x22,"
+                   r"\x22Job_Description\x22:\x22<b class=\\\x22x\\\x22>NodeJS<\/b> and Docker\x22,\x22Date_Opened\x22:\x222026\-07\-05\x22}]');")
+    zoho_calls = []
+    def fake_zoho(url, timeout=25):
+        zoho_calls.append(url)
+        return zoho_page(zoho_rows) if url.endswith("/jobs/Careers") else zoho_detail
+    with patch.object(mod, "fetch_url", fake_zoho):
+        zoho_jobs = mod.fetch_zoho_jobs("careers.nowpay.cash", None)
+    run("zoho fetch: published tech rows only, job page read only when needed", lambda: check(
+        "zoho fetch",
+        [(j["title"], j["posted_at"], j["location"]) for j in zoho_jobs] == [
+            ("Senior Backend Developer", "2026-07-05", "Cairo, Egypt"),
+            ("Java Developer", "2026-12-01", "Cairo, Egypt (Remote)")]
+        and len(zoho_calls) == 2
+        and "Docker" in zoho_jobs[0]["tech_tags"] and zoho_jobs[0]["company"] == "NowPay"
+        and zoho_jobs[0]["url"] == "https://careers.nowpay.cash/jobs/Careers/1",
+        details=f"{zoho_calls} {zoho_jobs}",
+    ))
+    mod.HEALTH.failed.clear()
+    with patch.object(mod, "fetch_url", return_value=zoho_page([])):
+        zoho_empty = mod.fetch_zoho_jobs("a.zohorecruit.com", None)
+    zoho_empty_ok = zoho_empty == [] and not mod.HEALTH.failed
+    with patch.object(mod, "fetch_url", return_value="<html>login</html>"):
+        mod.fetch_zoho_jobs("a.zohorecruit.com", None)
+    run("zoho: an empty board is fine, a page without the list is a failure", lambda: check(
+        "zoho empty vs broken", zoho_empty_ok and list(mod.HEALTH.failed) == ["https://a.zohorecruit.com/jobs/Careers"],
+        details=str(mod.HEALTH.failed),
+    ))
+    mod.HEALTH.failed.clear()
+
+    # Avature (Siemens) — paged HTML; the real places are on the job page.
+    def avature_row(job_id, title):
+        return (f'<article class="article article--result 1"><a class="link" href="https://j.s.com/en/JobDetail/{job_id}" '
+                f'data-au="a"> {title} </a></article>')
+    def avature_detail(places):
+        items = "".join(f'<li class="list__item"> {p} </li>' for p in places)
+        field = '<div class="article__content__view__field__label" > {} </div> <div class="article__content__view__field__value"> {} </div>'
+        return field.format("Posted since", "23-Oct-2026") + field.format("Location(s)", f"<ul>{items}</ul>") + "<p>Python and Docker</p>"
+    avature_pages = {
+        "0": avature_row(1, "C++ Senior Software Engineer") + avature_row(2, "Depot Maintenance Supervisor"),
+        "2": avature_row(3, "Data Scientist"), "3": "<p>nothing more</p>",
+    }
+    avature_details = {"1": ["New Cairo - Al Qahirah - Egypt"], "3": ["Pune - Maharashtra - India"]}
+    def fake_avature(url, timeout=25):
+        if "folderOffset=" in url:
+            return avature_pages[url.rsplit("=", 1)[1]]  # …&pipelineOffset=N
+        return avature_detail(avature_details[url.rsplit("/", 1)[1]])
+    with patch.object(mod, "fetch_url", fake_avature):
+        avature_jobs = mod.fetch_avature_jobs("Siemens", "https://j.s.com/en", "Egypt")
+    run("avature fetch: pages on, real location decides (an Egypt-only title in India is dropped)", lambda: check(
+        "avature fetch",
+        [(j["title"], j["location"], j["posted_at"], j["region"]) for j in avature_jobs]
+        == [("C++ Senior Software Engineer", "New Cairo, Al Qahirah, Egypt", "2026-10-23", "mena")]
+        and "Python" in avature_jobs[0]["tech_tags"] and not mod.HEALTH.failed,
+        details=f"{avature_jobs} {mod.HEALTH.failed}",
+    ))
+
+    # Workable's country-wide search.
+    def search_item(job_id, title, company="Integrant", **extra):
+        return {"id": job_id, "title": title, "state": "published", "url": f"https://jobs.workable.com/view/{job_id}",
+                "company": {"title": company}, "locations": ["Cairo, Cairo Governorate, Egypt"],
+                "created": "2026-12-20T07:00:00Z", "description": "<p>Java</p>", "workplace": "on_site", **extra}
+    search_pages = [
+        {"jobs": [search_item("a", "Java Developer"), search_item("b", "Receptionist")], "nextPageToken": "t=1"},
+        {"jobs": [search_item("c", "QA Engineer", "b_labs", workplace="remote", locations=["TELECOMMUTE", "Egypt"])]},
+    ]
+    blocked = urllib.error.HTTPError("u", 429, "Too Many Requests", {}, None)
+    with (patch.object(mod, "fetch_json", side_effect=search_pages) as search_get,
+          patch.object(mod.time, "sleep", lambda _s: None)):
+        search_rows = mod.fetch_workable_country_jobs("Egypt", "software")
+    run("workable search: pages on, tags remote, keeps the real company", lambda: check(
+        "workable search",
+        [(r["company"], r["title"], r["location"]) for r in search_rows]
+        == [("Integrant", "Java Developer", "Cairo, Cairo Governorate, Egypt"), ("Blabs", "QA Engineer", "Egypt (Remote)")]
+        and search_rows[1]["region"] == "mena"
+        and search_get.call_args.args[0].endswith("location=Egypt&query=software&pageToken=t%3D1") and not mod.HEALTH.failed,
+        details=str(search_rows),
+    ))
+    with (patch.object(mod, "fetch_json", side_effect=[search_pages[0], blocked]),
+          patch.object(mod.time, "sleep", lambda _s: None)):
+        cut_short = mod.fetch_workable_country_jobs("Egypt", "software")
+    run("workable search: a walk cut short keeps its rows and records a failure", lambda: check(
+        "workable search cut short", len(cut_short) == 1 and list(mod.HEALTH.failed) == [search_rows[0]["source_url"]],
+    ))
+    mod.HEALTH.failed.clear()
+    board_copy = {**search_rows[1], "source": "workable:blabs", "url": "https://apply.workable.com/j/C"}
+    run("workable search: a job also on a listed board is published once", lambda: check(
+        "workable search repeats",
+        mod.drop_workable_search_repeats([board_copy, *search_rows]) == [board_copy, search_rows[0]],
+    ))
+
     # PinpointHQ (M3) — bare list of postings; location nested in job.* (a
     # custom group titled "Location"); HTML fields feed facet detection;
     # non-software titles filtered out.
@@ -579,6 +701,11 @@ def main():
     ))
     with patch.object(mod, "fetch_json", return_value={"name": "Empty", "jobs": []}):
         wk_empty = mod.fetch_workable_jobs("empty", "Empty Co")
+    with patch.object(mod, "fetch_json", return_value={**workable_payload, "name": "b_labs"}):
+        named_rows = mod.fetch_workable_jobs("some-slug-1", None)
+    run("workable: the board's own name is used, not its slug", lambda: check(
+        "workable board name", {r["company"] for r in named_rows} == {"Blabs"}, details=str(named_rows),
+    ))
     run("workable: empty board → no rows, no raise", lambda: check(
         "workable empty", wk_empty == [],
     ))
@@ -1068,6 +1195,9 @@ def main():
         (mod.fetch_bamboohr_jobs, ("t", "T"), "https://t.bamboohr.com/careers/list"),
         (mod.fetch_recruitera_jobs, ("t", "T"), "https://app.recruitera.ai/careers/t/"),
         (mod.fetch_jibe_jobs, ("careers.t.com",), "https://careers.t.com/jobs"),
+        (mod.fetch_zoho_jobs, ("t.zohorecruit.com", "T"), "https://t.zohorecruit.com/jobs/Careers"),
+        (mod.fetch_avature_jobs, ("T", "https://j.t.com/en", "Egypt"), "https://j.t.com/en/SearchJobs/Egypt/"),
+        (mod.fetch_workable_country_jobs, ("Egypt", "software"), "https://jobs.workable.com/api/v1/jobs?location=Egypt&query=software"),
     ]
     down = urllib.error.HTTPError("u", 403, "Forbidden", {}, None)
     with patch.object(mod, "HEALTH", mod.SourceHealth("public")) as health, \
@@ -1206,6 +1336,9 @@ def main():
             "teamtailor:\n  - axisapp  # Cairo\n  - careers.naseej.com  # custom domain\n\n"
             "recruitera:\n  - paymob  # Cairo\n\n"
             "jibe:\n  - careers.se.com  # Schneider\n  - bareword  # no dot → rejected\n\n"
+            "zoho:\n  - egabi\n  - careers.nowpay.cash  # NowPay\n\n"
+            "avature:\n  - Siemens | https://jobs.siemens.com/en/x/ | Egypt  # EDA\n  - Siemens | Egypt\n\n"
+            "workable_countries:\n  - Egypt | software  # 519\n  - Jordan\n\n"
             "workday:\n  - Salesforce | salesforce.wd12.myworkdayjobs.com | External_Career_Site  # 527 SWE results\n"
             "  - Hitachi | hitachi.wd1.myworkdayjobs.com | hitachi | software  # 4th field = search text\n"
             "  - Hitachi | hitachi.wd1.myworkdayjobs.com | hitachi | software | locationCountry=d865,e57e\n"
@@ -1242,6 +1375,13 @@ def main():
         ))
         run("load extra job boards config parses recruitera slugs", lambda: check(
             "recruitera section parsed", boards["recruitera"] == ["paymob"], details=str(boards["recruitera"]),
+        ))
+        run("load extra job boards config parses zoho, avature and workable_countries", lambda: check(
+            "zoho/avature/workable_countries parsed",
+            boards["zoho"] == ["egabi.zohorecruit.com", "careers.nowpay.cash"]
+            and boards["avature"] == [("Siemens", "https://jobs.siemens.com/en/x", "Egypt")]
+            and boards["workable_countries"] == [("Egypt", "software")],
+            details=str(boards),
         ))
         run("load extra job boards config parses jibe hosts and rejects a bare token", lambda: check(
             "jibe section parsed", boards["jibe"] == ["careers.se.com"], details=str(boards["jibe"]),

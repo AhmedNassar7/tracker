@@ -801,6 +801,25 @@ def main():
         and amazon_rows[0]["source"] == "amazon",
     ))
 
+    amazon_egypt = {"hits": 2, "jobs": [
+        {"title": "2027 Software Dev Engineer Intern - Cairo, Egypt", "job_path": "/en/jobs/1/i",
+         "normalized_location": "Cairo, EGY", "posted_date": "December 17, 2026"},
+        {"title": "Vendor Manager", "job_path": "/en/jobs/2/v", "normalized_location": "Cairo, EGY", "posted_date": "December 17, 2026"},
+    ]}
+    with tempfile.TemporaryDirectory() as tmp:
+        def fake_fetch_egypt(url, dest, timeout=25):
+            dest.write_text(json.dumps(amazon_egypt if "EGY" in url else amazon_payload), encoding="utf-8")
+            return True
+
+        with patch.object(fetch, "DATA_RAW", Path(tmp)), patch.object(fetch, "ALLOWLIST", ["amazon"]), patch.object(fetch, "fetch_url", side_effect=fake_fetch_egypt):
+            amazon_egypt_rows = fetch.fetch_amazon(max_pages=1)
+    run("amazon fetch also reads every Egypt posting, filtered by title", lambda: check(
+        "amazon egypt",
+        [(r["title"], r["country"], r["level"]) for r in amazon_egypt_rows][1:]
+        == [("2027 Software Dev Engineer Intern - Cairo, Egypt", "Egypt", "internship")],
+        details=str(amazon_egypt_rows),
+    ))
+
     netflix_payload = {
         "count": 3,
         "positions": [

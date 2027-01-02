@@ -202,6 +202,17 @@ flowchart TD
 - HTML `description` feeds the B3/B4/B5 facet detectors.
 - Seeded: **Foodics** (Riyadh), **Lucidya** (Riyadh), **Salla** (Jeddah); 2026-09-10 added **robusta** (Cairo), **b_labs**.
 
+**Workable, a whole country (`fetch_workable_country_jobs`):**
+- `config/extra_job_boards.yml`'s `workable_countries:` section, `Country | search text` per line (Egypt, software).
+- Walks Workable's own job search, so a new employer is found without a line of its own. Workable blocks an address after ~30 requests, so the search is kept narrow; good employers are also listed under `workable:`, whose boards are read first (the ones cut off last run before the rest). `drop_workable_search_repeats()` removes jobs already read from a `workable:` board.
+- A walk that is cut short records a failure, so the rest is carried forward instead of reading as closed.
+
+**Zoho Recruit (`fetch_zoho_jobs`) and Avature (`fetch_avature_jobs`):**
+- Both read server-rendered pages — neither has a keyless API. `zoho:` takes `<token>` or a full careers host; `avature:` takes `Company | portal URL | search text`.
+- Avature rows may say "Multiple Locations", so a job's own page decides where it is.
+
+**Jobs open in several places:** Ashby's `secondaryLocations` and Lever's `allLocations` are read too, and the site's country filter matches any of a job's locations.
+
 **Recruitee (`fetch_recruitee_jobs`):**
 - `config/extra_job_boards.yml`'s `recruitee:` section: the `<slug>.recruitee.com` subdomain.
 - One keyless GET on `<slug>.recruitee.com/api/offers/` returns `{offers:[…]}`; only `status == "published"` rows kept.

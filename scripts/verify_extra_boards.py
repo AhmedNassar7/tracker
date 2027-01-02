@@ -447,6 +447,27 @@ def check_jibe(token: str) -> tuple[str, bool]:
     return f"{GREEN}✓ REAL — {token}, {total} postings{RESET}\n" + _sample(rows, "title", "full_location"), True
 
 
+def check_zoho(token: str) -> tuple[str, bool]:
+    """Zoho Recruit careers page (<token>.zohorecruit.com, or a full custom
+    host). Same parse as fetch_zoho_jobs; an unknown subdomain still answers
+    200, but without the embedded job list."""
+    import html
+    from public_sources import ZOHO_INPUT_RE, _parse_zoho_rows
+    host = token if "." in token else f"{token}.zohorecruit.com"
+    status, page = _get_text(f"https://{host}/jobs/Careers")
+    if status == -1:
+        return f"{YELLOW}⚠ couldn't reach {host} — network/proxy? not a verdict{RESET}", False
+    match = ZOHO_INPUT_RE.search(page)
+    rows = _parse_zoho_rows(html.unescape(match[1])) if match else None
+    if rows is None:
+        return f"{RED}✗ no Zoho Recruit board at {host} ({status}){RESET}", False
+    if not rows:
+        return f"{YELLOW}⚠ valid Zoho Recruit board at {host} but 0 postings — do NOT add{RESET}", False
+    newest = max((r.get("Date_Opened") or "" for r in rows), default="") or "dates only on the job pages"
+    return (f"{GREEN}✓ REAL — {host}, {len(rows)} postings, newest {newest}{RESET}\n"
+            + _sample(rows, "Posting_Title", "City")), True
+
+
 CHECKERS = {
     "greenhouse": check_greenhouse,
     "lever": check_lever,
@@ -460,6 +481,7 @@ CHECKERS = {
     "teamtailor": check_teamtailor,
     "recruitera": check_recruitera,
     "jibe": check_jibe,
+    "zoho": check_zoho,
 }
 
 
@@ -487,7 +509,7 @@ def tokens_from_config() -> list[tuple[str, str]]:
 # platform is real, but adding it needs a new fetcher first (Lane M3).
 PIPELINE_SUPPORTED = {
     "greenhouse", "lever", "ashby", "smartrecruiters", "pinpoint", "workable", "recruitee",
-    "bamboohr", "freshteam", "teamtailor", "recruitera", "jibe",
+    "bamboohr", "freshteam", "teamtailor", "recruitera", "jibe", "zoho",
 }
 
 

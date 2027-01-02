@@ -23,6 +23,9 @@
 # No Python changes are needed — scripts/public_sources.py reads this file automatically.
 
 ashby:
+  - specright   # US packaging software, hires in Egypt — verified 2027-01-02, Agentic Software Engineer (Full Stack)
+  - overjet     # US dental AI, Pakistan/Egypt engineering — verified 2027-01-02, Staff Software Engineer (also open in Cairo)
+  - the-flex    # London rental-tech, remote incl. Cairo — verified 2027-01-02, 3 engineering roles (Cairo is a secondary location)
   - getyourguide   # moved here from Greenhouse, verified 2027-01-02 (75 jobs)
   - doctolib   # moved here from Greenhouse, verified 2027-01-02 (118 jobs)
   - wayve   # moved here from Greenhouse, verified 2027-01-02 (136 jobs)
@@ -133,6 +136,7 @@ greenhouse:
   - jetbrains     # Prague-HQ'd (careers page links job-boards.eu.greenhouse.io) — verified 2026-09-15 via boards-api.greenhouse.io, 68 jobs incl. Senior Compiler Developer (Kotlin Compiler), Founding ML Engineer (Amsterdam/Belgrade/Berlin/Prague/Warsaw/remote)
 
 lever:
+  - klivvr   # Cairo fintech (One Kattameya) — verified 2027-01-02, 6 Egypt postings incl. Senior Data Analyst
   # Same discipline: real Lever board confirmed live 2026-08-18 with actual
   # postings, not just a non-404 response. NB: Lever slugs are CASE-SENSITIVE
   # — the token here must match the exact casing in the jobs.lever.co/<slug>
@@ -230,7 +234,33 @@ workable:
   - dubizzlemena                # Dubai, UAE classifieds/property marketplace (Dubizzle Group) — verified 2026-09-11, 49 postings incl. Data Analyst (New Cairo)
   - nawy-real-estate            # Cairo/Maadi, Egypt proptech/real-estate marketplace — verified 2026-09-17, 105 postings incl. Full Stack Developer (Maadi)
   - emaratech-2                 # Emaratech — Dubai government-tech, hires in Cairo too — verified 2027-01-02, 18 postings incl. Senior Full Stack Java developer (Cairo, 3F9E383014)
+  - 99brightminds   # Cairo software house — verified 2027-01-02, 24 Egypt postings, 7 tech
+  - advansys-esc-1   # Advansys — Cairo software/outsourcing — verified 2027-01-02, 38 Egypt postings, 22 tech
+  - ajaib   # Ajaib — Indonesian fintech, hires remotely in Egypt — verified 2027-01-02, 6 Egypt postings, 4 tech
+  - arcsen   # Arcsen — Salesforce/Sitecore, Maadi — verified 2027-01-02, 14 Egypt postings, 5 tech
+  - arpu-telecommunication-services   # Arpu — Cairo telecom services — verified 2027-01-02, 13 Egypt postings, 4 tech
+  - bluecloud-technologies   # BlueCloud Technologies — Cairo — verified 2027-01-02, 7 Egypt postings, 5 tech
+  - cognna   # COGNNA — Riyadh cybersecurity, remote in Egypt — verified 2027-01-02, 5 Egypt postings, 4 tech
+  - covergo   # CoverGo — insurance platform, remote in Egypt — verified 2027-01-02, 3 Egypt postings, 3 tech
+  - eva-pharma   # Eva Pharma — Cairo, mostly non-tech — verified 2027-01-02, 83 Egypt postings, 1 tech
+  - gathern   # Gathern — Riyadh rentals, remote in Egypt — verified 2027-01-02, 3 Egypt postings, 1 tech
+  - infomineo   # Infomineo — Cairo research/AI — verified 2027-01-02, 3 Egypt postings, 2 tech
+  - innovationteam   # InnovationTeam — integration/enterprise software, remote in Egypt — verified 2027-01-02, 10 Egypt postings, 5 tech
+  - integrant   # Integrant — Cairo software house — verified 2027-01-02, 26 Egypt postings, 18 tech
+  - lamdax   # LamdaX — Saudi digital solutions, hires in Egypt — verified 2027-01-02, 10 Egypt postings, 6 tech
+  - linah-group   # Linah Group — Cairo — verified 2027-01-02, 41 Egypt postings, 4 tech
+  - optasia   # Optasia — fintech AI, Cairo — verified 2027-01-02, 7 Egypt postings, 6 tech
+  - remofirst   # RemoFirst — remote in Egypt — verified 2027-01-02, 7 Egypt postings, 3 tech
+  - smeetz   # Smeetz — ticketing, remote in Egypt — verified 2027-01-02, 1 Egypt postings, 1 tech
+  - tawantech   # TAWANTECH — Saudi banking tech, hires in Egypt — verified 2027-01-02, 3 Egypt postings, 3 tech
+  - mylo-btech   # mylo (B.TECH's fintech) — Cairo — verified 2027-01-02, 11 Egypt postings, 4 tech
+  - invygo   # invygo — car rental, Cairo engineering — verified 2027-01-02, 7 Egypt postings, 1 tech
+  - mondia-group   # Mondia — mobile content, Cairo — verified 2027-01-02, 2 Egypt postings, 1 tech
   # Accounts that exist but had 0 open roles — recheck later:
+  #   2027-01-02: tagaddod · finaira · maqsam · valleysoft-1 (0 in Egypt) ·
+  #               dopay-8 · flapkap (Egypt roles, none tech). Left out on purpose:
+  #               t63, whose board is named only "Company" (654 jobs), so it
+  #               can't be matched to an employer.
   #   2026-09-07: breadfast · rabbit · elmenus · trella · maxab · capiter ·
   #               nas · mrsool · instashop · yassir · zid
   #   unifonic is NOT a Workable account — it's on Recruitee (see recruitee:
@@ -282,6 +312,34 @@ recruitera:
   # every company); an unknown slug 404s. Verify with:
   #   python scripts/verify_extra_boards.py recruitera:<slug>
   - paymob   # Paymob — Cairo, Egypt payments fintech (also UAE/KSA/Oman) — verified 2026-09-29, 73 postings incl. Backend Engineer / Senior Backend Engineer - Python
+
+zoho:
+  # Zoho Recruit careers page — a bare token is <token>.zohorecruit.com, a
+  # token with a dot is the company's own careers host. The list is at
+  # https://<host>/jobs/Careers. Many Egyptian companies use it. Verify with:
+  #   python scripts/verify_extra_boards.py zoho:<token>
+  - careers.nowpay.cash   # NowPay — Cairo fintech — verified 2027-01-02, 12 postings incl. Senior Backend Developer
+  - alahlymomkn           # Al Ahly Momkn — Cairo e-payments — verified 2027-01-02, 128 postings (many old; the 180-day limit drops those)
+  - egabi                 # eGabi Solutions — Cairo software house — verified 2027-01-02, Junior Oracle Fusion Technical Developer
+  - indexinfotech         # Index Information Technology — Cairo/Pune ERP — verified 2027-01-02, 21 postings incl. Senior Backend Engineer (Cairo)
+  - smartera3s            # Smartera 3S — Alexandria — verified 2027-01-02, DevOps Engineer, Senior Software Engineer
+  # Checked the same day and left out: kashier, wuilt, dsquares, illa (one
+  # posting each, from 2022-2025); naqla, bordersngates, aqarmap (no tech roles).
+
+avature:
+  # Avature career site — "Company | portal URL | search text". Only for a
+  # site whose search results are in the page itself. Six rows a page, so the
+  # search text must be narrow (a country, not "software").
+  - Siemens | https://jobs.siemens.com/en_US/externaljobs | Egypt   # incl. Siemens EDA (Cairo) — verified 2027-01-02, 70 rows, 17 software roles in Egypt
+  - Deloitte | https://middleeastjobs.deloitte.com/careersME | Egypt   # Deloitte Innovation Hub, Cairo — verified 2027-01-02, 27 tech roles
+
+workable_countries:
+  # Workable's own job search, "Country | search text": finds employers in that
+  # country nobody has listed above. Workable allows ~30 requests before it
+  # blocks, 20 jobs a request, so the search must return under ~560 jobs. It
+  # misses postings that never use the search word — list a good employer under
+  # workable: as well.
+  - Egypt | software   # verified 2027-01-02, 519 postings
 
 jibe:
   # iCIMS Jibe career sites — the value is the full careers host (the site is

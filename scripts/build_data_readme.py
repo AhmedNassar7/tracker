@@ -918,7 +918,12 @@ def _site_index_entry(row: dict, *, kind: str, origin: str, link_cache: dict | N
         # location string here so the site's country filter isn't limited to
         # the (EU-skewed) curated set. 'Unknown'/'Remote' are kept so counts
         # stay honest; `country_flag` is '' for those.
-        country = row.get("country") or detect_country(row.get("location") or "")
+        # A multi-location job takes its first place's country: run over the
+        # joined text, the detector would answer in its own pattern order.
+        country = row.get("country") or next(
+            (c for c in map(detect_country, location_list) if c not in ("Unknown", "Remote")),
+            detect_country(row.get("location") or ""),
+        )
         entry["country"] = country
         flag = country_flag(country)
         if flag:

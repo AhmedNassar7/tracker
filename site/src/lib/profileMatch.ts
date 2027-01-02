@@ -1,5 +1,5 @@
 import { companyNameMatches, DEFAULT_FILTERS, type FilterState } from "./filters";
-import { countryForItem, regionForItem } from "./geo";
+import { countriesForItem, regionForItem } from "./geo";
 import { detectSkillTags } from "./keywordGap";
 import { matchReasons } from "./preferences";
 import { deriveYearsOfExperience, type Profile } from "./profile";
@@ -141,9 +141,8 @@ export function scoreJobForProfile(item: SiteIndexEntry, p: Profile): JobMatch {
     if (pref.remotes.includes(item.remote_type)) earned += 2;
   }
   if (pref.countries.length > 0) {
-    const c = countryForItem(item);
     ceil += 2;
-    if (c && pref.countries.includes(c)) earned += 2;
+    if (countriesForItem(item).some((c) => pref.countries.includes(c))) earned += 2;
   }
   if (pref.companies.length > 0) {
     ceil += 3;
@@ -227,9 +226,8 @@ export function scoreJobForProfile(item: SiteIndexEntry, p: Profile): JobMatch {
       ceil += 4;
       gaps.push("states it won't sponsor — you marked that you need it");
     } else {
-      const country = countryForItem(item);
-      const authorised =
-        !!country && p.eligibility.authorizedCountries.some((c) => c.toLowerCase() === country.toLowerCase());
+      const countries = countriesForItem(item).map((c) => c.toLowerCase());
+      const authorised = p.eligibility.authorizedCountries.some((c) => countries.includes(c.toLowerCase()));
       if (!authorised) gaps.push("no sponsorship mentioned — you may need it here");
     }
   }

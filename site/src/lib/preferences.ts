@@ -9,7 +9,7 @@
 //                       of the saved filter when ranking.
 
 import { companyNameMatches, DEFAULT_FILTERS, type FilterState } from "./filters";
-import { countryForItem, regionForItem, REGION_ALIASES } from "./geo";
+import { countriesForItem, regionForItem, REGION_ALIASES } from "./geo";
 import type { SiteIndexEntry } from "./types";
 
 const PREF_FILTER_KEY = "tracker:prefFilter";
@@ -198,8 +198,7 @@ export function scoreOpportunity(item: SiteIndexEntry, pref: FilterState, tune: 
   if (pref.regions.length > 0 && pref.regions.includes(regionForItem(item))) score += 2;
   if (pref.remotes.length > 0 && item.remote_type && pref.remotes.includes(item.remote_type)) score += 2;
   if (pref.countries.length > 0) {
-    const c = countryForItem(item);
-    if (c && pref.countries.includes(c)) score += 2;
+    if (countriesForItem(item).some((c) => pref.countries.includes(c))) score += 2;
   }
   if (pref.companies.length > 0 && pref.companies.some((c) => companyNameMatches(item.company, c))) score += 3;
   if (pref.tags.length > 0) {
@@ -230,8 +229,8 @@ export function matchReasons(item: SiteIndexEntry, pref: FilterState, tune: Rank
   }
   if (pref.remotes.length > 0 && item.remote_type && pref.remotes.includes(item.remote_type)) reasons.push(item.remote_type);
   if (pref.countries.length > 0) {
-    const c = countryForItem(item);
-    if (c && pref.countries.includes(c)) reasons.push(c);
+    const c = countriesForItem(item).find((name) => pref.countries.includes(name));
+    if (c) reasons.push(c);
   }
   if (pref.companies.length > 0 && pref.companies.some((c) => companyNameMatches(item.company, c))) reasons.push(item.company);
   if (pref.tags.length > 0) {

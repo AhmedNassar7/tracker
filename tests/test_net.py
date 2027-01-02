@@ -125,6 +125,17 @@ def main():
             status == 200 and body == b"ok-after-429",
         ))
 
+    zero_sleeps = []
+    with patch("urllib.request.urlopen", side_effect=urllib.error.HTTPError("u", 429, "Too Many Requests", {"Retry-After": "0"}, None)), \
+         patch("time.sleep", side_effect=zero_sleeps.append):
+        try:
+            net.fetch_with_retry(object(), timeout=5, retries=1)
+        except urllib.error.HTTPError:
+            pass
+        run("fetch_with_retry still backs off on Retry-After: 0", lambda: check(
+            "fetch_with_retry Retry-After 0", len(zero_sleeps) == 1 and zero_sleeps[0] > 0, details=str(zero_sleeps),
+        ))
+
     sleep_calls = []
     with patch("urllib.request.urlopen", side_effect=urllib.error.HTTPError("u", 429, "Too Many Requests", {"Retry-After": "3"}, None)), \
          patch("time.sleep", side_effect=lambda s: sleep_calls.append(s)):

@@ -24,6 +24,12 @@ to widen coverage:
   config/extra_job_boards.yml)
 - Recruitera public careers API (companies listed in config/extra_job_boards.yml)
 - iCIMS Jibe career-site API (hosts listed in config/extra_job_boards.yml)
+- Zoho Recruit careers pages — the job list embedded in the page (hosts listed in
+  config/extra_job_boards.yml)
+- Avature career sites — server-rendered search results, e.g. Siemens (listed in
+  config/extra_job_boards.yml)
+- Workable's own cross-company job search, one country at a time (countries listed in
+  config/extra_job_boards.yml)
 """
 
 from __future__ import annotations
@@ -168,6 +174,29 @@ def is_software_job(title, *locations):
             return False
     role_type = detect_role_type(title_text)
     return role_type in SOFTWARE_ROLE_TYPES
+
+
+def merge_locations(primary, extras):
+    """(display string, de-duplicated list) for a posting with a main location
+    and maybe others. Both halves matter: a role listed as "Paris" that is also
+    open in Cairo must still be found as a Cairo role."""
+    locations = []
+    for raw in [primary, *extras]:
+        text = clean_text(raw or "")
+        if text and text not in locations:
+            locations.append(text)
+    if len(locations) > 1:
+        return format_location_display(locations[0], locations), locations
+    return (locations[0] if locations else ""), locations
+
+
+def split_display_location(location):
+    """The single places inside a stored location, undoing merge_locations."""
+    return [part for part in (clean_text(p) for p in re.split(r"<[^>]+>", location or "")) if part]
+
+
+def first_known_region(locations):
+    return next((r for r in map(detect_region, locations) if r != "unknown"), "unknown")
 
 
 def fetch_json(url):
@@ -332,14 +361,14 @@ def fetch_lever_jobs(company_slug, company_name):
     for item in payload:
         title = clean_text(item.get("text") or item.get("title") or "")
         categories = item.get("categories") or {}
-        location = clean_text(categories.get("location") or item.get("categories", {}).get("location") or "")
+        location, locations = merge_locations(categories.get("location"), categories.get("allLocations") or [])
         url = item.get("hostedUrl") or item.get("applyUrl") or item.get("url") or ""
         created_at = item.get("createdAt") or item.get("created_at") or 0
         try:
             posted_at = datetime.datetime.fromtimestamp(int(created_at) / 1000, tz=datetime.UTC).date().isoformat()
         except Exception:
             posted_at = ""
-        if not (title and url) or not is_software_job(title, location):
+        if not (title and url) or not is_software_job(title, *locations):
             continue
         # Lever gives plain-text `descriptionPlain` plus structured `lists`
         # (requirements / responsibilities) with HTML `content`.
@@ -355,7 +384,7 @@ def fetch_lever_jobs(company_slug, company_name):
             "title": title,
             "location": location,
             "level": detect_level(title),
-            "region": detect_region(location),
+            "region": first_known_region(locations),
             "role_type": detect_role_type(title),
             "date": format_age_from_date(posted_at),
             "posted_at": posted_at,
@@ -363,7 +392,7 @@ def fetch_lever_jobs(company_slug, company_name):
             "source": f"lever:{company_slug}",
             "source_url": api_url,
         }
-        job.update(job_facets(title, location, description))
+        job.update(job_facets(title, locations[0] if locations else "", description))
         jobs.append(job)
     return jobs
 
@@ -382,10 +411,13 @@ def fetch_ashby_board_jobs(board_token, company_name):
         if item.get("isListed") is False:
             continue
         title = clean_text(item.get("title") or "")
-        location = clean_text(item.get("location") or "")
+        location, locations = merge_locations(
+            item.get("location"),
+            [loc.get("location") for loc in item.get("secondaryLocations") or [] if isinstance(loc, dict)],
+        )
         url = item.get("jobUrl") or item.get("applyUrl") or ""
         posted_at = parse_iso_date(item.get("publishedAt") or "")
-        if not (title and url) or not is_software_job(title, location):
+        if not (title and url) or not is_software_job(title, *locations):
             continue
         description = item.get("descriptionPlain") or clean_text(item.get("descriptionHtml") or "")
         job = {
@@ -395,7 +427,7 @@ def fetch_ashby_board_jobs(board_token, company_name):
             "title": title,
             "location": location,
             "level": detect_level(title),
-            "region": detect_region(location),
+            "region": first_known_region(locations),
             "role_type": detect_role_type(title),
             "date": format_age_from_date(posted_at),
             "posted_at": posted_at,
@@ -403,7 +435,7 @@ def fetch_ashby_board_jobs(board_token, company_name):
             "source": f"ashby:{board_token}",
             "source_url": api_url,
         }
-        job.update(job_facets(title, location, description))
+        job.update(job_facets(title, locations[0] if locations else "", description))
         jobs.append(job)
     return jobs
 
@@ -531,6 +563,10 @@ def _workable_locations(item):
     return out
 
 
+def _workable_api_url(account_token):
+    return f"https://apply.workable.com/api/v1/widget/accounts/{account_token}?details=true"
+
+
 def fetch_workable_jobs(account_token, company_name):
     """Workable public job board — `https://apply.workable.com/api/v1/widget/
     accounts/<account>?details=true` returns {name, description, jobs:[...]}
@@ -543,7 +579,7 @@ def fetch_workable_jobs(account_token, company_name):
     country/city/state + locations[], telecommuting (the remote flag),
     description (HTML — feeds the B3/B4/B5 facet detectors).
     """
-    api_url = f"https://apply.workable.com/api/v1/widget/accounts/{account_token}?details=true"
+    api_url = _workable_api_url(account_token)
     try:
         payload = fetch_json(api_url)
     except Exception as exc:
@@ -551,7 +587,8 @@ def fetch_workable_jobs(account_token, company_name):
         HEALTH.record_failure(api_url, exc)
         return []
 
-    board_name = payload.get("name") if isinstance(payload, dict) else None
+    # The board's own name beats one guessed from a slug ("advansys-esc-1").
+    board_name = prettify_company_name((payload.get("name") if isinstance(payload, dict) else "") or account_token)
     jobs = []
     for item in (payload.get("jobs") or []) if isinstance(payload, dict) else []:
         title = clean_text(item.get("title") or "")
@@ -580,7 +617,7 @@ def fetch_workable_jobs(account_token, company_name):
         job = {
             "id": make_id("workable", account_token, title, url),
             "kind": "job",
-            "company": company_name or board_name or account_token,
+            "company": company_name or board_name,
             "title": title,
             "location": location,
             "level": detect_level(title),
@@ -595,6 +632,92 @@ def fetch_workable_jobs(account_token, company_name):
         job.update(job_facets(title, primary, description))
         jobs.append(job)
     return jobs
+
+
+# Workable's own job search (jobs.workable.com) covers every company on the
+# platform, 20 jobs a page whatever `limit` says. Cloudflare allows an address
+# roughly 30 requests, then answers 429 for minutes (measured 2027-01-02), so a
+# search has to be narrow enough to finish inside that; there is no point in
+# waiting the block out.
+WORKABLE_SEARCH_API = "https://jobs.workable.com/api/v1/jobs"
+WORKABLE_SEARCH_DELAY_SECONDS = 1.0
+WORKABLE_SEARCH_MAX_PAGES = 28
+WORKABLE_SEARCH_SOURCE = "workable-search"
+
+
+def fetch_workable_country_jobs(country, search_text):
+    """Software jobs in one country from any company on Workable — how an
+    employer nobody has listed by hand still gets in. Keyless, paged by
+    `nextPageToken`. It matches the posting's text, so it misses jobs that
+    never say "software": a company worth following belongs in `workable:` too.
+    A walk that is cut short records a failure, so the jobs it didn't reach
+    are carried over from the last run instead of reading as closed."""
+    search_url = f"{WORKABLE_SEARCH_API}?location={quote(country)}&query={quote(search_text)}"
+    jobs, seen, token = [], set(), ""
+    for page_number in range(WORKABLE_SEARCH_MAX_PAGES):
+        if page_number:
+            time.sleep(WORKABLE_SEARCH_DELAY_SECONDS)
+        try:
+            payload = fetch_json(search_url + (f"&pageToken={quote(token)}" if token else ""))
+        except Exception as exc:
+            log_warn(f"Workable search for {country} stopped after {len(seen)} postings: {exc}")
+            HEALTH.record_failure(search_url, exc)
+            break
+        page = [item for item in payload.get("jobs") or [] if item.get("id") not in seen]
+        seen.update(item.get("id") for item in page)
+        jobs += filter(None, (_workable_search_row(item, country, search_url) for item in page))
+        token = payload.get("nextPageToken") or ""
+        if not token or not page:
+            break
+    else:
+        HEALTH.record_failure(search_url, RuntimeError(f"more than {WORKABLE_SEARCH_MAX_PAGES} pages; narrow the search"))
+    log_info(f"Workable search for {country}: {len(jobs)} software jobs of {len(seen)} postings")
+    return jobs
+
+
+def _workable_search_row(item, country, search_url):
+    title = clean_text(item.get("title") or "")
+    url = item.get("url") or ""
+    company = clean_text((item.get("company") or {}).get("title") or "")
+    # "TELECOMMUTE" is a schema.org marker mixed into the place list.
+    places = [p for p in item.get("locations") or [] if p != "TELECOMMUTE"]
+    location, locations = merge_locations("", places)
+    if not (title and url and company) or item.get("state") != "published" or not is_software_job(title, *locations):
+        return None
+    region = first_known_region(locations)
+    if item.get("workplace") == "remote":
+        location = f"{location} (Remote)" if location else "Remote"
+        region = "remote" if region == "unknown" else region
+    posted_at = parse_iso_date(item.get("created") or "")
+    description = clean_text(f"{item.get('description') or ''} {item.get('requirementsSection') or ''}")
+    row = {
+        "id": make_id(WORKABLE_SEARCH_SOURCE, company, title, url),
+        "kind": "job",
+        "company": prettify_company_name(company),
+        "title": title,
+        "location": location,
+        "level": detect_level(title),
+        "region": region,
+        "role_type": detect_role_type(title),
+        "date": format_age_from_date(posted_at),
+        "posted_at": posted_at,
+        "url": url,
+        "source": f"{WORKABLE_SEARCH_SOURCE}:{country.lower()}",
+        "source_url": search_url,
+    }
+    row.update(job_facets(title, locations[0] if locations else "", description))
+    return row
+
+
+def drop_workable_search_repeats(rows):
+    """A company on our own `workable:` list is also in Workable's country-wide
+    search, under a different URL. Keep the company-board copy."""
+    def key(row):
+        return row["company"].lower(), row["title"].lower()
+
+    listed = {key(row) for row in rows if row["source"].startswith("workable:")}
+    return [row for row in rows
+            if not (row["source"].startswith(f"{WORKABLE_SEARCH_SOURCE}:") and key(row) in listed)]
 
 
 def _recruitee_locations(offer):
@@ -1144,6 +1267,183 @@ def fetch_jibe_jobs(host):
     return jobs
 
 
+# A Zoho Recruit careers page ships its whole job list as HTML-escaped JSON in
+# a hidden <input>; a job's own page ships one job as a JS string literal.
+ZOHO_INPUT_RE = re.compile(r'<input\b[^>]*?\bvalue="([^"]*)"\s+id="jobs"')
+ZOHO_DETAIL_RE = re.compile(r"JSON\.parse\('(\[\{[^']*?Job_Opening_Name[^']*)'\)")
+JS_ESCAPE_RE = re.compile(r"\\(?:x([0-9a-fA-F]{2})|u([0-9a-fA-F]{4})|(.))", re.S)
+
+
+def _zoho_company_from_host(host):
+    """'egabi.zohorecruit.com' -> 'egabi'; 'careers.nowpay.cash' -> 'nowpay'."""
+    parts = host.split(".")
+    return parts[0] if "zohorecruit" in parts else parts[-2]
+
+
+def _unescape_js(text):
+    """Undo the \\x22 / \\u0022 / \\- escapes of a JS string literal."""
+    return JS_ESCAPE_RE.sub(lambda m: chr(int(m[1] or m[2], 16)) if m[1] or m[2] else m[3], text)
+
+
+def _parse_zoho_rows(text):
+    """The job dicts inside one (already unescaped) JSON list, else None."""
+    try:
+        rows = json.loads(text)
+    except ValueError:
+        return None
+    return [row for row in rows if isinstance(row, dict)] if isinstance(rows, list) else None
+
+
+def fetch_zoho_job_detail(url):
+    """Opening date and description for one posting. Needed because each
+    company chooses which fields its list carries; some leave both out."""
+    try:
+        match = ZOHO_DETAIL_RE.search(fetch_url(url))
+    except Exception as exc:
+        log_warn(f"Zoho Recruit detail fetch failed for {url}: {exc}")
+        return {}
+    rows = _parse_zoho_rows(_unescape_js(match[1])) if match else None
+    return rows[0] if rows else {}
+
+
+def fetch_zoho_jobs(host, company_name):
+    """Zoho Recruit careers site — `https://<host>/jobs/Careers`, where host is
+    <token>.zohorecruit.com or a company's own domain (careers.nowpay.cash).
+    There is no keyless JSON API, but the page is server-rendered with every
+    posting in it (robots.txt allows /jobs/). Confirmed live 2027-01-02 on
+    NowPay, Al Ahly Momkn, egabi and others. A page is ~1.7MB, so the per-job
+    page is read only for a kept job whose list row has no date or text."""
+    list_url = f"https://{host}/jobs/Careers"
+    try:
+        match = ZOHO_INPUT_RE.search(fetch_url(list_url))
+        rows = _parse_zoho_rows(html.unescape(match[1])) if match else None
+        if rows is None:
+            # The input is there even with nothing open, so this is a changed
+            # page (or a wrong host), not "every job closed".
+            raise ValueError("no job list found in the page")
+    except Exception as exc:
+        log_warn(f"Zoho Recruit fetch failed for {host}: {exc}")
+        HEALTH.record_failure(list_url, exc)
+        return []
+
+    jobs = []
+    for row in rows:
+        title = clean_text(row.get("Posting_Title") or row.get("Job_Opening_Name") or "")
+        job_id = str(row.get("id") or "")
+        place = clean_text(", ".join(p for p in (row.get("City"), row.get("Country")) if p))
+        if not (title and job_id) or row.get("Publish") is False or not is_software_job(title, place):
+            continue
+        url = f"{list_url}/{job_id}"
+        if not (row.get("Date_Opened") and row.get("Job_Description")):
+            row = {**row, **{k: v for k, v in fetch_zoho_job_detail(url).items() if v}}
+        posted_at = parse_iso_date(row.get("Date_Opened") or "")
+        remote = row.get("Remote_Job") is True
+        region = detect_region(place)
+        job = {
+            "id": make_id("zoho", host, title, url),
+            "kind": "job",
+            "company": company_name or prettify_company_name(_zoho_company_from_host(host)),
+            "title": title,
+            "location": (f"{place} (Remote)" if place else "Remote") if remote else place,
+            "level": detect_level(title),
+            "region": "remote" if remote and region == "unknown" else region,
+            "role_type": detect_role_type(title),
+            "date": format_age_from_date(posted_at),
+            "posted_at": posted_at,
+            "url": url,
+            "source": f"zoho:{host}",
+            "source_url": list_url,
+        }
+        job.update(job_facets(title, place, clean_text(row.get("Job_Description") or "")))
+        jobs.append(job)
+    return jobs
+
+
+AVATURE_ROW_RE = re.compile(r'<article class="article article--result.*?</article>', re.S)
+AVATURE_LINK_RE = re.compile(r'<a\b[^>]*?\shref="(https://[^"?]*/(?:Job|Pipeline)Detail/[^"?]+)"[^>]*>(.*?)</a>', re.S)
+AVATURE_FIELD_RE = re.compile(
+    r'view__field__label"\s*>(.*?)</div>\s*<div class="article__content__view__field__value">(.*?)</div>', re.S)
+AVATURE_MAX_PAGES = 60  # runaway guard; Siemens' Egypt search is 12 pages
+
+
+def fetch_avature_job_detail(url):
+    """(locations, posted_at, description) from one Avature job page."""
+    page = fetch_url(url)
+    fields = {clean_text(k).lower(): v for k, v in AVATURE_FIELD_RE.findall(page)}
+    locations = []
+    for label, value in fields.items():
+        # "Location(s)": "Cairo - Al Qahirah - Egypt"; "Any Siemens location in": "Egypt"
+        if "location" in label:
+            locations += [", ".join(p.strip() for p in clean_text(item).split(" - "))
+                          for item in re.findall(r"<li\b[^>]*>(.*?)</li>", value, re.S) or [value]]
+    text = clean_text(re.sub(r"<(script|style)\b.*?</\1>", " ", page, flags=re.S))
+    # Siemens: "Posted since 23-Oct-2026" · Deloitte: "Posted on 15-Jul-2026"
+    posted = re.search(r"\bPosted (?:since|on):? (\d{1,2}-[A-Z][a-z]{2}-\d{4})\b", text)
+    posted_at = datetime.datetime.strptime(posted[1], "%d-%b-%Y").date().isoformat() if posted else ""
+    return locations, posted_at, text[posted.end():] if posted else text
+
+
+def fetch_avature_jobs(company_name, portal_url, search_text):
+    """Avature career site (Siemens: jobs.siemens.com/en_US/externaljobs).
+    Server-rendered: {portal}/SearchJobs/<text>/?folderOffset=N (a portal that
+    lists "pipelines", like Deloitte's, calls it pipelineOffset), 6 rows a page
+    whatever page size is asked for, so the search text must be narrow. The
+    list row says "Multiple Locations" for some roles, so locations come from
+    the job's own page. Confirmed live 2027-01-02 (70 rows for "Egypt")."""
+    search_url = f"{portal_url}/SearchJobs/{quote(search_text)}/"
+    links, offset = {}, 0
+    for _ in range(AVATURE_MAX_PAGES):
+        try:
+            page = fetch_url(f"{search_url}?folderOffset={offset}&pipelineOffset={offset}")
+        except Exception as exc:
+            log_warn(f"Avature {company_name} stopped at offset {offset}: {exc}")
+            HEALTH.record_failure(search_url, exc)
+            break
+        articles = AVATURE_ROW_RE.findall(page)
+        found = [m for m in map(AVATURE_LINK_RE.search, articles) if m]
+        new = {html.unescape(m[1]): clean_text(m[2]) for m in found if html.unescape(m[1]) not in links}
+        if not new:
+            if offset == 0 and not re.search(r"\b0 results\b|no results", page, re.I):
+                HEALTH.record_failure(search_url, ValueError("no job rows found in the page"))
+            break
+        links.update(new)
+        offset += len(articles)
+
+    jobs = []
+    for url, title in links.items():
+        # Judge the title as if it matched the search's country, to decide
+        # whether the page is worth reading; the real places decide after.
+        if not is_software_job(title, search_text):
+            continue
+        try:
+            locations, posted_at, description = fetch_avature_job_detail(url)
+        except Exception as exc:
+            log_warn(f"Avature detail fetch failed for {url}: {exc}")
+            HEALTH.record_failure(search_url, exc)
+            continue
+        location, locations = merge_locations("", locations)
+        if not is_software_job(title, *locations):
+            continue
+        job = {
+            "id": make_id("avature", portal_url, title, url),
+            "kind": "job",
+            "company": company_name,
+            "title": title,
+            "location": location,
+            "level": detect_level(title),
+            "region": first_known_region(locations),
+            "role_type": detect_role_type(title),
+            "date": format_age_from_date(posted_at),
+            "posted_at": posted_at,
+            "url": url,
+            "source": f"avature:{urlparse(portal_url).netloc}",
+            "source_url": search_url,
+        }
+        job.update(job_facets(title, locations[0] if locations else "", description))
+        jobs.append(job)
+    return jobs
+
+
 def _workday_api_url(host, site):
     return f"https://{host}/wday/cxs/{host.split('.')[0]}/{site}/jobs"
 
@@ -1397,7 +1697,7 @@ def load_extra_job_boards():
         "ashby": [], "smartrecruiters": [], "greenhouse": [], "lever": [],
         "workday": [], "pinpoint": [], "workable": [], "recruitee": [],
         "bamboohr": [], "freshteam": [], "teamtailor": [], "recruitera": [],
-        "jibe": [],
+        "jibe": [], "zoho": [], "avature": [], "workable_countries": [],
     }
     if not path.exists():
         return boards
@@ -1441,6 +1741,22 @@ def load_extra_job_boards():
                     # with a dot is a full custom careers host (e.g. Naseej's
                     # careers.naseej.com, which fronts Teamtailor).
                     boards["teamtailor"].append(token if "." in token else f"{token}.teamtailor.com")
+                elif section == "zoho":
+                    # Same rule again: NowPay fronts Zoho at careers.nowpay.cash.
+                    boards["zoho"].append(token if "." in token else f"{token}.zohorecruit.com")
+                elif section == "avature":
+                    parts = [p.strip() for p in token.split("|")]
+                    if len(parts) == 3 and all(parts) and parts[1].startswith("https://"):
+                        boards["avature"].append((parts[0], parts[1].rstrip("/"), parts[2]))
+                    else:
+                        log_warn(f"extra_job_boards.yml: bad avature line {token!r} "
+                                 "(need 'Company | https://portal | search text')")
+                elif section == "workable_countries":
+                    country, _, search_text = (p.strip() for p in token.partition("|"))
+                    if country and search_text:
+                        boards["workable_countries"].append((country, search_text))
+                    else:
+                        log_warn(f"extra_job_boards.yml: bad workable_countries line {token!r} (need 'Country | search text')")
                 elif section == "jibe":
                     # Jibe sites live on the company's own domain — there is
                     # no shared subdomain to infer from a bare token.
@@ -2096,7 +2412,7 @@ def carry_forward_failed_boards(rows):
     kept = HEALTH.carry_forward(
         # Re-apply today's rules, so a filter or schema change isn't undone
         # (or the run aborted) by a row written under the old ones.
-        [row for row in jobs if is_software_job(row.get("title"), row.get("location"))
+        [row for row in jobs if is_software_job(row.get("title"), *split_display_location(row.get("location")))
          and not validate_records([row], PUBLIC_ENTRY_SCHEMA, label="carried")],
         rows,
         key_field="source_url", path=SOURCE_HEALTH_PATH, now_iso=NOW_ISO, log_warn=log_warn,
@@ -2200,6 +2516,23 @@ def main():
         max_workers=SHARED_HOST_WORKERS,
     ))
 
+    # Workable (config only — no auto-discovery yet). apply.workable.com is one
+    # shared host for every account, so cap the burst like Greenhouse/Lever/etc.
+    if extra_boards["workable"]:
+        log_info(f"Loaded {len(extra_boards['workable'])} Workable boards from config")
+        # Workable stops answering after ~30 quick requests. Boards it cut off
+        # last time go first, so every board is read at least every other run.
+        failed_before = HEALTH.previous_failures(SOURCE_HEALTH_PATH)
+        rows.extend(_run_concurrently(
+            fetch_workable_jobs,
+            [(token, None) for token in sorted(
+                extra_boards["workable"], key=lambda token: _workable_api_url(token) not in failed_before)],
+            max_workers=SHARED_HOST_WORKERS,
+        ))
+
+    # After the boards on purpose: if this one gets throttled, they're in already.
+    rows.extend(_run_concurrently(fetch_workable_country_jobs, extra_boards["workable_countries"], max_workers=1))
+
     rows.extend(_poll_workday_boards(
         workday_facet_walks
         + [(host, site, company, workday_search.get((host, site), ""), "") for (host, site), company in workday.items()],
@@ -2215,16 +2548,6 @@ def main():
         rows.extend(_run_concurrently(
             fetch_pinpoint_jobs,
             [(host, prettify_company_name(_pinpoint_company_from_host(host))) for host in extra_boards["pinpoint"]],
-        ))
-
-    # Workable (config only — no auto-discovery yet). apply.workable.com is one
-    # shared host for every account, so cap the burst like Greenhouse/Lever/etc.
-    if extra_boards["workable"]:
-        log_info(f"Loaded {len(extra_boards['workable'])} Workable boards from config")
-        rows.extend(_run_concurrently(
-            fetch_workable_jobs,
-            [(token, prettify_company_name(token.replace("-", " "))) for token in extra_boards["workable"]],
-            max_workers=SHARED_HOST_WORKERS,
         ))
 
     # Recruitee (config only). Each account is its own <slug>.recruitee.com
@@ -2280,7 +2603,22 @@ def main():
         log_info(f"Loaded {len(extra_boards['jibe'])} Jibe boards from config")
         rows.extend(_run_concurrently(fetch_jibe_jobs, [(host,) for host in extra_boards["jibe"]]))
 
+    # Zoho Recruit (config only). Mostly one shared host family and ~1.7MB a
+    # page, so the same modest cap as the other shared hosts.
+    if extra_boards["zoho"]:
+        log_info(f"Loaded {len(extra_boards['zoho'])} Zoho Recruit boards from config")
+        rows.extend(_run_concurrently(
+            fetch_zoho_jobs,
+            [(host, prettify_company_name(_zoho_company_from_host(host))) for host in extra_boards["zoho"]],
+            max_workers=SHARED_HOST_WORKERS,
+        ))
+
+    if extra_boards["avature"]:
+        log_info(f"Loaded {len(extra_boards['avature'])} Avature searches from config")
+        rows.extend(_run_concurrently(fetch_avature_jobs, extra_boards["avature"]))
+
     rows.extend(carry_forward_failed_boards(rows))
+    rows = drop_workable_search_repeats(rows)
     rows = dedupe(rows)
     write_outputs(rows)
 

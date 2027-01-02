@@ -12,7 +12,7 @@ FETCH_LEVEL_MAP = {
 
 FETCH_ROLE_RE = re.compile(
     r"\b("
-    r"software development engineer|software engineer|software developer|sde|full.?stack|frontend|front.?end|backend|back.?end|"
+    r"software development engineer|software dev engineer|software engineer|software developer|sde|full.?stack|frontend|front.?end|backend|back.?end|"
     r"mobile|android|ios|flutter|react native|web developer|python|java|javascript|typescript|"
     r"golang|go developer|c\+\+|c#|dotnet|\.net|node\.?js|devops|platform engineer|site reliability|sre|"
     r"machine learning|ml engineer|data engineer|data scientist|qa engineer|test automation|"

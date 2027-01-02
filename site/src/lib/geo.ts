@@ -156,6 +156,14 @@ export function countryForItem(item: { country?: string; location?: string }): s
   return detectCountry(item.location);
 }
 
+/** Every country a listing is open in, main one first. A job posted for "Paris"
+ *  that is also open in Cairo has to match an Egypt filter too. */
+export function countriesForItem(item: { country?: string; location?: string; locations?: string[] }): string[] {
+  const found = new Set<string>();
+  for (const c of [countryForItem(item), ...(item.locations ?? []).map(detectCountry)]) if (c) found.add(c);
+  return [...found];
+}
+
 export function flagUrl(iso2: string, size: "20x15" | "40x30" = "20x15"): string {
   return `https://flagcdn.com/${size}/${iso2.toLowerCase()}.png`;
 }

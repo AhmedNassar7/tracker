@@ -71,6 +71,8 @@ No flag selects one test — to isolate a check, comment out the other `run(...)
 | `fetch_smartrecruiters_jobs` | `tests/test_public_sources.py` | Location assembly, `remote` flag appended to location text |
 | `fetch_pinpoint_jobs` | `tests/test_public_sources.py` | `/postings.json` bare-list mapping; `_pinpoint_location` field probing; region resolved from location *before* the `(Remote)` suffix (a Dubai role stays `mena`, not `remote`); non-software-title filtering |
 | `fetch_workable_jobs` | `tests/test_public_sources.py` | Widget-endpoint `{name, jobs:[…]}` mapping; `locations[]` → multi-location `<details>`; region resolved before the `(Remote)` suffix; `telecommuting` remote flag; facets from the HTML `description`; empty board → `[]`, no raise |
+| `fetch_workable_country_jobs`, `drop_workable_search_repeats` | `tests/test_public_sources.py` | Paging, a cut-short walk recorded as a failure, one copy per job |
+| `fetch_zoho_jobs`, `fetch_avature_jobs` | `tests/test_public_sources.py` | Embedded-list / HTML parsing, job page read only when needed, real location decides, empty board vs changed page |
 | `fetch_workday_jobs` | `tests/test_public_sources.py` | Pagination (stops on a short page), non-software filtering, `postedOn` → age string |
 | `parse_workday_posted_on` | `tests/test_public_sources.py` | "Today"/"Yesterday"/"N Days Ago"/"30+ Days Ago" parsing |
 | `fetch_workday_job_locations` (via `fetch_workday_jobs`) | `tests/test_public_sources.py` | Bare "N Locations" count resolved into a real `<details>` dropdown via the per-job detail call |

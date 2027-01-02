@@ -37,7 +37,8 @@ def fetch_with_retry(req, timeout, retries=2, backoff=0.6):
             if e.code not in RETRYABLE_HTTP_STATUSES or attempt == retries:
                 raise
             retry_after = _parse_retry_after(e.headers)
-            time.sleep(retry_after if retry_after is not None else backoff * (attempt + 1))
+            # "Retry-After: 0" (Cloudflare sends it mid-block) is no advice at all.
+            time.sleep(retry_after or backoff * (attempt + 1))
         except (urllib.error.URLError, ConnectionError, http.client.IncompleteRead):
             # urllib wraps only connect-phase errors in URLError; a drop during
             # read() surfaces raw. A read *timeout* is deliberately not retried:

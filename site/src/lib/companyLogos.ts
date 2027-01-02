@@ -123,6 +123,20 @@ const COMPANY_DOMAINS: Record<string, string> = {
   n8n: "n8n.io", photoroom: "photoroom.com", blablacar: "blablacar.com",
   granola: "granola.ai", poolside: "poolside.ai", gocardless: "gocardless.com",
   posthog: "posthog.com",
+  // Egypt employers — site titles checked 2027-01-02
+  "egabi solutions": "egabi.com", "index information technology": "indexinfotech.com",
+  "smartera 3s": "smartera3s.com", "al ahly momkn": "alahlymomkn.com", nowpay: "nowpay.cash",
+  klivvr: "klivvr.com", "the flex": "theflex.global", overjet: "overjet.com",
+  specright: "specright.com", innovationteam: "innovationteam.com", smeetz: "smeetz.com",
+  "99brightminds": "99brightminds.com", lamdax: "lamdax.sa",
+  deloitte: "deloitte.com", advansys: "advansys-esc.com", integrant: "integrant.com",
+  optasia: "optasia.com", cognna: "cognna.com", ajaib: "ajaib.co.id", arcsen: "arcsen.com",
+  "arpu telecommunication services": "arpuplus.com", "blackstone eit": "blackstoneeit.com",
+  "bluecloud technologies": "bluecloudcorp.com", covergo: "covergo.com", "eva pharma": "evapharma.com",
+  gathern: "gathern.co", infomineo: "infomineo.com", intella: "intellaworld.com", intetics: "intetics.com",
+  "linah group": "linahgroup.com", remofirst: "remofirst.com", tawantech: "tawantech.sa",
+  valleysoft: "valleysoft-eg.com", "master-works": "master-works.sa", mylo: "btech.com",
+  invygo: "invygo.com", "egyptian banks company": "egyptianbanks.com",
 };
 
 // Short/common-word keys that must match the whole company name only —

@@ -1,4 +1,4 @@
-import { countryForItem, regionForItem, REGION_ALIASES } from "./geo";
+import { countriesForItem, regionForItem, REGION_ALIASES } from "./geo";
 import type { Level, Region, RemoteType, RoleType, SiteIndexEntry, SiteIndexKind } from "./types";
 
 // The filter bar is the ONE place facets live (Lane H). Every multi-value
@@ -194,8 +194,7 @@ export function applyFilters(items: SiteIndexEntry[], filters: FilterState): Sit
     if (filters.regions.length > 0 && !filters.regions.includes(regionForItem(item))) return false;
     if (filters.remotes.length > 0 && !(item.remote_type && filters.remotes.includes(item.remote_type))) return false;
     if (filters.countries.length > 0) {
-      const c = countryForItem(item);
-      if (!(c && filters.countries.includes(c))) return false;
+      if (!countriesForItem(item).some((c) => filters.countries.includes(c))) return false;
     }
     if (filters.companies.length > 0 && !filters.companies.some((c) => companyNameMatches(item.company, c))) return false;
     if (filters.tags.length > 0) {
@@ -204,7 +203,7 @@ export function applyFilters(items: SiteIndexEntry[], filters: FilterState): Sit
     }
     // `=== true` / `=== false` (not truthy) so a silent posting is excluded.
     if (filters.visa === "yes" && item.visa_sponsorship !== true) return false;
-    if (q && !`${item.company} ${item.title} ${item.location}`.toLowerCase().includes(q)) return false;
+    if (q && !`${item.company} ${item.title} ${item.location} ${(item.locations ?? []).join(" ")}`.toLowerCase().includes(q)) return false;
     return true;
   });
 }
@@ -245,7 +244,7 @@ export function computeFacetCounts(items: SiteIndexEntry[], filters: FilterState
     roles: tally(without("roles"), (i) => i.role_type),
     regions: tally(without("regions"), (i) => regionForItem(i)),
     remotes: tally(without("remotes"), (i) => i.remote_type),
-    countries: tally(without("countries"), (i) => countryForItem(i) || undefined),
+    countries: tally(without("countries"), (i) => countriesForItem(i)),
     companies: tally(without("companies"), (i) => i.company || undefined),
     tags: tally(without("tags"), (i) => i.tech_tags ?? []),
   };

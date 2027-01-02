@@ -193,6 +193,15 @@ def main():
                    "location": "Dubai, United Arab Emirates"}
     mena_idx = bdr.build_site_index({"jobs": [], "hackathons": [], "events": []},
                                     {"jobs": [mena_public], "hackathons": [], "events": []})
+    multi_public = {**public_job, "id": "3434343434343434", "url": "https://example.com/multi",
+                    "location": "<details><summary><strong>2 locations</strong></summary>Paris, France<br>Cairo, Egypt</details>"}
+    multi_item = bdr.build_site_index({"jobs": [], "hackathons": [], "events": []},
+                                      {"jobs": [multi_public], "hackathons": [], "events": []})["items"][0]
+    run("a multi-location job takes its first place's country and keeps every place", lambda: check(
+        "multi-location country",
+        multi_item["country"] == "France" and multi_item["locations"] == ["Paris, France", "Cairo, Egypt"],
+        details=str(multi_item),
+    ))
     run("G2: a Dubai public-layer job resolves to United Arab Emirates + flag", lambda: check(
         "mena country",
         mena_idx["items"][0]["country"] == "United Arab Emirates"

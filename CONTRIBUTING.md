@@ -38,7 +38,7 @@ Full diagram set (sequence, component dependencies, CI/CD, data model): [docs/DI
 
 1. **Fetch** — filtered by `config/companies_allowlist.yml`:
    - `scripts/fetch.py` — Remotive, ArbeitNow, SimplifyJobs, speedyapply, zapplyjobs, hanzili, negarprh/Canadian-Tech-Internships, ambicuity, LorenzoLaCorte, DereC4, Lamiiine, plus first-party APIs for Amazon, Netflix, Apple, Capgemini, and Germany's Arbeitsagentur.
-   - `scripts/public_sources.py` — Devpost, Unstop, Devfolio, HackerEarth, Luma; Greenhouse/Lever/Workday (auto-discovered); Ashby/SmartRecruiters/PinpointHQ/Workable/Recruitee/BambooHR/Freshteam/Teamtailor/Recruitera/Jibe (hand-seeded in `config/extra_job_boards.yml`, Freshteam via HTML scrape — no JSON API exists for it); a hand-maintained events list (`config/events.yml`) plus confs.tech's open conference-data JSON, deduplicated against it.
+   - `scripts/public_sources.py` — Devpost, Unstop, Devfolio, HackerEarth, Luma; Greenhouse/Lever/Workday (auto-discovered); Ashby/SmartRecruiters/PinpointHQ/Workable/Recruitee/BambooHR/Freshteam/Teamtailor/Recruitera/Jibe/Zoho Recruit/Avature, and a country-wide Workable search (hand-seeded in `config/extra_job_boards.yml`, Freshteam via HTML scrape — no JSON API exists for it); a hand-maintained events list (`config/events.yml`) plus confs.tech's open conference-data JSON, deduplicated against it.
    - Every apply link is checked before publishing; dead ones move to the archive automatically.
    - Every published row is validated against `config/job-entry.schema.json` / `config/public-entry.schema.json` — a shape drift fails the run instead of shipping bad data.
    - Full source list with links: [SOURCES.md](SOURCES.md).
@@ -53,7 +53,7 @@ Every [workflow run](https://github.com/AhmedNassar7/tracker/actions/workflows/h
 
 ## Ways to contribute
 
-- **Track one more company** on a platform we already support (Ashby, SmartRecruiters, PinpointHQ, Workable, Recruitee, BambooHR, Freshteam, Teamtailor, Recruitera, or iCIMS Jibe — a Jibe entry is the full careers host, e.g. `careers.se.com`) — add its board token to `config/extra_job_boards.yml`. Greenhouse, Lever, and Workday companies need no config at all; they're picked up automatically the first time one of their postings shows up from another source.
+- **Track one more company** on a platform we already support (Ashby, SmartRecruiters, PinpointHQ, Workable, Recruitee, BambooHR, Freshteam, Teamtailor, Recruitera, Zoho Recruit, Avature, or iCIMS Jibe — a Jibe entry is the full careers host, e.g. `careers.se.com`) — add its board token to `config/extra_job_boards.yml`. Greenhouse, Lever, and Workday companies need no config at all; they're picked up automatically the first time one of their postings shows up from another source.
 - **Add a tech/career event** (conference, summit, career fair) — add one line to `config/events.yml` (`Name | Organizer | City, Country | YYYY-MM-DD | URL`). Past-dated events are hidden automatically, so for an annual event just bump its date each year.
 - **Change which companies are accepted** — edit `config/companies_allowlist.yml`. Both of these are plain YAML lists, no coding required.
 - **Add a brand-new job board/API** (like Remotive or SimplifyJobs) — this needs a short fetcher function in `scripts/fetch.py` or `scripts/public_sources.py`, since each API has its own shape. Check whether the source has a JSON API before writing an HTML scraper — several sources that look like plain GitHub READMEs actually have one (see `scripts/fetch.py`'s `ambicuity` fetcher for an example).

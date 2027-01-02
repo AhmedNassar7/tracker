@@ -40,6 +40,7 @@ from patterns import (
     detect_region,
     detect_role_type,
     extract_job_facets,
+    is_wider_tech_title,
 )
 from simplify_jobs_parser import (
     clean_html_text as _clean_html_text,
@@ -890,20 +891,30 @@ def fetch_amazon(max_pages=10, result_limit=100):
     not narrowed to a level, since Amazon's title convention doesn't always
     self-describe level the way other sources do — level filtering is left
     entirely to detect_level() + include_job(), same as every other source.
+
+    That search is capped at max_pages and ordered by relevance, and it never
+    reached Amazon's few Egypt roles, so Egypt (~75 postings of every kind) is
+    also read in full and filtered by title here.
     """
-    out = []
+    out, seen_urls = [], set()
     log_info("Fetching Amazon (direct)...")
     base_url = "https://www.amazon.jobs/en/search.json"
     skipped = {"role": 0, "level": 0, "region": 0, "company": 0}
 
-    for page in range(max_pages):
+    searches = [("base_query=software+development+engineer", page) for page in range(max_pages)]
+    searches += [("normalized_country_code%5B%5D=EGY", page) for page in range(2)]
+    finished = set()
+    for query, page in searches:
+        if query in finished:
+            continue
         offset = page * result_limit
-        url = f"{base_url}?base_query=software+development+engineer&result_limit={result_limit}&offset={offset}"
-        path = DATA_RAW / f"amazon_page{page}.json"
+        url = f"{base_url}?{query}&result_limit={result_limit}&offset={offset}"
+        path = DATA_RAW / f"amazon_{query.split('=')[0].split('%')[0]}_page{page}.json"
 
         if not fetch_url(url, path):
-            log_warn(f"Amazon fetch failed on page {page}, stopping pagination")
-            break
+            log_warn(f"Amazon fetch failed on page {page} of {query}, stopping pagination")
+            finished.add(query)
+            continue
 
         try:
             data = json.loads(path.read_text(encoding="utf-8"))
@@ -911,10 +922,8 @@ def fetch_amazon(max_pages=10, result_limit=100):
         except Exception as e:
             log_error(f"Error parsing Amazon page {page}: {e}")
             mark_source_failed(e)
-            break
-
-        if not jobs:
-            break
+            finished.add(query)
+            continue
 
         for j in jobs:
             title = (j.get("title") or "").strip()
@@ -927,7 +936,12 @@ def fetch_amazon(max_pages=10, result_limit=100):
                 skipped["role"] += 1
                 continue
 
-            if not ROLE_RE.search(title):
+            if url_full in seen_urls:
+                continue
+            seen_urls.add(url_full)
+
+            in_egypt = detect_country(location) == "Egypt"
+            if not (ROLE_RE.search(title) or (in_egypt and is_wider_tech_title(title))):
                 skipped["role"] += 1
                 continue
 
@@ -945,8 +959,8 @@ def fetch_amazon(max_pages=10, result_limit=100):
             out.append(row)
 
         hits = data.get("hits", 0)
-        if offset + result_limit >= hits:
-            break
+        if not jobs or offset + result_limit >= hits:
+            finished.add(query)
 
     log_info(f"Amazon: {len(out)} matched (skipped role:{skipped['role']} level:{skipped['level']} region:{skipped['region']} company:{skipped['company']})")
     return out
