@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T11:28:42Z",
+ "generated_at": "2027-01-02T18:21:21Z",
  "entries": {
   "/DC2?k=c": {
    "alive": true,
@@ -189,6 +189,10 @@
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
   },
+  "https://2027.pgegypt.org/": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
   "https://2027.pycascades.com": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
@@ -221,10 +225,6 @@
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
   },
-  "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Lehi/XMLNAME-2027-Intern---Security-Engineer_R173000?utm_source=zapply": {
-   "alive": true,
-   "at": "2026-12-26T16:21:09Z"
-  },
   "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Software-Development-Engineer-3_R173673": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
@@ -244,14 +244,6 @@
   "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Software-Development-Engineer-4_R171262": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
-  },
-  "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Machine-Learning-Engineer_R171519?utm_source=zapply": {
-   "alive": true,
-   "at": "2026-12-26T16:21:09Z"
-  },
-  "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Security-Engineer_R173001?utm_source=zapply": {
-   "alive": true,
-   "at": "2026-12-26T16:21:09Z"
   },
   "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Machine-Learning-Engineer_R172085": {
    "alive": true,
@@ -305,6 +297,14 @@
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
   },
+  "https://aiesec.org.eg/ogv": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://aieverythingegypt.com/": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
   "https://aiml.scientificmeditech.com": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
@@ -316,6 +316,190 @@
   "https://aixconf.co.uk": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000004130264": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000004186040": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000004364001": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000005003643": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000005014891": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000005014916": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000005017303": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000005105106": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000005170842": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000005373196": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000005448789": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000005778102": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000006147149": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000007046801": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000007698258": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000008180593": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000008246842": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000008360479": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000008554137": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000008805253": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000008907415": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000009082001": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000009292738": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000009292794": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000009858883": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000010465120": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000010719400": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000010719444": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000011577591": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000012604001": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000013146106": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000013146116": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000013451689": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000013479779": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000015670017": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000016606535": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000017846263": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000018270415": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000018741094": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000019305237": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000019424689": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000021397642": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000021691408": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000021700325": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000022255372": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://alahlymomkn.zohorecruit.com/jobs/Careers/762530000023160001": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://amazon.jobs/en/jobs/10489593/robotics-software-development-engineer-intern": {
    "alive": true,
@@ -485,10 +669,6 @@
    "alive": true,
    "at": "2027-01-02T11:27:47Z"
   },
-  "https://app.careerpuck.com/job-board/lyft/job/8817974002?gh_jid=8817974002&utm_source=zapply": {
-   "alive": true,
-   "at": "2026-12-26T16:21:09Z"
-  },
   "https://app.careerpuck.com/job-board/lyft/job/8831430002?gh_jid=8831430002": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
@@ -609,37 +789,485 @@
    "alive": true,
    "at": "2027-01-01T00:31:06Z"
   },
+  "https://apply.workable.com/j/00DB1CC65E": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/0102AF9190": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/01171FA576": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/03A30A1D56": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/03F010EE11": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/04C80A5108": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
   "https://apply.workable.com/j/05591481EB": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
+  },
+  "https://apply.workable.com/j/06FC772EB5": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/0723028C8D": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/079A6FCCD7": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/07B97DC8C9": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/0A530FB07C": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/0A73F583F2": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/0C661F1EC5": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/0EF9C97EC4": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/112BDE49EF": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/12A125EF10": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/14048DF20E": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/167253A5BC": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/17D23FFBAC": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/1901069D8C": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/19D9920F7C": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/1DB28B8BD1": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/1F4419D80D": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/2316CE2EEF": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/248F5DE31B": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/272CE7750C": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/29D12B33E4": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/2A6E49FC95": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/2B301FA0EF": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://apply.workable.com/j/2B4600D833": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
   },
+  "https://apply.workable.com/j/2C2D190E71": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/2C3697F843": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/2C5DC33098": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/2C8099BF50": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/2D24C9E644": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/2E1DBD4A14": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/2E87A493A0": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/2ED0C3AA0C": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/2FAF91FAEF": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/30BB4F02E1": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/30ED446E1D": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/3232B42DCC": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
   "https://apply.workable.com/j/33A4C55C3F": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
+  },
+  "https://apply.workable.com/j/39D060B73D": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/3C64660A9B": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/3D5E7EF6E1": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/3D5E8297F7": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/3DAF98D87C": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/3F9AAF5244": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/3F9E383014": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/3F9E71AE86": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/4192E9C8EA": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/436F5145F4": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/43D06C98DF": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://apply.workable.com/j/4786444233": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
   },
+  "https://apply.workable.com/j/48CE873343": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/48DB3D3969": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/48DC7C37E9": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/48DE631BD7": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/4B5C584DE2": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/4C85E271C4": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/4D40D7705E": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/4EE39B9863": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/4F925F7E12": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/50E1AD3859": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
   "https://apply.workable.com/j/5294DA8CF4": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
+  },
+  "https://apply.workable.com/j/52FA6532CD": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/539E6D9BBF": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/54288AB759": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/55F9BB51AF": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/55FECFDFE1": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/57E66C06BE": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/588E5912F5": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/592B44DE7E": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/5E96A7338F": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/5FB9C99412": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://apply.workable.com/j/61FBC238D5": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
   },
+  "https://apply.workable.com/j/62035F8924": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
   "https://apply.workable.com/j/625C569F92": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
   },
+  "https://apply.workable.com/j/63E0790AD5": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/63F5874D1A": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/65DFD00556": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/665437508F": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/6768A96B77": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/6773EB9FCA": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/6A606C8F63": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/6B2D46BA1B": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/6BFD8EC1B0": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/6E527AE7AC": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/70333560E3": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/709AEC5A98": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/70A7B91E69": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/7139B3631F": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/7150F5DE54": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/729615A43F": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/73192385FC": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/7358C3879E": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/741801040F": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/7494F6FB45": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/75D6471861": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/75E94A43B5": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/7933D51C73": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
   "https://apply.workable.com/j/7E05EE4321": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
+  },
+  "https://apply.workable.com/j/80BD6CD682": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/8115E92C38": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/81AA725E90": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/83CC6A02FC": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/853AC9D12F": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/89C35E2FDD": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/89F3A6EA52": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/8A914F513E": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/8BC3363A24": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/8C4936606B": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/8D0D88F349": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/8EE2BDA714": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/92977ED67B": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/93291AC3C6": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/93D49FAE92": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/941A5DAF97": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://apply.workable.com/j/972E263571": {
    "alive": true,
@@ -649,25 +1277,337 @@
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
   },
+  "https://apply.workable.com/j/9A62718321": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/9B5705F54B": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
   "https://apply.workable.com/j/9B9809BAAC": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
+  },
+  "https://apply.workable.com/j/9D04545263": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/A4438A645C": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/A47B27AA1D": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/A59AB54451": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/A93DE33953": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/A99823641B": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/AA1B6272FE": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/AA7E2B469F": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/AB12A5D0D3": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/AC011E7D91": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://apply.workable.com/j/B05AB45076": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
   },
+  "https://apply.workable.com/j/B06E83270C": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
   "https://apply.workable.com/j/B1DB6B1A8A": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
+  },
+  "https://apply.workable.com/j/B2FDD94C01": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/B3897A6BAC": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/B834A5DED2": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/B9D90C6CF4": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/BA01EDB717": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/BA641BFB7D": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/BA7E741EF6": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/BB4DC52298": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/BCC489647E": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/BDAE528113": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/BE6C511530": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/BEBE6194ED": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/BEF254F518": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/C04293FB6C": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/C050313C20": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/C0C07ED7C8": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/C30CC022DF": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/C40E4D15FE": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/C4EDFCD0E1": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/C58D3803B3": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/C7A37A43E9": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/C9BC4E94A9": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/CAF2B04F17": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/CD94A01357": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/CDC1B8EBA4": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/D0E75AEB59": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/D0FB864E22": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/D23C80101A": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/D3A4B7FA0C": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/D3E4710339": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/D4D03572D2": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/D4E0D5E389": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/D4FE7892D5": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/D5744B8465": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/D71DCA07DA": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/D9E926B874": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/DA99BEB44C": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/DCD768D956": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/DFFD42F8CD": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/E04E0B1A67": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/E0F0840DA9": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/E19C2505D8": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/E1E57E25F3": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/E2755125B5": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/E4428288FA": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/E61CD487AB": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/E770665A8C": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/E91B63BA7F": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://apply.workable.com/j/EBC77D72AE": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
   },
+  "https://apply.workable.com/j/EC43FCD60B": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/ED13F4ABA8": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/ED984CFC61": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/EE299BDA8C": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/EE3DDD462A": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/EFB50B652E": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
   "https://apply.workable.com/j/F05B5866F7": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
+  },
+  "https://apply.workable.com/j/F14A1DE3E7": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/F14DA7509D": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/F1BEDCDE23": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/F27FA1C9A0": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/F777EB0517": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/F85DECB23F": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/FA5F42A1A8": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/FF2A9A5460": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/FF67755C36": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/FF8C06C0B5": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://apply.workable.com/j/FFAB8A1865": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://aqxanalyticsfive.devpost.com/": {
    "alive": true,
@@ -3553,6 +4493,10 @@
    "alive": true,
    "at": "2027-01-02T11:27:47Z"
   },
+  "https://cairoict.com/exhibit": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
   "https://campus-globalcareers-atlassian.icims.com/jobs/26070/software-engineer%2c-2027-graduate-canada/job?utm_source=Simplify&ref=Simplify": {
    "alive": true,
    "at": "2027-01-02T11:27:47Z"
@@ -3660,6 +4604,14 @@
   "https://careers.axisapp.com/jobs/8326179-senior-sdet-software-development-engineer-in-test": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
+  },
+  "https://careers.axisapp.com/jobs/8394503-senior-data-engineer": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://careers.axisapp.com/jobs/8497600-principal-data-engineer": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://careers.axisapp.com/jobs/8955584-frontend-developer": {
    "alive": true,
@@ -3833,13 +4785,13 @@
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
   },
+  "https://careers.nowpay.cash/jobs/Careers/655708000010985287": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
   "https://careers.qualcomm.com/careers/job/446720740525": {
    "alive": true,
    "at": "2027-01-02T11:27:47Z"
-  },
-  "https://careers.qualcomm.com/careers/job/446720740525?utm_source=zapply": {
-   "alive": true,
-   "at": "2026-12-26T16:21:09Z"
   },
   "https://careers.qualcomm.com/careers/job/446721141411?utm_source=zapply": {
    "alive": true,
@@ -4423,7 +5375,7 @@
   },
   "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Armenia/Software-Engineer_2034829": {
    "alive": true,
-   "at": "2027-01-02T03:27:50Z"
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Junior-Software-Engineer---System-QA_2032491-1": {
    "alive": true,
@@ -4439,7 +5391,7 @@
   },
   "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Boulder-Colorado-US/Software-Engineering-Technical-Leader_2024745": {
    "alive": true,
-   "at": "2027-01-02T03:27:50Z"
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bratislava-Slovakia/Junior-Software-Engineer---Slovakia_2035546": {
    "alive": true,
@@ -4547,7 +5499,7 @@
   },
   "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Milpitas-California-US/Software-Engineer_2028719": {
    "alive": true,
-   "at": "2027-01-02T03:27:50Z"
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Milpitas-California-US/Software-Engineering-Technical-Leader---Embedded-Systems_2027138": {
    "alive": true,
@@ -4567,11 +5519,11 @@
   },
   "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/San-Jose-California-US/Senior-Software-Engineer_2028307": {
    "alive": true,
-   "at": "2027-01-02T03:27:50Z"
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/San-Jose-California-US/Silicon-Validation-Engineer_2029023": {
    "alive": true,
-   "at": "2027-01-02T03:27:50Z"
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Armenia/Software-Engineer_2034829": {
    "alive": true,
@@ -5425,9 +6377,25 @@
    "alive": true,
    "at": "2026-12-30T21:20:22Z"
   },
+  "https://egabi.zohorecruit.com/jobs/Careers/802237000000735063": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://egypt.arabiotai.org": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://egyptcareersummit.com/": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
   "https://electrothon-9.devfolio.co": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
+  },
+  "https://enactusegypt.org/start-a-new-team/": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://enterjs.de": {
    "alive": true,
@@ -5593,10 +6561,6 @@
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
   },
-  "https://expedia.wd108.myworkdayjobs.com/private/job/Austin-Domain-11---HomeAway/Machine-Learning-Science-Intern---PhD---2026---Austin--San-Jose_R-98585?utm_source=zapply": {
-   "alive": true,
-   "at": "2026-12-26T16:21:09Z"
-  },
   "https://expedia.wd108.myworkdayjobs.com/private/job/Austin-Domain-11---HomeAway/Mobile-Engineer-II_R-111960": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
@@ -5608,10 +6572,6 @@
   "https://expedia.wd108.myworkdayjobs.com/private/job/Austin-Domain-11---HomeAway/Senior-Software-Development-Engineer---Payments_R-111334": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
-  },
-  "https://expedia.wd108.myworkdayjobs.com/private/job/Austin-Domain-11---HomeAway/XMLNAME-2023-PhD-Intern---Machine-Learning-Science_R-76833?utm_source=zapply": {
-   "alive": true,
-   "at": "2026-12-26T16:21:09Z"
   },
   "https://expedia.wd108.myworkdayjobs.com/private/job/UK---London/Applied-Science-Intern---PhD---2027---London_R-110737-2?utm_source=Simplify&ref=Simplify": {
    "alive": true,
@@ -5724,6 +6684,10 @@
   "https://fosdem.org/2027/": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
+  },
+  "https://frost-byte.devpost.com/": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://fun-ocaml.com": {
    "alive": true,
@@ -6595,15 +7559,15 @@
   },
   "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Cairo-Cairo-Egypt/Embedded-Application-Developer_R0139897": {
    "alive": true,
-   "at": "2026-12-31T10:50:42Z"
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Cairo-Cairo-Egypt/Java-Software-Engineer_R0142049": {
    "alive": true,
-   "at": "2027-01-01T08:15:32Z"
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Cairo-Cairo-Egypt/Software-Validation---Test-Engineer_R0140070": {
    "alive": true,
-   "at": "2027-01-01T08:15:32Z"
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Chennai-Tamil-Nadu-India/Control---Protection-Software-Engineer--HVDC-Service_R0149150": {
    "alive": true,
@@ -6905,6 +7869,26 @@
    "alive": true,
    "at": "2026-12-27T07:13:04Z"
   },
+  "https://indexinfotech.zohorecruit.com/jobs/Careers/588695000007002001": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://indexinfotech.zohorecruit.com/jobs/Careers/588695000007689001": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://indexinfotech.zohorecruit.com/jobs/Careers/588695000009977001": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://indico.cern.ch/event/1765970/": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://injazegypt.org/volunteer": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
   "https://innerve-11.devfolio.co": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
@@ -6987,11 +7971,11 @@
   },
   "https://intel.wd1.myworkdayjobs.com/External/job/Costa-Rica-San-Jose/HR-IT-Software-Engineer-Intern_JR0288637": {
    "alive": true,
-   "at": "2027-01-02T03:27:50Z"
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://intel.wd1.myworkdayjobs.com/External/job/Costa-Rica-San-Jose/Validation-labs---SW-Application-Developer_JR0290383": {
    "alive": true,
-   "at": "2027-01-02T03:27:50Z"
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://intel.wd1.myworkdayjobs.com/External/job/Malaysia-Penang/Graduate-Talent--AI-Software-Development-Engineer-_JR0290330-1": {
    "alive": true,
@@ -6999,15 +7983,15 @@
   },
   "https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Software-Application-Development-Engineer-Grade_JR0283627": {
    "alive": true,
-   "at": "2027-01-02T03:27:50Z"
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://intel.wd1.myworkdayjobs.com/External/job/US-California-Folsom/GPU-Software-Development-Engineer_JR0287698-1": {
    "alive": true,
-   "at": "2027-01-02T03:27:50Z"
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://intel.wd1.myworkdayjobs.com/External/job/US-Texas-Austin/Senior-CPU-Front-End-Methodology-Engineer_JR0286460-1": {
    "alive": true,
-   "at": "2027-01-02T03:27:50Z"
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Arizona-Phoenix/AI-Software-Engineering-Summer-Intern_JR0288283?utm_source=Simplify&ref=Simplify": {
    "alive": true,
@@ -7765,10 +8749,6 @@
    "alive": true,
    "at": "2027-01-02T11:27:47Z"
   },
-  "https://job-boards.greenhouse.io/doordashusa/jobs/8204111?utm_source=zapply": {
-   "alive": true,
-   "at": "2026-12-26T16:21:09Z"
-  },
   "https://job-boards.greenhouse.io/doordashusa/jobs/8207891": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
@@ -7788,10 +8768,6 @@
   "https://job-boards.greenhouse.io/doordashusa/jobs/8233953": {
    "alive": true,
    "at": "2027-01-02T11:27:47Z"
-  },
-  "https://job-boards.greenhouse.io/doordashusa/jobs/8233953?utm_source=zapply": {
-   "alive": true,
-   "at": "2026-12-26T16:21:09Z"
   },
   "https://job-boards.greenhouse.io/doordashusa/jobs/8257415": {
    "alive": true,
@@ -8565,6 +9541,10 @@
    "alive": true,
    "at": "2027-01-02T11:27:47Z"
   },
+  "https://jobs.apple.com/en-us/details/200680221/software-development-engineer-test": {
+   "alive": true,
+   "at": "2027-01-02T18:21:06Z"
+  },
   "https://jobs.apple.com/en-us/details/200683813/software-engineer-os-and-system-services": {
    "alive": true,
    "at": "2027-01-02T11:27:47Z"
@@ -9097,6 +10077,70 @@
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
   },
+  "https://jobs.ashbyhq.com/GetYourGuide/0bd3f61a-55de-4825-be91-3abbe08ae3a2": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/GetYourGuide/371a20c6-29f0-42d6-b12c-8d0a9ed84d1d": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/GetYourGuide/4177fb14-c8ab-4911-97f5-e3ca1c34f186": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/GetYourGuide/6f99bfda-0091-49c8-b16b-3b6d7f46fee1": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/GetYourGuide/98601850-6d61-4046-9e4d-6ba4a7678b88": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/GetYourGuide/a3ce71fe-1628-4655-92e4-8bdb9aa1b9c8": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/GetYourGuide/ae756065-a21e-42cd-8959-b53964eb26c8": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/GetYourGuide/de78a539-f546-4920-8b07-bd9e574c0ea1": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/Overjet/3ed7e254-22e2-4cbb-89e3-ea299dc23b21": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/Overjet/90e663f9-466e-4f58-b86a-45dfbcf1f67d": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/Overjet/b2625b56-1848-46bb-abfd-b79739fc9a26": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/Overjet/bed6f1dc-37dc-47b0-b307-2dc86be1d9da": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/Overjet/fdd0379c-fd5a-4222-99ca-3fe827285c15": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/The-Flex/59e8ac69-8600-45b6-88ef-d558039023c6": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/The-Flex/9b05b7f9-76b6-472b-86d8-64b4e734f299": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/The-Flex/d9457005-2ae9-410f-8fe7-164ff0ad1840": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
   "https://jobs.ashbyhq.com/alan/0ff78ea3-64c0-4b4e-ad0f-72d54175b132": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
@@ -9605,6 +10649,74 @@
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
   },
+  "https://jobs.ashbyhq.com/doctolib/0e4132d4-4578-4518-a95f-1e4a5185237b": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/doctolib/22bdf775-1003-4067-b239-93b669d68698": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/doctolib/2736e3e2-f9c3-4036-a758-a067f3938371": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/doctolib/411750f8-00bc-42e0-a611-19b33a4aacfc": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/doctolib/743e420d-8a51-4ad4-8826-a125648cb487": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/doctolib/75d2e4d3-4ddc-40e1-9e6c-b5cc499e27a1": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/doctolib/7db195cf-57f3-4097-ac1d-0a3903bf10ff": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/doctolib/89f0374d-48e3-4774-8a46-edfeb0657e8a": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/doctolib/8c71a613-aff3-485c-9cdd-bee89ed8f396": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/doctolib/8d12d023-e52d-4c0b-824e-eeb8d2bf4a47": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/doctolib/b642c27f-3e7f-42cd-ba6c-dfac2d6c07a2": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/doctolib/b747b3f2-bd21-4b42-aa63-fff838da135b": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/doctolib/b74850a3-cf80-4583-b00a-69bd9344978e": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/doctolib/cb31d3ce-a9e5-4703-87ec-44426f06f050": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/doctolib/cf40886f-d9b7-4fe8-aa84-231a41d762c9": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/doctolib/d224f831-e976-4c72-92e8-2386d31960b4": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/doctolib/e40ca35e-9cc0-4987-b163-c718e2d555b7": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
   "https://jobs.ashbyhq.com/granola/beb98f7b-a6c8-4949-a0c1-1ac963dfa449": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
@@ -9971,7 +11083,7 @@
   },
   "https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413/application?embed=true&utm_source=Simplify&ref=Simplify": {
    "alive": true,
-   "at": "2027-01-02T03:27:36Z"
+   "at": "2027-01-02T18:21:06Z"
   },
   "https://jobs.ashbyhq.com/notion/5d8c1ec6-e9ea-416b-9715-880bf5037abc": {
    "alive": true,
@@ -11313,6 +12425,14 @@
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
   },
+  "https://jobs.ashbyhq.com/specright/34f918e4-3f45-4d74-a39b-ed63fb180d1a": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/specright/58e64fb7-b22a-45e2-a81d-df34244d813a": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
   "https://jobs.ashbyhq.com/substack/110ac422-58fb-461f-b249-9072eff43f3a": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
@@ -11341,6 +12461,10 @@
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
   },
+  "https://jobs.ashbyhq.com/thndr/03cfe640-3e3f-4228-b384-4839a4cedb91": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
   "https://jobs.ashbyhq.com/thndr/190780e9-489b-4a3b-9d1b-c5076aeabacc": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
@@ -11357,6 +12481,10 @@
    "alive": true,
    "at": "2026-12-29T18:00:55Z"
   },
+  "https://jobs.ashbyhq.com/thndr/6b85fbf6-d3c8-40c8-98f6-cc9dba1dfacc": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
   "https://jobs.ashbyhq.com/thndr/7415b26c-a8aa-460a-8caf-9baed7602290": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
@@ -11364,6 +12492,154 @@
   "https://jobs.ashbyhq.com/thndr/feca2297-2530-4596-beb2-38daa7e8a453": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
+  },
+  "https://jobs.ashbyhq.com/wayve/000a7973-cec6-401c-818a-06781f1f6644": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/wayve/1426c0df-2ed5-4aea-b20d-1c7d2bde3213": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/wayve/1ae72709-259d-4238-85a6-af001fb023f2": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/wayve/2412075e-c64b-4633-aa6c-a912ced41b22": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/wayve/2546561b-a57e-4521-90d6-a70de43e1a18": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/wayve/25e804f4-e223-4dd4-ae7a-a718c1bb17cd": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/wayve/34758430-ea52-4ebd-a850-0ea518a41385": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/wayve/424ef55e-7efc-45bd-8f8c-48b8b51cb617": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/wayve/438bc870-6abc-42a2-be78-1bc746a56a90": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/wayve/4cf4002b-68ca-46ac-82a8-25cfe1512376": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/wayve/5642b27a-6fd5-4837-99ee-3819327f43b8": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/wayve/60c63ba8-263d-4ea5-89da-7108ab19f466": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/wayve/61807813-98e4-4884-a002-b330a794ab73": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/wayve/642db9f1-51b1-4e14-84f5-e0690f88deaa": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/wayve/6a049b7f-4cb2-4c1b-9ca0-6aac58674819": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/wayve/6ac4d9d0-f0e2-47a1-b0ef-712c9bde1d4d": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/wayve/6e64fd52-6f14-4d73-8d8a-0a31d7ad1f31": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/wayve/729822bd-d787-4010-bd4d-f662fdfed8eb": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/wayve/7706d2b1-2d19-4b88-b1ac-845e7ef17f3c": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/wayve/7e84f725-96f3-4b89-b695-401ce12adb0f": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/wayve/8070af87-5178-44b9-8760-0d03e440af29": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/wayve/82f389e1-b856-4157-ab24-f83f467329e5": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/wayve/8c9b5c44-3af7-4c83-b25e-55171f2244be": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/wayve/9957c1f2-bb63-4b97-9ff8-a9201fb4148f": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/wayve/9f934171-f2b8-46c3-be5d-7ddf19cadbfa": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/wayve/aa7ad033-e6a1-43ca-a77f-6faa025479c2": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/wayve/ac900fa9-b607-4876-be22-f500e5786625": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/wayve/aea0d507-577d-48d1-a866-2f157bd0f3c4": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/wayve/be538c90-d409-4c02-b09e-c40627a0d06d": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/wayve/c1e7830a-35a5-4ce4-b7e8-f8ab85540890": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/wayve/dab3cb03-8c28-47c7-9a14-89b6f0bf1036": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/wayve/e2bba4ea-40aa-4710-9cb4-8e6f50ff772c": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/wayve/e5138d04-38ed-41df-95fc-d3774d212419": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/wayve/e928926b-20bb-4295-9f77-8f0524501756": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/wayve/ea8f7dda-902c-4fea-8c83-a2322d3a0417": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/wayve/f2877f86-31bd-49a7-bf36-52d6e1ff92f2": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.ashbyhq.com/wayve/f4e9b0b3-f7c2-42d7-a9ed-67548a5b8073": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://jobs.bytedance.com/en/position/7668799020705679669/detail?utm_source=Simplify&ref=Simplify": {
    "alive": true,
@@ -11941,6 +13217,14 @@
    "alive": true,
    "at": "2027-01-02T11:27:47Z"
   },
+  "https://jobs.lever.co/Bosta/002239d4-d595-468f-8a2b-de9b6f3ff549": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.lever.co/Bosta/62c50069-b90b-49d7-9523-e480799a7c1e": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
   "https://jobs.lever.co/Yassir/0d9433ce-c1eb-4a3b-89f2-217a0348b7bc": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
@@ -11969,6 +13253,14 @@
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
   },
+  "https://jobs.lever.co/Yassir/3e4f2f5a-401b-45ce-9de8-5f512a77cafd": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.lever.co/Yassir/4b844e49-adca-4412-b7b1-a7cd44bb0dc3": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
   "https://jobs.lever.co/Yassir/6078250e-0252-42f6-9cda-e8d2a10a845c": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
@@ -11996,6 +13288,10 @@
   "https://jobs.lever.co/Yassir/91c61c2b-1a8e-4dad-a89a-2be835600eff": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
+  },
+  "https://jobs.lever.co/Yassir/9caf7e04-195a-4011-9b55-e1105615c0a2": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://jobs.lever.co/Yassir/a147df62-43d5-4f65-8a1f-f7a29c2a4971": {
    "alive": true,
@@ -12044,6 +13340,14 @@
   "https://jobs.lever.co/Yassir/fc758cba-c739-4907-aa8c-7ce6aa357851": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
+  },
+  "https://jobs.lever.co/klivvr/61360669-cdb1-441b-9a09-afbc792dcca1": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.lever.co/klivvr/fb44bce3-645a-405c-8e18-388bf1af0be6": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://jobs.lever.co/palantir/09846827-b931-4a9f-bd64-c3bb8860187b": {
    "alive": true,
@@ -12411,7 +13715,7 @@
   },
   "https://jobs.lever.co/palantir/94984771-0704-446c-88c6-91ce748f6d92/apply?utm_source=Simplify&ref=Simplify": {
    "alive": true,
-   "at": "2027-01-01T16:45:51Z"
+   "at": "2027-01-02T18:21:06Z"
   },
   "https://jobs.lever.co/palantir/95e0d2b0-437a-4096-a5c6-0f247f426c90": {
    "alive": true,
@@ -12789,6 +14093,82 @@
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
   },
+  "https://jobs.siemens.com/en_US/externaljobs/JobDetail/503958": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.siemens.com/en_US/externaljobs/JobDetail/514456": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.siemens.com/en_US/externaljobs/JobDetail/520210": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.siemens.com/en_US/externaljobs/JobDetail/527089": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.siemens.com/en_US/externaljobs/JobDetail/527098": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.siemens.com/en_US/externaljobs/JobDetail/527102": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.siemens.com/en_US/externaljobs/JobDetail/528497": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.siemens.com/en_US/externaljobs/JobDetail/528578": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531022": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531084": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532022": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532029": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532233": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532254": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532664": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.siemens.com/en_US/externaljobs/JobDetail/533021": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.siemens.com/en_US/externaljobs/JobDetail/533052": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.siemens.com/en_US/externaljobs/JobDetail/533215": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.siemens.com/en_US/externaljobs/JobDetail/534301": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
   "https://jobs.smartrecruiters.com/LinkedIn3/744000162628808?utm_source=Simplify&ref=Simplify": {
    "alive": true,
    "at": "2027-01-02T11:27:47Z"
@@ -12808,6 +14188,10 @@
   "https://jobs.smartrecruiters.com/ValU1/743999960658213": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
+  },
+  "https://jobs.smartrecruiters.com/ValU1/743999973390023": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://jobs.smartrecruiters.com/ValU1/743999973391393": {
    "alive": true,
@@ -12896,6 +14280,114 @@
   "https://jobs.unifonic.com/o/infrastructure-engineering-manager-2": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
+  },
+  "https://jobs.workable.com/view/1q6PuZiRjicEj8QxxZjQB4/fintech-full-stack-software-engineer---node.js%2C-react-native-%26-security-in-cairo-at-ssc-hr-solutions": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.workable.com/view/3vjHQ1TmmLwdvMWRy6hE1q/qa-engineer---(2-months)---remote---immediate-hiring-in-egypt-at-robusta-technology-group": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.workable.com/view/45pQacZ2JYjn6dG7hSbarc/remote-senior-golang-developer-in-egypt-at-intetics": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.workable.com/view/5ivrAeaZDSeAjJgBoPAgyc/senior-full-stack-developer-(-.net-%2F-angular-)-in-nasr-city-at-blackstone-eit": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.workable.com/view/6pyZ8btt2Z2SENkouVMeef/remote-software-engineer%2C-ai-platform-in-egypt-at-bask-health": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.workable.com/view/7hpudLcJkZRpZYuQyixXet/remote-1123---senior-python-backend-engineer-(ai%2Fllm)-in-egypt-at-intetics": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.workable.com/view/8MS18LacG1vkANV2ECNVeJ/remote-senior-backend-developer---node.js-in-egypt-at-blackstone-eit": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.workable.com/view/a8mbAAyEppNe6CGe216wsw/software-engineer---global%2C-remote-in-egypt-at-tjm-labs": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.workable.com/view/anPMzrs2rnKXLbUNFeyrc7/hybrid-senior-software-developer-in-cairo-at-valsoft-corporation": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.workable.com/view/bYLsKLx2vx7rCeK85tLW6e/remote-staff-software-engineer-in-egypt-at-digital-zone": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.workable.com/view/bmGkPGHyuG9t9AvV4LJmxp/solutions-architect---remote---octopus-by-rtg-in-egypt-at-robusta-technology-group": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.workable.com/view/cvNC2GRZUq81wG39VUiyze/hybrid-backend-team-lead-in-maadi-at-intella": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.workable.com/view/eLRMHjWf7hsMMsxoQjQcfP/remote-senior-back-end-software-engineer-in-egypt-at-bask-health": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.workable.com/view/fQqheTpTQJ3WTV4nsp6ZGV/remote-senior-software-qa-automation-engineer---api%2C-ui%2C-performance-%26-ci%2Fcd-in-cairo-at-ssc-hr-solutions": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.workable.com/view/fxpEpmLf96mD4ySdW59axD/senior-back-end-software-engineer-(remote)-in-egypt-at-bask-health": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.workable.com/view/kUosBDri4Rd1azRp7y6gKs/qa-engineer---(2-months)---remote---immediate-hiring-in-cairo-at-robusta-technology-group": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.workable.com/view/ktgrZm9U3mvxbWeAV63Df9/hybrid-ai-software-engineer-in-nasr-city-at-ais": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.workable.com/view/m7JMnL6vCgNKtcJaEenWwZ/remote-power-platform-solution-architect---6-to-12-months---immediate-hire-in-cairo-at-robusta-technology-group": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.workable.com/view/mHru6ZbABPjg1VoWDLrXHk/remote-senior-react-engineer-(typescript)---6-to-12-months---immediate-hire-in-cairo-at-robusta-technology-group": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.workable.com/view/oNjdZ9zWv6Ae5eJq56goas/remote-software-engineer%2C-early-career-in-egypt-at-bask-health": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.workable.com/view/os9ZfH3Ha22jMY8E17texG/remote-software-engineering-manager-in-egypt-at-master-works": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.workable.com/view/pm8LS2QXfkELSbV3NYfuz6/remote-software-engineering-intern-in-egypt-at-bask-health": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.workable.com/view/sLSkycsdVAJCw7qKnm6Z5R/remote-software-engineer%2C-ai-quality-%26-evaluation-in-egypt-at-bask-health": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.workable.com/view/sk6WbWQA77xwM7ghXZzoEj/hybrid-senior-software-engineer-in-cairo-at-petroapp": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.workable.com/view/uS6aXLXQDnxQ8w4RVCK918/outsystems-developer-(-lead-)-in-cairo-at-blackstone-eit": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.workable.com/view/vH2rhRtWMZhV2BU4hH8Roh/remote-senior-devops-(1.5-month-project)-in-egypt-at-intetics": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://jobs.workable.com/view/w3XDhgDVxzas2ZMg8Dnoh4/mid-level-devops-engineer---1-year---remote---rtg-in-egypt-at-robusta-technology-group": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://joinbytedance.com/search/7667685712993650997?utm_source=zapply": {
    "alive": true,
@@ -13041,6 +14533,10 @@
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
   },
+  "https://kestraflowstate.devpost.com/": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
   "https://kr.churconf.com": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
@@ -13148,6 +14644,114 @@
   "https://medtech-innovators-challenge.devfolio.co": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
+  },
+  "https://middleeastjobs.deloitte.com/careersME/PipelineDetail/Deloitte-Innovation-Hub-Data-Engineering-Senior-Tech-Lead-Cairo-Egypt/257265": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://middleeastjobs.deloitte.com/careersME/PipelineDetail/Deloitte-Innovation-Hub-I-AI-ML-Engineering-Senior-Tech-Lead-Cairo-Egypt/257270": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://middleeastjobs.deloitte.com/careersME/PipelineDetail/Deloitte-Innovation-Hub-I-AI-ML-Engineering-Tech-Lead-Cairo-Egypt/257269": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://middleeastjobs.deloitte.com/careersME/PipelineDetail/Deloitte-Innovation-Hub-I-Data-Engineering-Tech-Lead-Cairo-Egypt/257264": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://middleeastjobs.deloitte.com/careersME/PipelineDetail/Deloitte-Innovation-Hub-I-Java-Backend-Development-Tech-Lead-Cairo-Egypt/257319": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://middleeastjobs.deloitte.com/careersME/PipelineDetail/Deloitte-Innovation-Hub-I-Python-Backend-Development-Tech-Lead-Cairo-Egypt/257217": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://middleeastjobs.deloitte.com/careersME/PipelineDetail/Deloitte-Innovation-Hub-I-Senior-AI-ML-Engineer-Cairo-Egypt/257268": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://middleeastjobs.deloitte.com/careersME/PipelineDetail/Deloitte-Innovation-Hub-I-Senior-Data-Analytics-Engineer-Cairo-Egypt/257263": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://middleeastjobs.deloitte.com/careersME/PipelineDetail/Deloitte-Innovation-Hub-I-Senior-Full-Stack-Engineer-Node-js-ReactJS-NextJS-AWS-Cairo-Egypt/257523": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://middleeastjobs.deloitte.com/careersME/PipelineDetail/Deloitte-Innovation-Hub-I-Senior-Infrastructure-Engineer-Cairo-Egypt/260533": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://middleeastjobs.deloitte.com/careersME/PipelineDetail/Deloitte-Innovation-Hub-I-Senior-Power-Platform-Developer-Intelligent-Automation-Cairo-Egypt/257271": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://middleeastjobs.deloitte.com/careersME/PipelineDetail/Deloitte-Innovation-Hub-I-Senior-Python-Backend-Developer-Cairo-Egypt/257321": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://middleeastjobs.deloitte.com/careersME/PipelineDetail/Egypt-Deloitte-Innovation-Hub-Cyber-Security-Offensive-Security-Senior-Engineer-Cairo-Egypt/260148": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://middleeastjobs.deloitte.com/careersME/PipelineDetail/Egypt-Deloitte-Innovation-Hub-I-Cyber-Security-I-Cloud-SOC-Design-Engineer-Cairo-Egypt/257515": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://middleeastjobs.deloitte.com/careersME/PipelineDetail/Egypt-Deloitte-Innovation-Hub-I-Cyber-Security-I-Data-Protection-Senior-Engineer-Cairo-Egypt/259990": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://middleeastjobs.deloitte.com/careersME/PipelineDetail/Egypt-Deloitte-Innovation-Hub-I-Cyber-Security-I-Digital-Forensics-Incident-Response-Senior-Engineer-Cairo-Egypt/257201": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://middleeastjobs.deloitte.com/careersME/PipelineDetail/Egypt-Deloitte-Innovation-Hub-I-Cyber-Security-I-Digital-Forensics-Incident-Response-Tech-Lead-Cairo-Egypt/257199": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://middleeastjobs.deloitte.com/careersME/PipelineDetail/Egypt-Deloitte-Innovation-Hub-I-Cyber-Security-I-GRC-Senior-Consultant-Cairo-Egypt/258388": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://middleeastjobs.deloitte.com/careersME/PipelineDetail/Egypt-Deloitte-Innovation-Hub-I-Cyber-Security-I-Identity-and-Access-Management-Engineer-Cairo-Egypt/253425": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://middleeastjobs.deloitte.com/careersME/PipelineDetail/Egypt-Deloitte-Innovation-Hub-I-Cyber-Security-I-Identity-and-Access-Management-Senior-Engineer-Cairo-Egypt/257196": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://middleeastjobs.deloitte.com/careersME/PipelineDetail/Egypt-Deloitte-Innovation-Hub-I-Cyber-Security-I-Identity-and-Access-Management-Tech-Lead-Cairo-Egypt/257197": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://middleeastjobs.deloitte.com/careersME/PipelineDetail/Egypt-Deloitte-Innovation-Hub-I-Cyber-Security-I-Network-Access-Design-Consultant-Cairo-Egypt/257202": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://middleeastjobs.deloitte.com/careersME/PipelineDetail/Egypt-Deloitte-Innovation-Hub-I-Cyber-Security-I-Network-Access-Design-Tech-Lead-Cairo-Egypt/257203": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://middleeastjobs.deloitte.com/careersME/PipelineDetail/Egypt-Deloitte-Innovation-Hub-I-Cyber-Security-I-OT-Cybersecurity-Senior-Engineer-Cairo-Egypt/262427": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://middleeastjobs.deloitte.com/careersME/PipelineDetail/Egypt-Deloitte-Innovation-Hub-I-Cyber-Security-I-SecOps-Detection-Engineering-Tech-Lead-Cairo-Egypt/257200": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://middleeastjobs.deloitte.com/careersME/PipelineDetail/Egypt-Deloitte-Innovation-Hub-I-Cyber-Security-I-Senior-SecOps-Detection-Engineer-Cairo-Egypt/257212": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://middleeastjobs.deloitte.com/careersME/PipelineDetail/Egypt-Deloitte-Innovation-Hub-I-Frontend-Developer-Senior-Technical-lead-Cairo-Egypt/257521": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://minefesto2k27.devfolio.co": {
    "alive": true,
@@ -13657,10 +15261,6 @@
    "alive": true,
    "at": "2027-01-02T11:27:47Z"
   },
-  "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer-PhD-Intern---Summer-2027_R0138579?utm_source=zapply": {
-   "alive": true,
-   "at": "2026-12-26T16:21:09Z"
-  },
   "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Sr-Backend-Engineer---Java_R0139691": {
    "alive": true,
    "at": "2026-12-30T15:05:42Z"
@@ -13736,6 +15336,18 @@
   "https://popl27.sigplan.org/": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
+  },
+  "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Cairo---ETIC/ETIC--Full-Stack-Developer--Nodejs---React---Senior-Associate_752198WD": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Cairo---ETIC/ETIC--Full-Stack-Developer--Python-React---Associate_743577WD": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Cairo/ETIC--AI-Engineer---Senior-Associate_771826WD": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Montevideo/Senior---Capital-Projects---Infrastructure_782109WD": {
    "alive": true,
@@ -13885,10 +15497,6 @@
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
   },
-  "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2?utm_source=zapply": {
-   "alive": true,
-   "at": "2026-12-26T16:21:09Z"
-  },
   "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Georgia---Atlanta/Senior-Software-Engineer--Data-Ingestion_JR368008-1": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
@@ -13944,10 +15552,6 @@
   "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911-1": {
    "alive": true,
    "at": "2027-01-02T11:27:47Z"
-  },
-  "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer_JR340771-1": {
-   "alive": true,
-   "at": "2026-12-26T16:21:09Z"
   },
   "https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/Australia---Sydney/Commerical-Account-Executive---Data-Foundations--Mulesoft-Informatica-_JR366387": {
    "alive": true,
@@ -14008,10 +15612,6 @@
   "https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/India---Hyderabad/MTS-SMTS-LMTS--Software-Engineer_JR345413": {
    "alive": true,
    "at": "2026-12-29T09:32:57Z"
-  },
-  "https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/India---Hyderabad/Senior-Salesforce-Developer--SMTS_JR373781": {
-   "alive": true,
-   "at": "2026-12-26T16:23:15Z"
   },
   "https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/India---Hyderabad/Software-Engineering--MTS--Backend---Infra-_JR350272": {
    "alive": true,
@@ -14128,6 +15728,14 @@
   "https://silicon-valley-buildathon.devpost.com/": {
    "alive": true,
    "at": "2026-12-29T01:54:20Z"
+  },
+  "https://smartera3s.zohorecruit.com/jobs/Careers/707060000002808554": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://smartera3s.zohorecruit.com/jobs/Careers/707060000002808562": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/Los-Angeles-California/Machine-Learning-Engineer-Intern--Summer-2027_H127SWEMLEI": {
    "alive": true,
@@ -14813,6 +16421,10 @@
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
   },
+  "https://technesummit.com/": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
   "https://teens-in-ai.devpost.com/": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
@@ -14856,6 +16468,10 @@
   "https://unstop.com/hackathons/agentic-ai-hackathon-ignisia27-mit-wpu-international-tech-fest-ignisia-international-tech-fest-mit-world-peac-1882169": {
    "alive": true,
    "at": "2026-12-30T06:19:38Z"
+  },
+  "https://unstop.com/hackathons/agentsprint-india-2027-ai-agent-hackathon-studio-hexraei-1909602": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://unstop.com/hackathons/algo15-24-hour-sdg-challenge-software-edition-kpr-institute-of-engineering-and-technology-kpriet-coimbatore-1882198": {
    "alive": true,
@@ -15031,7 +16647,7 @@
   },
   "https://unstop.com/hackathons/craft-n-code-andhra-pradesh-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technol-1831381": {
    "alive": true,
-   "at": "2027-01-01T22:44:18Z"
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://unstop.com/hackathons/craft-n-code-bihar-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit--1831393": {
    "alive": true,
@@ -15039,7 +16655,7 @@
   },
   "https://unstop.com/hackathons/craft-n-code-delhi-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit--1746233": {
    "alive": true,
-   "at": "2027-01-01T22:44:18Z"
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://unstop.com/hackathons/craft-n-code-gujarat-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iii-1889920": {
    "alive": true,
@@ -15047,11 +16663,11 @@
   },
   "https://unstop.com/hackathons/craft-n-code-haryana-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iii-1746142": {
    "alive": true,
-   "at": "2027-01-01T22:44:18Z"
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://unstop.com/hackathons/craft-n-code-jharkhand-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-i-1831390": {
    "alive": true,
-   "at": "2027-01-01T22:44:18Z"
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://unstop.com/hackathons/craft-n-code-madhya-pradesh-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technol-1831389": {
    "alive": true,
@@ -15067,7 +16683,7 @@
   },
   "https://unstop.com/hackathons/craft-n-code-telangana-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-i-1746232": {
    "alive": true,
-   "at": "2027-01-01T22:44:18Z"
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://unstop.com/hackathons/craft-n-code-up-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhu-1730325": {
    "alive": true,
@@ -15677,6 +17293,10 @@
    "alive": true,
    "at": "2027-01-02T11:27:47Z"
   },
+  "https://visa.wd5.myworkdayjobs.com/Visa/job/EG---Cairo-Egypt/Manager--Technical-Support_REF090876W": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
   "https://visa.wd5.myworkdayjobs.com/Visa/job/GB---Basingstoke-United-Kingdom/Software-Engineer---Developer-Platform---SRE--Open-_REF076349W": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
@@ -15755,7 +17375,7 @@
   },
   "https://visa.wd5.myworkdayjobs.com/Visa_Talent_Portal/job/IN---Bengaluru-India/Sr-SW-Engineer_REF089042W": {
    "alive": true,
-   "at": "2027-01-02T03:27:50Z"
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://visa.wd5.myworkdayjobs.com/Visa_Talent_Portal/job/US---Ashburn-VA/Staff-Software-Engineer-AI-Solutions_REF087949W": {
    "alive": true,
@@ -15771,7 +17391,7 @@
   },
   "https://visa.wd5.myworkdayjobs.com/Visa_Talent_Portal/job/US---Austin-TX/Sr-Director--Corporate-Network---Infrastructure_REF088251W-2": {
    "alive": true,
-   "at": "2027-01-02T03:27:50Z"
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://visa.wd5.myworkdayjobs.com/Visa_Talent_Portal/job/US---Bellevue-WA/SW-Engineer_REF088996W-2": {
    "alive": true,
@@ -15967,7 +17587,7 @@
   },
   "https://www.amazon.jobs/en/jobs/10409024/software-development-engineer-transactional-services-database-distributed-systems": {
    "alive": true,
-   "at": "2027-01-01T16:45:51Z"
+   "at": "2027-01-02T18:21:06Z"
   },
   "https://www.amazon.jobs/en/jobs/10416198/software-development-engineer-aws-transactional-services": {
    "alive": true,
@@ -16063,7 +17683,7 @@
   },
   "https://www.amazon.jobs/en/jobs/10441311/software-development-engineer-aws-iam-distributed-database-system": {
    "alive": true,
-   "at": "2027-01-01T16:45:51Z"
+   "at": "2027-01-02T18:21:06Z"
   },
   "https://www.amazon.jobs/en/jobs/10442033/software-development-engineer-open-source": {
    "alive": true,
@@ -16267,7 +17887,7 @@
   },
   "https://www.amazon.jobs/en/jobs/10490666/software-development-engineer-ii-secure-connection-services-scs": {
    "alive": true,
-   "at": "2026-12-27T19:43:58Z"
+   "at": "2027-01-02T18:21:06Z"
   },
   "https://www.amazon.jobs/en/jobs/10490705/software-development-engineer-ii-aws-healthcare-ai": {
    "alive": true,
@@ -16591,7 +18211,7 @@
   },
   "https://www.amazon.jobs/en/jobs/10529525/software-development-engineer-intern-co-op-robotics-2027": {
    "alive": true,
-   "at": "2027-01-01T16:45:51Z"
+   "at": "2027-01-02T18:21:06Z"
   },
   "https://www.amazon.jobs/en/jobs/10530431/software-development-engineer-ii-aws-edge-connectivity-services": {
    "alive": true,
@@ -16695,7 +18315,7 @@
   },
   "https://www.amazon.jobs/en/jobs/10547074/software-development-engineer-amazon-dsp-amazon-ad-exchange": {
    "alive": true,
-   "at": "2026-12-27T19:43:58Z"
+   "at": "2027-01-02T18:21:06Z"
   },
   "https://www.amazon.jobs/en/jobs/10551895/software-development-engineer-frontier-adc-team": {
    "alive": true,
@@ -16703,7 +18323,7 @@
   },
   "https://www.amazon.jobs/en/jobs/10551896/software-development-engineer-frontier-amazon-dedicated-cloud-adc": {
    "alive": true,
-   "at": "2027-01-01T16:45:51Z"
+   "at": "2027-01-02T18:21:06Z"
   },
   "https://www.amazon.jobs/en/jobs/10551920/software-development-engineer-frontier-amazon-dedicated-cloud-adc": {
    "alive": true,
@@ -16711,7 +18331,7 @@
   },
   "https://www.amazon.jobs/en/jobs/10552226/software-development-engineer-tax-and-account-compliance-tech": {
    "alive": true,
-   "at": "2027-01-01T16:45:51Z"
+   "at": "2027-01-02T18:21:06Z"
   },
   "https://www.amazon.jobs/en/jobs/10552584/software-development-engineer-distributed-systems-annapurna-labs": {
    "alive": true,
@@ -16795,7 +18415,7 @@
   },
   "https://www.amazon.jobs/en/jobs/10557046/software-development-engineer-aws-athena-and-glue-etl": {
    "alive": true,
-   "at": "2027-01-01T16:45:51Z"
+   "at": "2027-01-02T18:21:06Z"
   },
   "https://www.amazon.jobs/en/jobs/10557089/software-development-engineer-transit-gateway": {
    "alive": true,
@@ -16835,7 +18455,7 @@
   },
   "https://www.amazon.jobs/en/jobs/10558223/software-development-engineer-zerotouch-gsg-at-amazon-leo": {
    "alive": true,
-   "at": "2027-01-01T16:45:51Z"
+   "at": "2027-01-02T18:21:06Z"
   },
   "https://www.amazon.jobs/en/jobs/10558338/wifi-software-development-engineer-eero": {
    "alive": true,
@@ -16847,7 +18467,7 @@
   },
   "https://www.amazon.jobs/en/jobs/10558934/software-development-engineer-ii-seller-partner-services-tech": {
    "alive": true,
-   "at": "2027-01-01T16:45:51Z"
+   "at": "2027-01-02T18:21:06Z"
   },
   "https://www.amazon.jobs/en/jobs/10559349/software-development-engineer-ii-on-road-execution": {
    "alive": true,
@@ -16927,7 +18547,7 @@
   },
   "https://www.amazon.jobs/en/jobs/10564126/software-development-engineer-ii-amazon-fulfillment-technologies-inbound": {
    "alive": true,
-   "at": "2027-01-01T16:45:51Z"
+   "at": "2027-01-02T18:21:06Z"
   },
   "https://www.amazon.jobs/en/jobs/10564128/software-development-engineer-ii-amazon-fulfillment-technologies-inbound": {
    "alive": true,
@@ -17123,7 +18743,7 @@
   },
   "https://www.amazon.jobs/en/jobs/10574927/software-development-engineer-intern-amazon-university-talent-acquisition": {
    "alive": true,
-   "at": "2027-01-01T16:45:51Z"
+   "at": "2027-01-02T18:21:06Z"
   },
   "https://www.amazon.jobs/en/jobs/10574928/software-development-engineer-aws-cognito": {
    "alive": true,
@@ -17263,7 +18883,7 @@
   },
   "https://www.amazon.jobs/en/jobs/10581625/software-development-engineer-network-monitoring-and-remediation-nmr": {
    "alive": true,
-   "at": "2027-01-01T16:45:51Z"
+   "at": "2027-01-02T18:21:06Z"
   },
   "https://www.amazon.jobs/en/jobs/10582071/software-development-engineer-aws-security-epoxy": {
    "alive": true,
@@ -17483,7 +19103,7 @@
   },
   "https://www.amazon.jobs/en/jobs/10588650/software-development-engineer-security-automation-aws-security-epoxy": {
    "alive": true,
-   "at": "2027-01-01T16:45:51Z"
+   "at": "2027-01-02T18:21:06Z"
   },
   "https://www.amazon.jobs/en/jobs/10588677/software-development-engineer-aws-agentic-ai": {
    "alive": true,
@@ -17995,7 +19615,7 @@
   },
   "https://www.amazon.jobs/en/jobs/10603674/software-development-engineer-ii-amazon-music-international-tech": {
    "alive": true,
-   "at": "2026-12-27T19:43:58Z"
+   "at": "2027-01-02T18:21:06Z"
   },
   "https://www.amazon.jobs/en/jobs/10603759/software-development-engineer-ii-ec2-core-platform": {
    "alive": true,
@@ -18075,7 +19695,7 @@
   },
   "https://www.amazon.jobs/en/jobs/10606635/software-development-engineer-ii-amazon-leo-fulfillment-technology": {
    "alive": true,
-   "at": "2027-01-01T16:45:51Z"
+   "at": "2027-01-02T18:21:06Z"
   },
   "https://www.amazon.jobs/en/jobs/10606680/software-development-engineer-neuron-developer-experiences-team": {
    "alive": true,
@@ -18405,6 +20025,10 @@
    "alive": true,
    "at": "2027-01-02T11:27:47Z"
   },
+  "https://www.amazon.jobs/en/jobs/10615138/trans-planning-data-analyst-supply-chain-transportation-planning": {
+   "alive": true,
+   "at": "2027-01-02T18:21:06Z"
+  },
   "https://www.amazon.jobs/en/jobs/10615646/software-development-engineer-finance-technology": {
    "alive": true,
    "at": "2027-01-02T11:27:47Z"
@@ -18415,7 +20039,7 @@
   },
   "https://www.amazon.jobs/en/jobs/10616189/software-development-engineer-ii-frontier-ai-data-tranformation": {
    "alive": true,
-   "at": "2027-01-01T16:45:51Z"
+   "at": "2027-01-02T18:21:06Z"
   },
   "https://www.amazon.jobs/en/jobs/10616347/software-development-engineer-redshift-query-processing": {
    "alive": true,
@@ -18987,7 +20611,7 @@
   },
   "https://www.amazon.jobs/en/jobs/10629329/software-development-engineer-amazon-leo-embedded-platform-sw": {
    "alive": true,
-   "at": "2027-01-01T16:45:51Z"
+   "at": "2027-01-02T18:21:06Z"
   },
   "https://www.amazon.jobs/en/jobs/10629422/software-development-engineer-veeqo": {
    "alive": true,
@@ -19067,7 +20691,7 @@
   },
   "https://www.amazon.jobs/en/jobs/10630589/software-development-engineer-ii-product-and-offers-experience": {
    "alive": true,
-   "at": "2027-01-01T16:45:51Z"
+   "at": "2027-01-02T18:21:06Z"
   },
   "https://www.amazon.jobs/en/jobs/10630633/software-development-engineer-alexa-connections-sync-communications": {
    "alive": true,
@@ -19103,7 +20727,7 @@
   },
   "https://www.amazon.jobs/en/jobs/10631343/software-development-engineer-advertising-trust-advertising-trust-tech": {
    "alive": true,
-   "at": "2027-01-01T16:45:51Z"
+   "at": "2027-01-02T18:21:06Z"
   },
   "https://www.amazon.jobs/en/jobs/10631345/software-development-engineer-ii-network-operations": {
    "alive": true,
@@ -19140,6 +20764,10 @@
   "https://www.amazon.jobs/en/jobs/10631606/software-development-engineer": {
    "alive": true,
    "at": "2027-01-02T11:27:47Z"
+  },
+  "https://www.amazon.jobs/en/jobs/10631742/2027-software-dev-engineer-intern-cairo-egypt": {
+   "alive": true,
+   "at": "2027-01-02T18:21:06Z"
   },
   "https://www.amazon.jobs/en/jobs/10631984/software-development-engineer-ii-embedded-networking-amazon-leo": {
    "alive": true,
@@ -19387,7 +21015,7 @@
   },
   "https://www.amazon.jobs/en/jobs/10636896/software-development-engineer-ii-ec2-ec2-capacity-blocks": {
    "alive": true,
-   "at": "2027-01-01T16:45:51Z"
+   "at": "2027-01-02T18:21:06Z"
   },
   "https://www.amazon.jobs/en/jobs/10636899/software-development-engineer-aws-central-sde-team": {
    "alive": true,
@@ -19672,6 +21300,10 @@
   "https://www.asana.com/jobs/apply/8496458?gh_jid=8496458": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
+  },
+  "https://www.cairodreamin.com/": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://www.citadel.com/careers/details/software-engineer-university-graduate-us/?utm_source=Simplify&ref=Simplify": {
    "alive": true,
@@ -20213,6 +21845,10 @@
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
   },
+  "https://www.founderslive.com/events-list/cairo-2027-01": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
   "https://www.gitex-europe.com/": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
@@ -20448,10 +22084,6 @@
   "https://www.metacareers.com/jobs/945520495299801": {
    "alive": true,
    "at": "2027-01-02T11:27:47Z"
-  },
-  "https://www.metacareers.com/profile/job_details/2180490782513668/?utm_source=zapply": {
-   "alive": true,
-   "at": "2026-12-26T16:21:09Z"
   },
   "https://www.mongodb.com/careers/job/?gh_jid=7588895": {
    "alive": true,
@@ -20748,6 +22380,14 @@
   "https://www.mwcbarcelona.com/": {
    "alive": true,
    "at": "2027-01-02T11:28:42Z"
+  },
+  "https://www.nriag.sci.eg/luxoreclipse/": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://www.nucpa.org/": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://www.nvidia.com/gtc/": {
    "alive": true,
@@ -21392,6 +23032,14 @@
   "https://www.pinterestcareers.com/jobs/?gh_jid=8443043&utm_source=Simplify&ref=Simplify": {
    "alive": true,
    "at": "2027-01-02T11:27:47Z"
+  },
+  "https://www.rcjegypt.org/registration": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
+  },
+  "https://www.resala.org/volunteering": {
+   "alive": true,
+   "at": "2027-01-02T18:21:21Z"
   },
   "https://www.rsaconference.com/usa": {
    "alive": true,
