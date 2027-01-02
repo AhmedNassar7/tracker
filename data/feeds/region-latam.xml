@@ -4,7 +4,7 @@
     <title>tracker — Latin America Jobs</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>Software engineering jobs in Latin America tracker currently tracks.</description>
-    <lastBuildDate>Sat, 02 Jan 2027 03:32:37 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:34:52 GMT</lastBuildDate>
     <item>
       <title>Oracle — SRE-Cloud Engineer II</title>
       <link>https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/347152</link>
@@ -174,6 +174,13 @@
       <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Amazon — Software Development Engineer Intern, Amazon University Talent Acquisition</title>
+      <link>https://www.amazon.jobs/en/jobs/10590270/software-development-engineer-intern-amazon-university-talent-acquisition</link>
+      <guid isPermaLink="false">8d27efa66b7b4399</guid>
+      <description>Sao Paulo, Sao Paulo, BRA · internship · 67d</description>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Amazon — Software Development Engineer, São Paulo</title>
       <link>https://www.amazon.jobs/en/jobs/10587859/software-development-engineer-sao-paulo</link>
       <guid isPermaLink="false">f82a008130ff6d6f</guid>
@@ -237,22 +244,16 @@
       <pubDate>Thu, 13 Aug 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Mastercard — Lead, DevOps Engineer</title>
-      <link>https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Mexico-City-Mexico/Lead-Site-Reliability-Engineer_R-279410-1</link>
-      <guid isPermaLink="false">2bb62e5afec9bcdb</guid>
-      <description>Mexico City, Mexico · mid_level · 4d</description>
-    </item>
-    <item>
       <title>Salesforce — Front-end / AI Developer, Lead</title>
       <link>https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Mexico---Mexico-City/Experimentation-Developer--Lead_JR370401</link>
       <guid isPermaLink="false">5a5863263d0a714d</guid>
-      <description>Mexico - Mexico City · mid_level · 9d</description>
+      <description>Mexico - Mexico City · mid_level · 10d</description>
     </item>
     <item>
       <title>Salesforce — Front-end / AI Developer, Lead</title>
       <link>https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/Mexico---Mexico-City/Experimentation-Developer--Lead_JR370401</link>
       <guid isPermaLink="false">5a5863263d0a714d</guid>
-      <description>Mexico - Mexico City · mid_level · 9d</description>
+      <description>Mexico - Mexico City · mid_level · 10d</description>
     </item>
   </channel>
 </rss>
