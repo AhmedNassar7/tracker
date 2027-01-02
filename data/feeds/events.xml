@@ -4,7 +4,7 @@
     <title>tracker — Events</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>Tech events tracker is currently tracking.</description>
-    <lastBuildDate>Sat, 02 Jan 2027 11:34:52 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 18:27:22 GMT</lastBuildDate>
     <item>
       <title>AI Conf Asia — AI Conf Asia</title>
       <link>https://aiconf.asia</link>
@@ -55,10 +55,38 @@
       <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Cairo Dreamin' (Salesforce community) — Cairo Dreamin' 2027</title>
+      <link>https://www.cairodreamin.com/</link>
+      <guid isPermaLink="false">ca55d865e4857798</guid>
+      <description>Cairo, Egypt · 28 days left</description>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>CHEP, Fayoum University — Egyptian HEP Detector Simulation Workshop (apply by 15 Jan)</title>
+      <link>https://indico.cern.ch/event/1765970/</link>
+      <guid isPermaLink="false">fe47210f4d66c830</guid>
+      <description>Fayoum, Egypt · 28 days left</description>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>FOSDEM — FOSDEM</title>
       <link>https://fosdem.org/2027/</link>
       <guid isPermaLink="false">4f4014ba094e2c6e</guid>
       <description>Brussels, Belgium · 28 days left</description>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Founders Live — Founders Live Cairo</title>
+      <link>https://www.founderslive.com/events-list/cairo-2027-01</link>
+      <guid isPermaLink="false">a34065b22fc820d8</guid>
+      <description>Giza, Egypt · 28 days left</description>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>PostgreSQL Egypt — PgDay Egypt 2027</title>
+      <link>https://2027.pgegypt.org/</link>
+      <guid isPermaLink="false">1aa732d18a081197</guid>
+      <description>New Administrative Capital, Egypt · 28 days left</description>
       <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -108,13 +136,6 @@
       <link>https://halfstackconf.com/phoenix</link>
       <guid isPermaLink="false">8b19372b0dad6267</guid>
       <description>Phoenix, AZ, U.S.A. · 34 days left</description>
-      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>RiseUp — RiseUp Summit</title>
-      <link>https://riseupsummit.com/</link>
-      <guid isPermaLink="false">1bbdda7878084535</guid>
-      <description>Cairo, Egypt · 34 days left</description>
       <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -335,6 +356,13 @@
       <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>AASTMT — RoboCupJunior Egypt 2027 (register by 1 Feb)</title>
+      <link>https://www.rcjegypt.org/registration</link>
+      <guid isPermaLink="false">afd18cd4a45d021f</guid>
+      <description>Cairo, Egypt · 89 days left</description>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>SCaLE — SCaLE</title>
       <link>https://www.socallinuxexpo.org/scale/24x</link>
       <guid isPermaLink="false">25d6df4f23bd0a47</guid>
@@ -374,6 +402,20 @@
       <link>https://bsidesprg.cz</link>
       <guid isPermaLink="false">20c1a42c32b30586</guid>
       <description>Prague, Czech Republic · 95 days left</description>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>RiseUp — RiseUp Summit</title>
+      <link>https://riseupsummit.com/</link>
+      <guid isPermaLink="false">1bbdda7878084535</guid>
+      <description>Cairo, Egypt · 96 days left</description>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Career 180 — Egypt Career Summit</title>
+      <link>https://egyptcareersummit.com/</link>
+      <guid isPermaLink="false">15c3f305da205ce9</guid>
+      <description>Cairo, Egypt · 97 days left</description>
       <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -594,6 +636,13 @@
       <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>AI Everything — AI Everything MEA Egypt</title>
+      <link>https://aieverythingegypt.com/</link>
+      <guid isPermaLink="false">65906670d6fbfc42</guid>
+      <description>Cairo, Egypt · 157 days left</description>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>enterJS — enterJS</title>
       <link>https://enterjs.de</link>
       <guid isPermaLink="false">aed7292b137b0a04</guid>
@@ -734,10 +783,24 @@
       <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Techne — Techne Summit Cairo</title>
+      <link>https://technesummit.com/</link>
+      <guid isPermaLink="false">b58066cbb962378b</guid>
+      <description>Cairo, Egypt · 266 days left</description>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>BASTA! Fall — BASTA! Fall</title>
       <link>https://basta.net/mainz</link>
       <guid isPermaLink="false">873f3e97e2d7c148</guid>
       <description>Mainz, Germany · 268 days left</description>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Techne — Techne Summit Alexandria</title>
+      <link>https://technesummit.com/</link>
+      <guid isPermaLink="false">27025227899aa031</guid>
+      <description>Alexandria, Egypt · 273 days left</description>
       <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -752,6 +815,13 @@
       <link>https://artificialintelligence.novelticsconferences.com</link>
       <guid isPermaLink="false">81821bf0fd2a12db</guid>
       <description>Barcelona, Spain · 289 days left</description>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Cairo ICT — Cairo ICT 2027</title>
+      <link>https://cairoict.com/exhibit</link>
+      <guid isPermaLink="false">b251a7ffc1633cfc</guid>
+      <description>Cairo, Egypt · 309 days left</description>
       <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
     </item>
     <item>

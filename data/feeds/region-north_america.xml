@@ -4,7 +4,14 @@
     <title>tracker — North America Jobs</title>
     <link>https://ahmednassar7.github.io/tracker/</link>
     <description>Software engineering jobs in North America tracker currently tracks.</description>
-    <lastBuildDate>Sat, 02 Jan 2027 11:34:52 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 18:27:22 GMT</lastBuildDate>
+    <item>
+      <title>Apple — Software Development Engineer - Test</title>
+      <link>https://jobs.apple.com/en-us/details/200680221/software-development-engineer-test</link>
+      <guid isPermaLink="false">d04f30f067144f05</guid>
+      <description>Sunnyvale, United States of America · unknown · 0d</description>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Notion — Software Engineer Intern - Frontend</title>
       <link>https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413/application?embed=true&amp;utm_source=Simplify&amp;ref=Simplify</link>
@@ -259,16 +266,16 @@
     </item>
     <item>
       <title>Robinhood — Staff Software Engineer, Backend Platform</title>
-      <link>https://boards.greenhouse.io/robinhood/jobs/8266107?t=gh_src=&amp;gh_jid=8266107</link>
-      <guid isPermaLink="false">bd22ac61344b6afe</guid>
-      <description>New York, NY · mid_level · 1d</description>
+      <link>https://boards.greenhouse.io/robinhood/jobs/8244209?t=gh_src=&amp;gh_jid=8244209</link>
+      <guid isPermaLink="false">b26a1dde6a5e09de</guid>
+      <description>Toronto, Canada · mid_level · 1d</description>
       <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Robinhood — Staff Software Engineer, Backend Platform</title>
-      <link>https://boards.greenhouse.io/robinhood/jobs/8244209?t=gh_src=&amp;gh_jid=8244209</link>
-      <guid isPermaLink="false">b26a1dde6a5e09de</guid>
-      <description>Toronto, Canada · mid_level · 1d</description>
+      <link>https://boards.greenhouse.io/robinhood/jobs/8266107?t=gh_src=&amp;gh_jid=8266107</link>
+      <guid isPermaLink="false">bd22ac61344b6afe</guid>
+      <description>New York, NY · mid_level · 1d</description>
       <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -721,16 +728,16 @@
     </item>
     <item>
       <title>Lyft — Senior AI Software Engineer, Risk - Insurance Claims Management</title>
-      <link>https://app.careerpuck.com/job-board/lyft/job/8806580002?gh_jid=8806580002</link>
-      <guid isPermaLink="false">04d3d05424a89d6b</guid>
-      <description>San Francisco, CA · mid_level · 3d</description>
+      <link>https://app.careerpuck.com/job-board/lyft/job/8806969002?gh_jid=8806969002</link>
+      <guid isPermaLink="false">3beda7304e646022</guid>
+      <description>Seattle, WA · mid_level · 3d</description>
       <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Lyft — Senior AI Software Engineer, Risk - Insurance Claims Management</title>
-      <link>https://app.careerpuck.com/job-board/lyft/job/8806969002?gh_jid=8806969002</link>
-      <guid isPermaLink="false">3beda7304e646022</guid>
-      <description>Seattle, WA · mid_level · 3d</description>
+      <link>https://app.careerpuck.com/job-board/lyft/job/8806580002?gh_jid=8806580002</link>
+      <guid isPermaLink="false">04d3d05424a89d6b</guid>
+      <description>San Francisco, CA · mid_level · 3d</description>
       <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -805,16 +812,16 @@
     </item>
     <item>
       <title>Lyft — Senior Software Engineer, Rider</title>
-      <link>https://app.careerpuck.com/job-board/lyft/job/8979067002?gh_jid=8979067002</link>
-      <guid isPermaLink="false">7a03a0e611e2400d</guid>
-      <description>San Francisco, CA · mid_level · 3d</description>
+      <link>https://app.careerpuck.com/job-board/lyft/job/8831430002?gh_jid=8831430002</link>
+      <guid isPermaLink="false">fe9c3589c6c0fc5d</guid>
+      <description>Toronto, Canada · mid_level · 3d</description>
       <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Lyft — Senior Software Engineer, Rider</title>
-      <link>https://app.careerpuck.com/job-board/lyft/job/8831430002?gh_jid=8831430002</link>
-      <guid isPermaLink="false">fe9c3589c6c0fc5d</guid>
-      <description>Toronto, Canada · mid_level · 3d</description>
+      <link>https://app.careerpuck.com/job-board/lyft/job/8979067002?gh_jid=8979067002</link>
+      <guid isPermaLink="false">7a03a0e611e2400d</guid>
+      <description>San Francisco, CA · mid_level · 3d</description>
       <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1094,7 +1101,7 @@
       <title>ClickHouse — Sr. Software Engineer - Console Core API</title>
       <link>https://jobs.ashbyhq.com/clickhouse/c324f19f-67d6-43ca-97ba-4a76a98a809a</link>
       <guid isPermaLink="false">18470d04be3a8ed0</guid>
-      <description>United States · mid_level · 5d</description>
+      <description>United States +8 more · mid_level · 5d</description>
       <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1417,6 +1424,13 @@
       <link>https://go.vansh.nyc/28L?utm_source=github-vansh-ouckah</link>
       <guid isPermaLink="false">cd11c9b35345b1cd</guid>
       <description>San Jose, CA · internship · 9d</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Amazon — Software Development Engineer II, EC2, EC2 Capacity Blocks</title>
+      <link>https://www.amazon.jobs/en/jobs/10636896/software-development-engineer-ii-ec2-ec2-capacity-blocks</link>
+      <guid isPermaLink="false">37be71c5c8622b25</guid>
+      <description>Seattle, Washington, USA · mid_level · 9d</description>
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1792,16 +1806,16 @@
     </item>
     <item>
       <title>Coupang — Senior Staff Backend Engineer - Cloud Infrastructure</title>
-      <link>https://www.coupang.jobs/en/jobs/?gh_jid=7962133</link>
-      <guid isPermaLink="false">f294a5abe28d09c8</guid>
-      <description>Mountain View, USA · mid_level · 11d</description>
+      <link>https://www.coupang.jobs/en/jobs/?gh_jid=7438944</link>
+      <guid isPermaLink="false">9813148fc092fe7c</guid>
+      <description>Seattle, USA · mid_level · 11d</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Coupang — Senior Staff Backend Engineer - Cloud Infrastructure</title>
-      <link>https://www.coupang.jobs/en/jobs/?gh_jid=7438944</link>
-      <guid isPermaLink="false">9813148fc092fe7c</guid>
-      <description>Seattle, USA · mid_level · 11d</description>
+      <link>https://www.coupang.jobs/en/jobs/?gh_jid=7962133</link>
+      <guid isPermaLink="false">f294a5abe28d09c8</guid>
+      <description>Mountain View, USA · mid_level · 11d</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1869,16 +1883,16 @@
     </item>
     <item>
       <title>MongoDB — Manager, Client Platform Engineering</title>
-      <link>https://www.mongodb.com/careers/job/?gh_jid=8384766</link>
-      <guid isPermaLink="false">4a0bf1033864a336</guid>
-      <description>Los Angeles; Phoenix; San Diego; Seattle · mid_level · 11d</description>
+      <link>https://www.mongodb.com/careers/job/?gh_jid=8300746</link>
+      <guid isPermaLink="false">aece1d88a8db02f6</guid>
+      <description>Palo Alto; San Francisco · mid_level · 11d</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>MongoDB — Manager, Client Platform Engineering</title>
-      <link>https://www.mongodb.com/careers/job/?gh_jid=8300746</link>
-      <guid isPermaLink="false">aece1d88a8db02f6</guid>
-      <description>Palo Alto; San Francisco · mid_level · 11d</description>
+      <link>https://www.mongodb.com/careers/job/?gh_jid=8384766</link>
+      <guid isPermaLink="false">4a0bf1033864a336</guid>
+      <description>Los Angeles; Phoenix; San Diego; Seattle · mid_level · 11d</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1911,16 +1925,16 @@
     </item>
     <item>
       <title>MongoDB — Senior Software Engineer, Atlas Agent Engine</title>
-      <link>https://www.mongodb.com/careers/job/?gh_jid=8360715</link>
-      <guid isPermaLink="false">e1089cb46d041239</guid>
-      <description>Alberta; British Columbia; Manitoba; Quebec; Toronto · mid_level · 11d</description>
+      <link>https://www.mongodb.com/careers/job/?gh_jid=8360713</link>
+      <guid isPermaLink="false">f86f548cdf4838a9</guid>
+      <description>United States · mid_level · 11d</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>MongoDB — Senior Software Engineer, Atlas Agent Engine</title>
-      <link>https://www.mongodb.com/careers/job/?gh_jid=8360713</link>
-      <guid isPermaLink="false">f86f548cdf4838a9</guid>
-      <description>United States · mid_level · 11d</description>
+      <link>https://www.mongodb.com/careers/job/?gh_jid=8360715</link>
+      <guid isPermaLink="false">e1089cb46d041239</guid>
+      <description>Alberta; British Columbia; Manitoba; Quebec; Toronto · mid_level · 11d</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1953,16 +1967,16 @@
     </item>
     <item>
       <title>MongoDB — Senior Software Engineer, Deployments</title>
-      <link>https://www.mongodb.com/careers/job/?gh_jid=7727910</link>
-      <guid isPermaLink="false">335fa9f7e266f0e6</guid>
-      <description>Boston; Miami; New Jersey; New York City; Princeton; Raleigh; Washington DC · mid_level · 11d</description>
+      <link>https://www.mongodb.com/careers/job/?gh_jid=7727913</link>
+      <guid isPermaLink="false">4d9124a521f5d73e</guid>
+      <description>Toronto · mid_level · 11d</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>MongoDB — Senior Software Engineer, Deployments</title>
-      <link>https://www.mongodb.com/careers/job/?gh_jid=7727913</link>
-      <guid isPermaLink="false">4d9124a521f5d73e</guid>
-      <description>Toronto · mid_level · 11d</description>
+      <link>https://www.mongodb.com/careers/job/?gh_jid=7727910</link>
+      <guid isPermaLink="false">335fa9f7e266f0e6</guid>
+      <description>Boston; Miami; New Jersey; New York City; Princeton; Raleigh; Washington DC · mid_level · 11d</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1995,15 +2009,15 @@
     </item>
     <item>
       <title>MongoDB — Software Engineer 3, Atlas Clusters Platform</title>
-      <link>https://www.mongodb.com/careers/job/?gh_jid=8351199</link>
-      <guid isPermaLink="false">6b95988ef6e9f7b8</guid>
+      <link>https://www.mongodb.com/careers/job/?gh_jid=8089859</link>
+      <guid isPermaLink="false">02d41e108384b621</guid>
       <description>New York City · other · 11d</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>MongoDB — Software Engineer 3, Atlas Clusters Platform</title>
-      <link>https://www.mongodb.com/careers/job/?gh_jid=8089859</link>
-      <guid isPermaLink="false">02d41e108384b621</guid>
+      <link>https://www.mongodb.com/careers/job/?gh_jid=8351199</link>
+      <guid isPermaLink="false">6b95988ef6e9f7b8</guid>
       <description>New York City · other · 11d</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -2135,6 +2149,13 @@
     </item>
     <item>
       <title>Block — Software Engineer, Bank Rails</title>
+      <link>http://block.xyz/careers/jobs/5505294008?gh_jid=5505294008</link>
+      <guid isPermaLink="false">0fcae8d18933a88e</guid>
+      <description>Bay Area, CA, United States of America · other · 12d</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Block — Software Engineer, Bank Rails</title>
       <link>http://block.xyz/careers/jobs/5509033008?gh_jid=5509033008</link>
       <guid isPermaLink="false">5fb3077f4e9461a1</guid>
       <description>Seattle, WA, United States of America · other · 12d</description>
@@ -2151,13 +2172,6 @@
       <title>Block — Software Engineer, Bank Rails</title>
       <link>http://block.xyz/careers/jobs/5505322008?gh_jid=5505322008</link>
       <guid isPermaLink="false">4c46b9c59077b59d</guid>
-      <description>Bay Area, CA, United States of America · other · 12d</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Block — Software Engineer, Bank Rails</title>
-      <link>http://block.xyz/careers/jobs/5505294008?gh_jid=5505294008</link>
-      <guid isPermaLink="false">0fcae8d18933a88e</guid>
       <description>Bay Area, CA, United States of America · other · 12d</description>
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -2212,6 +2226,13 @@
     </item>
     <item>
       <title>Amazon — Junior Software Development Engineer Intern - Jr. Developer Program</title>
+      <link>https://amazon.jobs/en/jobs/10628277/jr-software-development-engineer-austin-tx-jr-developer-program?utm_source=Simplify&amp;ref=Simplify</link>
+      <guid isPermaLink="false">a7c9355da94a2f06</guid>
+      <description>Austin, TX · internship · 14d</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Amazon — Junior Software Development Engineer Intern - Jr. Developer Program</title>
       <link>https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program?utm_source=Simplify&amp;ref=Simplify</link>
       <guid isPermaLink="false">1990cce71bbe9c3d</guid>
       <description>Sunnyvale, CA · internship · 14d</description>
@@ -2225,13 +2246,6 @@
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Amazon — Junior Software Development Engineer Intern - Jr. Developer Program</title>
-      <link>https://amazon.jobs/en/jobs/10628277/jr-software-development-engineer-austin-tx-jr-developer-program?utm_source=Simplify&amp;ref=Simplify</link>
-      <guid isPermaLink="false">a7c9355da94a2f06</guid>
-      <description>Austin, TX · internship · 14d</description>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Amazon — Junior Software Development Engineer Intern, Junior Developer Program</title>
       <link>https://go.vansh.nyc/25A?utm_source=github-vansh-ouckah</link>
       <guid isPermaLink="false">a31aeca3a3d18424</guid>
@@ -2240,16 +2254,16 @@
     </item>
     <item>
       <title>Amazon — Junior Software Development Engineer Intern, Junior Developer Program</title>
-      <link>https://go.vansh.nyc/25D?utm_source=github-vansh-ouckah</link>
-      <guid isPermaLink="false">2e76bff0a3ce61ef</guid>
-      <description>Austin, TX · internship · 14d</description>
+      <link>https://go.vansh.nyc/25w?utm_source=github-vansh-ouckah</link>
+      <guid isPermaLink="false">689dd481885c7745</guid>
+      <description>Vancouver, Canada · internship · 14d</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Junior Software Development Engineer Intern, Junior Developer Program</title>
-      <link>https://go.vansh.nyc/25w?utm_source=github-vansh-ouckah</link>
-      <guid isPermaLink="false">689dd481885c7745</guid>
-      <description>Vancouver, Canada · internship · 14d</description>
+      <link>https://go.vansh.nyc/25D?utm_source=github-vansh-ouckah</link>
+      <guid isPermaLink="false">2e76bff0a3ce61ef</guid>
+      <description>Austin, TX · internship · 14d</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2303,13 +2317,6 @@
     </item>
     <item>
       <title>Amazon — Software Development Engineer, AmazonAPI Infrastructure</title>
-      <link>https://www.amazon.jobs/en/jobs/10633912/software-development-engineer-amazonapi-infrastructure</link>
-      <guid isPermaLink="false">7dc57e8f75560147</guid>
-      <description>Seattle, Washington, USA · unknown · 14d</description>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Amazon — Software Development Engineer, AmazonAPI Infrastructure</title>
       <link>https://www.amazon.jobs/en/jobs/10633911/software-development-engineer-amazonapi-infrastructure</link>
       <guid isPermaLink="false">35ebbe91db5eaaa6</guid>
       <description>Seattle, Washington, USA · unknown · 14d</description>
@@ -2326,6 +2333,13 @@
       <title>Amazon — Software Development Engineer, AmazonAPI Infrastructure</title>
       <link>https://www.amazon.jobs/en/jobs/10633910/software-development-engineer-amazonapi-infrastructure</link>
       <guid isPermaLink="false">06be91809dc350b5</guid>
+      <description>Seattle, Washington, USA · unknown · 14d</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Amazon — Software Development Engineer, AmazonAPI Infrastructure</title>
+      <link>https://www.amazon.jobs/en/jobs/10633912/software-development-engineer-amazonapi-infrastructure</link>
+      <guid isPermaLink="false">7dc57e8f75560147</guid>
       <description>Seattle, Washington, USA · unknown · 14d</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -2422,16 +2436,16 @@
     </item>
     <item>
       <title>Sony Interactive Entertainment — Contract Software Development Engineer in Test - Subscription Platform</title>
-      <link>https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6232183004</link>
-      <guid isPermaLink="false">97c5f8f180f97f16</guid>
-      <description>United States, San Diego, CA · other · 14d</description>
+      <link>https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6237074004</link>
+      <guid isPermaLink="false">6b2fa7ac75ec2a3c</guid>
+      <description>United States, Aliso Viejo, CA · other · 14d</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Sony Interactive Entertainment — Contract Software Development Engineer in Test - Subscription Platform</title>
-      <link>https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6237074004</link>
-      <guid isPermaLink="false">6b2fa7ac75ec2a3c</guid>
-      <description>United States, Aliso Viejo, CA · other · 14d</description>
+      <link>https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6232183004</link>
+      <guid isPermaLink="false">97c5f8f180f97f16</guid>
+      <description>United States, San Diego, CA · other · 14d</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2527,13 +2541,6 @@
     </item>
     <item>
       <title>Sony Interactive Entertainment — Software Development Engineer in Test II</title>
-      <link>https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6269318004</link>
-      <guid isPermaLink="false">71af50fb13487003</guid>
-      <description>United States, San Diego, CA · other · 14d</description>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Sony Interactive Entertainment — Software Development Engineer in Test II</title>
       <link>https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6269317004</link>
       <guid isPermaLink="false">b6f056abe15202f9</guid>
       <description>United States, San Mateo, CA · other · 14d</description>
@@ -2555,6 +2562,13 @@
     </item>
     <item>
       <title>Sony Interactive Entertainment — Software Development Engineer in Test II</title>
+      <link>https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6269318004</link>
+      <guid isPermaLink="false">71af50fb13487003</guid>
+      <description>United States, San Diego, CA · other · 14d</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Sony Interactive Entertainment — Software Development Engineer in Test II</title>
       <link>https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6145091004</link>
       <guid isPermaLink="false">03aee1305e332f13</guid>
       <description>United States, San Mateo, CA · other · 14d</description>
@@ -2562,16 +2576,16 @@
     </item>
     <item>
       <title>Sony Interactive Entertainment — Software Eng II, Platform Core Solutions (Shared Frameworks &amp; Services)</title>
-      <link>https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6267314004</link>
-      <guid isPermaLink="false">6016b33248c2c41c</guid>
-      <description>United States, San Diego, CA · other · 14d</description>
+      <link>https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6279002004</link>
+      <guid isPermaLink="false">e1df5ab373aa3547</guid>
+      <description>United States, Austin, TX · other · 14d</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Sony Interactive Entertainment — Software Eng II, Platform Core Solutions (Shared Frameworks &amp; Services)</title>
-      <link>https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6279002004</link>
-      <guid isPermaLink="false">e1df5ab373aa3547</guid>
-      <description>United States, Austin, TX · other · 14d</description>
+      <link>https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6267314004</link>
+      <guid isPermaLink="false">6016b33248c2c41c</guid>
+      <description>United States, San Diego, CA · other · 14d</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2750,17 +2764,17 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Amazon — Software Development Engineer, Amazon Leo Embedded Platform SW</title>
+      <link>https://www.amazon.jobs/en/jobs/10629329/software-development-engineer-amazon-leo-embedded-platform-sw</link>
+      <guid isPermaLink="false">dc65e76aef515e14</guid>
+      <description>Redmond, Washington, USA · unknown · 15d</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Amazon — Software Development Engineer, CLOS Fabric Engineering</title>
       <link>https://www.amazon.jobs/en/jobs/10633790/software-development-engineer-clos-fabric-engineering</link>
       <guid isPermaLink="false">666d5ebc35f86aba</guid>
       <description>Santa Clara, California, USA · unknown · 15d</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Amazon — Software Development Engineer, Global Connectivity Infrastructure Development, DevLabs</title>
-      <link>https://www.amazon.jobs/en/jobs/10633494/software-development-engineer-global-connectivity-infrastructure-development-devlabs</link>
-      <guid isPermaLink="false">a1764c2fa20a1b34</guid>
-      <description>Denver, Colorado, USA · unknown · 15d</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2842,9 +2856,9 @@
     </item>
     <item>
       <title>Block — Senior iOS Software Engineer, Banking</title>
-      <link>http://block.xyz/careers/jobs/5498131008?gh_jid=5498131008</link>
-      <guid isPermaLink="false">67c574a3e64c34b0</guid>
-      <description>New York, NY, United States of America · mid_level · 15d</description>
+      <link>http://block.xyz/careers/jobs/5498132008?gh_jid=5498132008</link>
+      <guid isPermaLink="false">0419c2acb00d2c85</guid>
+      <description>Bay Area, CA, United States of America · mid_level · 15d</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2856,9 +2870,9 @@
     </item>
     <item>
       <title>Block — Senior iOS Software Engineer, Banking</title>
-      <link>http://block.xyz/careers/jobs/5498132008?gh_jid=5498132008</link>
-      <guid isPermaLink="false">0419c2acb00d2c85</guid>
-      <description>Bay Area, CA, United States of America · mid_level · 15d</description>
+      <link>http://block.xyz/careers/jobs/5498131008?gh_jid=5498131008</link>
+      <guid isPermaLink="false">67c574a3e64c34b0</guid>
+      <description>New York, NY, United States of America · mid_level · 15d</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -2954,16 +2968,16 @@
     </item>
     <item>
       <title>Block — Staff Software Engineer, Cards</title>
-      <link>http://block.xyz/careers/jobs/5196196008?gh_jid=5196196008</link>
-      <guid isPermaLink="false">0fe40c4237cd363a</guid>
-      <description>Toronto, Ontario, Canada · mid_level · 15d</description>
+      <link>http://block.xyz/careers/jobs/5196194008?gh_jid=5196194008</link>
+      <guid isPermaLink="false">cecec1e489f667f3</guid>
+      <description>Bay Area, CA, United States of America · mid_level · 15d</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Block — Staff Software Engineer, Cards</title>
-      <link>http://block.xyz/careers/jobs/5196194008?gh_jid=5196194008</link>
-      <guid isPermaLink="false">cecec1e489f667f3</guid>
-      <description>Bay Area, CA, United States of America · mid_level · 15d</description>
+      <link>http://block.xyz/careers/jobs/5196196008?gh_jid=5196196008</link>
+      <guid isPermaLink="false">0fe40c4237cd363a</guid>
+      <description>Toronto, Ontario, Canada · mid_level · 15d</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -3005,28 +3019,28 @@
       <title>Cohere — Forward Deployed Engineer, Infrastructure Specialist (Public Sector)</title>
       <link>https://jobs.ashbyhq.com/cohere/52a2b83b-7537-4e88-af7b-e4e9630a96e0</link>
       <guid isPermaLink="false">c4be4d96250f83b9</guid>
-      <description>Ottawa · other · 15d</description>
+      <description>Ottawa +1 more · other · 15d</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Cohere — Software Engineer, Product Infrastructure — Cloud Platform</title>
       <link>https://jobs.ashbyhq.com/cohere/4c4ca464-3613-4d3d-96e1-980dc4f6e6c8</link>
       <guid isPermaLink="false">8f17e7b980a8595d</guid>
-      <description>Canada · other · 15d</description>
+      <description>Canada +3 more · other · 15d</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Cohere — Software Engineer, Product Infrastructure — Performance and Scalability</title>
       <link>https://jobs.ashbyhq.com/cohere/35d85b09-5ba2-4855-87b0-eb195e2b6f91</link>
       <guid isPermaLink="false">c7e9d913aae38bc3</guid>
-      <description>Canada · other · 15d</description>
+      <description>Canada +1 more · other · 15d</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Cohere — Software Engineer, Product Infrastructure — Reliability &amp; Observability</title>
       <link>https://jobs.ashbyhq.com/cohere/c0643e5b-41e0-468d-bec9-62f93eae841c</link>
       <guid isPermaLink="false">3261e3d30398b78b</guid>
-      <description>Toronto · other · 15d</description>
+      <description>Toronto +1 more · other · 15d</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -3206,15 +3220,15 @@
     </item>
     <item>
       <title>Amazon — Software Development Engineer</title>
-      <link>https://www.amazon.jobs/en/jobs/10631604/software-development-engineer</link>
-      <guid isPermaLink="false">eb3bb2798a00ce3b</guid>
+      <link>https://www.amazon.jobs/en/jobs/10631606/software-development-engineer</link>
+      <guid isPermaLink="false">9624bc68b8f1929f</guid>
       <description>New York, New York, USA · unknown · 16d</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer</title>
-      <link>https://www.amazon.jobs/en/jobs/10631606/software-development-engineer</link>
-      <guid isPermaLink="false">9624bc68b8f1929f</guid>
+      <link>https://www.amazon.jobs/en/jobs/10631604/software-development-engineer</link>
+      <guid isPermaLink="false">eb3bb2798a00ce3b</guid>
       <description>New York, New York, USA · unknown · 16d</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -3237,13 +3251,6 @@
       <link>https://www.amazon.jobs/en/jobs/10630424/software-development-engineer-ii-ebs-snapshots</link>
       <guid isPermaLink="false">75841348d1abcd49</guid>
       <description>Seattle, Washington, USA · mid_level · 16d</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Amazon — Software Development Engineer II, Embedded Networking, Amazon Leo</title>
-      <link>https://www.amazon.jobs/en/jobs/10631984/software-development-engineer-ii-embedded-networking-amazon-leo</link>
-      <guid isPermaLink="false">9ed6097a0d72c5b5</guid>
-      <description>Sunnyvale, California, USA · mid_level · 16d</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -3328,13 +3335,6 @@
       <link>https://www.amazon.jobs/en/jobs/10613807/software-development-engineer-soc-hal</link>
       <guid isPermaLink="false">5c4f639fd49d0958</guid>
       <description>Cupertino, California, USA · unknown · 16d</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Amazon — Software Development Engineer II, Retail Ad Service</title>
-      <link>https://ca.indeed.com/viewjob?jk=4272a71a4473b7d9</link>
-      <guid isPermaLink="false">3cc1906cbd779ce9</guid>
-      <description>Toronto, ON, CA · mid_level · 16d</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -3425,14 +3425,14 @@
       <title>ClickHouse — Engineering Manager - ClickPipes Platform</title>
       <link>https://jobs.ashbyhq.com/clickhouse/5c14deb5-a115-4ac0-948d-eeaf0ef19698</link>
       <guid isPermaLink="false">e9ec2a40e28d65f6</guid>
-      <description>United States · mid_level · 16d</description>
+      <description>United States +1 more · mid_level · 16d</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Cohere — Engineering Manager, FDE Agentic Platform</title>
       <link>https://jobs.ashbyhq.com/cohere/dce2cef0-07cf-494a-b2ae-4270f6de6512</link>
       <guid isPermaLink="false">343ca0d6e5aa1919</guid>
-      <description>Canada · mid_level · 16d</description>
+      <description>Canada +3 more · mid_level · 16d</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -3500,16 +3500,16 @@
     </item>
     <item>
       <title>Epic Games — Principal Backend Programmer (Developer Platform)</title>
-      <link>https://epicgames.com/careers/jobs/6250140004?gh_jid=6250140004</link>
-      <guid isPermaLink="false">1a503ccd5f2f8d22</guid>
-      <description>Cary,North Carolina,United States · mid_level · 16d</description>
+      <link>https://epicgames.com/careers/jobs/6258000004?gh_jid=6258000004</link>
+      <guid isPermaLink="false">e099afbe29800fc6</guid>
+      <description>Montreal,Quebec,Canada · mid_level · 16d</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Epic Games — Principal Backend Programmer (Developer Platform)</title>
-      <link>https://epicgames.com/careers/jobs/6258000004?gh_jid=6258000004</link>
-      <guid isPermaLink="false">e099afbe29800fc6</guid>
-      <description>Montreal,Quebec,Canada · mid_level · 16d</description>
+      <link>https://epicgames.com/careers/jobs/6250140004?gh_jid=6250140004</link>
+      <guid isPermaLink="false">1a503ccd5f2f8d22</guid>
+      <description>Cary,North Carolina,United States · mid_level · 16d</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -3535,23 +3535,16 @@
     </item>
     <item>
       <title>Epic Games — Senior Backend Programmer, Dedicated Server Platform</title>
-      <link>https://epicgames.com/careers/jobs/6291825004?gh_jid=6291825004</link>
-      <guid isPermaLink="false">a1f0a040c36370a7</guid>
-      <description>Montreal,Quebec,Canada · mid_level · 16d</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Epic Games — Senior Backend Programmer, Dedicated Server Platform</title>
       <link>https://epicgames.com/careers/jobs/6291761004?gh_jid=6291761004</link>
       <guid isPermaLink="false">5b49db512aba8000</guid>
       <description>Vancouver,British Columbia,Canada · mid_level · 16d</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Epic Games — Senior Engine Programmer, Verse Framework</title>
-      <link>https://epicgames.com/careers/jobs/6270304004?gh_jid=6270304004</link>
-      <guid isPermaLink="false">3d22a02268942794</guid>
-      <description>Vancouver,British Columbia,Canada · mid_level · 16d</description>
+      <title>Epic Games — Senior Backend Programmer, Dedicated Server Platform</title>
+      <link>https://epicgames.com/careers/jobs/6291825004?gh_jid=6291825004</link>
+      <guid isPermaLink="false">a1f0a040c36370a7</guid>
+      <description>Montreal,Quebec,Canada · mid_level · 16d</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -3569,10 +3562,10 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Epic Games — Senior Mobile Programmer</title>
-      <link>https://epicgames.com/careers/jobs/6186137004?gh_jid=6186137004</link>
-      <guid isPermaLink="false">6451d9d723ebc783</guid>
-      <description>Cary,North Carolina,United States · mid_level · 16d</description>
+      <title>Epic Games — Senior Engine Programmer, Verse Framework</title>
+      <link>https://epicgames.com/careers/jobs/6270304004?gh_jid=6270304004</link>
+      <guid isPermaLink="false">3d22a02268942794</guid>
+      <description>Vancouver,British Columbia,Canada · mid_level · 16d</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -3583,9 +3576,9 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Epic Games — Senior Rendering Programmer</title>
-      <link>https://epicgames.com/careers/jobs/6208072004?gh_jid=6208072004</link>
-      <guid isPermaLink="false">edb067d286ea5d43</guid>
+      <title>Epic Games — Senior Mobile Programmer</title>
+      <link>https://epicgames.com/careers/jobs/6186137004?gh_jid=6186137004</link>
+      <guid isPermaLink="false">6451d9d723ebc783</guid>
       <description>Cary,North Carolina,United States · mid_level · 16d</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -3597,10 +3590,10 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Epic Games — Senior Tools Programmer, UI &amp; AI Workflows</title>
-      <link>https://epicgames.com/careers/jobs/6229262004?gh_jid=6229262004</link>
-      <guid isPermaLink="false">65395e91359d5344</guid>
-      <description>Vancouver,British Columbia,Canada · mid_level · 16d</description>
+      <title>Epic Games — Senior Rendering Programmer</title>
+      <link>https://epicgames.com/careers/jobs/6208072004?gh_jid=6208072004</link>
+      <guid isPermaLink="false">edb067d286ea5d43</guid>
+      <description>Cary,North Carolina,United States · mid_level · 16d</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -3608,6 +3601,13 @@
       <link>https://epicgames.com/careers/jobs/6229255004?gh_jid=6229255004</link>
       <guid isPermaLink="false">d9574f2aa26ff883</guid>
       <description>Montreal,Quebec,Canada · mid_level · 16d</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Epic Games — Senior Tools Programmer, UI &amp; AI Workflows</title>
+      <link>https://epicgames.com/careers/jobs/6229262004?gh_jid=6229262004</link>
+      <guid isPermaLink="false">65395e91359d5344</guid>
+      <description>Vancouver,British Columbia,Canada · mid_level · 16d</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -3626,23 +3626,23 @@
     </item>
     <item>
       <title>Okta — Staff Software Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8440095</link>
-      <guid isPermaLink="false">d274087d1a7c6589</guid>
-      <description>Toronto, ON, Canada · mid_level · 16d</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Staff Software Engineer</title>
       <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8356549</link>
       <guid isPermaLink="false">a9605fa513295fa2</guid>
       <description>Toronto, Ontario, Canada · mid_level · 16d</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Okta — Staff Software Engineer</title>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8440095</link>
+      <guid isPermaLink="false">d274087d1a7c6589</guid>
+      <description>Toronto, ON, Canada · mid_level · 16d</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>OpenAI — Software Engineer, Distributed Systems Reliability</title>
       <link>https://jobs.ashbyhq.com/openai/3403e819-6b6b-4127-abf2-027d28dcee23</link>
       <guid isPermaLink="false">95d71b5d5398b0cd</guid>
-      <description>Seattle · other · 16d</description>
+      <description>Seattle +2 more · other · 16d</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -3654,16 +3654,16 @@
     </item>
     <item>
       <title>Robinhood — Software Engineer</title>
-      <link>https://boards.greenhouse.io/robinhood/jobs/8469412?t=gh_src=&amp;gh_jid=8469412</link>
-      <guid isPermaLink="false">0946113629286b20</guid>
-      <description>Bellevue, WA · other · 16d</description>
+      <link>https://boards.greenhouse.io/robinhood/jobs/8477099?t=gh_src=&amp;gh_jid=8477099</link>
+      <guid isPermaLink="false">d29a22a56d6b3313</guid>
+      <description>New York, NY · other · 16d</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Robinhood — Software Engineer</title>
-      <link>https://boards.greenhouse.io/robinhood/jobs/8477099?t=gh_src=&amp;gh_jid=8477099</link>
-      <guid isPermaLink="false">d29a22a56d6b3313</guid>
-      <description>New York, NY · other · 16d</description>
+      <link>https://boards.greenhouse.io/robinhood/jobs/8469412?t=gh_src=&amp;gh_jid=8469412</link>
+      <guid isPermaLink="false">0946113629286b20</guid>
+      <description>Bellevue, WA · other · 16d</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -3695,6 +3695,13 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Snowflake — Staff Software Engineer</title>
+      <link>https://jobs.ashbyhq.com/snowflake/598fc9c7-9d2d-4b94-8557-80b3cdfd76d3</link>
+      <guid isPermaLink="false">e0bf181b08f2c387</guid>
+      <description>US-CA-Menlo Park +2 more · mid_level · 16d</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>SpaceX — Electrical Engineer, Infrastructure (Palo Alto)</title>
       <link>https://boards.greenhouse.io/spacex/jobs/8989861002?gh_jid=8989861002</link>
       <guid isPermaLink="false">215560ed03abca2b</guid>
@@ -3710,16 +3717,16 @@
     </item>
     <item>
       <title>SpaceX — Mobile Android Engineer</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8955937002?gh_jid=8955937002</link>
-      <guid isPermaLink="false">9006f50e6b1b845d</guid>
-      <description>New York City, NY · other · 16d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8946348002?gh_jid=8946348002</link>
+      <guid isPermaLink="false">827d145fa668a051</guid>
+      <description>Palo Alto, CA · other · 16d</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>SpaceX — Mobile Android Engineer</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8946348002?gh_jid=8946348002</link>
-      <guid isPermaLink="false">827d145fa668a051</guid>
-      <description>Palo Alto, CA · other · 16d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8955937002?gh_jid=8955937002</link>
+      <guid isPermaLink="false">9006f50e6b1b845d</guid>
+      <description>New York City, NY · other · 16d</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -3794,16 +3801,16 @@
     </item>
     <item>
       <title>SpaceX — Sr. Mobile iOS Engineer</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8946354002?gh_jid=8946354002</link>
-      <guid isPermaLink="false">b252e09feab79c7c</guid>
-      <description>Palo Alto, CA · mid_level · 16d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8959327002?gh_jid=8959327002</link>
+      <guid isPermaLink="false">ca3b3255efe021fc</guid>
+      <description>New York City, NY · mid_level · 16d</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>SpaceX — Sr. Mobile iOS Engineer</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8959327002?gh_jid=8959327002</link>
-      <guid isPermaLink="false">ca3b3255efe021fc</guid>
-      <description>New York City, NY · mid_level · 16d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8946354002?gh_jid=8946354002</link>
+      <guid isPermaLink="false">b252e09feab79c7c</guid>
+      <description>Palo Alto, CA · mid_level · 16d</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -4305,15 +4312,15 @@
     </item>
     <item>
       <title>Amazon — Software Development Engineer II, Datapath</title>
-      <link>https://www.amazon.jobs/en/jobs/10630068/software-development-engineer-ii-datapath</link>
-      <guid isPermaLink="false">e250b4ad5bc7f294</guid>
+      <link>https://www.amazon.jobs/en/jobs/10630067/software-development-engineer-ii-datapath</link>
+      <guid isPermaLink="false">5fded71071e6496f</guid>
       <description>Seattle, Washington, USA · mid_level · 18d</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer II, Datapath</title>
-      <link>https://www.amazon.jobs/en/jobs/10630067/software-development-engineer-ii-datapath</link>
-      <guid isPermaLink="false">5fded71071e6496f</guid>
+      <link>https://www.amazon.jobs/en/jobs/10630068/software-development-engineer-ii-datapath</link>
+      <guid isPermaLink="false">e250b4ad5bc7f294</guid>
       <description>Seattle, Washington, USA · mid_level · 18d</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -4517,7 +4524,7 @@
       <title>Cohere — Forward Deployed Engineer, Agentic Platform</title>
       <link>https://jobs.ashbyhq.com/cohere/1fa01a03-9253-4f62-8f10-0fe368b38cb9</link>
       <guid isPermaLink="false">04667a005a2afcdd</guid>
-      <description>San Francisco · other · 18d</description>
+      <description>San Francisco +1 more · other · 18d</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -4564,13 +4571,6 @@
     </item>
     <item>
       <title>Okta — Staff Software Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8385692</link>
-      <guid isPermaLink="false">b77410e7f73170a4</guid>
-      <description>Toronto, ON, Canada · mid_level · 18d</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Staff Software Engineer</title>
       <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8384022</link>
       <guid isPermaLink="false">4f72b19a08650d34</guid>
       <description>Toronto, ON, Canada · mid_level · 18d</description>
@@ -4580,6 +4580,13 @@
       <title>Okta — Staff Software Engineer</title>
       <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8487724</link>
       <guid isPermaLink="false">374daa328b15e54c</guid>
+      <description>Toronto, ON, Canada · mid_level · 18d</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Staff Software Engineer</title>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8385692</link>
+      <guid isPermaLink="false">b77410e7f73170a4</guid>
       <description>Toronto, ON, Canada · mid_level · 18d</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -5313,15 +5320,15 @@
     </item>
     <item>
       <title>Amazon — Software Development Engineer, EGSE</title>
-      <link>https://www.amazon.jobs/en/jobs/10628847/software-development-engineer-egse</link>
-      <guid isPermaLink="false">f0ac48b2545f9ba8</guid>
+      <link>https://www.amazon.jobs/en/jobs/10628846/software-development-engineer-egse</link>
+      <guid isPermaLink="false">41368cc857329ed8</guid>
       <description>Redmond, Washington, USA · unknown · 19d</description>
       <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer, EGSE</title>
-      <link>https://www.amazon.jobs/en/jobs/10628846/software-development-engineer-egse</link>
-      <guid isPermaLink="false">41368cc857329ed8</guid>
+      <link>https://www.amazon.jobs/en/jobs/10628847/software-development-engineer-egse</link>
+      <guid isPermaLink="false">f0ac48b2545f9ba8</guid>
       <description>Redmond, Washington, USA · unknown · 19d</description>
       <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -5448,7 +5455,7 @@
       <title>OpenAI — Software Engineer, Delivery / CD</title>
       <link>https://jobs.ashbyhq.com/openai/e14fc37c-7ae5-4a6b-ba0d-a36860cf9bb2</link>
       <guid isPermaLink="false">fe6d917290098363</guid>
-      <description>San Francisco · other · 19d</description>
+      <description>San Francisco +2 more · other · 19d</description>
       <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -5677,6 +5684,13 @@
     </item>
     <item>
       <title>Roblox — Senior Software Engineer, App Performance</title>
+      <link>https://careers.roblox.com/jobs/7360413?gh_jid=7360413</link>
+      <guid isPermaLink="false">b345eb2f503305be</guid>
+      <description>San Mateo, CA, United States · mid_level · 19d</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Roblox — Senior Software Engineer, App Performance</title>
       <link>https://careers.roblox.com/jobs/8259968?gh_jid=8259968</link>
       <guid isPermaLink="false">08c7c81a0f5786b3</guid>
       <description>San Mateo, CA, United States · mid_level · 19d</description>
@@ -5686,13 +5700,6 @@
       <title>Roblox — Senior Software Engineer, App Performance</title>
       <link>https://careers.roblox.com/jobs/8259970?gh_jid=8259970</link>
       <guid isPermaLink="false">76f726c8066b0d98</guid>
-      <description>San Mateo, CA, United States · mid_level · 19d</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Roblox — Senior Software Engineer, App Performance</title>
-      <link>https://careers.roblox.com/jobs/7360413?gh_jid=7360413</link>
-      <guid isPermaLink="false">b345eb2f503305be</guid>
       <description>San Mateo, CA, United States · mid_level · 19d</description>
       <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -5845,16 +5852,16 @@
     </item>
     <item>
       <title>SpaceX — Embedded Software Engineer, Laser Mesh Routing (Starlink)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8849599002?gh_jid=8849599002</link>
-      <guid isPermaLink="false">6026aaeb1d2a8fe1</guid>
-      <description>Redmond, WA · other · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8852117002?gh_jid=8852117002</link>
+      <guid isPermaLink="false">68b91020e57fa7f7</guid>
+      <description>Palo Alto, CA · other · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>SpaceX — Embedded Software Engineer, Laser Mesh Routing (Starlink)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8852117002?gh_jid=8852117002</link>
-      <guid isPermaLink="false">68b91020e57fa7f7</guid>
-      <description>Palo Alto, CA · other · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8849599002?gh_jid=8849599002</link>
+      <guid isPermaLink="false">6026aaeb1d2a8fe1</guid>
+      <description>Redmond, WA · other · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -5992,16 +5999,16 @@
     </item>
     <item>
       <title>SpaceX — Network Engineer, AI Infrastructure (Starshield)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8808184002?gh_jid=8808184002</link>
-      <guid isPermaLink="false">fa4745a2f989ebae</guid>
-      <description>Redmond, WA · other · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8808182002?gh_jid=8808182002</link>
+      <guid isPermaLink="false">38c91e7ce610a480</guid>
+      <description>Washington, DC · other · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>SpaceX — Network Engineer, AI Infrastructure (Starshield)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8808182002?gh_jid=8808182002</link>
-      <guid isPermaLink="false">38c91e7ce610a480</guid>
-      <description>Washington, DC · other · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8808184002?gh_jid=8808184002</link>
+      <guid isPermaLink="false">fa4745a2f989ebae</guid>
+      <description>Redmond, WA · other · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -6041,16 +6048,16 @@
     </item>
     <item>
       <title>SpaceX — Principal Software Engineer, CDN (Starlink)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8940257002?gh_jid=8940257002</link>
-      <guid isPermaLink="false">1643f49878d26392</guid>
-      <description>Redmond, WA · mid_level · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8940266002?gh_jid=8940266002</link>
+      <guid isPermaLink="false">dc017980f97bb996</guid>
+      <description>Palo Alto, CA · mid_level · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>SpaceX — Principal Software Engineer, CDN (Starlink)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8940266002?gh_jid=8940266002</link>
-      <guid isPermaLink="false">dc017980f97bb996</guid>
-      <description>Palo Alto, CA · mid_level · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8940257002?gh_jid=8940257002</link>
+      <guid isPermaLink="false">1643f49878d26392</guid>
+      <description>Redmond, WA · mid_level · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -6076,16 +6083,16 @@
     </item>
     <item>
       <title>SpaceX — Satellite Policy Manager (Starlink Mobile)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8691128002?gh_jid=8691128002</link>
-      <guid isPermaLink="false">41371ed4dbb9755a</guid>
-      <description>Washington, DC · mid_level · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8691166002?gh_jid=8691166002</link>
+      <guid isPermaLink="false">1acb4243b8ccb982</guid>
+      <description>Redmond, WA · mid_level · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>SpaceX — Satellite Policy Manager (Starlink Mobile)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8691166002?gh_jid=8691166002</link>
-      <guid isPermaLink="false">1acb4243b8ccb982</guid>
-      <description>Redmond, WA · mid_level · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8691128002?gh_jid=8691128002</link>
+      <guid isPermaLink="false">41371ed4dbb9755a</guid>
+      <description>Washington, DC · mid_level · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -6104,16 +6111,16 @@
     </item>
     <item>
       <title>SpaceX — Site Reliability Engineer (Starlink)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8932369002?gh_jid=8932369002</link>
-      <guid isPermaLink="false">da9235b7a51c03c8</guid>
-      <description>Redmond, WA · other · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8932368002?gh_jid=8932368002</link>
+      <guid isPermaLink="false">77b39b42611634b2</guid>
+      <description>Palo Alto, CA · other · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>SpaceX — Site Reliability Engineer (Starlink)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8932368002?gh_jid=8932368002</link>
-      <guid isPermaLink="false">77b39b42611634b2</guid>
-      <description>Palo Alto, CA · other · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8932369002?gh_jid=8932369002</link>
+      <guid isPermaLink="false">da9235b7a51c03c8</guid>
+      <description>Redmond, WA · other · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -6125,16 +6132,16 @@
     </item>
     <item>
       <title>SpaceX — Site Reliability Engineer, AI Infrastructure (Starshield)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8807783002?gh_jid=8807783002</link>
-      <guid isPermaLink="false">8325c1f1c0eb94b3</guid>
-      <description>Washington, DC · other · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8807795002?gh_jid=8807795002</link>
+      <guid isPermaLink="false">8d246669d62c7a2d</guid>
+      <description>Redmond, WA · other · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>SpaceX — Site Reliability Engineer, AI Infrastructure (Starshield)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8807795002?gh_jid=8807795002</link>
-      <guid isPermaLink="false">8d246669d62c7a2d</guid>
-      <description>Redmond, WA · other · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8807783002?gh_jid=8807783002</link>
+      <guid isPermaLink="false">8325c1f1c0eb94b3</guid>
+      <description>Washington, DC · other · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -6230,13 +6237,6 @@
     </item>
     <item>
       <title>SpaceX — Software Engineer, AI Infrastructure (Starshield)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8861903002?gh_jid=8861903002</link>
-      <guid isPermaLink="false">72ada76849ae9864</guid>
-      <description>Palo Alto, CA · other · 21d</description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>SpaceX — Software Engineer, AI Infrastructure (Starshield)</title>
       <link>https://boards.greenhouse.io/spacex/jobs/8861901002?gh_jid=8861901002</link>
       <guid isPermaLink="false">18fe24531577e1cb</guid>
       <description>Washington, DC · other · 21d</description>
@@ -6247,6 +6247,13 @@
       <link>https://boards.greenhouse.io/spacex/jobs/8861902002?gh_jid=8861902002</link>
       <guid isPermaLink="false">2692db58523c2a84</guid>
       <description>Redmond, WA · other · 21d</description>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>SpaceX — Software Engineer, AI Infrastructure (Starshield)</title>
+      <link>https://boards.greenhouse.io/spacex/jobs/8861903002?gh_jid=8861903002</link>
+      <guid isPermaLink="false">72ada76849ae9864</guid>
+      <description>Palo Alto, CA · other · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -6272,16 +6279,16 @@
     </item>
     <item>
       <title>SpaceX — Software Engineer, C++ (Starlink)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8938572002?gh_jid=8938572002</link>
-      <guid isPermaLink="false">b7fcf8be3c5f888b</guid>
-      <description>Redmond, WA · other · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8938571002?gh_jid=8938571002</link>
+      <guid isPermaLink="false">07753ac5a1fd63d4</guid>
+      <description>Palo Alto, CA · other · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>SpaceX — Software Engineer, C++ (Starlink)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8938571002?gh_jid=8938571002</link>
-      <guid isPermaLink="false">07753ac5a1fd63d4</guid>
-      <description>Palo Alto, CA · other · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8938572002?gh_jid=8938572002</link>
+      <guid isPermaLink="false">b7fcf8be3c5f888b</guid>
+      <description>Redmond, WA · other · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -6293,16 +6300,16 @@
     </item>
     <item>
       <title>SpaceX — Software Engineer, CDN (Starlink)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8656579002?gh_jid=8656579002</link>
-      <guid isPermaLink="false">916d234ace4c8090</guid>
-      <description>Palo Alto, CA · other · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8632172002?gh_jid=8632172002</link>
+      <guid isPermaLink="false">c50bedaa6ca92218</guid>
+      <description>Redmond, WA · other · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>SpaceX — Software Engineer, CDN (Starlink)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8632172002?gh_jid=8632172002</link>
-      <guid isPermaLink="false">c50bedaa6ca92218</guid>
-      <description>Redmond, WA · other · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8656579002?gh_jid=8656579002</link>
+      <guid isPermaLink="false">916d234ace4c8090</guid>
+      <description>Palo Alto, CA · other · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -6342,16 +6349,16 @@
     </item>
     <item>
       <title>SpaceX — Software Engineer, High Performance Computing (Starlink)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8962753002?gh_jid=8962753002</link>
-      <guid isPermaLink="false">fb6cc86fd2287038</guid>
-      <description>Palo Alto, CA · other · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8962752002?gh_jid=8962752002</link>
+      <guid isPermaLink="false">a1c46b9dd244eb01</guid>
+      <description>Redmond, WA · other · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>SpaceX — Software Engineer, High Performance Computing (Starlink)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8962752002?gh_jid=8962752002</link>
-      <guid isPermaLink="false">a1c46b9dd244eb01</guid>
-      <description>Redmond, WA · other · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8962753002?gh_jid=8962753002</link>
+      <guid isPermaLink="false">fb6cc86fd2287038</guid>
+      <description>Palo Alto, CA · other · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -6391,9 +6398,9 @@
     </item>
     <item>
       <title>SpaceX — Software Engineer, Linux Kernel (Starlink)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8852114002?gh_jid=8852114002</link>
-      <guid isPermaLink="false">f8d44c2263ff2e22</guid>
-      <description>Redmond, WA · other · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8852119002?gh_jid=8852119002</link>
+      <guid isPermaLink="false">57fb5d15457994ed</guid>
+      <description>Palo Alto, CA · other · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -6405,8 +6412,15 @@
     </item>
     <item>
       <title>SpaceX — Software Engineer, Linux Kernel (Starlink)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8852119002?gh_jid=8852119002</link>
-      <guid isPermaLink="false">57fb5d15457994ed</guid>
+      <link>https://boards.greenhouse.io/spacex/jobs/8852114002?gh_jid=8852114002</link>
+      <guid isPermaLink="false">f8d44c2263ff2e22</guid>
+      <description>Redmond, WA · other · 21d</description>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>SpaceX — Software Engineer, Low Latency Computing (Starlink)</title>
+      <link>https://boards.greenhouse.io/spacex/jobs/8962757002?gh_jid=8962757002</link>
+      <guid isPermaLink="false">5b947fa4b83749f2</guid>
       <description>Palo Alto, CA · other · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -6418,10 +6432,10 @@
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>SpaceX — Software Engineer, Low Latency Computing (Starlink)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8962757002?gh_jid=8962757002</link>
-      <guid isPermaLink="false">5b947fa4b83749f2</guid>
-      <description>Palo Alto, CA · other · 21d</description>
+      <title>SpaceX — Software Engineer, Network (C++)</title>
+      <link>https://boards.greenhouse.io/spacex/jobs/8955825002?gh_jid=8955825002</link>
+      <guid isPermaLink="false">5aff9182baa1a66c</guid>
+      <description>Seattle, WA · other · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -6436,13 +6450,6 @@
       <link>https://boards.greenhouse.io/spacex/jobs/8946079002?gh_jid=8946079002</link>
       <guid isPermaLink="false">78d84002694d333b</guid>
       <description>Palo Alto, CA · other · 21d</description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>SpaceX — Software Engineer, Network (C++)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8955825002?gh_jid=8955825002</link>
-      <guid isPermaLink="false">5aff9182baa1a66c</guid>
-      <description>Seattle, WA · other · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -6461,16 +6468,16 @@
     </item>
     <item>
       <title>SpaceX — Software Engineer, Starlink Network</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8938556002?gh_jid=8938556002</link>
-      <guid isPermaLink="false">b4bfa17163a9311c</guid>
-      <description>Palo Alto, CA · other · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8938574002?gh_jid=8938574002</link>
+      <guid isPermaLink="false">23bbb26d9200580c</guid>
+      <description>Redmond, WA · other · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>SpaceX — Software Engineer, Starlink Network</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8938574002?gh_jid=8938574002</link>
-      <guid isPermaLink="false">23bbb26d9200580c</guid>
-      <description>Redmond, WA · other · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8938556002?gh_jid=8938556002</link>
+      <guid isPermaLink="false">b4bfa17163a9311c</guid>
+      <description>Palo Alto, CA · other · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -6489,16 +6496,16 @@
     </item>
     <item>
       <title>SpaceX — Software Engineer, Supercomputer Network (Starlink)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8852123002?gh_jid=8852123002</link>
-      <guid isPermaLink="false">c748800d67fab2cf</guid>
-      <description>Bellevue, WA · other · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8852122002?gh_jid=8852122002</link>
+      <guid isPermaLink="false">1046a57905e7a6da</guid>
+      <description>Palo Alto, CA · other · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>SpaceX — Software Engineer, Supercomputer Network (Starlink)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8852122002?gh_jid=8852122002</link>
-      <guid isPermaLink="false">1046a57905e7a6da</guid>
-      <description>Palo Alto, CA · other · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8852123002?gh_jid=8852123002</link>
+      <guid isPermaLink="false">c748800d67fab2cf</guid>
+      <description>Bellevue, WA · other · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -6517,16 +6524,16 @@
     </item>
     <item>
       <title>SpaceX — Software Engineer, Training/Inference (C++)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8946228002?gh_jid=8946228002</link>
-      <guid isPermaLink="false">cb8bdfffe61c8055</guid>
-      <description>Palo Alto, CA · other · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8955832002?gh_jid=8955832002</link>
+      <guid isPermaLink="false">e778a3cf9e3a2288</guid>
+      <description>Seattle, WA · other · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>SpaceX — Software Engineer, Training/Inference (C++)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8955832002?gh_jid=8955832002</link>
-      <guid isPermaLink="false">e778a3cf9e3a2288</guid>
-      <description>Seattle, WA · other · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8946228002?gh_jid=8946228002</link>
+      <guid isPermaLink="false">cb8bdfffe61c8055</guid>
+      <description>Palo Alto, CA · other · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -6538,16 +6545,16 @@
     </item>
     <item>
       <title>SpaceX — Software Infrastructure Engineer (Starlink)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8573279002?gh_jid=8573279002</link>
-      <guid isPermaLink="false">27440c8454c71796</guid>
-      <description>Redmond, WA · other · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8584920002?gh_jid=8584920002</link>
+      <guid isPermaLink="false">afeb0f395dab38c9</guid>
+      <description>Palo Alto, CA · other · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>SpaceX — Software Infrastructure Engineer (Starlink)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8584920002?gh_jid=8584920002</link>
-      <guid isPermaLink="false">afeb0f395dab38c9</guid>
-      <description>Palo Alto, CA · other · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8573279002?gh_jid=8573279002</link>
+      <guid isPermaLink="false">27440c8454c71796</guid>
+      <description>Redmond, WA · other · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -6615,16 +6622,16 @@
     </item>
     <item>
       <title>SpaceX — Sr. Infrastructure Engineer (Starlink)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8966188002?gh_jid=8966188002</link>
-      <guid isPermaLink="false">6687d4eff75ae267</guid>
-      <description>Palo Alto, CA · mid_level · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8966191002?gh_jid=8966191002</link>
+      <guid isPermaLink="false">07325a86857097f2</guid>
+      <description>Redmond, WA · mid_level · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>SpaceX — Sr. Infrastructure Engineer (Starlink)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8966191002?gh_jid=8966191002</link>
-      <guid isPermaLink="false">07325a86857097f2</guid>
-      <description>Redmond, WA · mid_level · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8966188002?gh_jid=8966188002</link>
+      <guid isPermaLink="false">6687d4eff75ae267</guid>
+      <description>Palo Alto, CA · mid_level · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -6664,16 +6671,16 @@
     </item>
     <item>
       <title>SpaceX — Sr. RAN Software Engineer (Starlink Mobile)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8672784002?gh_jid=8672784002</link>
-      <guid isPermaLink="false">84b9cb83322a78c0</guid>
-      <description>Palo Alto, CA · mid_level · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8673035002?gh_jid=8673035002</link>
+      <guid isPermaLink="false">a7a20a84a65ed227</guid>
+      <description>Redmond, WA · mid_level · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>SpaceX — Sr. RAN Software Engineer (Starlink Mobile)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8673035002?gh_jid=8673035002</link>
-      <guid isPermaLink="false">a7a20a84a65ed227</guid>
-      <description>Redmond, WA · mid_level · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8672784002?gh_jid=8672784002</link>
+      <guid isPermaLink="false">84b9cb83322a78c0</guid>
+      <description>Palo Alto, CA · mid_level · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -6699,16 +6706,16 @@
     </item>
     <item>
       <title>SpaceX — Sr. Site Reliability Engineer (Starlink)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8654199002?gh_jid=8654199002</link>
-      <guid isPermaLink="false">04227580136711b9</guid>
-      <description>Palo Alto, CA · mid_level · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8654200002?gh_jid=8654200002</link>
+      <guid isPermaLink="false">25976c0d6b8b0484</guid>
+      <description>Redmond, WA · mid_level · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>SpaceX — Sr. Site Reliability Engineer (Starlink)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8654200002?gh_jid=8654200002</link>
-      <guid isPermaLink="false">25976c0d6b8b0484</guid>
-      <description>Redmond, WA · mid_level · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8654199002?gh_jid=8654199002</link>
+      <guid isPermaLink="false">04227580136711b9</guid>
+      <description>Palo Alto, CA · mid_level · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -6755,16 +6762,16 @@
     </item>
     <item>
       <title>SpaceX — Sr. Site Reliability Engineer, Observability (Starlink)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8959051002?gh_jid=8959051002</link>
-      <guid isPermaLink="false">92ceacb94442eaed</guid>
-      <description>Redmond, WA · mid_level · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8959058002?gh_jid=8959058002</link>
+      <guid isPermaLink="false">584758071176b69c</guid>
+      <description>Palo Alto, CA · mid_level · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>SpaceX — Sr. Site Reliability Engineer, Observability (Starlink)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8959058002?gh_jid=8959058002</link>
-      <guid isPermaLink="false">584758071176b69c</guid>
-      <description>Palo Alto, CA · mid_level · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8959051002?gh_jid=8959051002</link>
+      <guid isPermaLink="false">92ceacb94442eaed</guid>
+      <description>Redmond, WA · mid_level · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -6846,16 +6853,16 @@
     </item>
     <item>
       <title>SpaceX — Sr. Software Engineer, CDN (Starlink)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8940235002?gh_jid=8940235002</link>
-      <guid isPermaLink="false">b041e57436adad69</guid>
-      <description>Redmond, WA · mid_level · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8940244002?gh_jid=8940244002</link>
+      <guid isPermaLink="false">e7349358321604c2</guid>
+      <description>Palo Alto, CA · mid_level · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>SpaceX — Sr. Software Engineer, CDN (Starlink)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8940244002?gh_jid=8940244002</link>
-      <guid isPermaLink="false">e7349358321604c2</guid>
-      <description>Palo Alto, CA · mid_level · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8940235002?gh_jid=8940235002</link>
+      <guid isPermaLink="false">b041e57436adad69</guid>
+      <description>Redmond, WA · mid_level · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -6902,16 +6909,16 @@
     </item>
     <item>
       <title>SpaceX — Sr. Software Engineer, Linux Kernel</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8946099002?gh_jid=8946099002</link>
-      <guid isPermaLink="false">cb67ebcba566875a</guid>
-      <description>Seattle, WA · mid_level · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8957633002?gh_jid=8957633002</link>
+      <guid isPermaLink="false">5cdec1a8e54008f4</guid>
+      <description>Palo Alto, CA · mid_level · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>SpaceX — Sr. Software Engineer, Linux Kernel</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8957633002?gh_jid=8957633002</link>
-      <guid isPermaLink="false">5cdec1a8e54008f4</guid>
-      <description>Palo Alto, CA · mid_level · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8946099002?gh_jid=8946099002</link>
+      <guid isPermaLink="false">cb67ebcba566875a</guid>
+      <description>Seattle, WA · mid_level · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -6944,16 +6951,16 @@
     </item>
     <item>
       <title>SpaceX — Sr. Software Engineer, Training/Inference (C++)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8946233002?gh_jid=8946233002</link>
-      <guid isPermaLink="false">1410bb17806952e5</guid>
-      <description>Palo Alto, CA · mid_level · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8957232002?gh_jid=8957232002</link>
+      <guid isPermaLink="false">a95b1f7b0bf73ac7</guid>
+      <description>Seattle, WA · mid_level · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>SpaceX — Sr. Software Engineer, Training/Inference (C++)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8957232002?gh_jid=8957232002</link>
-      <guid isPermaLink="false">a95b1f7b0bf73ac7</guid>
-      <description>Seattle, WA · mid_level · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8946233002?gh_jid=8946233002</link>
+      <guid isPermaLink="false">1410bb17806952e5</guid>
+      <description>Palo Alto, CA · mid_level · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -7021,16 +7028,16 @@
     </item>
     <item>
       <title>SpaceX — Wireless Firmware Engineer (Starlink Mobile)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8965841002?gh_jid=8965841002</link>
-      <guid isPermaLink="false">1e46bb12ab00bb48</guid>
-      <description>Redmond, WA · other · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8965830002?gh_jid=8965830002</link>
+      <guid isPermaLink="false">bd03fce4cdfa72f0</guid>
+      <description>Palo Alto, CA · other · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>SpaceX — Wireless Firmware Engineer (Starlink Mobile)</title>
-      <link>https://boards.greenhouse.io/spacex/jobs/8965830002?gh_jid=8965830002</link>
-      <guid isPermaLink="false">bd03fce4cdfa72f0</guid>
-      <description>Palo Alto, CA · other · 21d</description>
+      <link>https://boards.greenhouse.io/spacex/jobs/8965841002?gh_jid=8965841002</link>
+      <guid isPermaLink="false">1e46bb12ab00bb48</guid>
+      <description>Redmond, WA · other · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -7045,6 +7052,13 @@
       <link>https://boards.greenhouse.io/spacex/jobs/8962922002?gh_jid=8962922002</link>
       <guid isPermaLink="false">be549363d003987e</guid>
       <description>Palo Alto, CA · other · 21d</description>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Wayve — Senior Software Engineer, Embedded Automotive Platforms</title>
+      <link>https://jobs.ashbyhq.com/wayve/e5138d04-38ed-41df-95fc-d3774d212419</link>
+      <guid isPermaLink="false">fa135cbc96605990</guid>
+      <description>Sunnyvale, California USA · mid_level · 21d</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -7252,6 +7266,13 @@
     </item>
     <item>
       <title>Okta — Senior Software Engineer</title>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8359921</link>
+      <guid isPermaLink="false">1ea222ed28988467</guid>
+      <description>Toronto, ON, Canada · mid_level · 22d</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Okta — Senior Software Engineer</title>
       <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8396761</link>
       <guid isPermaLink="false">ff640c433b1b0cc2</guid>
       <description>Toronto, ON, Canada · mid_level · 22d</description>
@@ -7268,13 +7289,6 @@
       <title>Okta — Senior Software Engineer</title>
       <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8359953</link>
       <guid isPermaLink="false">4c97449f778d9001</guid>
-      <description>Toronto, ON, Canada · mid_level · 22d</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Okta — Senior Software Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8359921</link>
-      <guid isPermaLink="false">1ea222ed28988467</guid>
       <description>Toronto, ON, Canada · mid_level · 22d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -7301,15 +7315,15 @@
     </item>
     <item>
       <title>Okta — Senior Software Engineer in Test</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8359861</link>
-      <guid isPermaLink="false">16fa363a8da89fbb</guid>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8143141</link>
+      <guid isPermaLink="false">d192f16ca8f2bee2</guid>
       <description>Toronto, ON, Canada · mid_level · 22d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Okta — Senior Software Engineer in Test</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8240685</link>
-      <guid isPermaLink="false">b8137943a5267af3</guid>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8359861</link>
+      <guid isPermaLink="false">16fa363a8da89fbb</guid>
       <description>Toronto, ON, Canada · mid_level · 22d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -7322,8 +7336,8 @@
     </item>
     <item>
       <title>Okta — Senior Software Engineer in Test</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8143141</link>
-      <guid isPermaLink="false">d192f16ca8f2bee2</guid>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8240685</link>
+      <guid isPermaLink="false">b8137943a5267af3</guid>
       <description>Toronto, ON, Canada · mid_level · 22d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -7350,16 +7364,16 @@
     </item>
     <item>
       <title>Okta — Senior Software Engineer, Actions (Auth0)</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8139694</link>
-      <guid isPermaLink="false">7409d6466beda7c5</guid>
-      <description>Toronto, ON, Canada · mid_level · 22d</description>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8415766</link>
+      <guid isPermaLink="false">f5405a40daec2ed6</guid>
+      <description>Bellevue, WA, United States; Chicago, Illinois, United States; New York, New York, United States; Washington, District of Columbia, United States · mid_level · 22d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Okta — Senior Software Engineer, Actions (Auth0)</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8415766</link>
-      <guid isPermaLink="false">f5405a40daec2ed6</guid>
-      <description>Bellevue, WA, United States; Chicago, Illinois, United States; New York, New York, United States; Washington, District of Columbia, United States · mid_level · 22d</description>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8139694</link>
+      <guid isPermaLink="false">7409d6466beda7c5</guid>
+      <description>Toronto, ON, Canada · mid_level · 22d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -7476,16 +7490,16 @@
     </item>
     <item>
       <title>Okta — Staff Software Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8359831</link>
-      <guid isPermaLink="false">2dcbe50eed08e750</guid>
-      <description>Toronto, ON, Canada · mid_level · 22d</description>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8243997</link>
+      <guid isPermaLink="false">9ec4e95f66bcaca7</guid>
+      <description>San Francisco, CA, United States · mid_level · 22d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Okta — Staff Software Engineer</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8243997</link>
-      <guid isPermaLink="false">9ec4e95f66bcaca7</guid>
-      <description>San Francisco, CA, United States · mid_level · 22d</description>
+      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8359831</link>
+      <guid isPermaLink="false">2dcbe50eed08e750</guid>
+      <description>Toronto, ON, Canada · mid_level · 22d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -7548,7 +7562,7 @@
       <title>OpenAI — Software Engineer, Workplace Systems</title>
       <link>https://jobs.ashbyhq.com/openai/5b9d3824-12a3-4574-9d85-932b690ad43f</link>
       <guid isPermaLink="false">53df767b4fb2c59f</guid>
-      <description>Mountain View · other · 22d</description>
+      <description>Mountain View +1 more · other · 22d</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -8164,14 +8178,7 @@
       <title>ClickHouse — Senior Cloud Data Infrastructure Engineer (US Remote)</title>
       <link>https://jobs.ashbyhq.com/clickhouse/9e205698-0e50-42e5-8783-a79a7ff7efaa</link>
       <guid isPermaLink="false">cf7533bb9684729b</guid>
-      <description>United States · mid_level · 23d</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Elastic — Senior Software Engineer (Java, Gradle, CI/CD) - Elasticsearch</title>
-      <link>https://jobs.elastic.co/jobs?gh_jid=8227060&amp;gh_jid=8227060</link>
-      <guid isPermaLink="false">103124d524fddc6e</guid>
-      <description>United States · mid_level · 23d</description>
+      <description>United States +1 more · mid_level · 23d</description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -8179,6 +8186,13 @@
       <link>https://jobs.elastic.co/jobs?gh_jid=8352185&amp;gh_jid=8352185</link>
       <guid isPermaLink="false">fc91855a091894fe</guid>
       <description>Canada · mid_level · 23d</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Elastic — Senior Software Engineer (Java, Gradle, CI/CD) - Elasticsearch</title>
+      <link>https://jobs.elastic.co/jobs?gh_jid=8227060&amp;gh_jid=8227060</link>
+      <guid isPermaLink="false">103124d524fddc6e</guid>
+      <description>United States · mid_level · 23d</description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -8192,7 +8206,7 @@
       <title>Plaid — Senior Site Reliability Engineer</title>
       <link>https://jobs.ashbyhq.com/plaid/1a0a728b-b482-4932-8d1f-9a8cf6f4b0a9</link>
       <guid isPermaLink="false">88f81fdc81a77cd4</guid>
-      <description>San Francisco HQ · mid_level · 23d</description>
+      <description>San Francisco HQ +1 more · mid_level · 23d</description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -8239,15 +8253,15 @@
     </item>
     <item>
       <title>Amazon — Software Development Engineer II, EC2 UltraServer Availability</title>
-      <link>https://www.amazon.jobs/en/jobs/10623998/software-development-engineer-ii-ec2-ultraserver-availability</link>
-      <guid isPermaLink="false">86214af02df4c38b</guid>
+      <link>https://www.amazon.jobs/en/jobs/10623997/software-development-engineer-ii-ec2-ultraserver-availability</link>
+      <guid isPermaLink="false">c156ebf4563cfd8b</guid>
       <description>Seattle, Washington, USA · mid_level · 24d</description>
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer II, EC2 UltraServer Availability</title>
-      <link>https://www.amazon.jobs/en/jobs/10623997/software-development-engineer-ii-ec2-ultraserver-availability</link>
-      <guid isPermaLink="false">c156ebf4563cfd8b</guid>
+      <link>https://www.amazon.jobs/en/jobs/10623998/software-development-engineer-ii-ec2-ultraserver-availability</link>
+      <guid isPermaLink="false">86214af02df4c38b</guid>
       <description>Seattle, Washington, USA · mid_level · 24d</description>
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -8332,7 +8346,7 @@
       <title>ClickHouse — Senior Platform Engineer, Postgres Branching</title>
       <link>https://jobs.ashbyhq.com/clickhouse/34b4407c-b902-4745-9437-e25f9707bd9b</link>
       <guid isPermaLink="false">dcd024e5a8ad85b1</guid>
-      <description>United States · mid_level · 24d</description>
+      <description>United States +1 more · mid_level · 24d</description>
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -8375,6 +8389,13 @@
       <link>https://jobs.ashbyhq.com/snowflake/58937cf4-7faf-4c91-9004-8b68bcb6a733</link>
       <guid isPermaLink="false">0d8dbcebe09c5d2c</guid>
       <description>US-WA-Bellevue · mid_level · 24d</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Wayve — Full Stack Software Engineer, Evaluation Tools</title>
+      <link>https://jobs.ashbyhq.com/wayve/6e64fd52-6f14-4d73-8d8a-0a31d7ad1f31</link>
+      <guid isPermaLink="false">cccd3af8191038d6</guid>
+      <description>Sunnyvale, California USA · other · 24d</description>
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -8561,16 +8582,16 @@
     </item>
     <item>
       <title>Elastic — Senior Go/Kubernetes Engineer - Core/Infra - Elasticsearch</title>
-      <link>https://jobs.elastic.co/jobs?gh_jid=8352187&amp;gh_jid=8352187</link>
-      <guid isPermaLink="false">c5112fe1b60b776c</guid>
-      <description>Canada · mid_level · 25d</description>
+      <link>https://jobs.elastic.co/jobs?gh_jid=8126357&amp;gh_jid=8126357</link>
+      <guid isPermaLink="false">8191a904203c1acf</guid>
+      <description>United States · mid_level · 25d</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Elastic — Senior Go/Kubernetes Engineer - Core/Infra - Elasticsearch</title>
-      <link>https://jobs.elastic.co/jobs?gh_jid=8126357&amp;gh_jid=8126357</link>
-      <guid isPermaLink="false">8191a904203c1acf</guid>
-      <description>United States · mid_level · 25d</description>
+      <link>https://jobs.elastic.co/jobs?gh_jid=8352187&amp;gh_jid=8352187</link>
+      <guid isPermaLink="false">c5112fe1b60b776c</guid>
+      <description>Canada · mid_level · 25d</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -8696,7 +8717,7 @@
       <title>Plaid — Staff Software Engineer - KYA &amp; Agent Intelligence</title>
       <link>https://jobs.ashbyhq.com/plaid/9d0d825c-08be-4460-82f1-ef464029d588</link>
       <guid isPermaLink="false">99743488312d2f36</guid>
-      <description>New York City Office · mid_level · 25d</description>
+      <description>New York City Office +2 more · mid_level · 25d</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -8739,13 +8760,6 @@
       <link>https://www.amazon.jobs/en/jobs/10622182/software-development-engineer-ml-symphony-ml-symphony</link>
       <guid isPermaLink="false">91c96a5bf38a4cf8</guid>
       <description>Santa Clara, California, USA · unknown · 26d</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Apple — Software Development Engineer (Test), Retail &amp; Marcom Engineering</title>
-      <link>https://jobs.apple.com/en-us/details/200692732/software-development-engineer-test-retail-marcom-engineering</link>
-      <guid isPermaLink="false">82a913e0fcecd0cf</guid>
-      <description>Austin, United States of America · unknown · 26d</description>
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -8854,13 +8868,6 @@
       <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Amazon — Software Development Engineer II, Intelligent Cloud Hosting (ICON)</title>
-      <link>https://www.amazon.jobs/en/jobs/10621608/software-development-engineer-ii-intelligent-cloud-hosting-icon</link>
-      <guid isPermaLink="false">3e1adc1f2c0672f5</guid>
-      <description>Vancouver, British Columbia, CAN · mid_level · 28d</description>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Mercor — Member of Technical Staff, Enterprise Evals Platform</title>
       <link>https://jobs.ashbyhq.com/mercor/35e1923b-3c1c-4bb4-94d6-ef3a529ef871</link>
       <guid isPermaLink="false">e57d4077612bbdbd</guid>
@@ -8876,15 +8883,15 @@
     </item>
     <item>
       <title>Amazon — Software Development Engineer II, AWS Global Bill Generation</title>
-      <link>https://www.amazon.jobs/en/jobs/10621406/software-development-engineer-ii-aws-global-bill-generation</link>
-      <guid isPermaLink="false">60761cbde354c942</guid>
+      <link>https://www.amazon.jobs/en/jobs/10621407/software-development-engineer-ii-aws-global-bill-generation</link>
+      <guid isPermaLink="false">864ac404afbf683d</guid>
       <description>Arlington, Virginia, USA · mid_level · 29d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer II, AWS Global Bill Generation</title>
-      <link>https://www.amazon.jobs/en/jobs/10621407/software-development-engineer-ii-aws-global-bill-generation</link>
-      <guid isPermaLink="false">864ac404afbf683d</guid>
+      <link>https://www.amazon.jobs/en/jobs/10621406/software-development-engineer-ii-aws-global-bill-generation</link>
+      <guid isPermaLink="false">60761cbde354c942</guid>
       <description>Arlington, Virginia, USA · mid_level · 29d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -9016,16 +9023,16 @@
     </item>
     <item>
       <title>Databricks — Senior Staff Software Engineer - IAM</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7274557002</link>
-      <guid isPermaLink="false">a7e80bc154ad4ddc</guid>
-      <description>Seattle, Washington · mid_level · 29d</description>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7274563002</link>
+      <guid isPermaLink="false">90e32f90d2b5d9e0</guid>
+      <description>Mountain View, California · mid_level · 29d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Databricks — Senior Staff Software Engineer - IAM</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7274563002</link>
-      <guid isPermaLink="false">90e32f90d2b5d9e0</guid>
-      <description>Mountain View, California · mid_level · 29d</description>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=7274557002</link>
+      <guid isPermaLink="false">a7e80bc154ad4ddc</guid>
+      <description>Seattle, Washington · mid_level · 29d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -9100,15 +9107,15 @@
     </item>
     <item>
       <title>Databricks — Staff Fullstack Engineer, Agentic Applications</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8220840002</link>
-      <guid isPermaLink="false">f277a2bd22190cf1</guid>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8220836002</link>
+      <guid isPermaLink="false">69bde1e52cc505e2</guid>
       <description>Mountain View, California · mid_level · 29d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Databricks — Staff Fullstack Engineer, Agentic Applications</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8220836002</link>
-      <guid isPermaLink="false">69bde1e52cc505e2</guid>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8220840002</link>
+      <guid isPermaLink="false">f277a2bd22190cf1</guid>
       <description>Mountain View, California · mid_level · 29d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -9121,16 +9128,16 @@
     </item>
     <item>
       <title>Databricks — Staff Software Engineer - Backend</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=6779233002</link>
-      <guid isPermaLink="false">8dfe1193df322fd7</guid>
-      <description>Bellevue, Washington · mid_level · 29d</description>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=5408888002</link>
+      <guid isPermaLink="false">495ed840808fffe2</guid>
+      <description>San Francisco, California · mid_level · 29d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Databricks — Staff Software Engineer - Backend</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=5408888002</link>
-      <guid isPermaLink="false">495ed840808fffe2</guid>
-      <description>San Francisco, California · mid_level · 29d</description>
+      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=6779233002</link>
+      <guid isPermaLink="false">8dfe1193df322fd7</guid>
+      <description>Bellevue, Washington · mid_level · 29d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -9305,7 +9312,7 @@
       <title>OpenAI — Full-Stack Software Engineer, Child Safety Tools &amp; Systems</title>
       <link>https://jobs.ashbyhq.com/openai/d7dfc19d-e508-4522-91fa-e31c3b612a47</link>
       <guid isPermaLink="false">de8ab2fae04a732a</guid>
-      <description>San Francisco · other · 29d</description>
+      <description>San Francisco +1 more · other · 29d</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -9382,7 +9389,7 @@
       <title>Notion — Software Engineer, Trust &amp; Safety</title>
       <link>https://jobs.ashbyhq.com/notion/17338911-9313-4146-90f5-abd9fa5a17b0</link>
       <guid isPermaLink="false">dc685fea52977a66</guid>
-      <description>San Francisco, California · other · 30d</description>
+      <description>San Francisco, California +1 more · other · 30d</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -9501,7 +9508,7 @@
       <title>Substack — Full Stack Software Engineer - Enterprise</title>
       <link>https://jobs.ashbyhq.com/substack/c03094d4-9164-4cec-98d2-04d3e22da07d</link>
       <guid isPermaLink="false">b65aaf2a5aa18217</guid>
-      <description>New York · other · 31d</description>
+      <description>New York +2 more · other · 31d</description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -9555,15 +9562,15 @@
     </item>
     <item>
       <title>Amazon — Software Development Engineer, EC2 UltraServer Availability</title>
-      <link>https://www.amazon.jobs/en/jobs/10617914/software-development-engineer-ec2-ultraserver-availability</link>
-      <guid isPermaLink="false">85c797add969b8b1</guid>
+      <link>https://www.amazon.jobs/en/jobs/10617896/software-development-engineer-ec2-ultraserver-availability</link>
+      <guid isPermaLink="false">98849346acc37ed2</guid>
       <description>Seattle, Washington, USA · unknown · 32d</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer, EC2 UltraServer Availability</title>
-      <link>https://www.amazon.jobs/en/jobs/10617896/software-development-engineer-ec2-ultraserver-availability</link>
-      <guid isPermaLink="false">98849346acc37ed2</guid>
+      <link>https://www.amazon.jobs/en/jobs/10617914/software-development-engineer-ec2-ultraserver-availability</link>
+      <guid isPermaLink="false">85c797add969b8b1</guid>
       <description>Seattle, Washington, USA · unknown · 32d</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
     </item>
@@ -9610,6 +9617,20 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Netflix — Machine Learning/AI Engineer Intern (Master's or PhD), Summer 2027</title>
+      <link>https://explore.jobs.netflix.net/careers/job/790319819644</link>
+      <guid isPermaLink="false">af85c8701e522e40</guid>
+      <description>Los Gatos,California,United States of America · internship · 33d</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Netflix — Machine Learning/AI Scientist Intern (PhD), Summer 2027</title>
+      <link>https://explore.jobs.netflix.net/careers/job/790319819645</link>
+      <guid isPermaLink="false">b29f7fc776209089</guid>
+      <description>Los Gatos,California,United States of America · internship · 33d</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Amazon — Software Development Engineer II, AutoSDE</title>
       <link>https://www.amazon.jobs/en/jobs/10617177/software-development-engineer-ii-autosde</link>
       <guid isPermaLink="false">85d87702049c7486</guid>
@@ -9631,10 +9652,10 @@
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Amazon — Software Development Engineer II, DC Capacity Delivery Tech</title>
-      <link>https://www.amazon.jobs/en/jobs/10617297/software-development-engineer-ii-dc-capacity-delivery-tech</link>
-      <guid isPermaLink="false">77993703e27113e0</guid>
-      <description>Seattle, Washington, USA · mid_level · 33d</description>
+      <title>Amazon — Software Development Engineer II, Frontier AI - Data Tranformation</title>
+      <link>https://www.amazon.jobs/en/jobs/10616189/software-development-engineer-ii-frontier-ai-data-tranformation</link>
+      <guid isPermaLink="false">9ee3b6257a3c0bb7</guid>
+      <description>Bellevue, Washington, USA · mid_level · 33d</description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -9680,24 +9701,10 @@
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Netflix — Machine Learning/AI Engineer Intern (Master's or PhD), Summer 2027</title>
-      <link>https://explore.jobs.netflix.net/careers/job/790319819644</link>
-      <guid isPermaLink="false">af85c8701e522e40</guid>
-      <description>Los Gatos,California,United States of America · internship · 33d</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Netflix — Machine Learning/AI Scientist Intern (PhD), Summer 2027</title>
-      <link>https://explore.jobs.netflix.net/careers/job/790319819645</link>
-      <guid isPermaLink="false">b29f7fc776209089</guid>
-      <description>Los Gatos,California,United States of America · internship · 33d</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>ClickHouse — Senior Software Engineer - Cloud Infrastructure</title>
       <link>https://jobs.ashbyhq.com/clickhouse/77bd10be-b4f0-4ca7-8e64-403be164a0da</link>
       <guid isPermaLink="false">3ce49cb323a130f1</guid>
-      <description>United States · mid_level · 33d</description>
+      <description>United States +1 more · mid_level · 33d</description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -9719,6 +9726,13 @@
       <link>https://www.amazon.jobs/en/jobs/10615996/software-development-engineer-amazon-leo-gnc-sw</link>
       <guid isPermaLink="false">028523eeabf0c792</guid>
       <description>Redmond, Washington, USA · unknown · 36d</description>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Wayve — Software Engineer, Simulation</title>
+      <link>https://jobs.ashbyhq.com/wayve/f2877f86-31bd-49a7-bf36-52d6e1ff92f2</link>
+      <guid isPermaLink="false">bca8f3706333071e</guid>
+      <description>Sunnyvale, California USA · other · 36d</description>
       <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -9823,7 +9837,7 @@
       <title>Notion — Staff Software Engineer, AI Agents</title>
       <link>https://jobs.ashbyhq.com/notion/c777ed1e-e23f-4b76-bc21-039aaf06c1de</link>
       <guid isPermaLink="false">f7a540e277e7c2f0</guid>
-      <description>San Francisco, California · mid_level · 38d</description>
+      <description>San Francisco, California +1 more · mid_level · 38d</description>
       <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -9977,7 +9991,7 @@
       <title>ClickHouse — Senior Software Engineer - Data Warehousing &amp; Transformation Ecosystem</title>
       <link>https://jobs.ashbyhq.com/clickhouse/9b55104c-6579-4bd2-9589-afdfe2c2450c</link>
       <guid isPermaLink="false">7cc29fe430ca4baa</guid>
-      <description>New York · mid_level · 40d</description>
+      <description>New York +3 more · mid_level · 40d</description>
       <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -10040,7 +10054,7 @@
       <title>ClickHouse — Senior Software Engineer - Postgres Engine</title>
       <link>https://jobs.ashbyhq.com/clickhouse/220080d1-c844-42e6-a762-9f3453289ac1</link>
       <guid isPermaLink="false">c2bc73ee5ac4a5b0</guid>
-      <description>United States · mid_level · 43d</description>
+      <description>United States +5 more · mid_level · 43d</description>
       <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -10138,7 +10152,14 @@
       <title>Substack — Full Stack Software Engineer - Video</title>
       <link>https://jobs.ashbyhq.com/substack/c9b64abb-ff7d-441b-834d-8d17285bce32</link>
       <guid isPermaLink="false">baa0108e897b056c</guid>
-      <description>San Francisco (HQ) · other · 44d</description>
+      <description>San Francisco (HQ) +2 more · other · 44d</description>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Wayve — Senior Software Engineer - Sensor Systems, Robot Software</title>
+      <link>https://jobs.ashbyhq.com/wayve/7706d2b1-2d19-4b88-b1ac-845e7ef17f3c</link>
+      <guid isPermaLink="false">3b8af8462830d967</guid>
+      <description>Sunnyvale, California USA · mid_level · 44d</description>
       <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -10146,6 +10167,13 @@
       <link>https://www.amazon.jobs/en/jobs/10608536/software-development-engineer-test-amazon-fuse-and-mbd</link>
       <guid isPermaLink="false">95fac1ccbba4d4a7</guid>
       <description>Seattle, Washington, USA · unknown · 45d</description>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Amazon — Software Development Engineer II, Amazon Leo Fulfillment Technology</title>
+      <link>https://www.amazon.jobs/en/jobs/10606635/software-development-engineer-ii-amazon-leo-fulfillment-technology</link>
+      <guid isPermaLink="false">f1fe1d2e8e330b97</guid>
+      <description>Redmond, Washington, USA · mid_level · 45d</description>
       <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -10201,7 +10229,7 @@
       <title>ClickHouse — Senior Software Engineer - Go SDK - Language Clients</title>
       <link>https://jobs.ashbyhq.com/clickhouse/cd764fbe-9455-4d9c-84ee-837b63c1d32d</link>
       <guid isPermaLink="false">82de40714d16697e</guid>
-      <description>New York · mid_level · 45d</description>
+      <description>New York +4 more · mid_level · 45d</description>
       <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -10222,7 +10250,7 @@
       <title>OpenAI — Software Engineer, Agent Identity</title>
       <link>https://jobs.ashbyhq.com/openai/a9a5a979-06a5-49af-95f3-7c537e3105c0</link>
       <guid isPermaLink="false">9866efb8abfbd3fd</guid>
-      <description>San Francisco · other · 45d</description>
+      <description>San Francisco +1 more · other · 45d</description>
       <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -10376,14 +10404,14 @@
       <title>ClickHouse — Senior Software Engineer - ClickHouse Private (Remote)</title>
       <link>https://jobs.ashbyhq.com/clickhouse/0783beef-b3db-4396-918a-cd8cc7758fde</link>
       <guid isPermaLink="false">25eff841a2285008</guid>
-      <description>United States · mid_level · 46d</description>
+      <description>United States +1 more · mid_level · 46d</description>
       <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>OpenAI — Full Stack Software Engineer, DotCom</title>
       <link>https://jobs.ashbyhq.com/openai/60f8bcbc-3ca5-42f4-a73b-e864a6340a16</link>
       <guid isPermaLink="false">b79289dc9fb11aba</guid>
-      <description>San Francisco · other · 46d</description>
+      <description>San Francisco +1 more · other · 46d</description>
       <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -10404,7 +10432,7 @@
       <title>Plaid — Staff Software Engineer - Alternative Access</title>
       <link>https://jobs.ashbyhq.com/plaid/39360c45-ad24-4458-b4fe-def71a41c02d</link>
       <guid isPermaLink="false">499f91d4bdbbcd58</guid>
-      <description>San Francisco HQ · mid_level · 46d</description>
+      <description>San Francisco HQ +2 more · mid_level · 46d</description>
       <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -10460,7 +10488,7 @@
       <title>Cohere — Staff Software Engineer, Data Infrastructure</title>
       <link>https://jobs.ashbyhq.com/cohere/c4192057-43fa-45c9-a40e-6f29131bf11d</link>
       <guid isPermaLink="false">5619b7f3b0462c9d</guid>
-      <description>United States · mid_level · 47d</description>
+      <description>United States +6 more · mid_level · 47d</description>
       <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -10502,7 +10530,7 @@
       <title>Plaid — Staff Software Engineer - Device Fingerprinting</title>
       <link>https://jobs.ashbyhq.com/plaid/8315280a-2498-4b41-9b98-621a61c1f4dc</link>
       <guid isPermaLink="false">6a18641ba1524a71</guid>
-      <description>San Francisco HQ · mid_level · 47d</description>
+      <description>San Francisco HQ +2 more · mid_level · 47d</description>
       <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -10513,10 +10541,17 @@
       <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Snowflake — Principal Software Engineer (Outer Loop), Engineering Systems</title>
+      <link>https://jobs.ashbyhq.com/snowflake/850fe52e-5137-4fbb-966a-ef8e89cf6245</link>
+      <guid isPermaLink="false">37185b321ab85321</guid>
+      <description>US-CA-Menlo Park +1 more · mid_level · 47d</description>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Snowflake — Staff Software Engineer, Cortex AI Functions</title>
       <link>https://jobs.ashbyhq.com/snowflake/776b1e0d-a3d4-417f-9178-eb20a0852ec4</link>
       <guid isPermaLink="false">afc6fb1c8cf60017</guid>
-      <description>US-WA-Bellevue · mid_level · 47d</description>
+      <description>US-WA-Bellevue +1 more · mid_level · 47d</description>
       <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -10625,6 +10660,13 @@
       <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Snowflake — Staff Software Engineer - Compiler &amp; Spark Runtime</title>
+      <link>https://jobs.ashbyhq.com/snowflake/57131f28-cdf8-4776-aa87-8f9339e494ab</link>
+      <guid isPermaLink="false">778394f56377da83</guid>
+      <description>US-CA-Menlo Park +1 more · mid_level · 50d</description>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Snowflake — Staff Software Engineer - Storage</title>
       <link>https://jobs.ashbyhq.com/snowflake/b861ddac-1fc4-4e42-9cde-a81be6f00fe2</link>
       <guid isPermaLink="false">eb1e8436f791ed53</guid>
@@ -10698,7 +10740,14 @@
       <title>Snowflake — Staff Software Engineer</title>
       <link>https://jobs.ashbyhq.com/snowflake/1c8dbe2c-60b3-4d66-a73f-95dffe416626</link>
       <guid isPermaLink="false">981956beae2d7ad8</guid>
-      <description>US-WA-Bellevue · mid_level · 51d</description>
+      <description>US-WA-Bellevue +1 more · mid_level · 51d</description>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Wayve — Staff SRE, Incident Management</title>
+      <link>https://jobs.ashbyhq.com/wayve/1426c0df-2ed5-4aea-b20d-1c7d2bde3213</link>
+      <guid isPermaLink="false">5fd22c736ee3eb3c</guid>
+      <description>Sunnyvale, California USA · mid_level · 51d</description>
       <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -10801,15 +10850,15 @@
     </item>
     <item>
       <title>Amazon — Software Development Engineer, ElastiCache</title>
-      <link>https://www.amazon.jobs/en/jobs/10590743/software-development-engineer-elasticache</link>
-      <guid isPermaLink="false">9a40368d840726b6</guid>
+      <link>https://www.amazon.jobs/en/jobs/10592713/software-development-engineer-elasticache</link>
+      <guid isPermaLink="false">0f34133313ddbde4</guid>
       <description>Vancouver, British Columbia, CAN · unknown · 53d</description>
       <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer, ElastiCache</title>
-      <link>https://www.amazon.jobs/en/jobs/10592713/software-development-engineer-elasticache</link>
-      <guid isPermaLink="false">0f34133313ddbde4</guid>
+      <link>https://www.amazon.jobs/en/jobs/10590743/software-development-engineer-elasticache</link>
+      <guid isPermaLink="false">9a40368d840726b6</guid>
       <description>Vancouver, British Columbia, CAN · unknown · 53d</description>
       <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
     </item>
@@ -10831,7 +10880,7 @@
       <title>OpenAI — Recruiter, Data Center Infrastructure</title>
       <link>https://jobs.ashbyhq.com/openai/8b237859-7e49-4e46-8850-575b78f76aee</link>
       <guid isPermaLink="false">d00284bf80d121c1</guid>
-      <description>San Francisco · other · 53d</description>
+      <description>San Francisco +1 more · other · 53d</description>
       <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -10908,14 +10957,14 @@
       <title>Cohere — Adoption Specialist - Infrastructure &amp; Agentic</title>
       <link>https://jobs.ashbyhq.com/cohere/dc881634-ca66-46e5-90ff-43ad83080de2</link>
       <guid isPermaLink="false">6da670e42d31a806</guid>
-      <description>Toronto · other · 54d</description>
+      <description>Toronto +7 more · other · 54d</description>
       <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Cohere — Staff Software Engineer, Agentic Analytics</title>
       <link>https://jobs.ashbyhq.com/cohere/39cab400-c976-41d9-9002-880ac6985b64</link>
       <guid isPermaLink="false">c50af280ca9f8c60</guid>
-      <description>United States · mid_level · 54d</description>
+      <description>United States +6 more · mid_level · 54d</description>
       <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -10936,7 +10985,7 @@
       <title>Notion — Software Engineer, Web Infrastructure</title>
       <link>https://jobs.ashbyhq.com/notion/06c2599d-4dd5-4f97-843f-7194b546f042</link>
       <guid isPermaLink="false">fe0dde2d4f596e20</guid>
-      <description>San Francisco, California · other · 54d</description>
+      <description>San Francisco, California +1 more · other · 54d</description>
       <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -11006,14 +11055,14 @@
       <title>Cohere — Software Engineer, GPU Infrastructure</title>
       <link>https://jobs.ashbyhq.com/cohere/735f26a3-9456-49e2-8f84-23804534cfe4</link>
       <guid isPermaLink="false">514fcf908dc96358</guid>
-      <description>Seattle · other · 57d</description>
+      <description>Seattle +3 more · other · 57d</description>
       <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Cohere — Software Engineer, ML Workload Platform</title>
       <link>https://jobs.ashbyhq.com/cohere/8f60b8e2-55b9-4258-a4cc-813273161f97</link>
       <guid isPermaLink="false">ba38d2a3c501b0a7</guid>
-      <description>Canada · other · 57d</description>
+      <description>Canada +1 more · other · 57d</description>
       <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -11118,7 +11167,7 @@
       <title>Notion — Software Engineer, Growth</title>
       <link>https://jobs.ashbyhq.com/notion/f524ef6b-6a8a-4d73-b7ff-eac85bd6c887</link>
       <guid isPermaLink="false">6316692213b1a2c7</guid>
-      <description>San Francisco, California · other · 59d</description>
+      <description>San Francisco, California +1 more · other · 59d</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -11153,7 +11202,7 @@
       <title>Ramp — Software Engineer, Frontend</title>
       <link>https://jobs.ashbyhq.com/ramp/6511d68f-b65d-4499-962f-7e2f75eabe3f</link>
       <guid isPermaLink="false">90a97bac5694caa4</guid>
-      <description>New York, NY (HQ) · other · 59d</description>
+      <description>New York, NY (HQ) +4 more · other · 59d</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -11304,13 +11353,6 @@
       <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Amazon — Software Development Engineer (Database) Early Career- 2027 (US)</title>
-      <link>https://www.amazon.jobs/en/jobs/10593902/software-development-engineer-database-early-career-2027-us</link>
-      <guid isPermaLink="false">704ef55e2c9aa5b0</guid>
-      <description>Seattle, Washington, USA · new_grad · 64d</description>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Amazon — Software Development Engineer, ECS</title>
       <link>https://www.amazon.jobs/en/jobs/10591852/software-development-engineer-ecs</link>
       <guid isPermaLink="false">94867cab1f538bd1</guid>
@@ -11321,7 +11363,7 @@
       <title>Cohere — Forward Deployed Engineer, Infrastructure Specialist (Canada)</title>
       <link>https://jobs.ashbyhq.com/cohere/be48aafc-9610-4ebd-8414-a0722a3cd59a</link>
       <guid isPermaLink="false">7bceb7ad50d85e82</guid>
-      <description>Toronto · other · 64d</description>
+      <description>Toronto +4 more · other · 64d</description>
       <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -11419,7 +11461,7 @@
       <title>OpenAI — Software Engineer, Infranomics</title>
       <link>https://jobs.ashbyhq.com/openai/b6e0d9c6-a5ad-4d27-ad67-fde760e277b6</link>
       <guid isPermaLink="false">339590262282b5ea</guid>
-      <description>San Francisco · other · 65d</description>
+      <description>San Francisco +2 more · other · 65d</description>
       <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -11433,20 +11475,13 @@
       <title>OpenAI — Software Engineer, Traffic Infrastructure</title>
       <link>https://jobs.ashbyhq.com/openai/1d386acc-5fe0-44ed-b288-a6b1b891c9a8</link>
       <guid isPermaLink="false">48a106c07a19177c</guid>
-      <description>San Francisco · other · 65d</description>
+      <description>San Francisco +1 more · other · 65d</description>
       <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer II, Connections CODEX Team</title>
       <link>https://www.amazon.jobs/en/jobs/10591801/software-development-engineer-ii-connections-codex-team</link>
       <guid isPermaLink="false">faa588a69275d45d</guid>
-      <description>Seattle, Washington, USA · mid_level · 66d</description>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Amazon — Software Development Engineer II, Selling Partner Trust &amp; Compliance</title>
-      <link>https://www.amazon.jobs/en/jobs/10591766/software-development-engineer-ii-selling-partner-trust-compliance</link>
-      <guid isPermaLink="false">e8971f4ba7636249</guid>
       <description>Seattle, Washington, USA · mid_level · 66d</description>
       <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
     </item>
@@ -11490,6 +11525,13 @@
       <link>https://jobs.lever.co/palantir/491a0133-b580-45c3-9fd4-2314faf82fb9</link>
       <guid isPermaLink="false">31b0a75887ebe809</guid>
       <description>Washington, D.C. · other · 66d</description>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Wayve — Staff Software Engineer, Model Development Platform</title>
+      <link>https://jobs.ashbyhq.com/wayve/aea0d507-577d-48d1-a866-2f157bd0f3c4</link>
+      <guid isPermaLink="false">d750ec70c65b51a9</guid>
+      <description>Sunnyvale, California USA · mid_level · 66d</description>
       <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -11594,7 +11636,7 @@
       <title>OpenAI — Deployment Lead, Forward Deployed Engineering (FDE) - Platform</title>
       <link>https://jobs.ashbyhq.com/openai/bc80a3ae-1e69-4a8d-8366-77fcdd56ff61</link>
       <guid isPermaLink="false">c8a77e212f9216f9</guid>
-      <description>San Francisco · mid_level · 67d</description>
+      <description>San Francisco +1 more · mid_level · 67d</description>
       <pubDate>Tue, 27 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -11605,10 +11647,10 @@
       <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Amazon — Software Development Engineer II, Amazon Manufacturing Services (AMS)</title>
-      <link>https://www.amazon.jobs/en/jobs/10589245/software-development-engineer-ii-amazon-manufacturing-services-ams</link>
-      <guid isPermaLink="false">7d0c1631535613b1</guid>
-      <description>Bellevue, Washington, USA · mid_level · 68d</description>
+      <title>Amazon — Software Development Engineer - Security Automation, AWS Security Epoxy</title>
+      <link>https://www.amazon.jobs/en/jobs/10588650/software-development-engineer-security-automation-aws-security-epoxy</link>
+      <guid isPermaLink="false">41f86f26818da5cb</guid>
+      <description>Arlington, Virginia, USA · unknown · 68d</description>
       <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -11690,13 +11732,6 @@
     </item>
     <item>
       <title>Amazon — Software Development Engineer, ADC2S</title>
-      <link>https://www.amazon.jobs/en/jobs/10587444/software-development-engineer-adc2s</link>
-      <guid isPermaLink="false">9ab99d49069f937e</guid>
-      <description>Arlington, Virginia, USA · unknown · 71d</description>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Amazon — Software Development Engineer, ADC2S</title>
       <link>https://www.amazon.jobs/en/jobs/10587469/software-development-engineer-adc2s</link>
       <guid isPermaLink="false">9639d546c3d0a8f5</guid>
       <description>Denver, Colorado, USA · unknown · 71d</description>
@@ -11707,6 +11742,13 @@
       <link>https://www.amazon.jobs/en/jobs/10587443/software-development-engineer-adc2s</link>
       <guid isPermaLink="false">80910809b020d1eb</guid>
       <description>Denver, Colorado, USA · unknown · 71d</description>
+      <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Amazon — Software Development Engineer, ADC2S</title>
+      <link>https://www.amazon.jobs/en/jobs/10587444/software-development-engineer-adc2s</link>
+      <guid isPermaLink="false">9ab99d49069f937e</guid>
+      <description>Arlington, Virginia, USA · unknown · 71d</description>
       <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -11734,7 +11776,7 @@
       <title>OpenAI — Full Stack Software Engineer, Growth Pricing</title>
       <link>https://jobs.ashbyhq.com/openai/191e42f8-cd62-4082-8f72-505c26505e67</link>
       <guid isPermaLink="false">db8cafbd48f212ed</guid>
-      <description>San Francisco · other · 71d</description>
+      <description>San Francisco +1 more · other · 71d</description>
       <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -11783,7 +11825,7 @@
       <title>Cohere — Staff/Senior Staff Software Engineer, Agent Infrastructure</title>
       <link>https://jobs.ashbyhq.com/cohere/529b2dd6-4be3-49db-97cd-781f4897540b</link>
       <guid isPermaLink="false">df2af05f7539b73b</guid>
-      <description>Toronto · mid_level · 72d</description>
+      <description>Toronto +2 more · mid_level · 72d</description>
       <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -11811,7 +11853,7 @@
       <title>OpenAI — Software Engineer, Identity Infrastructure</title>
       <link>https://jobs.ashbyhq.com/openai/551b0d0d-46c2-42fb-bb05-46e2fba8d4db</link>
       <guid isPermaLink="false">f6c3df382eddd0fc</guid>
-      <description>San Francisco · other · 72d</description>
+      <description>San Francisco +2 more · other · 72d</description>
       <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -11832,7 +11874,7 @@
       <title>Ramp — Software Engineer, Forward Deployed, Enterprise Product</title>
       <link>https://jobs.ashbyhq.com/ramp/09360e92-fc95-4ba6-9611-dfefd60b13ce</link>
       <guid isPermaLink="false">3ddfae54818971c8</guid>
-      <description>New York, NY (HQ) · other · 72d</description>
+      <description>New York, NY (HQ) +1 more · other · 72d</description>
       <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -11874,7 +11916,7 @@
       <title>Ramp — Software Engineer, Backend, Accounting</title>
       <link>https://jobs.ashbyhq.com/ramp/c0a71032-1efb-40dc-b1e8-aa0f30cd5961</link>
       <guid isPermaLink="false">97880b1c31103d8a</guid>
-      <description>New York, NY (HQ) · other · 73d</description>
+      <description>New York, NY (HQ) +1 more · other · 73d</description>
       <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -11986,7 +12028,7 @@
       <title>Notion — Software Engineer, Developer Platform</title>
       <link>https://jobs.ashbyhq.com/notion/8c0bf773-e536-45c9-9a6c-8ee478148cc8</link>
       <guid isPermaLink="false">b70726165564583f</guid>
-      <description>San Francisco, California · other · 75d</description>
+      <description>San Francisco, California +1 more · other · 75d</description>
       <pubDate>Mon, 19 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -12032,10 +12074,17 @@
       <pubDate>Fri, 16 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Amazon — Software Development Engineer, Network Monitoring and Remediation (NMR)</title>
+      <link>https://www.amazon.jobs/en/jobs/10581625/software-development-engineer-network-monitoring-and-remediation-nmr</link>
+      <guid isPermaLink="false">bbdf54c585a57c91</guid>
+      <description>Seattle, Washington, USA · unknown · 78d</description>
+      <pubDate>Fri, 16 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>ClickHouse — Langfuse - Senior Backend Engineer (Remote)</title>
       <link>https://jobs.ashbyhq.com/clickhouse/9fbe839e-6ccf-436d-8d83-7a0b3481bfc8</link>
       <guid isPermaLink="false">d344347f675c5a08</guid>
-      <description>United States · mid_level · 78d</description>
+      <description>United States +4 more · mid_level · 78d</description>
       <pubDate>Fri, 16 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -12084,7 +12133,7 @@
       <title>Cohere — Senior/Staff Software Engineer (Back-End), Inference</title>
       <link>https://jobs.ashbyhq.com/cohere/14aef6d9-763e-4f56-a498-206fb31dd0c6</link>
       <guid isPermaLink="false">e0deb1bf5e9011d0</guid>
-      <description>Canada · mid_level · 79d</description>
+      <description>Canada +6 more · mid_level · 79d</description>
       <pubDate>Thu, 15 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -12099,6 +12148,13 @@
       <link>https://jobs.ashbyhq.com/snowflake/797cadbe-fad8-4f1d-a656-d14ca76d29b9</link>
       <guid isPermaLink="false">e5775df388960bf8</guid>
       <description>US-WA-Bellevue · mid_level · 79d</description>
+      <pubDate>Thu, 15 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Wayve — Staff Software Engineer - Platform Integration, Robot Software</title>
+      <link>https://jobs.ashbyhq.com/wayve/7e84f725-96f3-4b89-b695-401ce12adb0f</link>
+      <guid isPermaLink="false">97e78775a2b68bfc</guid>
+      <description>Sunnyvale, California USA · mid_level · 79d</description>
       <pubDate>Thu, 15 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -12140,14 +12196,14 @@
       <title>Cohere — Member of Technical Staff - Post-training (Data Infrastructure)</title>
       <link>https://jobs.ashbyhq.com/cohere/eef82766-7e31-430f-a102-bc33a5022597</link>
       <guid isPermaLink="false">2fe6baf68a2e84c8</guid>
-      <description>United States · mid_level · 80d</description>
+      <description>United States +1 more · mid_level · 80d</description>
       <pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>ElevenLabs — Forward Deployed Engineer - Software Engineer - USA</title>
       <link>https://jobs.ashbyhq.com/ElevenLabs/6c4c57c1-ec72-42ba-af3a-eb7aebbde2e6</link>
       <guid isPermaLink="false">1d508a23c8f2d26b</guid>
-      <description>San Francisco · other · 80d</description>
+      <description>San Francisco +2 more · other · 80d</description>
       <pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -12189,7 +12245,7 @@
       <title>Substack — Full Stack Software Engineer - Payments</title>
       <link>https://jobs.ashbyhq.com/substack/64738c2b-f929-4f4e-b9c4-4adc1dc14097</link>
       <guid isPermaLink="false">90a8ea213a3c9300</guid>
-      <description>San Francisco (HQ) · other · 81d</description>
+      <description>San Francisco (HQ) +2 more · other · 81d</description>
       <pubDate>Tue, 13 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -12229,15 +12285,15 @@
     </item>
     <item>
       <title>Amazon — Software Development Engineer, AWS Payments &amp; Fraud Prevention</title>
-      <link>https://www.amazon.jobs/en/jobs/10575310/software-development-engineer-aws-payments-fraud-prevention</link>
-      <guid isPermaLink="false">b68241e2146f077d</guid>
+      <link>https://www.amazon.jobs/en/jobs/10575309/software-development-engineer-aws-payments-fraud-prevention</link>
+      <guid isPermaLink="false">2b97c871c4215987</guid>
       <description>Seattle, Washington, USA · unknown · 84d</description>
       <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer, AWS Payments &amp; Fraud Prevention</title>
-      <link>https://www.amazon.jobs/en/jobs/10575309/software-development-engineer-aws-payments-fraud-prevention</link>
-      <guid isPermaLink="false">2b97c871c4215987</guid>
+      <link>https://www.amazon.jobs/en/jobs/10575310/software-development-engineer-aws-payments-fraud-prevention</link>
+      <guid isPermaLink="false">b68241e2146f077d</guid>
       <description>Seattle, Washington, USA · unknown · 84d</description>
       <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
     </item>
@@ -12275,13 +12331,6 @@
       <guid isPermaLink="false">49627058ce8b2900</guid>
       <description>San Francisco · other · 85d</description>
       <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Amazon — Software Development Engineer , Device Privacy And Data Handling</title>
-      <link>https://www.amazon.jobs/en/jobs/10573553/software-development-engineer-device-privacy-and-data-handling</link>
-      <guid isPermaLink="false">3f01bf57f6317a6b</guid>
-      <description>Toronto, Ontario, CAN · unknown · 86d</description>
-      <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer II, AWS Compute Optimizer</title>
@@ -12361,17 +12410,24 @@
       <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Wayve — Application Software Engineer - Embedded Software C++</title>
+      <link>https://jobs.ashbyhq.com/wayve/e2bba4ea-40aa-4710-9cb4-8e6f50ff772c</link>
+      <guid isPermaLink="false">102e60edb4ed6c2a</guid>
+      <description>Sunnyvale, California USA +1 more · other · 86d</description>
+      <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Wayve — Distinguished Software Architect</title>
+      <link>https://jobs.ashbyhq.com/wayve/9957c1f2-bb63-4b97-9ff8-a9201fb4148f</link>
+      <guid isPermaLink="false">30a917306c2e2955</guid>
+      <description>Sunnyvale, California USA +1 more · mid_level · 86d</description>
+      <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Amazon — Software Development Engineer II, Robotics Perception</title>
       <link>https://www.amazon.jobs/en/jobs/10571877/software-development-engineer-ii-robotics-perception</link>
       <guid isPermaLink="false">cba06a30f59ac4d1</guid>
       <description>North Reading, Massachusetts, USA · mid_level · 87d</description>
-      <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Amazon — Software Development Engineer, Amazon Dedicated Cloud (ADC) Networking</title>
-      <link>https://www.amazon.jobs/en/jobs/10571989/software-development-engineer-amazon-dedicated-cloud-adc-networking</link>
-      <guid isPermaLink="false">dd65f453d75e866e</guid>
-      <description>Herndon, Virginia, USA · unknown · 87d</description>
       <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -12406,7 +12462,7 @@
       <title>ClickHouse — Senior Full Stack Software Engineer - Postgres</title>
       <link>https://jobs.ashbyhq.com/clickhouse/8d7ef0a5-5a0a-4598-b39d-c4c0ac011547</link>
       <guid isPermaLink="false">7352674ca32c0468</guid>
-      <description>United States · mid_level · 88d</description>
+      <description>United States +5 more · mid_level · 88d</description>
       <pubDate>Tue, 06 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -12421,6 +12477,13 @@
       <link>https://jobs.ashbyhq.com/openai/4d7145cf-ef4e-4a39-b1ef-b58e4e5c06d2</link>
       <guid isPermaLink="false">1aef93ab884cf777</guid>
       <description>San Francisco · other · 88d</description>
+      <pubDate>Tue, 06 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Snowflake — Principal Software Engineer 2 - OLTP</title>
+      <link>https://jobs.ashbyhq.com/snowflake/b81e83f8-ad8e-420a-b8dd-2c4c919d8777</link>
+      <guid isPermaLink="false">a58d6ff8127f0138</guid>
+      <description>US-CA-Menlo Park +1 more · mid_level · 88d</description>
       <pubDate>Tue, 06 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -12469,7 +12532,28 @@
       <title>OpenAI — Software Engineer, Cooperative AI</title>
       <link>https://jobs.ashbyhq.com/openai/7613aca3-9dd8-41cd-b114-06ef4de967a9</link>
       <guid isPermaLink="false">995d5ed5fb24e2ca</guid>
-      <description>San Francisco · other · 89d</description>
+      <description>San Francisco +1 more · other · 89d</description>
+      <pubDate>Mon, 05 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Wayve — Senior Software Engineer - OS, Robot Software</title>
+      <link>https://jobs.ashbyhq.com/wayve/aa7ad033-e6a1-43ca-a77f-6faa025479c2</link>
+      <guid isPermaLink="false">1e9534d15ad52f54</guid>
+      <description>Sunnyvale, California USA · mid_level · 89d</description>
+      <pubDate>Mon, 05 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Wayve — Senior Software Engineer - Platform Integration, Robot Software</title>
+      <link>https://jobs.ashbyhq.com/wayve/2412075e-c64b-4633-aa6c-a912ced41b22</link>
+      <guid isPermaLink="false">0074ed1985cd6e48</guid>
+      <description>Sunnyvale, California USA · mid_level · 89d</description>
+      <pubDate>Mon, 05 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Wayve — Staff Software Engineer - OS, Robot Software</title>
+      <link>https://jobs.ashbyhq.com/wayve/5642b27a-6fd5-4837-99ee-3819327f43b8</link>
+      <guid isPermaLink="false">7f8452c9dda72809</guid>
+      <description>Sunnyvale, California USA · mid_level · 89d</description>
       <pubDate>Mon, 05 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -12487,6 +12571,20 @@
       <pubDate>Sat, 03 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Wayve — Site Reliability Engineer, Vehicle Software</title>
+      <link>https://jobs.ashbyhq.com/wayve/e928926b-20bb-4295-9f77-8f0524501756</link>
+      <guid isPermaLink="false">c1de0d979cd2f9b0</guid>
+      <description>Sunnyvale, California USA · other · 91d</description>
+      <pubDate>Sat, 03 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Wayve — SRE Manager, Vehicle Software</title>
+      <link>https://jobs.ashbyhq.com/wayve/4cf4002b-68ca-46ac-82a8-25cfe1512376</link>
+      <guid isPermaLink="false">cd20d55184bbca5e</guid>
+      <description>Sunnyvale, California USA · mid_level · 91d</description>
+      <pubDate>Sat, 03 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Amazon — Software Development Engineer, AWS Lambda</title>
       <link>https://www.amazon.jobs/en/jobs/10568404/software-development-engineer-aws-lambda</link>
       <guid isPermaLink="false">4e7961fa3c9d80b7</guid>
@@ -12495,15 +12593,15 @@
     </item>
     <item>
       <title>Amazon — Software Development Engineer, EC2 Nitro Networking</title>
-      <link>https://www.amazon.jobs/en/jobs/10568398/software-development-engineer-ec2-nitro-networking</link>
-      <guid isPermaLink="false">2c584596d2a45d4b</guid>
+      <link>https://www.amazon.jobs/en/jobs/10568419/software-development-engineer-ec2-nitro-networking</link>
+      <guid isPermaLink="false">28aed443a7191446</guid>
       <description>San Diego, California, USA · unknown · 92d</description>
       <pubDate>Fri, 02 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer, EC2 Nitro Networking</title>
-      <link>https://www.amazon.jobs/en/jobs/10568419/software-development-engineer-ec2-nitro-networking</link>
-      <guid isPermaLink="false">28aed443a7191446</guid>
+      <link>https://www.amazon.jobs/en/jobs/10568398/software-development-engineer-ec2-nitro-networking</link>
+      <guid isPermaLink="false">2c584596d2a45d4b</guid>
       <description>San Diego, California, USA · unknown · 92d</description>
       <pubDate>Fri, 02 Oct 2026 00:00:00 GMT</pubDate>
     </item>
@@ -12519,6 +12617,27 @@
       <link>https://jobs.ashbyhq.com/clickhouse/57c9aa0c-ffca-4759-9bfd-878ce7a7ea8e</link>
       <guid isPermaLink="false">b0c96f1006125f3c</guid>
       <description>United States · mid_level · 92d</description>
+      <pubDate>Fri, 02 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Wayve — Director, Application Engineering, US</title>
+      <link>https://jobs.ashbyhq.com/wayve/60c63ba8-263d-4ea5-89da-7108ab19f466</link>
+      <guid isPermaLink="false">6b54ed31b8293d82</guid>
+      <description>Sunnyvale, California USA +1 more · mid_level · 92d</description>
+      <pubDate>Fri, 02 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Wayve — Distinguished Engineer, Embedded Vehicle Software</title>
+      <link>https://jobs.ashbyhq.com/wayve/8c9b5c44-3af7-4c83-b25e-55171f2244be</link>
+      <guid isPermaLink="false">ab966f4fb43fc683</guid>
+      <description>Sunnyvale, California USA · mid_level · 92d</description>
+      <pubDate>Fri, 02 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Wayve — Software Engineer, Data Ingestion</title>
+      <link>https://jobs.ashbyhq.com/wayve/424ef55e-7efc-45bd-8f8c-48b8b51cb617</link>
+      <guid isPermaLink="false">ce528da1ebe5d0b9</guid>
+      <description>Sunnyvale, California USA · other · 92d</description>
       <pubDate>Fri, 02 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -12579,8 +12698,8 @@
     </item>
     <item>
       <title>Amazon — Software Development Engineer II , Amazon Fulfillment Technologies - Inbound</title>
-      <link>https://www.amazon.jobs/en/jobs/10564128/software-development-engineer-ii-amazon-fulfillment-technologies-inbound</link>
-      <guid isPermaLink="false">9b3b992b0d545baf</guid>
+      <link>https://www.amazon.jobs/en/jobs/10564126/software-development-engineer-ii-amazon-fulfillment-technologies-inbound</link>
+      <guid isPermaLink="false">908dc42eba8b44e1</guid>
       <description>Bellevue, Washington, USA · mid_level · 95d</description>
       <pubDate>Tue, 29 Sep 2026 00:00:00 GMT</pubDate>
     </item>
@@ -12686,14 +12805,14 @@
       <title>Snowflake — Principal Software Engineer II - Interoperable Foundations</title>
       <link>https://jobs.ashbyhq.com/snowflake/d297d07c-eaa7-4896-946d-df2879c8cde3</link>
       <guid isPermaLink="false">fd519c6ea8257798</guid>
-      <description>US-WA-Bellevue · mid_level · 96d</description>
+      <description>US-WA-Bellevue +1 more · mid_level · 96d</description>
       <pubDate>Mon, 28 Sep 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Snowflake — Senior/Staff Software Engineer - Postgres Control Plane</title>
       <link>https://jobs.ashbyhq.com/snowflake/b99ba76c-0938-4a41-931b-d1fb2543126c</link>
       <guid isPermaLink="false">56de366602bfc3c7</guid>
-      <description>US-WA-Bellevue · mid_level · 98d</description>
+      <description>US-WA-Bellevue +1 more · mid_level · 98d</description>
       <pubDate>Sat, 26 Sep 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -12715,6 +12834,13 @@
       <link>https://jobs.lever.co/palantir/a576c5ef-2a51-4522-9c98-bca5ac2abbb3</link>
       <guid isPermaLink="false">31961d143adbe497</guid>
       <description>New York, NY · other · 99d</description>
+      <pubDate>Fri, 25 Sep 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Snowflake — Software Engineer - Postgres</title>
+      <link>https://jobs.ashbyhq.com/snowflake/6e96b818-2350-4601-8bdd-7ddd6c4a5f6d</link>
+      <guid isPermaLink="false">6cbd5ef879841ac2</guid>
+      <description>US-CA-Menlo Park +1 more · other · 99d</description>
       <pubDate>Fri, 25 Sep 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -12830,6 +12956,13 @@
       <pubDate>Wed, 23 Sep 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Amazon — Software Development Engineer, ZeroTouch GSG at Amazon Leo</title>
+      <link>https://www.amazon.jobs/en/jobs/10558223/software-development-engineer-zerotouch-gsg-at-amazon-leo</link>
+      <guid isPermaLink="false">d0dae857957eab7d</guid>
+      <description>Redmond, Washington, USA · unknown · 101d</description>
+      <pubDate>Wed, 23 Sep 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>ClickHouse — Senior Backend Engineer - ClickPipes Platform</title>
       <link>https://jobs.ashbyhq.com/clickhouse/e6ea501b-70dc-4d50-8e53-68ec87139b6d</link>
       <guid isPermaLink="false">731163e8e5db1298</guid>
@@ -12842,6 +12975,13 @@
       <guid isPermaLink="false">25572f562d547189</guid>
       <description>US-WA-Bellevue · mid_level · 101d</description>
       <pubDate>Wed, 23 Sep 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Amazon — Software Development Engineer, AWS Athena and Glue ETL</title>
+      <link>https://www.amazon.jobs/en/jobs/10557046/software-development-engineer-aws-athena-and-glue-etl</link>
+      <guid isPermaLink="false">ad2c7accc1055e96</guid>
+      <description>East Palo Alto, California, USA · unknown · 102d</description>
+      <pubDate>Tue, 22 Sep 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer, AWS Networks</title>
@@ -12868,7 +13008,14 @@
       <title>Ramp — Software Engineer, Tech Lead, Travel</title>
       <link>https://jobs.ashbyhq.com/ramp/3c43dea1-3cd7-45ab-96f1-4054cfa875ff</link>
       <guid isPermaLink="false">065572df81cb176d</guid>
-      <description>New York, NY (HQ) · mid_level · 102d</description>
+      <description>New York, NY (HQ) +2 more · mid_level · 102d</description>
+      <pubDate>Tue, 22 Sep 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Snowflake — Senior Software Engineer - Foundation DB</title>
+      <link>https://jobs.ashbyhq.com/snowflake/5a4a6ea7-fcfb-4639-83ce-90266cad1548</link>
+      <guid isPermaLink="false">0cfe8fee0da9442b</guid>
+      <description>US-CA-Menlo Park +1 more · mid_level · 102d</description>
       <pubDate>Tue, 22 Sep 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -12903,7 +13050,7 @@
       <title>Ramp — Software Engineer, Frontend, Growth</title>
       <link>https://jobs.ashbyhq.com/ramp/7cd46077-05fe-4cd7-816f-5528638342f1</link>
       <guid isPermaLink="false">31d2a1bd1443d02e</guid>
-      <description>New York, NY (HQ) · other · 103d</description>
+      <description>New York, NY (HQ) +1 more · other · 103d</description>
       <pubDate>Mon, 21 Sep 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -12943,22 +13090,15 @@
     </item>
     <item>
       <title>Amazon — Software Development Engineer, Leo Flight Software Team</title>
-      <link>https://www.amazon.jobs/en/jobs/10553001/software-development-engineer-leo-flight-software-team</link>
-      <guid isPermaLink="false">42e5b8ff4d3f8791</guid>
-      <description>Redmond, Washington, USA · unknown · 106d</description>
-      <pubDate>Fri, 18 Sep 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Amazon — Software Development Engineer, Leo Flight Software Team</title>
       <link>https://www.amazon.jobs/en/jobs/10553002/software-development-engineer-leo-flight-software-team</link>
       <guid isPermaLink="false">0b42a64ff64ef189</guid>
       <description>Redmond, Washington, USA · unknown · 106d</description>
       <pubDate>Fri, 18 Sep 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Amazon — Software Development Engineer, Leo VirtSat Platform</title>
-      <link>https://www.amazon.jobs/en/jobs/10553004/software-development-engineer-leo-virtsat-platform</link>
-      <guid isPermaLink="false">0ad275d5d5c05e50</guid>
+      <title>Amazon — Software Development Engineer, Leo Flight Software Team</title>
+      <link>https://www.amazon.jobs/en/jobs/10553001/software-development-engineer-leo-flight-software-team</link>
+      <guid isPermaLink="false">42e5b8ff4d3f8791</guid>
       <description>Redmond, Washington, USA · unknown · 106d</description>
       <pubDate>Fri, 18 Sep 2026 00:00:00 GMT</pubDate>
     </item>
@@ -12966,6 +13106,13 @@
       <title>Amazon — Software Development Engineer, Leo VirtSat Platform</title>
       <link>https://www.amazon.jobs/en/jobs/10553003/software-development-engineer-leo-virtsat-platform</link>
       <guid isPermaLink="false">38028471daea3413</guid>
+      <description>Redmond, Washington, USA · unknown · 106d</description>
+      <pubDate>Fri, 18 Sep 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Amazon — Software Development Engineer, Leo VirtSat Platform</title>
+      <link>https://www.amazon.jobs/en/jobs/10553004/software-development-engineer-leo-virtsat-platform</link>
+      <guid isPermaLink="false">0ad275d5d5c05e50</guid>
       <description>Redmond, Washington, USA · unknown · 106d</description>
       <pubDate>Fri, 18 Sep 2026 00:00:00 GMT</pubDate>
     </item>
@@ -12992,9 +13139,16 @@
     </item>
     <item>
       <title>Amazon — Software Development Engineer, Frontier Amazon Dedicated Cloud (ADC)</title>
-      <link>https://www.amazon.jobs/en/jobs/10551920/software-development-engineer-frontier-amazon-dedicated-cloud-adc</link>
-      <guid isPermaLink="false">774d7492936c9ab2</guid>
+      <link>https://www.amazon.jobs/en/jobs/10551896/software-development-engineer-frontier-amazon-dedicated-cloud-adc</link>
+      <guid isPermaLink="false">f4e8ec869a24187e</guid>
       <description>Denver, Colorado, USA · unknown · 107d</description>
+      <pubDate>Thu, 17 Sep 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Amazon — Software Development Engineer, Tax and Account Compliance Tech</title>
+      <link>https://www.amazon.jobs/en/jobs/10552226/software-development-engineer-tax-and-account-compliance-tech</link>
+      <guid isPermaLink="false">20c82a6f8bb44b07</guid>
+      <description>Seattle, Washington, USA · unknown · 107d</description>
       <pubDate>Thu, 17 Sep 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -13016,6 +13170,13 @@
       <link>https://www.amazon.jobs/en/jobs/10544656/software-development-engineer-level-5</link>
       <guid isPermaLink="false">f04510a154f7f919</guid>
       <description>Seattle, Washington, USA · unknown · 108d</description>
+      <pubDate>Wed, 16 Sep 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Amazon — Software Development Engineer, Amazon DSP, Amazon Ad Exchange</title>
+      <link>https://www.amazon.jobs/en/jobs/10547074/software-development-engineer-amazon-dsp-amazon-ad-exchange</link>
+      <guid isPermaLink="false">8374cfad9499882e</guid>
+      <description>Arlington, Virginia, USA · unknown · 108d</description>
       <pubDate>Wed, 16 Sep 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -13085,7 +13246,7 @@
       <title>Substack — Full Stack Software Engineer - Sponsorships</title>
       <link>https://jobs.ashbyhq.com/substack/6c70c3bb-e722-4689-bc9d-cc44136358b5</link>
       <guid isPermaLink="false">93bea10172b2c54f</guid>
-      <description>San Francisco (HQ) · other · 109d</description>
+      <description>San Francisco (HQ) +2 more · other · 109d</description>
       <pubDate>Tue, 15 Sep 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -13113,7 +13274,7 @@
       <title>OpenAI — Software Engineer, API Frontiers</title>
       <link>https://jobs.ashbyhq.com/openai/b6a86e39-8059-4ccf-8d33-1bf5bd92fa86</link>
       <guid isPermaLink="false">0516a581716a7647</guid>
-      <description>New York City · other · 113d</description>
+      <description>New York City +1 more · other · 113d</description>
       <pubDate>Fri, 11 Sep 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -13225,7 +13386,7 @@
       <title>OpenAI — Engineering Manager, Client Platform Engineering</title>
       <link>https://jobs.ashbyhq.com/openai/5df9e349-f8e1-4cfd-ba20-ec9e4115d564</link>
       <guid isPermaLink="false">83fc122467db8d47</guid>
-      <description>San Francisco · mid_level · 116d</description>
+      <description>San Francisco +2 more · mid_level · 116d</description>
       <pubDate>Tue, 08 Sep 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -13247,6 +13408,13 @@
       <link>https://www.amazon.jobs/en/jobs/10530431/software-development-engineer-ii-aws-edge-connectivity-services</link>
       <guid isPermaLink="false">04e4b2cd037f889d</guid>
       <description>Arlington, Virginia, USA · mid_level · 120d</description>
+      <pubDate>Fri, 04 Sep 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Amazon — Software Development Engineer Intern/Co-Op, ROBOTICS - 2027</title>
+      <link>https://www.amazon.jobs/en/jobs/10529525/software-development-engineer-intern-co-op-robotics-2027</link>
+      <guid isPermaLink="false">ad6924ac45f73acc</guid>
+      <description>North Reading, Massachusetts, USA · internship · 120d</description>
       <pubDate>Fri, 04 Sep 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -13369,13 +13537,6 @@
       <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Amazon — Software Development Engineer, Marketing Measurement and Performance Science</title>
-      <link>https://www.amazon.jobs/en/jobs/10525063/software-development-engineer-marketing-measurement-and-performance-science</link>
-      <guid isPermaLink="false">33ee538dad60d57c</guid>
-      <description>Seattle, Washington, USA · unknown · 123d</description>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Plaid — Senior Software Engineer, Full Stack</title>
       <link>https://jobs.ashbyhq.com/plaid/d7cfe5b0-211a-41aa-a3c8-ea2844799a68</link>
       <guid isPermaLink="false">b4f7e81cb62ac59d</guid>
@@ -13496,15 +13657,15 @@
     </item>
     <item>
       <title>Amazon — Software Development Engineer, Leo Secure Communications Team</title>
-      <link>https://www.amazon.jobs/en/jobs/10517076/software-development-engineer-leo-secure-communications-team</link>
-      <guid isPermaLink="false">9735852a817026a6</guid>
+      <link>https://www.amazon.jobs/en/jobs/10517077/software-development-engineer-leo-secure-communications-team</link>
+      <guid isPermaLink="false">b437edae16d4cede</guid>
       <description>Redmond, Washington, USA · unknown · 128d</description>
       <pubDate>Thu, 27 Aug 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer, Leo Secure Communications Team</title>
-      <link>https://www.amazon.jobs/en/jobs/10517077/software-development-engineer-leo-secure-communications-team</link>
-      <guid isPermaLink="false">b437edae16d4cede</guid>
+      <link>https://www.amazon.jobs/en/jobs/10517076/software-development-engineer-leo-secure-communications-team</link>
+      <guid isPermaLink="false">9735852a817026a6</guid>
       <description>Redmond, Washington, USA · unknown · 128d</description>
       <pubDate>Thu, 27 Aug 2026 00:00:00 GMT</pubDate>
     </item>
@@ -13558,17 +13719,10 @@
       <pubDate>Tue, 25 Aug 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Amazon — Embedded Software Development Engineer - Sensor &amp; Compute, Amazon Robotics</title>
-      <link>https://www.amazon.jobs/en/jobs/10512938/embedded-software-development-engineer-sensor-compute-amazon-robotics</link>
-      <guid isPermaLink="false">26ba7c9f26a46ea7</guid>
-      <description>North Reading, Massachusetts, USA · unknown · 131d</description>
-      <pubDate>Mon, 24 Aug 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Notion — Software Engineer, Developer Platform</title>
       <link>https://jobs.ashbyhq.com/notion/1fc309c8-da20-4ff2-84c7-8b863ece2b0a</link>
       <guid isPermaLink="false">319f59824c6e8d9a</guid>
-      <description>San Francisco, California · other · 131d</description>
+      <description>San Francisco, California +1 more · other · 131d</description>
       <pubDate>Mon, 24 Aug 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -13583,6 +13737,13 @@
       <link>https://jobs.ashbyhq.com/openai/ec317080-e2d2-4a73-93e6-e0a9ae6fdf96</link>
       <guid isPermaLink="false">902596db19867806</guid>
       <description>San Francisco · other · 131d</description>
+      <pubDate>Mon, 24 Aug 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Snowflake — Staff Software Engineer</title>
+      <link>https://jobs.ashbyhq.com/snowflake/b470bf43-46b4-4a31-a164-7181e7372d29</link>
+      <guid isPermaLink="false">9b432aa3ce8583d0</guid>
+      <description>US-CA-Menlo Park +1 more · mid_level · 131d</description>
       <pubDate>Mon, 24 Aug 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -13638,7 +13799,7 @@
       <title>ClickHouse — Senior Cloud Software Engineer - Observability Platform</title>
       <link>https://jobs.ashbyhq.com/clickhouse/e863d643-244a-422a-b750-292e0a0d555f</link>
       <guid isPermaLink="false">b567872d9372c90c</guid>
-      <description>United States · mid_level · 135d</description>
+      <description>United States +4 more · mid_level · 135d</description>
       <pubDate>Thu, 20 Aug 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -13652,7 +13813,7 @@
       <title>Plaid — Staff Site Reliability Engineer - Release Engineering</title>
       <link>https://jobs.ashbyhq.com/plaid/07cde72b-a127-48a8-b01a-570de5768340</link>
       <guid isPermaLink="false">c47a95fa752129e6</guid>
-      <description>San Francisco HQ · mid_level · 135d</description>
+      <description>San Francisco HQ +1 more · mid_level · 135d</description>
       <pubDate>Thu, 20 Aug 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -13680,7 +13841,7 @@
       <title>Substack — Full Stack Software Engineer - Growth</title>
       <link>https://jobs.ashbyhq.com/substack/110ac422-58fb-461f-b249-9072eff43f3a</link>
       <guid isPermaLink="false">3fbb14213ff23342</guid>
-      <description>San Francisco (HQ) · other · 136d</description>
+      <description>San Francisco (HQ) +2 more · other · 136d</description>
       <pubDate>Wed, 19 Aug 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -13778,7 +13939,7 @@
       <title>Notion — Software Engineer Intern (Summer 2027)</title>
       <link>https://jobs.ashbyhq.com/notion/3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c</link>
       <guid isPermaLink="false">da9d6e3435e6b8f3</guid>
-      <description>San Francisco, California · internship · 141d</description>
+      <description>San Francisco, California +1 more · internship · 141d</description>
       <pubDate>Fri, 14 Aug 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -13792,7 +13953,7 @@
       <title>OpenAI — Software Engineer, Compute Infrastructure</title>
       <link>https://jobs.ashbyhq.com/openai/ca300a6d-a2a7-4580-aad7-323fbdfee7b1</link>
       <guid isPermaLink="false">f8228a53ab60ab0b</guid>
-      <description>San Francisco · other · 141d</description>
+      <description>San Francisco +3 more · other · 141d</description>
       <pubDate>Fri, 14 Aug 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -13811,15 +13972,15 @@
     </item>
     <item>
       <title>Amazon — Software Development Engineer, STRADA</title>
-      <link>https://www.amazon.jobs/en/jobs/10500766/software-development-engineer-strada</link>
-      <guid isPermaLink="false">b96f2e4110592968</guid>
+      <link>https://www.amazon.jobs/en/jobs/10500767/software-development-engineer-strada</link>
+      <guid isPermaLink="false">ed75cc8d2e115a3f</guid>
       <description>Minneapolis, Minnesota, USA · unknown · 142d</description>
       <pubDate>Thu, 13 Aug 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer, STRADA</title>
-      <link>https://www.amazon.jobs/en/jobs/10500767/software-development-engineer-strada</link>
-      <guid isPermaLink="false">ed75cc8d2e115a3f</guid>
+      <link>https://www.amazon.jobs/en/jobs/10500766/software-development-engineer-strada</link>
+      <guid isPermaLink="false">b96f2e4110592968</guid>
       <description>Minneapolis, Minnesota, USA · unknown · 142d</description>
       <pubDate>Thu, 13 Aug 2026 00:00:00 GMT</pubDate>
     </item>
@@ -13841,7 +14002,7 @@
       <title>Plaid — Staff Software Engineer - AI &amp; Intelligent Tooling</title>
       <link>https://jobs.ashbyhq.com/plaid/41448609-24d6-44ea-a5ba-c87cf3dc3f0d</link>
       <guid isPermaLink="false">83d099da01cbefcd</guid>
-      <description>San Francisco HQ · mid_level · 143d</description>
+      <description>San Francisco HQ +2 more · mid_level · 143d</description>
       <pubDate>Wed, 12 Aug 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -13883,7 +14044,7 @@
       <title>Notion — Software Engineer, Product Infrastructure</title>
       <link>https://jobs.ashbyhq.com/notion/ca74504a-9b91-4ce3-b0df-97919b46e749</link>
       <guid isPermaLink="false">1e95b3666f37a127</guid>
-      <description>San Francisco, California · other · 145d</description>
+      <description>San Francisco, California +1 more · other · 145d</description>
       <pubDate>Mon, 10 Aug 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -13897,20 +14058,27 @@
       <title>OpenAI — Staff Software Engineer, Identity</title>
       <link>https://jobs.ashbyhq.com/openai/7facc4fa-70f0-4f2b-8b0c-8bb79c3296c1</link>
       <guid isPermaLink="false">da77d28343dc87df</guid>
-      <description>San Francisco · mid_level · 149d</description>
+      <description>San Francisco +1 more · mid_level · 149d</description>
       <pubDate>Thu, 06 Aug 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Amazon — Software Development Engineer II, AWS SageMaker AI</title>
-      <link>https://www.amazon.jobs/en/jobs/10492391/software-development-engineer-ii-aws-sagemaker-ai</link>
-      <guid isPermaLink="false">62fa6cf962bf2bd1</guid>
-      <description>Bellevue, Washington, USA · mid_level · 150d</description>
-      <pubDate>Wed, 05 Aug 2026 00:00:00 GMT</pubDate>
+      <title>Snowflake — Senior Software Engineer, CXE – Frontier Engineering</title>
+      <link>https://jobs.ashbyhq.com/snowflake/6796fd48-b377-4943-9149-1dcc0b3b2562</link>
+      <guid isPermaLink="false">c88a0a94d6f9b14b</guid>
+      <description>US-CA-Menlo Park +2 more · mid_level · 149d</description>
+      <pubDate>Thu, 06 Aug 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer II, AWS SageMaker AI</title>
       <link>https://www.amazon.jobs/en/jobs/10492392/software-development-engineer-ii-aws-sagemaker-ai</link>
       <guid isPermaLink="false">ce9cc4bcc39f82dd</guid>
+      <description>Bellevue, Washington, USA · mid_level · 150d</description>
+      <pubDate>Wed, 05 Aug 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Amazon — Software Development Engineer II, AWS SageMaker AI</title>
+      <link>https://www.amazon.jobs/en/jobs/10492391/software-development-engineer-ii-aws-sagemaker-ai</link>
+      <guid isPermaLink="false">62fa6cf962bf2bd1</guid>
       <description>Bellevue, Washington, USA · mid_level · 150d</description>
       <pubDate>Wed, 05 Aug 2026 00:00:00 GMT</pubDate>
     </item>
@@ -13930,15 +14098,15 @@
     </item>
     <item>
       <title>Amazon — Software Development Engineer, Bottlerocket</title>
-      <link>https://www.amazon.jobs/en/jobs/10492049/software-development-engineer-bottlerocket</link>
-      <guid isPermaLink="false">7630f9686947cfeb</guid>
+      <link>https://www.amazon.jobs/en/jobs/10492048/software-development-engineer-bottlerocket</link>
+      <guid isPermaLink="false">6ba1f71fc9b30ae0</guid>
       <description>Seattle, Washington, USA · unknown · 151d</description>
       <pubDate>Tue, 04 Aug 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer, Bottlerocket</title>
-      <link>https://www.amazon.jobs/en/jobs/10492048/software-development-engineer-bottlerocket</link>
-      <guid isPermaLink="false">6ba1f71fc9b30ae0</guid>
+      <link>https://www.amazon.jobs/en/jobs/10492049/software-development-engineer-bottlerocket</link>
+      <guid isPermaLink="false">7630f9686947cfeb</guid>
       <description>Seattle, Washington, USA · unknown · 151d</description>
       <pubDate>Tue, 04 Aug 2026 00:00:00 GMT</pubDate>
     </item>
@@ -13971,6 +14139,13 @@
       <pubDate>Mon, 03 Aug 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Amazon — Software Development Engineer II, Secure Connection Services (SCS)</title>
+      <link>https://www.amazon.jobs/en/jobs/10490666/software-development-engineer-ii-secure-connection-services-scs</link>
+      <guid isPermaLink="false">4669b44e0d5e538d</guid>
+      <description>Herndon, Virginia, USA · mid_level · 152d</description>
+      <pubDate>Mon, 03 Aug 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Amazon — Software Development Engineer III, Selection Economics Tech</title>
       <link>https://www.amazon.jobs/en/jobs/10490900/software-development-engineer-iii-selection-economics-tech</link>
       <guid isPermaLink="false">b15f66e68d5d1ac9</guid>
@@ -13997,13 +14172,6 @@
       <guid isPermaLink="false">12b0517c2291883a</guid>
       <description>New York, New York, USA · unknown · 156d</description>
       <pubDate>Thu, 30 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Amazon — Software Development Engineer III, AWS Sagemaker Lakehouse Catalog</title>
-      <link>https://www.amazon.jobs/en/jobs/10487771/software-development-engineer-iii-aws-sagemaker-lakehouse-catalog</link>
-      <guid isPermaLink="false">a32153393f0e0f09</guid>
-      <description>East Palo Alto, California, USA · unknown · 157d</description>
-      <pubDate>Wed, 29 Jul 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Amazon — Software Development Engineer, AWS Config, AWS Config</title>
@@ -14045,6 +14213,13 @@
       <link>https://jobs.ashbyhq.com/ramp/b614563f-3ce6-4dca-b5ba-0e5a6c8bda27</link>
       <guid isPermaLink="false">b30a7947bc48ff1b</guid>
       <description>New York, NY (HQ) · other · 158d</description>
+      <pubDate>Tue, 28 Jul 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Snowflake — Software Engineer - Database Engineering</title>
+      <link>https://jobs.ashbyhq.com/snowflake/db1375f0-ea5d-404a-b640-259f94dbc995</link>
+      <guid isPermaLink="false">6d0be889359c1396</guid>
+      <description>US-CA-Menlo Park +1 more · other · 158d</description>
       <pubDate>Tue, 28 Jul 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -14212,7 +14387,7 @@
       <title>Snowflake — Staff Software Engineer</title>
       <link>https://jobs.ashbyhq.com/snowflake/9792736b-382f-4c2d-90eb-f53134ea5d37</link>
       <guid isPermaLink="false">ddea364ef2cc0304</guid>
-      <description>US-WA-Bellevue · mid_level · 172d</description>
+      <description>US-WA-Bellevue +1 more · mid_level · 172d</description>
       <pubDate>Tue, 14 Jul 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -14289,7 +14464,7 @@
       <title>OpenAI — Applied AI Engineer, API Platform, Digital Natives</title>
       <link>https://jobs.ashbyhq.com/openai/5c3a17db-62f1-4145-93b0-2f207d4d4af8</link>
       <guid isPermaLink="false">39c6dd155d7a2089</guid>
-      <description>San Francisco · other · 178d</description>
+      <description>San Francisco +1 more · other · 178d</description>
       <pubDate>Wed, 08 Jul 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -14422,12 +14597,6 @@
       <link>https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Staff-Software-Engineer_R0139044-1</link>
       <guid isPermaLink="false">b81d65b6e3769b32</guid>
       <description>San Jose, California, United States of America +1 more · mid_level · 4d</description>
-    </item>
-    <item>
-      <title>Snap — Software Engineer, ML Infrastructure, Level 4, ML Platform Experience</title>
-      <link>https://snapchat.wd1.myworkdayjobs.com/sourced/job/Sunnyvale-California/Software-Engineer--ML-Infrastructure--Level-4--ML-Platform-Experience_R0047736-1</link>
-      <guid isPermaLink="false">8482b6a601bd78ea</guid>
-      <description>Sunnyvale, California +2 more · other · 4d</description>
     </item>
     <item>
       <title>Workday — Senior Software Engineer - US Federal</title>
@@ -14682,28 +14851,10 @@
       <description>Washington - Seattle Campus +1 more · other · 18d</description>
     </item>
     <item>
-      <title>Snap — Embedded Software Engineer, Wireless Cellular, Level 5</title>
-      <link>https://snapchat.wd1.myworkdayjobs.com/sourced/job/San-Diego-California/Embedded-Software-Engineer--Wireless-Cellular--Level-5_R0047765</link>
-      <guid isPermaLink="false">0c549da9c7306652</guid>
-      <description>San Diego, California · other · 18d</description>
-    </item>
-    <item>
-      <title>Snap — Principal Software Engineer, Delivery Platform</title>
-      <link>https://snapchat.wd1.myworkdayjobs.com/sourced/job/Sunnyvale-California/Principal-Software-Engineer--Delivery-Platform_R0045213</link>
-      <guid isPermaLink="false">9e09aa24faf6348c</guid>
-      <description>Sunnyvale, California · mid_level · 21d</description>
-    </item>
-    <item>
       <title>CrowdStrike — Sr. Software Engineer, Cloud - Global Command Engine (Hybrid, Sunnyvale)</title>
       <link>https://crowdstrike.wd5.myworkdayjobs.com/CrowdStrikeCareers/job/USA---Sunnyvale-CA/Sr-Backend-Engineer--Hybrid-_R30905</link>
       <guid isPermaLink="false">e752b83aab863a34</guid>
       <description>USA - Sunnyvale, CA · mid_level · 24d</description>
-    </item>
-    <item>
-      <title>Snap — Software Engineer, Audio, Level 4</title>
-      <link>https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer--Audio--Level-4_R0047695</link>
-      <guid isPermaLink="false">2726d44bc4fbc07f</guid>
-      <description>Los Angeles, California · other · 25d</description>
     </item>
     <item>
       <title>Visa — Military Program – Software Engineering Opportunities | SWE, Senior SWE &amp; Staff SWE</title>
@@ -14716,18 +14867,6 @@
       <link>https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Senior-Mobile-Engineer--Flutter--iOS---Android----Layla-AI_R-111609</link>
       <guid isPermaLink="false">55ed623b940879a5</guid>
       <description>Washington - Seattle Campus +1 more · mid_level · 26d</description>
-    </item>
-    <item>
-      <title>Snap — Embedded Software Engineer, Camera, Level 3</title>
-      <link>https://snapchat.wd1.myworkdayjobs.com/sourced/job/San-Diego-California/Embedded-Software-Engineer--Camera--Level-3_R0047694</link>
-      <guid isPermaLink="false">adc7eb31dc27cbc6</guid>
-      <description>San Diego, California · other · 28d</description>
-    </item>
-    <item>
-      <title>Snap — Manager, Software Engineering, Core Infrastructure</title>
-      <link>https://snapchat.wd1.myworkdayjobs.com/sourced/job/Bellevue-Washington/Manager--Software-Engineering--Core-Infrastructure_R0047626-2</link>
-      <guid isPermaLink="false">423c5057615aec0a</guid>
-      <description>Bellevue, Washington · mid_level · 28d</description>
     </item>
     <item>
       <title>Cisco — Lead Backend Engineer, AI Defense (Hybrid)</title>
@@ -14830,12 +14969,6 @@
       <link>https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Software-Development-Engineer-4_R171262</link>
       <guid isPermaLink="false">dcc77ffcde8b35ae</guid>
       <description>San Jose · other · 32d</description>
-    </item>
-    <item>
-      <title>Snap — Software Engineer, Backend, Level 5, Bitmoji (1 year fixed term)</title>
-      <link>https://snapchat.wd1.myworkdayjobs.com/sourced/job/Toronto-Canada/Software-Engineer--Backend--Level-5--Bitmoji--1-year-fixed-term-_R0047606</link>
-      <guid isPermaLink="false">d990161d63444c7d</guid>
-      <description>Toronto, Canada · other · 33d</description>
     </item>
   </channel>
 </rss>
