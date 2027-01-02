@@ -126,6 +126,9 @@ export function formatSalaryShort(salary: {
 // that slips through (a brand-new board slug, a manually tracked entry).
 const COMPANY_CANONICAL: Record<string, string> = {
   openai: "OpenAI",
+  "emaratech 2": "Emaratech",
+  "injaz egypt": "INJAZ Egypt",
+  "aiesec egypt": "AIESEC Egypt",
   mongodb: "MongoDB",
   clickhouse: "ClickHouse",
   scaleai: "Scale AI",

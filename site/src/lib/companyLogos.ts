@@ -98,7 +98,7 @@ const COMPANY_DOMAINS: Record<string, string> = {
   // uses B.TECH's verified public domain because the Workable description
   // identifies b_labs as B.TECH's transformation and digitization arm.
   robusta: "robustagroup.com", synapseanalytics: "synapse-analytics.io",
-  foodics: "foodics.com", lucidya: "lucidya.com", salla: "salla.com",
+  emaratech: "emaratech.ae", foodics: "foodics.com", lucidya: "lucidya.com", salla: "salla.com",
   cognitev: "cognitev.com", dubizzle: "dubizzle.com", sahl: "sahlpay.app",
   moneyfellows: "moneyfellows.com", "nawy real estate": "nawy.com", blabs: "btech.com",
   // Verified 2026-11-07 (homepage title / careers-site match; Cloudflare/Akamai-

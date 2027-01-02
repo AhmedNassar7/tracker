@@ -22,6 +22,9 @@ import re
 # normalized name (see `_key`); values are the final display string.
 CANONICAL = {
     "openai": "OpenAI",
+    "emaratech 2": "Emaratech",
+    "injaz egypt": "INJAZ Egypt",
+    "aiesec egypt": "AIESEC Egypt",
     "mongodb": "MongoDB",
     "clickhouse": "ClickHouse",
     "scaleai": "Scale AI",
