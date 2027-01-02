@@ -19,6 +19,8 @@ const {
 
 const base = BASE_URL;
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
+// Share previews only accept absolute image URLs.
+const ogImageURL = new URL(`${base}og-image.png`, Astro.site);
 
 // RSS feeds — data/feeds/*.xml live in the tracker repo, served from the same
 // jsDelivr mirror the runtime data fetch uses.
@@ -76,9 +78,14 @@ const activeHref = NAV_LINKS.find((link) => link.match(Astro.url.pathname))?.hre
 		<meta property="og:title" content={title} />
 		<meta property="og:description" content={description} />
 		<meta property="og:url" content={canonicalURL} />
-		<meta name="twitter:card" content="summary" />
+		<meta property="og:image" content={ogImageURL} />
+		<meta property="og:image:width" content="1200" />
+		<meta property="og:image:height" content="630" />
+		<meta property="og:image:alt" content="tracker — software engineering jobs, internships, hackathons and events" />
+		<meta name="twitter:card" content="summary_large_image" />
 		<meta name="twitter:title" content={title} />
 		<meta name="twitter:description" content={description} />
+		<meta name="twitter:image" content={ogImageURL} />
 		<script is:inline>
 			// Runs before first paint (blocking, in <head>) so the page never
 			// flashes the wrong theme. No stored preference means "follow the

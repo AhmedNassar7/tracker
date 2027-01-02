@@ -6,7 +6,9 @@
 #
 # Format (no YAML dependency — the same simple line parsing the other
 # configs use):
-#   Name | Organizer | City, Country | START_DATE | URL
+#   Name | Organizer | City, Country | START_DATE | URL [| hackathon]
+# The optional "hackathon" lists the row under hackathons; its date is then the
+# REGISTRATION DEADLINE, which is what the countdown there means.
 # START_DATE is ISO YYYY-MM-DD (the first day of the event).
 # Lines starting with '#' and blank lines are ignored.
 #
@@ -18,13 +20,27 @@
 
 # --- Egypt / MENA ---
 NEXT Summit                | NEXT Summit   | Cairo, Egypt        | 2026-09-12 | https://nextsummit.io/
-Techne Summit Cairo        | Techne        | Cairo, Egypt        | 2026-09-26 | https://technesummit.com/2026
-Techne Summit Alexandria   | Techne        | Alexandria, Egypt   | 2026-10-03 | https://technesummit.com/2026
+Techne Summit Cairo        | Techne        | Cairo, Egypt        | 2027-09-25 | https://technesummit.com/
+Techne Summit Alexandria   | Techne        | Alexandria, Egypt   | 2027-10-02 | https://technesummit.com/
 GITEX GLOBAL               | KAOUN Int'l   | Dubai, UAE          | 2026-12-07 | https://www.gitex.com/
-RiseUp Summit              | RiseUp        | Cairo, Egypt        | 2027-02-05 | https://riseupsummit.com/
+RiseUp Summit              | RiseUp        | Cairo, Egypt        | 2027-04-08 | https://riseupsummit.com/
 STEP Conference            | STEP          | Dubai, UAE          | 2027-02-03 | https://stepconference.com/
 LEAP                       | LEAP          | Riyadh, Saudi Arabia| 2027-04-12 | https://onegiantleap.com/
-Egypt Career Summit        | Career 180    | Cairo, Egypt        | 2026-04-03 | https://egyptcareersummit.com/
+Egypt Career Summit        | Career 180    | Cairo, Egypt        | 2027-04-09 | https://egyptcareersummit.com/
+# Each date below was read on the organizer's own page, 2027-01-02.
+Egyptian HEP Detector Simulation Workshop (apply by 15 Jan) | CHEP, Fayoum University | Fayoum, Egypt | 2027-01-30 | https://indico.cern.ch/event/1765970/
+PgDay Egypt 2027           | PostgreSQL Egypt | New Administrative Capital, Egypt | 2027-01-30 | https://2027.pgegypt.org/
+Cairo Dreamin' 2027        | Cairo Dreamin' (Salesforce community) | Cairo, Egypt | 2027-01-30 | https://www.cairodreamin.com/
+Founders Live Cairo        | Founders Live | Giza, Egypt         | 2027-01-30 | https://www.founderslive.com/events-list/cairo-2027-01
+RoboCupJunior Egypt 2027 (register by 1 Feb) | AASTMT | Cairo, Egypt | 2027-04-01 | https://www.rcjegypt.org/registration
+AI Everything MEA Egypt    | AI Everything | Cairo, Egypt        | 2027-06-08 | https://aieverythingegypt.com/
+Cairo ICT 2027             | Cairo ICT     | Cairo, Egypt        | 2027-11-07 | https://cairoict.com/exhibit
+# Hackathons and contests: the date is the registration deadline.
+Eclipse of the Century Hackathon (Egyptian university students) | NRIAG | Egypt | 2027-02-01 | https://www.nriag.sci.eg/luxoreclipse/ | hackathon
+NUCPA 2027 programming contest (online qualifier 6 Feb, final 16 Apr) | Nile University | Giza, Egypt | 2027-02-02 | https://www.nucpa.org/ | hackathon
+Egypt AI & IoT Challenge 2027 | Egypt AI & IoT Challenge | Egypt | 2027-02-28 | https://egypt.arabiotai.org | hackathon
+# Not added, no 2027 date published yet: CU-AI Nexus (ainexus26.cu.edu.eg),
+# IndabaX Egypt (indabax-egypt.com), NASA Space Apps Cairo, ECPC, NEXT Summit.
 
 # --- Global ---
 Web Summit                 | Web Summit    | Lisbon, Portugal    | 2026-11-09 | https://websummit.com/

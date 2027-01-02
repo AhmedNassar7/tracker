@@ -1607,8 +1607,8 @@ def write_outputs(rows):
         log_error=log_error,
         check_url_alive=check_url_alive,
         link_cache_path=DATA_OUT / "link-cache.json",
-        carry_forward=lambda previous_rows, fresh_ids: HEALTH.carry_forward(
-            previous_rows, fresh_ids, key_field="source",
+        carry_forward=lambda previous_rows, fresh_rows: HEALTH.carry_forward(
+            previous_rows, fresh_rows, key_field="source",
             path=DATA_OUT / "source-health.json", now_iso=NOW_ISO, log_warn=log_warn,
         ),
     )

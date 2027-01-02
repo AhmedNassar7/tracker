@@ -140,7 +140,7 @@ Sections `ashby:` / `smartrecruiters:` (and `greenhouse:`/`lever:`/`workday:`/`p
 
 ### `config/events.yml`
 
-Hand-maintained tech/career events with no pollable API. One per line: `Name | Organizer | City, Country | YYYY-MM-DD | URL`. Loaded by `parse_curated_events()` / `fetch_curated_events()`; rendered as `kind:"event"` with a live countdown, **any past-dated row dropped** — bump the date for next year's edition. Verify date + URL against the organizer's site first.
+Hand-maintained tech/career events with no pollable API. One per line: `Name | Organizer | City, Country | YYYY-MM-DD | URL [| hackathon]` (with `hackathon`, the row is `kind:"hackathon"` and the date is its registration deadline). Loaded by `parse_curated_events()` / `fetch_curated_events()`; rendered as `kind:"event"` with a live countdown, **any past-dated row dropped** — bump the date for next year's edition. Verify date + URL against the organizer's site first.
 
 ### `config/job-entry.schema.json` / `config/public-entry.schema.json`
 
@@ -156,7 +156,7 @@ Every file is flat JSON or Markdown inside [data/](../data/), committed to git. 
 | `data/jobs-global-archive.json` | JSON (`JobEntry[]` + `closed_at`) | same | Closed/dead-linked/vanished curated jobs |
 | `data/public-opportunities.json` | JSON (`{jobs, hackathons, events}`) | `scripts/public_sources.py` via `public_outputs.py` | Public-board jobs + hackathons + events |
 | `data/stats.json` | JSON | `scripts/fetch.py` via `fetch_outputs.py` | Curated-feed counts by level/country/source |
-| `data/source-health.json` | JSON (`{generated_at, curated, public}`) | both layers via `source_health.py` | Sources failing right now: `failing_since`, `error`, `carried_rows` (postings kept from the last good run, for up to 72h). A healthy source has no entry |
+| `data/source-health.json` | JSON (`{generated_at, curated, public}`) | both layers via `source_health.py` | Sources failing right now: `failing_since`, `error`, `carried_rows` (postings kept from earlier runs, each for up to 72h after it was last seen), and `last_seen` (`{row id: time}`, only for postings seen after `failing_since`). A healthy source has no entry |
 | `data/site-index.json` | JSON (`SiteIndexEntry[]` + wrapper) | `scripts/build_data_readme.py` | Both feeds flattened into one checksummed list |
 | `data/stats-history.json` | JSON (`{updated_at, retention_days, snapshots[]}`) | `scripts/build_data_readme.py` | One `StatsHistorySnapshot` per run, capped to 90 days. Snapshots also carry a `dimensions` object (`by_level`/`by_region`/`by_remote_type`/`by_role_type`/`by_category` — exhaustive, blank → `unknown`; plus `by_country`/`by_source`/`top_companies` top ~15–20) from `summarize_snapshot_dimensions()`; optional in the schema |
 | `data/story-cards.json` | JSON (`{generated_at, cards[]}`) | `scripts/build_data_readme.py` | 3–4 "state of hiring" cards (`build_story_cards()`) from `stats-history.json` `dimensions` — `{id, title, detail, filter}`, `filter` = a partial FilterState the frontend applies on click. Week/month deltas dropped (not faked) when there's no earlier dimensioned snapshot |

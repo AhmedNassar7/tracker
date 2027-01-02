@@ -90,6 +90,19 @@ General-purpose boards worth checking directly if you're job-hunting in Egypt or
 | [Indeed Egypt](https://eg.indeed.com/) | Aggregated listings across Egypt with easy email/job alerts |
 | [Forasna](https://forasna.com/) | Arabic-first job board, strong for entry-level roles outside Cairo |
 
+## Volunteering (Egypt)
+
+Each of these had an open sign-up form when checked on 2027-01-02:
+
+| Organization | How to take part |
+|---|---|
+| [INJAZ Egypt](https://injazegypt.org/volunteer) | Apply as a volunteer; the team reviews your background and contacts you |
+| [Resala](https://www.resala.org/volunteering) | Volunteer with one of Egypt's charity branches, chosen by governorate (form in Arabic) |
+| [AIESEC Egypt](https://aiesec.org.eg/ogv) | Volunteer projects abroad for ages 18–30; a fee applies, so ask for the amount first |
+| [Enactus Egypt](https://enactusegypt.org/start-a-new-team/) | Start a student social-entrepreneurship team at your university (needs university approval) |
+
+For tech communities, [GDG Cairo](https://gdg.community.dev/gdg-cairo/) and [GDG Cloud Egypt](https://gdg.community.dev/gdg-cloud-egypt/) run free events. Neither lists a volunteer form, so ask the organizers.
+
 ## Other Job Trackers Worth Knowing
 
 tracker already pulls directly from the open-source repos below (see [SOURCES.md](../SOURCES.md) for the full source list) — you don't need to check them separately. They're listed here for transparency and credit, and because each has its own web app that goes beyond what a flat file can show:

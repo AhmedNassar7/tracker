@@ -329,6 +329,35 @@ def is_extra_software_title(title):
     return any(p.search(title) for p in PUBLIC_EXTRA_SOFTWARE_PATTERNS)
 
 
+# Tech disciplines beyond software engineering. The public layer publishes
+# these only for Egypt, where coverage is thin enough that leaving out a data,
+# AI, security or testing role loses more than it saves; everywhere else
+# is_software_job stays as strict as before. Tuned on 478 real titles from
+# Egyptian boards (PwC ETIC, Hitachi, Valeo, Nawy, Bosta, …), 2027-01-02.
+_WIDER_TECH_PATTERNS = [
+    re.compile(
+        r"\b(?:ai|ml|genai|llm|nlp|computer vision|data|big data|bi|business intelligence|analytics|integration"
+        r"|low.?code|network|embedded|automation test(?:ing)?|test(?:ing)? automation|machine learning)"
+        r"(?:\s+evaluation)?\s+(?:engineer(?:ing)?|developer|architect|scientist|model?ler)\b", re.I),
+    re.compile(r"\bdata (?:analyst|scientist)\b|\bcustom development\b", re.I),
+    re.compile(r"\bdeveloper\b(?!['’]?s?\s+(?:relation|advocate|account|partner|sales|success|solutions))", re.I),
+    re.compile(r"\bcyber.?security\b|\b(?:information|network|application|cloud|ot|it) security\b"
+               r"|\bethical hack|\bpenetration test|\bsoc analyst\b", re.I),
+    re.compile(r"\bsoftware (?:ai )?test(?:ing|er)?\b|\b(?:qa|qc|automation|manual|dynamics|salesforce) test(?:ing|er)\b", re.I),
+    re.compile(r"\b(?:technical|solutions?|software|cloud|devops) architect", re.I),
+    re.compile(r"\bsoftware engineer\b|\b(?:abap|fiori|umbraco)\b|\b(?:oracle|dynamics f&o) technical\b", re.I),
+    re.compile(r"\bdatabase (?:administrator|engineer)\b|\bsystems? administrator\b", re.I),
+]
+_WIDER_TECH_EXCLUDE = re.compile(
+    r"\b(?:hardware|mechanical|electrical|civil|commissioning|site|pre-?sales|sales|marketing|business developer"
+    r"|real estate|property|data entry|data collector|auditor)\b", re.I)
+
+
+def is_wider_tech_title(title):
+    """True for a data / AI / security / testing / architecture title."""
+    return not _WIDER_TECH_EXCLUDE.search(title) and any(p.search(title) for p in _WIDER_TECH_PATTERNS)
+
+
 PUBLIC_SOFTWARE_ROLE_TYPES = {
     "software_engineer",
     "full_stack",

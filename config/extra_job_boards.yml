@@ -23,13 +23,15 @@
 # No Python changes are needed — scripts/public_sources.py reads this file automatically.
 
 ashby:
+  - getyourguide   # moved here from Greenhouse, verified 2027-01-02 (75 jobs)
+  - doctolib   # moved here from Greenhouse, verified 2027-01-02 (118 jobs)
+  - wayve   # moved here from Greenhouse, verified 2027-01-02 (136 jobs)
   - notion
   - linear
   - kraken.com  # global crypto platform — verified live 2026-09-18, 73 postings
   - ramp
   - deel
   - vercel
-  - airtable
   - loom
   - substack
   - attio
@@ -63,6 +65,7 @@ smartrecruiters:
   - NoonAcademy   # Riyadh/Dubai ed-tech (India eng hub) — verified 2026-09-11, 2 postings; company.name field in the API response itself confirms "Noon Academy" (not the same company as Noon the e-commerce marketplace), incl. Senior Backend Developer (Bangalore)
 
 greenhouse:
+  - airtable   # moved here from Ashby, verified 2027-01-02 (10 jobs)
   - careem  # Dubai, UAE super-app (Uber-owned) — verified live 2026-08-18, 231 real postings incl. Dubai/UAE
   # Everything below: real Greenhouse board confirmed live 2026-08-18 (non-empty
   # jobs array, not just a non-404 response) for a company already in
@@ -113,16 +116,13 @@ greenhouse:
   - monzo         # London, UK — digital bank (67 jobs on check)
   - gocardless    # London, UK — bank-to-bank payments (Leeds / Lisbon / Riga)
   - celonis       # Munich, DE — process mining (275)
-  - getyourguide  # Berlin, DE — travel experiences (53)
   - sumup         # London / Berlin — payments (403)
   - algolia       # Paris, FR / London — search API (32)
-  - wayve         # London, UK — autonomous driving (168; DE / UK / JP)
   - raisin        # Berlin, DE — savings marketplace (Berlin / Manchester)
   - bitpanda      # Vienna, AT — crypto brokerage (24)
   - form3         # London, UK — cloud payments infra (remote Europe)
   - hellofresh    # Berlin, DE — meal kits (large board; SWE rows only after filter)
   - scout24       # Berlin, DE — online marketplaces (Berlin)
-  - doctolib      # Paris, FR — e-health (125; Paris / Berlin / Frankfurt)
   # 2026-09-10 — allowlisted big-tech company whose careers site is bespoke but
   # is really a Greenhouse board under a non-obvious token.
   - doordashusa   # DoorDash (careersatdoordash.com is a skin over greenhouse:doordashusa) — verified 2026-09-10, 456 postings, board name "DoorDash USA"
@@ -151,7 +151,7 @@ lever:
   - contentsquare  # Paris, FR — digital-experience analytics (26; Paris / Barcelona / Wrocław)
   # 2026-09-11 — MENA/Gulf sweep sourced from yabnee.dev's Gulf & MENA company list.
   - Yassir         # Algeria/Egypt/Morocco ride-hailing + delivery super-app — verified 2026-09-11, 159 postings incl. real Algiers/Algeria roles. Case matters (token "Yassir")
-  - Trendyol       # Istanbul, Turkey e-commerce (also hiring Riyadh, KSA) — verified 2026-09-11, 24 postings incl. AppSec Engineer (Istanbul)
+  - trendyol       # Istanbul, Turkey e-commerce (also hiring Riyadh, KSA) — verified 2026-09-11, 24 postings incl. AppSec Engineer (Istanbul)
 
 # ---------------------------------------------------------------------------
 # Adding an employer whose board isn't auto-discovered — three paths, easiest
@@ -313,3 +313,14 @@ workday:
   # Workday requests are paced at 1/s — it 429s anything faster). Format: "Company | host | site | search".
   - Hitachi | hitachi.wd1.myworkdayjobs.com | hitachi | software          # verified 2026-12-11: group-wide tenant (Hitachi Rail, Hitachi Energy, …) behind hitachirail.com/careers; 2,000+ open, so newest-100 is <1 day — "software" = 959 rows → 90 SWE incl. Cairo (Java Software Engineer R0142049)
   - Warner Bros. Discovery | warnerbros.wd5.myworkdayjobs.com | global      # verified 2026-09-16, 86 SWE results incl. intern/early-career roles (Atlanta/Amsterdam/Stockholm/Bangalore/Warsaw); careers.wbd.com is a Phenom-CMS skin over this real Workday tenant
+  # Optional 5th field = a location facet, "parameter=id[,id]": an EXTRA walk of
+  # just that slice, run before everything else. Workday throttles the long walks
+  # above part-way on most runs, so Egypt roles deep in the results were missed;
+  # these are ~16 requests in total. Ids come from the "facets" block of the same
+  # curl response (the Egypt locationCountry id is the same on every tenant that
+  # has that facet). Verified 2027-01-02, with the "software" count for Egypt.
+  - PwC | pwc.wd3.myworkdayjobs.com | Global_Experienced_Careers | software | locations=3f65865fb3201000e97aa22899830000,e57e6863118d012127e77083342b58c1,478da54b794a1000ea47d1e3b0cc0000   # 217 (Cairo + ETIC)
+  - PwC | pwc.wd3.myworkdayjobs.com | Global_Campus_Careers | software | locations=3f65865fb3201000e97aa22899830000,e57e6863118d012127e77083342b58c1   # 4
+  - Hitachi | hitachi.wd1.myworkdayjobs.com | hitachi | software | locationCountry=d865e83093ad42319653b08e61f7db49   # 21
+  - Valeo | valeo.wd3.myworkdayjobs.com | valeo_jobs | software | locationCountry=d865e83093ad42319653b08e61f7db49   # 9
+  - Visa | visa.wd5.myworkdayjobs.com | Visa | software | locationCountry=d865e83093ad42319653b08e61f7db49   # 1

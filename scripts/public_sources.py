@@ -52,6 +52,8 @@ from patterns import (
     detect_level as _detect_level,
     detect_region,
     country_from_iso2,
+    detect_country,
+    is_wider_tech_title,
     detect_role_type,
     extract_job_facets,
 )
@@ -154,8 +156,13 @@ def detect_level(title):
     return _detect_level(title, LEVEL_PATTERNS, default="other")
 
 
-def is_software_job(title):
+def is_software_job(title, *locations):
+    """Whether this layer publishes a title. `locations` only ever widens the
+    answer: a posting in Egypt also counts if it's another tech discipline
+    (data, AI, security, testing, …) — see patterns.is_wider_tech_title."""
     title_text = title or ""
+    if any(detect_country(loc) == "Egypt" for loc in locations) and is_wider_tech_title(title_text):
+        return True
     for pattern in NON_SOFTWARE_TITLE_PATTERNS:
         if pattern.search(title_text):
             return False
@@ -288,7 +295,7 @@ def fetch_greenhouse_board_jobs(board_token, company_name):
         location = clean_text((item.get("location") or {}).get("name") or "")
         url = item.get("absolute_url") or ""
         posted_at = parse_iso_date(item.get("updated_at") or "")
-        if not (title and url) or not is_software_job(title):
+        if not (title and url) or not is_software_job(title, location):
             continue
         # `?content=true` gives HTML-entity-encoded HTML — unescape then strip.
         description = clean_text(html.unescape(item.get("content") or ""))
@@ -332,7 +339,7 @@ def fetch_lever_jobs(company_slug, company_name):
             posted_at = datetime.datetime.fromtimestamp(int(created_at) / 1000, tz=datetime.UTC).date().isoformat()
         except Exception:
             posted_at = ""
-        if not (title and url) or not is_software_job(title):
+        if not (title and url) or not is_software_job(title, location):
             continue
         # Lever gives plain-text `descriptionPlain` plus structured `lists`
         # (requirements / responsibilities) with HTML `content`.
@@ -378,7 +385,7 @@ def fetch_ashby_board_jobs(board_token, company_name):
         location = clean_text(item.get("location") or "")
         url = item.get("jobUrl") or item.get("applyUrl") or ""
         posted_at = parse_iso_date(item.get("publishedAt") or "")
-        if not (title and url) or not is_software_job(title):
+        if not (title and url) or not is_software_job(title, location):
             continue
         description = item.get("descriptionPlain") or clean_text(item.get("descriptionHtml") or "")
         job = {
@@ -466,7 +473,7 @@ def fetch_pinpoint_jobs(host, company_name):
     for item in postings:
         title = clean_text(item.get("title") or "")
         url = item.get("url") or ""
-        if not (title and url) or not is_software_job(title):
+        if not (title and url) or not is_software_job(title, _pinpoint_location(item)):
             continue
         location = _pinpoint_location(item)
         posted_at = ""
@@ -552,7 +559,7 @@ def fetch_workable_jobs(account_token, company_name):
         url = item.get("url") or item.get("shortlink") or (
             f"https://apply.workable.com/{account_token}/j/{shortcode}/" if shortcode else ""
         )
-        if not (title and url) or not is_software_job(title):
+        if not (title and url) or not is_software_job(title, *_workable_locations(item)):
             continue
         locs = _workable_locations(item)
         primary = locs[0] if locs else ""
@@ -631,7 +638,7 @@ def fetch_recruitee_jobs(slug, company_name):
             continue
         title = clean_text(offer.get("title") or "")
         url = offer.get("careers_url") or offer.get("careers_apply_url") or ""
-        if not (title and url) or not is_software_job(title):
+        if not (title and url) or not is_software_job(title, *_recruitee_locations(offer)):
             continue
         locs = _recruitee_locations(offer)
         primary = locs[0] if locs else ""
@@ -711,7 +718,7 @@ def fetch_bamboohr_jobs(token, company_name):
     for row in (payload.get("result") or []) if isinstance(payload, dict) else []:
         title = clean_text(row.get("jobOpeningName") or "")
         job_id = str(row.get("id") or "")
-        if not (title and job_id) or not is_software_job(title):
+        if not (title and job_id) or not is_software_job(title, _bamboohr_location(row.get("location"))):
             continue
         url = f"https://{token}.bamboohr.com/careers/{job_id}"
         detail = fetch_bamboohr_job_detail(token, job_id)
@@ -791,7 +798,7 @@ def fetch_freshteam_jobs(slug, company_name):
         url = href if href.startswith("http") else f"https://{slug}.freshteam.com{href}"
         title_match = FRESHTEAM_TITLE_RE.search(body)
         title = clean_text(title_match.group(1)) if title_match else ""
-        if not (title and url) or not is_software_job(title):
+        if not (title and url) or not is_software_job(title, attrs.get("data-portal-location")):
             continue
         base_location = clean_text(attrs.get("data-portal-location") or "")
         region = detect_region(base_location) if base_location else "unknown"
@@ -885,7 +892,7 @@ def fetch_teamtailor_jobs(host, company_name):
     for item in (payload.get("items") or []) if isinstance(payload, dict) else []:
         title = clean_text(item.get("title") or "")
         url = item.get("url") or ""
-        if not (title and url) or not is_software_job(title):
+        if not (title and url) or not is_software_job(title, *_teamtailor_locations(item.get("_jobposting") or {})):
             continue
         jobposting = item.get("_jobposting") or {}
         locs = _teamtailor_locations(jobposting)
@@ -982,7 +989,7 @@ def fetch_recruitera_jobs(slug, company_name):
     for row in rows:
         title = clean_text(row.get("title") or "")
         job_slug = row.get("slug") or ""
-        if not (title and job_slug) or not is_software_job(title):
+        if not (title and job_slug) or not is_software_job(title, _recruitera_location({}, row.get("location"))):
             continue
         detail = fetch_recruitera_job_detail(slug, job_slug)
         if detail.get("available") is False:
@@ -1100,7 +1107,7 @@ def fetch_jibe_jobs(host):
     for data in rows:
         title = clean_text(data.get("title") or "")
         slug = str(data.get("slug") or data.get("req_id") or "")
-        if not (title and slug) or not is_software_job(title):
+        if not (title and slug) or not is_software_job(title, data.get("full_location") or data.get("location_name")):
             continue
         url = f"https://{host}/jobs/{quote(slug)}"
         base_location = clean_text(data.get("full_location") or data.get("location_name") or "")
@@ -1142,26 +1149,28 @@ def _workday_api_url(host, site):
 
 
 def _poll_workday_boards(boards, previous_failures):
-    """Poll `(host, site, company, search_text)` boards one after another.
+    """Poll `(host, site, company, search_text, facet)` walks one after another.
 
-    Boards that failed last run go first, longest-failing first, so throttling
-    or the time budget can't starve the same tenants every run. After those,
-    the short plain walks run before the deep search walks.
+    Facet walks go first: they're a handful of requests for the postings we
+    most want, and the deep walks behind them are what draws the throttle.
+    Then boards that failed last run, longest-failing first, so throttling or
+    the time budget can't starve the same tenants every run. After those, the
+    short plain walks run before the deep search walks.
     """
     def order(board):
-        host, site, _company, search_text = board
+        host, site, _company, search_text, facet = board
         entry = previous_failures.get(_workday_api_url(host, site)) or {}
-        return (entry.get("failing_since") or "9999", bool(search_text), host, site)
+        return (not facet, entry.get("failing_since") or "9999", bool(search_text), host, site)
 
     rows = []
     deadline = time.monotonic() + WORKDAY_TIME_BUDGET_SECONDS
-    for host, site, company, search_text in sorted(boards, key=order):
+    for host, site, company, search_text, facet in sorted(boards, key=order):
         if time.monotonic() > deadline:
             log_warn(f"Workday time budget used up, skipping {host}/{site} this run")
             HEALTH.record_failure(_workday_api_url(host, site), "skipped: Workday time budget used up")
             continue
         try:
-            rows.extend(fetch_workday_jobs(host, site, company, search_text=search_text))
+            rows.extend(fetch_workday_jobs(host, site, company, search_text=search_text, facet=facet))
         except Exception as exc:
             log_warn(f"Workday poll failed for {host}/{site}: {exc}")
             HEALTH.record_failure(_workday_api_url(host, site), exc)
@@ -1191,7 +1200,7 @@ def fetch_smartrecruiters_jobs(company_slug, company_name):
         posting_id = item.get("id") or ""
         url = f"https://jobs.smartrecruiters.com/{company_slug}/{posting_id}" if posting_id else ""
         posted_at = parse_iso_date(item.get("releasedDate") or "")
-        if not (title and url) or not is_software_job(title):
+        if not (title and url) or not is_software_job(title, location):
             continue
         jobs.append(
             {
@@ -1278,16 +1287,19 @@ def fetch_workday_job_locations(host, tenant, site, external_path):
     return locations
 
 
-def fetch_workday_jobs(host, site, company_name, max_pages=5, max_location_lookups=25, search_text=""):
+def fetch_workday_jobs(host, site, company_name, max_pages=5, max_location_lookups=25, search_text="", facet=""):
     """Page through the Workday CXS jobs API. The endpoint hard-caps `limit`
     at 20 per request (larger values 400), so wide coverage needs pagination
     rather than one big page like the other board fetchers use.
 
     `search_text` (from a hand-seeded config line's 4th field) filters
     server-side and switches to a deeper walk — see
-    WORKDAY_SEARCH_MAX_PAGES. Every request is paced; see
+    WORKDAY_SEARCH_MAX_PAGES. `facet` (the 5th field, "parameter=id[,id]")
+    narrows it further, e.g. to one country. Every request is paced; see
     WORKDAY_REQUEST_DELAY_SECONDS.
     """
+    facet_name, _, facet_ids = facet.partition("=")
+    applied_facets = {facet_name: facet_ids.split(",")} if facet else {}
     tenant = host.split(".")[0]
     api_url = _workday_api_url(host, site)
     page_size = 20
@@ -1298,7 +1310,7 @@ def fetch_workday_jobs(host, site, company_name, max_pages=5, max_location_looku
     jobs = []
     for page in range(max_pages):
         time.sleep(WORKDAY_REQUEST_DELAY_SECONDS)
-        payload = {"appliedFacets": {}, "limit": page_size, "offset": page * page_size, "searchText": search_text}
+        payload = {"appliedFacets": applied_facets, "limit": page_size, "offset": page * page_size, "searchText": search_text}
         try:
             result = fetch_json_post(api_url, payload)
         except Exception as exc:
@@ -1314,7 +1326,7 @@ def fetch_workday_jobs(host, site, company_name, max_pages=5, max_location_looku
             title = clean_text(item.get("title") or "")
             location = clean_text(item.get("locationsText") or "")
             external_path = item.get("externalPath") or ""
-            if not (title and external_path) or not is_software_job(title):
+            if not (title and external_path) or not is_software_job(title, location):
                 continue
             url = f"https://{host}/{site}{external_path}"
 
@@ -1379,8 +1391,8 @@ def load_extra_job_boards():
     # ashby/smartrecruiters/greenhouse/lever entries are a bare board token;
     # workday needs three fields (Workday has no single "token" — each tenant
     # gets its own subdomain *and* a site path), so those lines are
-    # "Company Name | host | site [| search text]" and land in
-    # `boards["workday"]` as (company, host, site, search_text) tuples.
+    # "Company Name | host | site [| search text [| facet]]" and land in
+    # `boards["workday"]` as (company, host, site, search_text, facet) tuples.
     boards = {
         "ashby": [], "smartrecruiters": [], "greenhouse": [], "lever": [],
         "workday": [], "pinpoint": [], "workable": [], "recruitee": [],
@@ -1411,12 +1423,15 @@ def load_extra_job_boards():
                     continue
                 if section == "workday":
                     # "Company | host | site" plus an optional "| search
-                    # text" (see WORKDAY_SEARCH_MAX_PAGES); "" when absent.
+                    # text" (see WORKDAY_SEARCH_MAX_PAGES) and "| parameter=id"
+                    # facet (see _poll_workday_boards); "" when absent.
                     parts = [p.strip() for p in token.split("|")]
-                    if len(parts) in (3, 4) and all(parts):
-                        boards["workday"].append((parts[0], parts[1], parts[2], parts[3] if len(parts) == 4 else ""))
+                    facet_ok = len(parts) < 5 or re.fullmatch(r"[\w-]+=\w+(?:,\w+)*", parts[4])
+                    if len(parts) in (3, 4, 5) and all(parts) and facet_ok:
+                        boards["workday"].append(tuple(parts + [""] * (5 - len(parts))))
                     else:
-                        log_warn(f"extra_job_boards.yml: bad workday line {token!r} (need 'Company | host | site [| search]')")
+                        log_warn(f"extra_job_boards.yml: bad workday line {token!r} "
+                                 "(need 'Company | host | site [| search [| facet=id]]')")
                 elif section == "pinpoint":
                     # A bare token is a *.pinpointhq.com subdomain; a token
                     # with a dot is a full custom careers host.
@@ -1779,17 +1794,19 @@ def _event_countdown(days_until: int) -> str:
 
 def parse_curated_events(text: str, today: datetime.date):
     """Parse config/events.yml lines ('Name | Organizer | City, Country |
-    YYYY-MM-DD | URL') into event rows, dropping anything already past."""
+    YYYY-MM-DD | URL [| hackathon]') into rows, dropping anything already
+    past. A hackathon row's date is its registration deadline."""
     rows = []
     for raw in text.splitlines():
         line = raw.split("#", 1)[0].strip()
         if not line or "|" not in line:
             continue
         parts = [p.strip() for p in line.split("|")]
-        if len(parts) != 5:
+        if len(parts) not in (5, 6) or parts[5:] not in ([], ["hackathon"]):
             log_warn(f"events.yml: skipping malformed line: {raw!r}")
             continue
-        name, organizer, location, date_str, url = parts
+        name, organizer, location, date_str, url = parts[:5]
+        kind = "hackathon" if parts[5:] else "event"
         try:
             start = datetime.date.fromisoformat(date_str)
         except ValueError:
@@ -1801,7 +1818,7 @@ def parse_curated_events(text: str, today: datetime.date):
         rows.append(
             {
                 "id": make_id("curated_events", name, url),
-                "kind": "event",
+                "kind": kind,
                 "company": organizer or name,
                 "title": name,
                 "location": location or "Global",
@@ -2041,9 +2058,9 @@ def carry_forward_failed_boards(rows):
     kept = HEALTH.carry_forward(
         # Re-apply today's rules, so a filter or schema change isn't undone
         # (or the run aborted) by a row written under the old ones.
-        [row for row in jobs if is_software_job(row.get("title"))
+        [row for row in jobs if is_software_job(row.get("title"), row.get("location"))
          and not validate_records([row], PUBLIC_ENTRY_SCHEMA, label="carried")],
-        {row.get("id") for row in rows},
+        rows,
         key_field="source_url", path=SOURCE_HEALTH_PATH, now_iso=NOW_ISO, log_warn=log_warn,
     )
     return [{**row, "date": _advance_age(row, max(days, 0))} for row in kept]
@@ -2090,7 +2107,11 @@ def main():
     # rows fill that gap — big global employers on Workday: Salesforce,
     # NVIDIA, Adobe, Visa, Mastercard, Workday itself, …
     workday_search = {}
-    for company, host, site, search_text in extra_boards["workday"]:
+    workday_facet_walks = []
+    for company, host, site, search_text, facet in extra_boards["workday"]:
+        if facet:
+            # An extra walk of a narrow slice, never the board's only one.
+            workday_facet_walks.append((host, site, company, search_text, facet))
         workday.setdefault((host, site), company)
         if search_text:
             workday_search[(host, site)] = search_text
@@ -2141,7 +2162,8 @@ def main():
     ))
 
     rows.extend(_poll_workday_boards(
-        [(host, site, company, workday_search.get((host, site), "")) for (host, site), company in workday.items()],
+        workday_facet_walks
+        + [(host, site, company, workday_search.get((host, site), ""), "") for (host, site), company in workday.items()],
         HEALTH.previous_failures(SOURCE_HEALTH_PATH),
     ))
     if workday:

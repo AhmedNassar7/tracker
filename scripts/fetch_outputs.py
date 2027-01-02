@@ -90,7 +90,7 @@ def write_fetch_outputs(
     # They then go through the same dead-link check as fresh ones.
     carried_rows = []
     if carry_forward is not None:
-        carried_rows = carry_forward(previous_active_rows, {row["id"] for row in public_rows})
+        carried_rows = carry_forward(previous_active_rows, public_rows)
         if carried_rows:
             public_rows = sorted(public_rows + carried_rows, key=job_sort_key)
 

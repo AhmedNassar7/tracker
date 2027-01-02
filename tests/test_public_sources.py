@@ -111,6 +111,25 @@ def main():
         details=str([t for t in ["CNC Programmer (Starlink)", "Build Engineer (Starship)", "Developer Advocate",
                                   "Hardware Test Automation Engineer"] if mod.is_software_job(t)]),
     ))
+    # Real titles from Egyptian boards (PwC ETIC, Hitachi, Nawy, Bosta, …).
+    wider = ["ETIC, AI Engineer - Senior Associate", "Senior Data Engineer", "Cyber Security Engineering Lead",
+             "ETIC, Software Testing Graduate Program", "ETIC, BI Engineer, Manager", "ETIC, OT Security Senior Associate",
+             "ETIC, Outsystems Developer - Senior Associate", "ETIC, Technical Architect - Manager",
+             "ETIC, Summer Internship - Custom Development", "Senior Automation Testing Engineer"]
+    never = ["Developers' Relationship Specialist", "Venture Lead - Developer Solutions", "Site Engineer",
+             "IT & Cybersecurity Internal Auditor (2-month Project)", "Field Data Collector", "Electrical Engineer",
+             "Cost Control Engineer", "ETIC, Business Analyst - Manager", "Property Consultant", "QA Manager"]
+    run("Egypt postings also count for data/AI/security/testing titles, other countries don't", lambda: check(
+        "egypt wider titles",
+        all(mod.is_software_job(t, "Cairo - ETIC") for t in wider)
+        and not any(mod.is_software_job(t, "Cairo, Egypt") for t in never)
+        and not any(mod.is_software_job(t) or mod.is_software_job(t, "Berlin, Germany") for t in wider)
+        and mod.is_software_job("Data Engineer", "Dubai, UAE", "Cairo, Egypt")
+        and not mod.is_software_job("Data Engineer", "Alexandria, VA, United States", None),
+        details=str([t for t in wider if not mod.is_software_job(t, "Cairo")]
+                    + [t for t in never if mod.is_software_job(t, "Cairo")]),
+    ))
+
     # `ios`/`sre`/`infra` were un-anchored substrings: "Studios" → mobile,
     # "Rechtsreferendar" → infrastructure. Whole-word now.
     run("role patterns are whole-word (Studios ≠ iOS, Rechtsreferendar ≠ SRE)", lambda: check(
@@ -277,11 +296,14 @@ def main():
         "Old Fair | Career 180 | Cairo, Egypt | 2026-01-01 | https://example.com/old",
         "Bad Date Row | X | Y | not-a-date | https://example.com/x",
         "malformed line without enough fields",
+        "Cairo Hack | NRIAG | Egypt | 2026-09-16 | https://example.com/h | hackathon",
+        "Bad Kind | X | Egypt | 2026-09-16 | https://example.com/k | webinar",
     ])
     ev_rows = mod.parse_curated_events(events_yml, _dt.date(2026, 9, 6))
     run("parse_curated_events keeps upcoming events, drops past ones, tolerates junk", lambda: check(
         "parse_curated_events",
-        len(ev_rows) == 1
+        len(ev_rows) == 2
+        and (ev_rows[1]["kind"], ev_rows[1]["title"], ev_rows[1]["date"]) == ("hackathon", "Cairo Hack", "10 days left")
         and ev_rows[0]["kind"] == "event"
         and ev_rows[0]["title"] == "Techne Summit Cairo"
         and ev_rows[0]["company"] == "Techne"
@@ -973,6 +995,12 @@ def main():
         details=f"rows={len(wd_search_rows)} calls={len(wd_search_payloads)}",
     ))
 
+    with patch.object(mod, "fetch_json_post", side_effect=[wd_full_page(0), {"jobPostings": []}]) as facet_mock:
+        mod.fetch_workday_jobs("acme.wd1.myworkdayjobs.com", "acme", "Acme", search_text="software", facet="locations=1a,2b")
+    run("workday facet is sent as an applied filter", lambda: check(
+        "workday facet", facet_mock.call_args_list[0].args[1]["appliedFacets"] == {"locations": ["1a", "2b"]},
+    ))
+
     # A walk cut off part-way must be reported, or the rows it never reached
     # look like closed jobs.
     acme_api = mod._workday_api_url("acme.wd1.myworkdayjobs.com", "acme")
@@ -998,7 +1026,8 @@ def main():
     ))
 
     polled = []
-    boards = [("a.x", "s", "A", ""), ("b.x", "s", "B", "software"), ("c.x", "s", "C", ""), ("d.x", "s", "D", "")]
+    boards = [("a.x", "s", "A", "", ""), ("b.x", "s", "B", "software", ""), ("c.x", "s", "C", "", ""), ("d.x", "s", "D", "", ""),
+              ("e.x", "s", "E", "software", "locations=1")]
     with patch.object(mod, "fetch_workday_jobs", side_effect=lambda host, *_a, **_k: polled.append(host) or []):
         mod._poll_workday_boards(boards, {
             mod._workday_api_url("d.x", "s"): {"failing_since": "2026-12-24T00:00:00Z"},
@@ -1008,8 +1037,8 @@ def main():
                 patch.object(mod, "WORKDAY_TIME_BUDGET_SECONDS", -1):
             mod._poll_workday_boards(boards, {})
             budget_failed = set(health.failed)
-    run("workday polls longest-failing boards first, and reports the ones the budget skipped", lambda: check(
-        "workday order", polled == ["d.x", "c.x", "a.x", "b.x"] and len(budget_failed) == 4,
+    run("workday polls facet walks, then longest-failing boards, first, and reports the ones the budget skipped", lambda: check(
+        "workday order", polled == ["e.x", "d.x", "c.x", "a.x", "b.x"] and len(budget_failed) == 5,
         details=f"{polled} {budget_failed}",
     ))
 
@@ -1072,6 +1101,36 @@ def main():
         and expired == [] and expired_health[down_url]["failing_since"] == "2026-12-25T01:00:00Z",
         details=f"{later_health} {expired_health}",
     ))
+
+    # A board that only ever gets read part-way: each posting's 72h runs from
+    # when it was last seen, not from the board's first failure.
+    with tempfile.TemporaryDirectory() as tmp:
+        out = Path(tmp)
+        health_path = out / "source-health.json"
+
+        def partial_run(now_iso, previous, fresh):
+            (out / "public-opportunities.json").write_text(
+                json.dumps({"generated_at": now_iso, "jobs": previous}), encoding="utf-8")
+            with patch.object(mod, "DATA_OUT", out), patch.object(mod, "SOURCE_HEALTH_PATH", health_path), \
+                    patch.object(mod, "NOW_ISO", now_iso), \
+                    patch.object(mod, "HEALTH", mod.SourceHealth("public")) as h, \
+                    contextlib.redirect_stdout(io.StringIO()):
+                h.record_failure(down_url, throttled)
+                published = fresh + mod.carry_forward_failed_boards(fresh)
+            return published, json.loads(health_path.read_text(encoding="utf-8"))["public"][down_url]
+
+        early, late = board_row("early", down_url), board_row("late", down_url)
+        day1, _h = partial_run("2026-12-25T00:00:00Z", [early], [])
+        day3, day3_health = partial_run("2026-12-27T00:00:00Z", day1, [late])
+        day5, _h = partial_run("2026-12-29T00:00:00Z", day3, [])
+        day6, day6_health = partial_run("2026-12-30T01:00:00Z", day5, [])
+    ids = lambda rows: {r["id"] for r in rows}  # noqa: E731
+    run("a posting seen in a partial read is kept 72h from then, others from the first failure", lambda: check(
+        "per-posting window",
+        ids(day3) == {early["id"], late["id"]} and day3_health["last_seen"] == {late["id"]: "2026-12-27T00:00:00Z"}
+        and ids(day5) == {late["id"]} and day6 == [] and "last_seen" not in day6_health,
+        details=f"{day3_health} {len(day5)} {len(day6)}",
+    ))
     run("a 404 board is gone, not failing", lambda: check("404", gone == [] and gone_health == {}))
 
     run("workday posted-on parsing", lambda: check(
@@ -1131,6 +1190,8 @@ def main():
             "jibe:\n  - careers.se.com  # Schneider\n  - bareword  # no dot → rejected\n\n"
             "workday:\n  - Salesforce | salesforce.wd12.myworkdayjobs.com | External_Career_Site  # 527 SWE results\n"
             "  - Hitachi | hitachi.wd1.myworkdayjobs.com | hitachi | software  # 4th field = search text\n"
+            "  - Hitachi | hitachi.wd1.myworkdayjobs.com | hitachi | software | locationCountry=d865,e57e\n"
+            "  - Bad | bad.wd1.myworkdayjobs.com | bad | software | no-facet-id\n"
             "  - bad workday line with no pipes\n"
             "  - Too | many | pipes | in | this\n",
             encoding="utf-8",
@@ -1170,8 +1231,9 @@ def main():
         run("workday section parses 'Company | host | site [| search]' and skips malformed lines", lambda: check(
             "workday lines parsed",
             boards["workday"] == [
-                ("Salesforce", "salesforce.wd12.myworkdayjobs.com", "External_Career_Site", ""),
-                ("Hitachi", "hitachi.wd1.myworkdayjobs.com", "hitachi", "software"),
+                ("Salesforce", "salesforce.wd12.myworkdayjobs.com", "External_Career_Site", "", ""),
+                ("Hitachi", "hitachi.wd1.myworkdayjobs.com", "hitachi", "software", ""),
+                ("Hitachi", "hitachi.wd1.myworkdayjobs.com", "hitachi", "software", "locationCountry=d865,e57e"),
             ],
             details=str(boards["workday"]),
         ))

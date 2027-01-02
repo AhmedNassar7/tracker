@@ -7,12 +7,17 @@ one run on 2026-12-20, when its API started timing out) and a Workday 429 made
 its boards flicker in and out between runs.
 
 So fetchers report a failure to a SourceHealth, and the output step keeps that
-source's rows from the previous run for up to CARRY_FORWARD_HOURS. The window
-is bounded on purpose: past it nothing vouches for those postings any more, so
-they go. Carried rows still pass the normal dead-link check every run.
+source's rows from the previous run for up to CARRY_FORWARD_HOURS after each was
+last seen. The window is bounded on purpose: past it nothing vouches for a
+posting any more, so it goes. It is per posting, not per source, because a
+throttled source is often read part-way: counting from the source's first
+failure unpublished jobs that had been seen hours earlier (Hitachi went from 67
+to 0 on 2027-01-01). Carried rows still pass the dead-link check every run.
 
 data/source-health.json lists only the sources failing right now, per layer:
-{"curated": {key: {failing_since, error, carried_rows}}, "public": {...}}.
+{"curated": {key: {failing_since, error, carried_rows, last_seen}}, "public": {...}}.
+`last_seen` ({row id: time}) lists only postings seen after failing_since; any
+other posting was last seen no later than that, so its clock starts there.
 """
 
 from __future__ import annotations
@@ -29,6 +34,14 @@ _ISO_FMT = "%Y-%m-%dT%H:%M:%SZ"
 
 def _parse_iso(value):
     return datetime.datetime.strptime(value, _ISO_FMT).replace(tzinfo=datetime.timezone.utc)
+
+
+def _hours_since(value, now):
+    """Hours from an ISO timestamp to `now`, or None if it isn't one."""
+    try:
+        return (now - _parse_iso(value)).total_seconds() / 3600
+    except (TypeError, ValueError):
+        return None
 
 
 def _load(path):
@@ -58,7 +71,7 @@ class SourceHealth:
         entries = _load(path).get(self.layer)
         return entries if isinstance(entries, dict) else {}
 
-    def carry_forward(self, previous_rows, fresh_ids, *, key_field, path, now_iso, log_warn):
+    def carry_forward(self, previous_rows, fresh_rows, *, key_field, path, now_iso, log_warn):
         """Return the previous run's rows to keep for sources that failed this
         run, and write this layer's section of the health file. `key_field` is
         the row field holding the key fetchers pass to record_failure. A source
@@ -66,24 +79,44 @@ class SourceHealth:
         """
         before = self.previous_failures(path)
         now = _parse_iso(now_iso)
+        fresh_ids = {row.get("id") for row in fresh_rows}
         entries, kept = {}, []
         for key, error in sorted(self.failed.items()):
-            since = (before.get(key) or {}).get("failing_since") or now_iso
-            try:
-                hours = (now - _parse_iso(since)).total_seconds() / 3600
-            except ValueError:
-                since, hours = now_iso, 0
-            carried = []
-            if hours <= CARRY_FORWARD_HOURS:
-                carried = [r for r in previous_rows if r.get(key_field) == key and r.get("id") not in fresh_ids]
-            else:
-                message = f"{key} has been failing since {since}; its old postings are no longer kept ({error})"
+            entry = before.get(key) or {}
+            since = entry.get("failing_since")
+            failing_hours = _hours_since(since, now)
+            if failing_hours is None:
+                since, failing_hours = now_iso, 0
+            seen_before = entry.get("last_seen")
+            if not isinstance(seen_before, dict):
+                seen_before = {}
+
+            carried, last_seen = [], {}
+            for row in previous_rows:
+                row_id = row.get("id")
+                if row.get(key_field) != key or row_id in fresh_ids:
+                    continue
+                seen_hours = _hours_since(seen_before.get(row_id), now)
+                if seen_hours is None:
+                    seen_hours = failing_hours
+                if seen_hours <= CARRY_FORWARD_HOURS:
+                    carried.append(row)
+                    if row_id in seen_before:
+                        last_seen[row_id] = seen_before[row_id]
+            if since != now_iso:
+                last_seen.update({row["id"]: now_iso for row in fresh_rows if row.get(key_field) == key})
+
+            if failing_hours > CARRY_FORWARD_HOURS:
+                message = (f"{key} has been failing since {since}; its postings are dropped once unseen for "
+                           f"{CARRY_FORWARD_HOURS}h ({error})")
                 log_warn(message)
                 if os.environ.get("GITHUB_ACTIONS"):
                     # Shows on the run's summary page, which otherwise stays green.
                     print(f"::warning title=Job source down::{message}", flush=True)
             kept.extend(carried)
             entries[key] = {"failing_since": since, "error": error, "carried_rows": len(carried)}
+            if last_seen:
+                entries[key]["last_seen"] = last_seen
 
         if entries:
             log_warn(f"{len(entries)} source(s) failed or were incomplete; kept {len(kept)} posting(s) from the last run")
