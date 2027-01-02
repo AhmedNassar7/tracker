@@ -281,6 +281,8 @@ flowchart LR
 - **Auto-hidden once the date passes** — an annual event just needs its date bumped when the next edition is announced.
 - Same "verify before adding" discipline as `aggregate_links.yml`.
 
+**Volunteering (`config/volunteering.yml` → `fetch_volunteering`):** hand-checked sign-up pages, Egypt first, shown as their own "Volunteering" tab on the Jobs page and a section in `data/README.md`. Left out of the README opportunity totals.
+
 ## README/data rendering
 
 **Purpose:** Turn the two machine-oriented JSON files into the two human-oriented Markdown pages people actually browse.

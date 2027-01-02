@@ -8,21 +8,25 @@ from schema_validator import load_schema, validate_records
 
 PUBLIC_ENTRY_SCHEMA = load_schema(Path(__file__).resolve().parent.parent / "config" / "public-entry.schema.json")
 
+# Output array -> the row kind it holds.
+ARRAYS = {"jobs": "job", "hackathons": "hackathon", "events": "event", "volunteering": "volunteering"}
+
+
+def _split_by_kind(rows):
+    return {name: [row for row in rows if row.get("kind") == kind] for name, kind in ARRAYS.items()}
+
 
 def write_public_outputs(
     rows, *, data_out, now_iso, sort_key, log_info, log_error, check_url_alive=None, link_cache_path=None
 ):
     rows = sorted(rows, key=sort_key)
-    jobs = [row for row in rows if row.get("kind") == "job"]
-    hackathons = [row for row in rows if row.get("kind") == "hackathon"]
-    events = [row for row in rows if row.get("kind") == "event"]
 
     # Validate shape first — cheap, no network — before the dead-link check
     # below spends a real HTTP request on a row that's going to be rejected
     # anyway. Mirrors write_fetch_outputs' ordering in fetch_outputs.py.
-    validation_errors = validate_records(jobs, PUBLIC_ENTRY_SCHEMA, label="public-opportunities.json jobs")
-    validation_errors += validate_records(hackathons, PUBLIC_ENTRY_SCHEMA, label="public-opportunities.json hackathons")
-    validation_errors += validate_records(events, PUBLIC_ENTRY_SCHEMA, label="public-opportunities.json events")
+    validation_errors = []
+    for name, array in _split_by_kind(rows).items():
+        validation_errors += validate_records(array, PUBLIC_ENTRY_SCHEMA, label=f"public-opportunities.json {name}")
     if validation_errors:
         for err in validation_errors[:20]:
             log_error(f"Schema validation: {err}")
@@ -63,17 +67,12 @@ def write_public_outputs(
         if dead_count:
             log_info(f"Dropped {dead_count} dead link(s) before publishing public-opportunities.json")
         rows = live_rows
-        jobs = [row for row in rows if row.get("kind") == "job"]
-        hackathons = [row for row in rows if row.get("kind") == "hackathon"]
-        events = [row for row in rows if row.get("kind") == "event"]
 
     json_path = data_out / "public-opportunities.json"
     payload = {
         "generated_at": now_iso,
         "total": len(rows),
-        "jobs": jobs,
-        "hackathons": hackathons,
-        "events": events,
+        **_split_by_kind(rows),
     }
     json_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
     log_info(f"Exported {json_path}")

@@ -96,6 +96,13 @@ export function buildStaticCommands(base: string): Command[] {
       keywords: "conference summit meetup",
       run: { type: "navigate", href: jobsHref(base, { kind: "event" }) },
     },
+    {
+      id: "f-volunteering",
+      group: "Filter jobs",
+      label: "Volunteering",
+      keywords: "volunteer charity ngo community egypt",
+      run: { type: "navigate", href: jobsHref(base, { kind: "volunteering" }) },
+    },
 
     {
       id: "a-theme",

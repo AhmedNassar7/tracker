@@ -1,0 +1,19 @@
+# Hand-curated places to volunteer, shown under "Volunteering" on the site and
+# in data/README.md. The same idea as events.yml: there is no API to poll.
+#
+# Format:
+#   Organization | What you would do | Location | URL
+# Lines starting with '#' and blank lines are ignored.
+#
+# Before adding a row, open the URL and confirm there is a working way to sign
+# up (a form or an application page, not just "about us"). Put any age limit,
+# fee or language in the description. Rows have no end date, so the pipeline
+# only removes one when its link is dead: re-check the list now and then.
+
+# --- Egypt (each sign-up form opened and read 2027-01-02) ---
+INJAZ Egypt   | Volunteer with INJAZ (apply, then the team contacts you)                      | Egypt | https://injazegypt.org/volunteer
+Resala        | Volunteer at a Resala charity branch near you (form in Arabic)                | Egypt | https://www.resala.org/volunteering
+AIESEC Egypt  | Global Volunteer: projects abroad, ages 18–30 (a fee applies, ask how much)   | Abroad, apply from Egypt | https://aiesec.org.eg/ogv
+Enactus Egypt | Start a student social-entrepreneurship team (needs your university's approval) | Egypt | https://enactusegypt.org/start-a-new-team/
+# Checked, no sign-up form found: GDG Cairo, GDG Cloud Egypt, IEEE Egypt Section,
+# Egyptian Food Bank, Nahdet El Mahrousa. Could not be checked: UN Volunteers.

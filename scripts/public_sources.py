@@ -1845,6 +1845,44 @@ def fetch_curated_events():
     return parse_curated_events(text, today)
 
 
+def parse_volunteering(text: str):
+    """Parse config/volunteering.yml lines ('Organization | What you would do |
+    Location | URL') into rows. They have no closing date, and say so."""
+    rows = []
+    for raw in text.splitlines():
+        line = raw.strip()
+        if not line or line.startswith("#"):
+            continue
+        parts = [p.strip() for p in line.split("|")]
+        if len(parts) != 4 or not all(parts) or not parts[3].startswith(("http://", "https://")):
+            log_warn(f"volunteering.yml: skipping malformed line: {raw!r}")
+            continue
+        organization, title, location, url = parts
+        rows.append(
+            {
+                "id": make_id("curated_volunteering", organization, url),
+                "kind": "volunteering",
+                "company": organization,
+                "title": title,
+                "location": location,
+                "date": "no deadline",
+                "posted_at": "",
+                "url": url,
+                "source": "curated_volunteering",
+                "source_url": "https://github.com/AhmedNassar7/tracker/blob/main/config/volunteering.yml",
+            }
+        )
+    return rows
+
+
+def fetch_volunteering():
+    try:
+        return parse_volunteering((ROOT / "config" / "volunteering.yml").read_text(encoding="utf-8"))
+    except OSError as exc:
+        log_warn(f"volunteering.yml read failed: {exc}")
+        return []
+
+
 # confs.tech (confs.tech / github.com/tech-conferences/conference-data) is a
 # crowd-sourced, actively-maintained database of dev-community conferences —
 # one JSON array per topic per year, e.g.
@@ -2006,7 +2044,7 @@ def is_closed_opportunity(row):
 
 
 def sort_key(row):
-    kind_rank = {"job": 0, "hackathon": 1, "event": 2}
+    kind_rank = {"job": 0, "hackathon": 1, "event": 2, "volunteering": 3}
     kind = row.get("kind") or ""
     if kind == "job":
         date_hint = (row.get("date") or "").strip().lower()
@@ -2126,6 +2164,7 @@ def main():
     rows.extend(fetch_devfolio_hackathons())
     rows.extend(fetch_hackerearth_hackathons())
     rows.extend(fetch_luma_discover())
+    rows.extend(fetch_volunteering())
     curated_events = fetch_curated_events()
     rows.extend(curated_events)
     rows.extend(fetch_confs_tech_events(

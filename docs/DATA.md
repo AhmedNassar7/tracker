@@ -107,7 +107,7 @@ Used by the `items` array in `data/site-index.json`, written by `build_site_inde
 | Field | Type | Notes |
 |---|---|---|
 | `id` | string | 16-char hex, carried over unchanged |
-| `kind` | enum | `job` \| `hackathon` \| `event` \| `board` — `board` is a hand-curated "browse every role at X" link from `config/aggregate_links.yml`, a pre-filtered careers-search URL (never a single posting). The site renders these in a separate "Browse every role" section and excludes them from every count / facet |
+| `kind` | enum | `job` \| `hackathon` \| `event` \| `volunteering` \| `board` — `board` is a hand-curated "browse every role at X" link from `config/aggregate_links.yml`, a pre-filtered careers-search URL (never a single posting). The site renders these in a separate "Browse every role" section and excludes them from every count / facet |
 | `origin` | enum | `curated` (from `jobs-global.json`) \| `public` (from `public-opportunities.json`) \| `config` (from `config/aggregate_links.yml`, always `kind:"board"`) |
 | `company`, `title`, `url`, `source`, `source_url` | string | Copied straight through (`company` also brand-normalized — `Amazon.com Services LLC` → `Amazon`) |
 | `location` | string | Single-line display string, **never HTML**. A multi-location posting's curated `<details>` dropdown is unpacked into a `"First, Place +N more"` summary here |
@@ -142,6 +142,10 @@ Sections `ashby:` / `smartrecruiters:` (and `greenhouse:`/`lever:`/`workday:`/`p
 
 Hand-maintained tech/career events with no pollable API. One per line: `Name | Organizer | City, Country | YYYY-MM-DD | URL [| hackathon]` (with `hackathon`, the row is `kind:"hackathon"` and the date is its registration deadline). Loaded by `parse_curated_events()` / `fetch_curated_events()`; rendered as `kind:"event"` with a live countdown, **any past-dated row dropped** — bump the date for next year's edition. Verify date + URL against the organizer's site first.
 
+### `config/volunteering.yml`
+
+Hand-checked places to volunteer: `Organization | What you would do | Location | URL`. Loaded by `fetch_volunteering()`; rendered as `kind:"volunteering"` with `age` "no deadline". There is no expiry date, so a row only leaves when its link is dead (the usual check) or someone removes it.
+
 ### `config/job-entry.schema.json` / `config/public-entry.schema.json`
 
 JSON Schema (draft-07) for external consumers — not read by the pipeline. Update by hand when a record shape changes.
@@ -154,7 +158,7 @@ Every file is flat JSON or Markdown inside [data/](../data/), committed to git. 
 |---|---|---|---|
 | `data/jobs-global.json` | JSON (`JobEntry[]`) | `scripts/fetch.py` via `fetch_outputs.py` | Live curated jobs |
 | `data/jobs-global-archive.json` | JSON (`JobEntry[]` + `closed_at`) | same | Closed/dead-linked/vanished curated jobs |
-| `data/public-opportunities.json` | JSON (`{jobs, hackathons, events}`) | `scripts/public_sources.py` via `public_outputs.py` | Public-board jobs + hackathons + events |
+| `data/public-opportunities.json` | JSON (`{jobs, hackathons, events, volunteering}`) | `scripts/public_sources.py` via `public_outputs.py` | Public-board jobs + hackathons + events |
 | `data/stats.json` | JSON | `scripts/fetch.py` via `fetch_outputs.py` | Curated-feed counts by level/country/source |
 | `data/source-health.json` | JSON (`{generated_at, curated, public}`) | both layers via `source_health.py` | Sources failing right now: `failing_since`, `error`, `carried_rows` (postings kept from earlier runs, each for up to 72h after it was last seen), and `last_seen` (`{row id: time}`, only for postings seen after `failing_since`). A healthy source has no entry |
 | `data/site-index.json` | JSON (`SiteIndexEntry[]` + wrapper) | `scripts/build_data_readme.py` | Both feeds flattened into one checksummed list |

@@ -134,6 +134,7 @@ const KIND_LABEL: Record<SiteIndexEntry["kind"], string> = {
   job: "Job",
   hackathon: "Hackathon",
   event: "Event",
+  volunteering: "Volunteering",
   // Board items (kind:"board") are filtered out before this table and shown
   // in the site footer instead; this entry just keeps the Record exhaustive.
   board: "Company board",

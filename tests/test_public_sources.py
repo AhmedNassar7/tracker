@@ -314,6 +314,24 @@ def main():
         details=str(ev_rows),
     ))
 
+    vol_rows = mod.parse_volunteering("\n".join([
+        "# a comment", "Resala | Help at a branch | Egypt | https://example.com/v",
+        "No Url | Help | Egypt | example.com", "too | few | fields",
+    ]))
+    run("volunteering rows are valid, undated, never 'closed', and sort last", lambda: check(
+        "volunteering",
+        len(vol_rows) == 1 and vol_rows[0]["kind"] == "volunteering" and vol_rows[0]["date"] == "no deadline"
+        and mod.validate_records(vol_rows, mod.PUBLIC_ENTRY_SCHEMA, label="v") == []
+        and mod.dedupe(vol_rows) == vol_rows
+        and sorted(vol_rows + ev_rows, key=mod.sort_key)[-1] is vol_rows[0],
+        details=str(vol_rows),
+    ))
+    vol_text = (mod.ROOT / "config" / "volunteering.yml").read_text(encoding="utf-8")
+    vol_lines = [ln for ln in vol_text.splitlines() if ln.strip() and not ln.startswith("#")]
+    run("every line in config/volunteering.yml parses", lambda: check(
+        "volunteering config", vol_lines and len(mod.parse_volunteering(vol_text)) == len(vol_lines),
+    ))
+
     import urllib.error as _urllib_error
 
     this_year = _dt.datetime.now(_dt.UTC).year

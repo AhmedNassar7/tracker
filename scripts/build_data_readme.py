@@ -512,7 +512,9 @@ def render_data_readme(
     hackathons: list[dict],
     events: list[dict],
     boards: list[dict] | None = None,
+    volunteering: list[dict] | None = None,
 ) -> str:
+    volunteering = volunteering or []
     jobs_by_bucket = {"internship": [], "early_career": [], "mid_level": []}
     for row in all_jobs:
         jobs_by_bucket[level_bucket(row["level"])].append(row)
@@ -555,6 +557,7 @@ def render_data_readme(
         "### Other Tables",
         "- [Hackathons](#hackathons)",
         "- [Events](#events)",
+        *(["- [Volunteering](#volunteering)"] if volunteering else []),
         "",
         "## Counts",
         "",
@@ -649,6 +652,19 @@ def render_data_readme(
             f"| {row['company']} | [{event_name}]({event_url}) | {_where(row)} | {_when(row)} |"
         )
 
+    if volunteering:
+        lines.extend([
+            "",
+            "## Volunteering",
+            "",
+            "Hand-checked places with an open sign-up form. Not included in the counts above.",
+            "",
+            "| Organization | What you would do | Location |",
+            "|---|---|---|",
+        ])
+        for row in volunteering:
+            lines.append(f"| {row['company']} | [{row['title']}]({row['url']}) | {_where(row)} |")
+
     boards = boards or []
     if boards:
         lines.extend([
@@ -677,7 +693,7 @@ def render_data_readme(
         "|---|---|",
         "| [jobs-global.json](jobs-global.json) | Curated jobs: Remotive, ArbeitNow, SimplifyJobs, and others, filtered to the top-tier company allowlist |",
         "| [jobs-global-archive.json](jobs-global-archive.json) | Curated jobs that have since closed, gone dead-link, or rolled off the source feed |",
-        "| [public-opportunities.json](public-opportunities.json) | Public-board jobs, hackathons, and events: Greenhouse, Lever, Workday, Ashby, SmartRecruiters, Devpost, Luma |",
+        "| [public-opportunities.json](public-opportunities.json) | Public-board jobs, hackathons, events, and volunteering: Greenhouse, Lever, Workday, Ashby, SmartRecruiters, Devpost, Luma |",
         "| [stats.json](stats.json) | Counts of the curated feed broken down by level, country, and source |",
         "| [source-health.json](source-health.json) | Sources that are failing right now, since when, and how many of their postings are being kept from the last good run |",
         "| [site-index.json](site-index.json) | Both feeds above, flattened into one list with a content checksum — meant for a future site to fetch as a single lightweight file |",
@@ -979,6 +995,8 @@ def build_site_index(
         items.append(_site_index_entry(row, kind="hackathon", origin="public", link_cache=link_cache))
     for row in public_payload.get("events", []) or []:
         items.append(_site_index_entry(row, kind="event", origin="public", link_cache=link_cache))
+    for row in public_payload.get("volunteering", []) or []:
+        items.append(_site_index_entry(row, kind="volunteering", origin="public", link_cache=link_cache))
     for row in aggregate_boards or []:
         items.append(_site_index_entry(row, kind="board", origin="config", link_cache=link_cache))
 
@@ -1343,7 +1361,9 @@ def main() -> int:
 
     now_text = datetime.date.today().isoformat()
     DATA_OUT.mkdir(parents=True, exist_ok=True)
-    DATA_README.write_text(render_data_readme(now_text, stats, all_jobs, hackathons, events, boards), encoding="utf-8")
+    DATA_README.write_text(render_data_readme(
+        now_text, stats, all_jobs, hackathons, events, boards, public_payload.get("volunteering"),
+    ), encoding="utf-8")
     ROOT_README.write_text(render_root_readme(now_text, stats), encoding="utf-8")
     print(f"Wrote {DATA_README}")
     print(f"Wrote {ROOT_README}")

@@ -107,11 +107,12 @@ export default function GlobalDashboard() {
         Data as of {formatGeneratedAt(data.generated_at)}
       </p>
 
-      <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+      <div className="grid grid-cols-2 gap-3 sm:grid-cols-5">
         <StatTile label="Total tracked" value={data.count} />
         <StatTile label="Jobs" value={kindCounts.get("job") ?? 0} />
         <StatTile label="Hackathons" value={kindCounts.get("hackathon") ?? 0} />
         <StatTile label="Events" value={kindCounts.get("event") ?? 0} />
+        <StatTile label="Volunteering" value={kindCounts.get("volunteering") ?? 0} />
       </div>
 
       {historyState.status === "loaded" && historyState.data.snapshots.length > 0 && (

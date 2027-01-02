@@ -361,6 +361,18 @@ def main():
         not any(it["kind"] == "board" for it in index["items"]),
     ))
 
+    vol_row = {**board_row, "id": "8888888888888888", "kind": "volunteering", "company": "Resala", "location": "Egypt",
+               "date": "no deadline", "source": "curated_volunteering"}
+    vol_index = bdr.build_site_index(curated_payload, {**public_payload, "volunteering": [vol_row]})
+    vol_items = [it for it in vol_index["items"] if it["kind"] == "volunteering"]
+    run("volunteering rows reach the site index and validate", lambda: check(
+        "volunteering in index",
+        len(vol_items) == 1 and vol_items[0]["age"] == "no deadline" and "level" not in vol_items[0]
+        and vol_index["count"] == index["count"] + 1
+        and sv.validate_records(vol_index["items"], site_index_schema, label="items") == [],
+        details=str(vol_items),
+    ))
+
     # A1 — verified-open signal from data/link-cache.json
     live_cache = {
         public_job["url"]: {"alive": True, "at": "2026-01-01T09:30:00Z"},

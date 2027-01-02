@@ -92,14 +92,7 @@ General-purpose boards worth checking directly if you're job-hunting in Egypt or
 
 ## Volunteering (Egypt)
 
-Each of these had an open sign-up form when checked on 2027-01-02:
-
-| Organization | How to take part |
-|---|---|
-| [INJAZ Egypt](https://injazegypt.org/volunteer) | Apply as a volunteer; the team reviews your background and contacts you |
-| [Resala](https://www.resala.org/volunteering) | Volunteer with one of Egypt's charity branches, chosen by governorate (form in Arabic) |
-| [AIESEC Egypt](https://aiesec.org.eg/ogv) | Volunteer projects abroad for ages 18–30; a fee applies, so ask for the amount first |
-| [Enactus Egypt](https://enactusegypt.org/start-a-new-team/) | Start a student social-entrepreneurship team at your university (needs university approval) |
+Places with an open sign-up form are listed under [Volunteering on the site](https://ahmednassar7.github.io/tracker/?kind=volunteering). To add one, edit [config/volunteering.yml](../config/volunteering.yml).
 
 For tech communities, [GDG Cairo](https://gdg.community.dev/gdg-cairo/) and [GDG Cloud Egypt](https://gdg.community.dev/gdg-cloud-egypt/) run free events. Neither lists a volunteer form, so ask the organizers.
 

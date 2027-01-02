@@ -19,6 +19,7 @@ const KIND_LABELS: Record<string, string> = {
   job: "Jobs",
   hackathon: "Hackathons",
   event: "Events",
+  volunteering: "Volunteering",
 };
 const KIND_TABS = KIND_VALUES.map((value) => ({ value, label: KIND_LABELS[value] }));
 

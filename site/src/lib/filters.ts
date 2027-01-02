@@ -38,7 +38,7 @@ export const DEFAULT_FILTERS: FilterState = {
 // Single source of truth for what each facet may legally hold — used to
 // build FilterBar's option lists AND to validate incoming URL params, so the
 // two can't drift.
-export const KIND_VALUES: readonly (SiteIndexKind | "all")[] = ["all", "job", "hackathon", "event"];
+export const KIND_VALUES: readonly (SiteIndexKind | "all")[] = ["all", "job", "hackathon", "event", "volunteering"];
 export const LEVEL_VALUES: readonly Level[] = [
   "internship",
   "new_grad",

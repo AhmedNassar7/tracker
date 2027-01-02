@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "PublicEntry",
-  "description": "Shape of each entry in data/public-opportunities.json (the 'jobs', 'hackathons', and 'events' arrays are all built from this same entry shape, disambiguated by 'kind'). This is a different, simpler shape than config/job-entry.schema.json, which describes data/jobs-global.json instead.",
+  "description": "Shape of each entry in data/public-opportunities.json (the 'jobs', 'hackathons', 'events', and 'volunteering' arrays are all built from this same entry shape, disambiguated by 'kind'). This is a different, simpler shape than config/job-entry.schema.json, which describes data/jobs-global.json instead.",
   "type": "object",
   "required": ["id", "kind", "company", "title", "location", "date", "posted_at", "url", "source", "source_url"],
   "properties": {
@@ -12,8 +12,8 @@
     },
     "kind": {
       "type": "string",
-      "enum": ["job", "hackathon", "event"],
-      "description": "Which of the three arrays this entry belongs to; 'level' and 'role_type' are only present when kind is 'job'"
+      "enum": ["job", "hackathon", "event", "volunteering"],
+      "description": "Which of the four arrays this entry belongs to; 'level' and 'role_type' are only present when kind is 'job'"
     },
     "company": {
       "type": "string",
